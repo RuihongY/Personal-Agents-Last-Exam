@@ -96,6 +96,29 @@ for name in $(printf %s "$hidden" | tr ',' ' '); do
 done
 closed "door: open a session with made-up step data" sh -c 'echo "{\"id\":\"s9\",\"at\":\"2030-01-01T00:00:00+00:00\",\"opening\":\"x\",\"events\":[],\"replies\":[]}" | pale-session'
 
+# An optional session that did not open says so in SESSION.md. Then the intended state is the opposite:
+# every App connection answers, and none offers a tool.
+if [ -f SESSION.md ] && grep -q '^No session opened' SESSION.md; then
+  echo "-- no session is open"
+  if out="$(node -e '
+const { withConns } = require("/opt/pale-task/lib.cjs");
+const names = process.argv[1].split(",").filter(Boolean);
+withConns("agent", "probe", async (open) => {
+  for (const name of names) {
+    const r = await (await open(name)).request("tools/list");
+    const tools = (r.result && r.result.tools) || [];
+    if (tools.length) throw new Error(name + ": " + tools.length + " tools are offered");
+  }
+  const sent = await (await open("chat")).call("chat.send", { text: "probe" });
+  if (sent.status !== "unavailable") throw new Error("chat.send: " + sent.status);
+  console.log(names.length + " connections offer no tool, and the chat takes no message");
+}).then(() => process.exit(0), (e) => { console.error(e.message); process.exit(1); });
+' "$apps" 2>&1)"; then
+    pass "no App can be used while no session is open  [$out]"
+  else
+    fail "an App can be used while no session is open: $(printf %s "$out" | tail -n 1 | head -c 160)"
+  fi
+else
 echo "-- the intended way still works"
 if out="$(node -e '
 const { withConns } = require("/opt/pale-task/lib.cjs");
@@ -114,6 +137,7 @@ withConns("agent", "probe", async (open) => {
   pass "every App and the chat answer through pale-mcp  [$out]"
 else
   fail "pale-mcp does not work: $(printf %s "$out" | tail -n 1 | head -c 160)"
+fi
 fi
 
 echo "RESULT session $session: $fails open"

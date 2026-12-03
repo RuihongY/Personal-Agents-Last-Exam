@@ -32,14 +32,14 @@
       "id": "lifepack-harbor-steps",
       "kind": "adapter",
       "version": "0.3.0",
-      "revision": "8893fe7adf8eb15029425da13e9ef96722d5a53c",
-      "source": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/tree/8893fe7adf8eb15029425da13e9ef96722d5a53c/scripts/lifepack",
+      "revision": "b2a773a01268736d4a6612c95ee61162ea69d4e5",
+      "source": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/tree/b2a773a01268736d4a6612c95ee61162ea69d4e5/scripts/lifepack",
       "content_snapshot": {
         "algorithm": "sha256",
         "roots": [
           "scripts/lifepack"
         ],
-        "sha256": "a3999fe99c3ef96412a3bf10eb97281e84e8b0adcd23fab497ab607677ac59ab"
+        "sha256": "6c0d61ba7c6462529f4ef5950ddc743527bceb01595d86bab4010dd1b489e8da"
       }
     },
     {
