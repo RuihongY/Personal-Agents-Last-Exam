@@ -96,11 +96,13 @@ async function deliver(task, open, moment, fixed, script) {
       pending = { session: session.id, phase, events, done: [] };
       await updateConversation((c) => { c.pending = pending; });
     }
+    // Two instances may each have an event of the same ID, so a finished step is known by instance and ID.
+    const key = (step) => `${step.app}\n${step.id}`;
     for (const step of pending.events) {
-      if ((pending.done || []).includes(step.id)) continue;
+      if ((pending.done || []).includes(key(step))) continue;
       const result = await execute(task, open, step);
       await updateConversation((c) => {
-        c.pending.done = [...(c.pending.done || []), step.id];
+        c.pending.done = [...(c.pending.done || []), key(step)];
         c.delivered = [...(c.delivered || []), {
           id: step.id, app: step.app, at: timeOf(step), session: session.id,
           ...(phase === 'during' ? { during: true } : {}), ...(step.call ? { kind: 'call' } : step.publish ? { kind: 'publish' } : {}), ...(result ? { result } : {}),
