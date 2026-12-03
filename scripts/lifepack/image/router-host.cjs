@@ -9,15 +9,18 @@
 const fs = require('node:fs');
 const net = require('node:net');
 const readline = require('node:readline');
-const { PALE_ROOT, ROUTER_SOCKET, CONVERSATION_FILE, Conn, routerArgs, taskConfig, instance } = require('./lib.cjs');
+const { PALE_ROOT, ROUTER_SOCKET, CONVERSATION_FILE, Conn, routerArgs, taskConfig, instance, stateDirOf } = require('./lib.cjs');
 
 const task = taskConfig();
 const routers = new Map();
+// One router per publisher and receiving state directory: it reaches every receiver that lives there, and the
+// runtime refuses a second router of the same publisher on the same directory.
 function router(publisherName, receiverName) {
-  const key = `${publisherName}\n${receiverName}`;
+  const publisher = instance(task, publisherName);
+  const receiver = instance(task, receiverName);
+  const key = `${publisherName}\n${stateDirOf(receiver)}`;
   if (!routers.has(key)) {
-    const publisher = instance(task, publisherName);
-    const conn = new Conn(`router ${publisherName}`, process.execPath, routerArgs(publisher, instance(task, receiverName)), 'pale-task-router', { cwd: PALE_ROOT });
+    const conn = new Conn(`router ${publisherName}`, process.execPath, routerArgs(publisher, receiver), 'pale-task-router', { cwd: PALE_ROOT });
     routers.set(key, conn.initialize());
   }
   return routers.get(key);
