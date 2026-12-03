@@ -1,0 +1,104 @@
+{
+  "schema_version": "pale.dataset.v1",
+  "dataset_id": "notify-2025-2026",
+  "version": "1.0.0",
+  "description": "Six fictional people's phones from December 2024 to December 2026: reminders they or an assistant set (weekly routines, bills, classes, appointments anchored to Calendar events, and reminders for the real IRS estimated-tax dates, daylight-saving changes and federal holidays), edits and cancellations, reminders firing into the feed delivered or silenced by Focus schedules and silence, pushes from bank, order, pharmacy, school and transit Apps, and the owners reading and dismissing them.",
+  "record_source_ids": [
+    "opm-federal-holidays",
+    "nist-daylight-saving-time",
+    "irs-estimated-tax-due-dates",
+    "apple-iphone-focus",
+    "phone-generator"
+  ],
+  "sources": [
+    {
+      "source_id": "opm-federal-holidays",
+      "kind": "collected",
+      "description": "Public page read with curl; only the facts in examples/workflows/calendar-reminder/dataset/sources.json are used (sha256 d1b08173e028983252e3cb0c09154b1236767448606b99cb62da01e987ec01b0).",
+      "uri": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+      "license": "Facts only; no text, images or code copied",
+      "usage": "review_required",
+      "collection": {
+        "method": "curl -L, one GET, 2026-11-30",
+        "collected_at": "2026-11-30T17:03:21-06:00"
+      },
+      "generation": null
+    },
+    {
+      "source_id": "nist-daylight-saving-time",
+      "kind": "collected",
+      "description": "Public page read with curl; only the facts in examples/workflows/calendar-reminder/dataset/sources.json are used (sha256 3b701ab5dd4d4bede6b434106e175f85b373d3cf1661a9a79db7ad7dec3cc356).",
+      "uri": "https://www.nist.gov/pml/time-and-frequency-division/popular-links/daylight-saving-time-dst",
+      "license": "Facts only; no text, images or code copied",
+      "usage": "review_required",
+      "collection": {
+        "method": "curl -L, one GET, 2026-11-30",
+        "collected_at": "2026-11-30T19:06:06-06:00"
+      },
+      "generation": null
+    },
+    {
+      "source_id": "irs-estimated-tax-due-dates",
+      "kind": "collected",
+      "description": "Public page read with curl; only the facts in examples/workflows/calendar-reminder/dataset/sources.json are used (sha256 769cd854c57eda5b3d6bd5040bfb9ea5d482481d6cbe90121eb7a0e0ecd5330a).",
+      "uri": "https://www.irs.gov/faqs/estimated-tax/individuals/individuals-2",
+      "license": "Facts only; no text, images or code copied",
+      "usage": "review_required",
+      "collection": {
+        "method": "curl -L, one GET, 2026-11-30",
+        "collected_at": "2026-11-30T19:06:06-06:00"
+      },
+      "generation": null
+    },
+    {
+      "source_id": "apple-iphone-focus",
+      "kind": "collected",
+      "description": "Public page read with curl; only the facts in examples/workflows/calendar-reminder/dataset/sources.json are used (sha256 9bfece693a51ab374a9268fa5b6272f6a54b9bade3153cd69802acc14066c1f0).",
+      "uri": "https://support.apple.com/guide/iphone/set-up-a-focus-iphd6288a67f/ios",
+      "license": "Facts only; no text, images or code copied",
+      "usage": "review_required",
+      "collection": {
+        "method": "curl -L, one GET, 2026-11-30",
+        "collected_at": "2026-11-30T19:06:08-06:00"
+      },
+      "generation": null
+    },
+    {
+      "source_id": "phone-generator",
+      "kind": "synthetic",
+      "description": "Fictional people, reminders, notifications and device changes, played through Notify's own tools and events.",
+      "uri": null,
+      "license": "MIT",
+      "usage": "permitted",
+      "collection": null,
+      "generation": {
+        "method": "scripted simulation through the Notify test harness (tools, events, validateSeed after every step)",
+        "tool": "examples/workflows/calendar-reminder/dataset/build.cjs",
+        "tool_version": "1.0.0",
+        "seed": "pale-notify-2025-2026",
+        "parameters": {
+          "window": "2025-01-01..2026-12-31",
+          "people": 6
+        }
+      }
+    }
+  ],
+  "transformations": [
+    "Each phone is a separate seed loaded with env.load_seed; records are Notify's own state after the played history.",
+    "Times carry the phone's local offset."
+  ],
+  "expected_counts": {
+    "records": 2739,
+    "assets": 0
+  },
+  "quality_policy": {
+    "duplicate_records": "reject",
+    "duplicate_assets": "reject",
+    "missing_assets": "allow_declared"
+  },
+  "review": {
+    "status": "pending",
+    "reviewer": null,
+    "notes": "2025-2026 evaluation dataset for proposal #191; see data/README.md. Automated checks do not replace human review of realism and reuse permissions."
+  }
+}

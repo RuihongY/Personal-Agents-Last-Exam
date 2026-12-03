@@ -1,0 +1,15 @@
+{
+  "schema": "pale.notify.sources/1",
+  "note": "Public pages read on 2026-11-30 (America/Chicago). Only the facts listed under each source are used, as dates and rules; no page text, logo or image is copied. sha256 is of the bytes fetched with curl at collected_at; a later fetch may differ if the page changed.",
+  "sources": [
+    {"source_id": "opm-federal-holidays", "uri": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/", "collected_at": "2026-11-30T17:03:21-06:00", "sha256": "d1b08173e028983252e3cb0c09154b1236767448606b99cb62da01e987ec01b0", "bytes": 152457,
+     "facts": {"2025": {"New Year's Day": "2025-01-01", "Birthday of Martin Luther King, Jr.": "2025-01-20", "Washington's Birthday": "2025-02-17", "Memorial Day": "2025-05-26", "Juneteenth": "2025-06-19", "Independence Day": "2025-07-04", "Labor Day": "2025-09-01", "Columbus Day": "2025-10-13", "Veterans Day": "2025-11-11", "Thanksgiving Day": "2025-11-27", "Christmas Day": "2025-12-25"},
+               "2026": {"New Year's Day": "2026-01-01", "Birthday of Martin Luther King, Jr.": "2026-01-19", "Washington's Birthday": "2026-02-16", "Memorial Day": "2026-05-25", "Juneteenth": "2026-06-19", "Independence Day (observed)": "2026-07-03", "Labor Day": "2026-09-07", "Columbus Day": "2026-10-12", "Veterans Day": "2026-11-11", "Thanksgiving Day": "2026-11-26", "Christmas Day": "2026-12-25"}}},
+    {"source_id": "nist-daylight-saving-time", "uri": "https://www.nist.gov/pml/time-and-frequency-division/popular-links/daylight-saving-time-dst", "collected_at": "2026-11-30T19:06:06-06:00", "sha256": "3b701ab5dd4d4bede6b434106e175f85b373d3cf1661a9a79db7ad7dec3cc356", "bytes": 90728,
+     "facts": {"begins": "2:00 a.m. on the second Sunday of March", "ends": "2:00 a.m. on the first Sunday of November", "dates_by_rule": ["2025-03-09", "2025-11-02", "2026-03-08", "2026-11-01"]}},
+    {"source_id": "irs-estimated-tax-due-dates", "uri": "https://www.irs.gov/faqs/estimated-tax/individuals/individuals-2", "collected_at": "2026-11-30T19:06:06-06:00", "sha256": "769cd854c57eda5b3d6bd5040bfb9ea5d482481d6cbe90121eb7a0e0ecd5330a", "bytes": 101377,
+     "facts": {"due_dates": "April 15, June 15, September 15 and January 15 of the following year", "weekend_rule": "a due date on a Saturday, Sunday or legal holiday moves to the next day that is none of these", "dates_by_rule": ["2025-01-15", "2025-04-15", "2025-06-16", "2025-09-15", "2026-01-15", "2026-04-15", "2026-06-15", "2026-09-15"]}},
+    {"source_id": "apple-iphone-focus", "uri": "https://support.apple.com/guide/iphone/set-up-a-focus-iphd6288a67f/ios", "collected_at": "2026-11-30T19:06:08-06:00", "sha256": "9bfece693a51ab374a9268fa5b6272f6a54b9bade3153cd69802acc14066c1f0", "bytes": 1026527,
+     "facts": {"schedules": "a Focus can turn on automatically at a set time (Add Schedule)", "silencing": "notifications are allowed or silenced per Focus", "sleep": "sleep schedules are a Focus"}}
+  ]
+}
