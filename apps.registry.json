@@ -36,6 +36,26 @@
       "app_id": "calendar",
       "version": "1.3.0",
       "path": "examples/apps/calendar"
+    },
+    {
+      "app_id": "notify",
+      "version": "1.0.0",
+      "path": "apps/notify"
+    },
+    {
+      "app_id": "waypoint",
+      "version": "1.0.0",
+      "path": "apps/waypoint"
+    },
+    {
+      "app_id": "skyline",
+      "version": "1.0.0",
+      "path": "apps/skyline"
+    },
+    {
+      "app_id": "harbor",
+      "version": "1.0.0",
+      "path": "apps/harbor"
     }
   ]
 }
