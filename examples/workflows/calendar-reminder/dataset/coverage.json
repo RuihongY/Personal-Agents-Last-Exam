@@ -1,0 +1,390 @@
+{
+  "scope": "Environment dataset coverage of Notify (proposal #191), counted over the records Core holds after env.load_seed of every corpus seed",
+  "timezone": "America/Chicago",
+  "window": [
+    "2025-01-01",
+    "2026-12-31"
+  ],
+  "date_fields": {
+    "notify.reminder": "reminders[].created_at (when it was set)",
+    "notify.notification_push": "feed[].arrived_at",
+    "notify.notification_reminder": "feed[].arrived_at"
+  },
+  "undated": {
+    "notify": "the device record (time zone, Focus windows, silence; one per phone)"
+  },
+  "corpus": [
+    {
+      "app": "notify",
+      "seeds": 6,
+      "records": 2739,
+      "files": [
+        {
+          "file": "apps/notify/data/corpus/notify-amara.json",
+          "sha256": "fde42da547384386c041eee80eb0c021496904cca715e900ddf2b1703b17a8e1",
+          "records": 420
+        },
+        {
+          "file": "apps/notify/data/corpus/notify-daniel.json",
+          "sha256": "4d511b16b830b0adddc8c640ba12df837bd99ba792aca134a468a08d0379542d",
+          "records": 631
+        },
+        {
+          "file": "apps/notify/data/corpus/notify-kenji.json",
+          "sha256": "b653bc47796742fbec18aae7d18142dbe53373b94efb5feacef0c315109ddeb1",
+          "records": 427
+        },
+        {
+          "file": "apps/notify/data/corpus/notify-leo.json",
+          "sha256": "9f4453bba8d038f4cb8c4b614c81f90c60935edf7e068e59c83dd1fff5f3afd1",
+          "records": 437
+        },
+        {
+          "file": "apps/notify/data/corpus/notify-priya.json",
+          "sha256": "071fc40141a5af093ff6fde02920849962349e05e730afb882c995b7e3e65020",
+          "records": 450
+        },
+        {
+          "file": "apps/notify/data/corpus/notify-sofia.json",
+          "sha256": "a316e3f14a843827962157f1ab1aa26021106167af0b996de61dbfbfc9c8fa4b",
+          "records": 374
+        }
+      ]
+    }
+  ],
+  "dated_records": 2739,
+  "in_window": 2694,
+  "before_window": 45,
+  "after_window": 0,
+  "distinct_dates": {
+    "global": 712,
+    "notify": 712
+  },
+  "earliest": "2025-01-01",
+  "latest": "2026-12-31",
+  "by_type": {
+    "notify.reminder": {
+      "total": 939,
+      "in_window": 924,
+      "distinct_dates": 584
+    },
+    "notify.notification_push": {
+      "total": 890,
+      "in_window": 867,
+      "distinct_dates": 413
+    },
+    "notify.notification_reminder": {
+      "total": 910,
+      "in_window": 903,
+      "distinct_dates": 594
+    }
+  },
+  "by_kind": {
+    "synthetic": 2586,
+    "mixed": 108
+  },
+  "by_source": {
+    "irs-estimated-tax-due-dates": 24,
+    "nist-daylight-saving-time": 24,
+    "opm-federal-holidays": 60,
+    "phone-generator": 2694
+  },
+  "monthly": [
+    {
+      "month": "2025-01",
+      "records": 112,
+      "distinct_dates": 30,
+      "notify": {
+        "records": 112,
+        "distinct_dates": 30
+      },
+      "real": 0,
+      "mixed": 4,
+      "synthetic": 108
+    },
+    {
+      "month": "2025-02",
+      "records": 110,
+      "distinct_dates": 28,
+      "notify": {
+        "records": 110,
+        "distinct_dates": 28
+      },
+      "real": 0,
+      "mixed": 2,
+      "synthetic": 108
+    },
+    {
+      "month": "2025-03",
+      "records": 138,
+      "distinct_dates": 31,
+      "notify": {
+        "records": 138,
+        "distinct_dates": 31
+      },
+      "real": 0,
+      "mixed": 6,
+      "synthetic": 132
+    },
+    {
+      "month": "2025-04",
+      "records": 133,
+      "distinct_dates": 30,
+      "notify": {
+        "records": 133,
+        "distinct_dates": 30
+      },
+      "real": 0,
+      "mixed": 6,
+      "synthetic": 127
+    },
+    {
+      "month": "2025-05",
+      "records": 90,
+      "distinct_dates": 30,
+      "notify": {
+        "records": 90,
+        "distinct_dates": 30
+      },
+      "real": 0,
+      "mixed": 2,
+      "synthetic": 88
+    },
+    {
+      "month": "2025-06",
+      "records": 84,
+      "distinct_dates": 30,
+      "notify": {
+        "records": 84,
+        "distinct_dates": 30
+      },
+      "real": 0,
+      "mixed": 6,
+      "synthetic": 78
+    },
+    {
+      "month": "2025-07",
+      "records": 80,
+      "distinct_dates": 31,
+      "notify": {
+        "records": 80,
+        "distinct_dates": 31
+      },
+      "real": 0,
+      "mixed": 2,
+      "synthetic": 78
+    },
+    {
+      "month": "2025-08",
+      "records": 86,
+      "distinct_dates": 29,
+      "notify": {
+        "records": 86,
+        "distinct_dates": 29
+      },
+      "real": 0,
+      "mixed": 1,
+      "synthetic": 85
+    },
+    {
+      "month": "2025-09",
+      "records": 129,
+      "distinct_dates": 30,
+      "notify": {
+        "records": 129,
+        "distinct_dates": 30
+      },
+      "real": 0,
+      "mixed": 2,
+      "synthetic": 127
+    },
+    {
+      "month": "2025-10",
+      "records": 144,
+      "distinct_dates": 30,
+      "notify": {
+        "records": 144,
+        "distinct_dates": 30
+      },
+      "real": 0,
+      "mixed": 6,
+      "synthetic": 138
+    },
+    {
+      "month": "2025-11",
+      "records": 129,
+      "distinct_dates": 29,
+      "notify": {
+        "records": 129,
+        "distinct_dates": 29
+      },
+      "real": 0,
+      "mixed": 10,
+      "synthetic": 119
+    },
+    {
+      "month": "2025-12",
+      "records": 115,
+      "distinct_dates": 31,
+      "notify": {
+        "records": 115,
+        "distinct_dates": 31
+      },
+      "real": 0,
+      "mixed": 8,
+      "synthetic": 107
+    },
+    {
+      "month": "2026-01",
+      "records": 126,
+      "distinct_dates": 30,
+      "notify": {
+        "records": 126,
+        "distinct_dates": 30
+      },
+      "real": 0,
+      "mixed": 4,
+      "synthetic": 122
+    },
+    {
+      "month": "2026-02",
+      "records": 117,
+      "distinct_dates": 27,
+      "notify": {
+        "records": 117,
+        "distinct_dates": 27
+      },
+      "real": 0,
+      "mixed": 2,
+      "synthetic": 115
+    },
+    {
+      "month": "2026-03",
+      "records": 122,
+      "distinct_dates": 31,
+      "notify": {
+        "records": 122,
+        "distinct_dates": 31
+      },
+      "real": 0,
+      "mixed": 6,
+      "synthetic": 116
+    },
+    {
+      "month": "2026-04",
+      "records": 125,
+      "distinct_dates": 28,
+      "notify": {
+        "records": 125,
+        "distinct_dates": 28
+      },
+      "real": 0,
+      "mixed": 6,
+      "synthetic": 119
+    },
+    {
+      "month": "2026-05",
+      "records": 82,
+      "distinct_dates": 29,
+      "notify": {
+        "records": 82,
+        "distinct_dates": 29
+      },
+      "real": 0,
+      "mixed": 2,
+      "synthetic": 80
+    },
+    {
+      "month": "2026-06",
+      "records": 84,
+      "distinct_dates": 30,
+      "notify": {
+        "records": 84,
+        "distinct_dates": 30
+      },
+      "real": 0,
+      "mixed": 6,
+      "synthetic": 78
+    },
+    {
+      "month": "2026-07",
+      "records": 87,
+      "distinct_dates": 30,
+      "notify": {
+        "records": 87,
+        "distinct_dates": 30
+      },
+      "real": 0,
+      "mixed": 2,
+      "synthetic": 85
+    },
+    {
+      "month": "2026-08",
+      "records": 95,
+      "distinct_dates": 30,
+      "notify": {
+        "records": 95,
+        "distinct_dates": 30
+      },
+      "real": 0,
+      "mixed": 1,
+      "synthetic": 94
+    },
+    {
+      "month": "2026-09",
+      "records": 136,
+      "distinct_dates": 30,
+      "notify": {
+        "records": 136,
+        "distinct_dates": 30
+      },
+      "real": 0,
+      "mixed": 3,
+      "synthetic": 133
+    },
+    {
+      "month": "2026-10",
+      "records": 137,
+      "distinct_dates": 30,
+      "notify": {
+        "records": 137,
+        "distinct_dates": 30
+      },
+      "real": 0,
+      "mixed": 9,
+      "synthetic": 128
+    },
+    {
+      "month": "2026-11",
+      "records": 127,
+      "distinct_dates": 29,
+      "notify": {
+        "records": 127,
+        "distinct_dates": 29
+      },
+      "real": 0,
+      "mixed": 6,
+      "synthetic": 121
+    },
+    {
+      "month": "2026-12",
+      "records": 106,
+      "distinct_dates": 29,
+      "notify": {
+        "records": 106,
+        "distinct_dates": 29
+      },
+      "real": 0,
+      "mixed": 6,
+      "synthetic": 100
+    }
+  ],
+  "gaps": {
+    "months_without_records": {
+      "notify": []
+    },
+    "days_in_window": 730,
+    "days_with_records": 712
+  },
+  "errors": []
+}
