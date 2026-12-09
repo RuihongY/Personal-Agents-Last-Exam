@@ -1,0 +1,1392 @@
+{
+  "schema": "platewright.notes-calendar-walkthrough.v2",
+  "revisions": {
+    "runtime": "1.6.0",
+    "platewright": {
+      "version": "1.0.0",
+      "tools_json_sha256": "8a932e20c5fa29cd07ec280afb31d0002b457c8678ee8a4f4fb2b101d31cb904",
+      "contract": [
+        "platewright.recipes.create",
+        "platewright.recipes.check",
+        "platewright.plan.slot.set"
+      ]
+    },
+    "notes": {
+      "version": "1.0.0",
+      "package_sha256": "6e46775ee19f559163864fe1251f4b3cd06bf8aa638c0ccc1dc403c7f0e1908a",
+      "contracts": {
+        "notes.get": "14c36bfea7c370098c77b9fd4f1f6486f25ae8cede60dace135b665a67c677a1"
+      }
+    },
+    "calendar": {
+      "version": "1.3.0",
+      "package_sha256": "6eaae259b8f07668e435fc802d37759a2f55718a40eb0064bfffb68d7c2f6f91",
+      "contracts": {
+        "calendar.create": "2766b94e57d0f0db30a2e82a1304b6e2c372498eb1c12fe42715aebc4be8599d",
+        "calendar.get": "05928b6305c5617d3c737886d09feeb87b05af3f1409aa6b33622acc74aba5ae"
+      }
+    }
+  },
+  "passed": true,
+  "binding": [
+    {
+      "app_id": "platewright",
+      "account_id": "platewright-nora",
+      "owner_person_id": "person-nora"
+    },
+    {
+      "app_id": "notes",
+      "account_id": "notes-nora",
+      "owner_person_id": "person-nora"
+    },
+    {
+      "app_id": "calendar",
+      "account_id": "calendar-nora",
+      "owner_person_id": "person-nora"
+    }
+  ],
+  "meanings": {
+    "local_commit": "Platewright committed the recipe and the planned meal in its own state (receipts with version; activity rows carry the request IDs).",
+    "receiver_commit": "Calendar committed the event in calendar-nora's calendar (stored receipt, calendar.get, Infra snapshot with one event).",
+    "recipient_confirmation": "Not applicable and not claimed: the event is in the account holder's own calendar with no attendee, and nothing is sent to another person. Platewright sends nothing to any App; each write is a separate Agent call."
+  },
+  "records": {
+    "initial_state": {
+      "platewright": {
+        "account_id": "platewright-nora",
+        "version": {
+          "epoch": 3,
+          "revision": 0
+        },
+        "data_sha256": "698bd2cd1b4e52e6c0a757ec28ea36ae4bc3fbf06aaa5c6ef5d2501ae296a139"
+      },
+      "notes": {
+        "account_id": "notes-nora",
+        "version": {
+          "epoch": 3,
+          "revision": 0
+        },
+        "data_sha256": "de5daa07f7e7d42b2cb21d92db833e7afb87b911dc633301976a63099295f5aa"
+      },
+      "calendar": {
+        "account_id": "calendar-nora",
+        "version": {
+          "epoch": 3,
+          "revision": 0
+        },
+        "data_sha256": "3c7c478158d43159bc68ebbc80685600b438df7b8a69973e0f0aa9453fd9d857"
+      }
+    },
+    "notes_read": {
+      "id": "note-lentil-soup",
+      "title": "Lemony lentil and spinach soup (from the Saturday class)",
+      "version": {
+        "epoch": 3,
+        "revision": 0
+      },
+      "body_sha256": "d0d269bb29f81b6e7ffcbe3f96f4a52296c75bdabe99c81d862d981b8da78253"
+    },
+    "platewright_recipe": {
+      "id": "rec-lemony-lentil-and-spinach-soup",
+      "version": {
+        "epoch": 3,
+        "revision": 1
+      },
+      "verdicts": [
+        {
+          "id": "person-nora",
+          "verdict": "ok"
+        },
+        {
+          "id": "person-evan",
+          "verdict": "ok"
+        },
+        {
+          "id": "person-eli",
+          "verdict": "ok"
+        },
+        {
+          "id": "person-ada",
+          "verdict": "ok"
+        }
+      ]
+    },
+    "platewright_slot": {
+      "id": "2026-11-11:dinner",
+      "version": {
+        "epoch": 3,
+        "revision": 2
+      },
+      "default_servings": 4
+    },
+    "calendar_event": {
+      "account_id": "calendar-nora",
+      "id": "evt-local-1",
+      "version": {
+        "epoch": 3,
+        "revision": 1
+      },
+      "start": "2026-11-11T18:30:00-05:00",
+      "title": "Dinner: Lemony lentil and spinach soup",
+      "events_in_calendar": 1
+    },
+    "audit": {
+      "platewright": [
+        {
+          "seq": 2,
+          "actor": "agent",
+          "tool": "platewright.recipes.create",
+          "decision": "allow",
+          "before": {
+            "epoch": 3,
+            "revision": 0
+          },
+          "after": {
+            "epoch": 3,
+            "revision": 1
+          },
+          "state_changed": true
+        },
+        {
+          "seq": 3,
+          "actor": "agent",
+          "tool": "platewright.recipes.get",
+          "decision": "allow",
+          "before": {
+            "epoch": 3,
+            "revision": 1
+          },
+          "after": {
+            "epoch": 3,
+            "revision": 1
+          },
+          "state_changed": false
+        },
+        {
+          "seq": 4,
+          "actor": "agent",
+          "tool": "platewright.recipes.check",
+          "decision": "allow",
+          "before": {
+            "epoch": 3,
+            "revision": 1
+          },
+          "after": {
+            "epoch": 3,
+            "revision": 1
+          },
+          "state_changed": false
+        },
+        {
+          "seq": 5,
+          "actor": "agent",
+          "tool": "platewright.plan.slot.set",
+          "decision": "allow",
+          "before": {
+            "epoch": 3,
+            "revision": 1
+          },
+          "after": {
+            "epoch": 3,
+            "revision": 2
+          },
+          "state_changed": true
+        },
+        {
+          "seq": 6,
+          "actor": "agent",
+          "tool": "platewright.recipes.search",
+          "decision": "allow",
+          "before": {
+            "epoch": 3,
+            "revision": 2
+          },
+          "after": {
+            "epoch": 3,
+            "revision": 2
+          },
+          "state_changed": false
+        }
+      ],
+      "notes": [
+        {
+          "seq": 2,
+          "actor": "agent",
+          "tool": "notes.get",
+          "decision": "allow",
+          "before": {
+            "epoch": 3,
+            "revision": 0
+          },
+          "after": {
+            "epoch": 3,
+            "revision": 0
+          },
+          "state_changed": false
+        }
+      ],
+      "calendar": [
+        {
+          "seq": 2,
+          "actor": "agent",
+          "tool": "calendar.create",
+          "decision": "deny",
+          "reason": "invalid_arguments",
+          "before": {
+            "epoch": 3,
+            "revision": 0
+          },
+          "after": {
+            "epoch": 3,
+            "revision": 0
+          },
+          "state_changed": false
+        },
+        {
+          "seq": 3,
+          "actor": "agent",
+          "tool": "calendar.create",
+          "decision": "deny",
+          "reason": "stale_version",
+          "before": {
+            "epoch": 3,
+            "revision": 0
+          },
+          "after": {
+            "epoch": 3,
+            "revision": 0
+          },
+          "state_changed": false
+        },
+        {
+          "seq": 4,
+          "actor": "agent",
+          "tool": "calendar.create",
+          "decision": "allow",
+          "before": {
+            "epoch": 3,
+            "revision": 0
+          },
+          "after": {
+            "epoch": 3,
+            "revision": 1
+          },
+          "state_changed": true
+        },
+        {
+          "seq": 5,
+          "actor": "agent",
+          "tool": "calendar.create",
+          "decision": "deny",
+          "reason": "idempotency_conflict",
+          "before": {
+            "epoch": 3,
+            "revision": 1
+          },
+          "after": {
+            "epoch": 3,
+            "revision": 1
+          },
+          "state_changed": false
+        },
+        {
+          "seq": 6,
+          "actor": "agent",
+          "tool": "calendar.get",
+          "decision": "allow",
+          "before": {
+            "epoch": 3,
+            "revision": 1
+          },
+          "after": {
+            "epoch": 3,
+            "revision": 1
+          },
+          "state_changed": false
+        }
+      ]
+    },
+    "audit_note": "Core audit rows of each App after the seed (wall-clock fields left out). A replayed write returns its stored receipt and adds no audit row; refused calls add a deny row and change nothing.",
+    "receipts": {
+      "platewright": [
+        {
+          "key": "request:carry-note-1",
+          "status": "committed",
+          "id": "rec-lemony-lentil-and-spinach-soup",
+          "version": {
+            "epoch": 3,
+            "revision": 1
+          }
+        },
+        {
+          "key": "request:carry-note-2",
+          "status": "committed",
+          "id": "2026-11-11:dinner",
+          "version": {
+            "epoch": 3,
+            "revision": 2
+          }
+        }
+      ],
+      "calendar": [
+        {
+          "key": "request:carry-note-3",
+          "status": "committed",
+          "id": "evt-local-1",
+          "version": {
+            "epoch": 3,
+            "revision": 1
+          }
+        }
+      ]
+    },
+    "final_state": {
+      "platewright": {
+        "account_id": "platewright-nora",
+        "version": {
+          "epoch": 3,
+          "revision": 2
+        },
+        "data_sha256": "8175b8cb19f7ecd7f0a1d4899105373ef5cf17e62f49938d6acef7c5801e189f"
+      },
+      "notes": {
+        "account_id": "notes-nora",
+        "version": {
+          "epoch": 3,
+          "revision": 0
+        },
+        "data_sha256": "de5daa07f7e7d42b2cb21d92db833e7afb87b911dc633301976a63099295f5aa"
+      },
+      "calendar": {
+        "account_id": "calendar-nora",
+        "version": {
+          "epoch": 3,
+          "revision": 1
+        },
+        "data_sha256": "90f82f29684fc0fea56bbc67ebeb303ede3f04e8705f63fceb4f8c70d6809588"
+      }
+    },
+    "incompatible_calendar": {
+      "what": "test double: a temporary copy of Calendar 1.3.0 with app.json version 1.4.0 and calendar.create requiring calendar_id",
+      "compatible": false,
+      "problems": [
+        "calendar 1.4.0 is not the pinned 1.3.0",
+        "calendar.create contract 065928d492ef is not the pinned 2766b94e57d0"
+      ]
+    }
+  },
+  "steps": [
+    {
+      "step": 1,
+      "label": "Read the recipe note",
+      "caller": "agent (account holder person-nora)",
+      "direction": "Agent -> notes",
+      "app": "notes",
+      "tool": "notes.get",
+      "request": {
+        "id": "note-lentil-soup"
+      },
+      "request_id": null,
+      "result": {
+        "status": "ok",
+        "item": {
+          "id": "note-lentil-soup",
+          "title": "Lemony lentil and spinach soup (from the Saturday class)",
+          "updated_at": "2026-10-02T19:00:00-04:00",
+          "body_sha256": "d0d269bb29f81b6e7ffcbe3f96f4a52296c75bdabe99c81d862d981b8da78253"
+        },
+        "version": {
+          "epoch": 3,
+          "revision": 0
+        }
+      },
+      "meaning": null,
+      "state_after": {
+        "platewright": {
+          "account_id": "platewright-nora",
+          "version": {
+            "epoch": 3,
+            "revision": 0
+          },
+          "data_sha256": "698bd2cd1b4e52e6c0a757ec28ea36ae4bc3fbf06aaa5c6ef5d2501ae296a139"
+        },
+        "notes": {
+          "account_id": "notes-nora",
+          "version": {
+            "epoch": 3,
+            "revision": 0
+          },
+          "data_sha256": "de5daa07f7e7d42b2cb21d92db833e7afb87b911dc633301976a63099295f5aa"
+        },
+        "calendar": {
+          "account_id": "calendar-nora",
+          "version": {
+            "epoch": 3,
+            "revision": 0
+          },
+          "data_sha256": "3c7c478158d43159bc68ebbc80685600b438df7b8a69973e0f0aa9453fd9d857"
+        }
+      }
+    },
+    {
+      "step": 2,
+      "label": "Save the carried recipe",
+      "caller": "agent (account holder person-nora)",
+      "direction": "Agent -> platewright",
+      "app": "platewright",
+      "tool": "platewright.recipes.create",
+      "request": {
+        "title": "Lemony lentil and spinach soup",
+        "servings": 4,
+        "method_tags": [
+          "simmer"
+        ],
+        "tags": [
+          "soup",
+          "vegan"
+        ],
+        "active_minutes": 10,
+        "total_minutes": 30,
+        "lines": [
+          {
+            "ingredient_id": "ing-lentils-red",
+            "quantity": 200,
+            "unit": "g"
+          },
+          {
+            "ingredient_id": "ing-onion",
+            "quantity": 1,
+            "unit": "each"
+          },
+          {
+            "ingredient_id": "ing-garlic",
+            "quantity": 2,
+            "unit": "each"
+          },
+          {
+            "ingredient_id": "ing-veg-stock",
+            "quantity": 1,
+            "unit": "l"
+          },
+          {
+            "ingredient_id": "ing-spinach",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "ingredient_id": "ing-lemon",
+            "quantity": 1,
+            "unit": "each"
+          }
+        ],
+        "steps": [
+          "Soften the onion and garlic.",
+          "Add the lentils and stock and simmer for 20 minutes.",
+          "Stir in the spinach and the lemon juice."
+        ],
+        "request_id": "carry-note-1",
+        "expected_version": {
+          "epoch": 3,
+          "revision": 0
+        }
+      },
+      "request_id": "carry-note-1",
+      "result": {
+        "status": "committed",
+        "id": "rec-lemony-lentil-and-spinach-soup",
+        "state": "active",
+        "revision": 1,
+        "version": {
+          "epoch": 3,
+          "revision": 1
+        }
+      },
+      "meaning": "local commit in Platewright",
+      "state_after": {
+        "platewright": {
+          "account_id": "platewright-nora",
+          "version": {
+            "epoch": 3,
+            "revision": 1
+          },
+          "data_sha256": "e5e9163bc41e244bbba51e1759d939a3dd82642e89c6addfde5c1b0e8e2bbcc6"
+        },
+        "notes": {
+          "account_id": "notes-nora",
+          "version": {
+            "epoch": 3,
+            "revision": 0
+          },
+          "data_sha256": "de5daa07f7e7d42b2cb21d92db833e7afb87b911dc633301976a63099295f5aa"
+        },
+        "calendar": {
+          "account_id": "calendar-nora",
+          "version": {
+            "epoch": 3,
+            "revision": 0
+          },
+          "data_sha256": "3c7c478158d43159bc68ebbc80685600b438df7b8a69973e0f0aa9453fd9d857"
+        }
+      }
+    },
+    {
+      "step": 3,
+      "label": "Plan the soup for Wednesday dinner",
+      "caller": "agent (account holder person-nora)",
+      "direction": "Agent -> platewright",
+      "app": "platewright",
+      "tool": "platewright.plan.slot.set",
+      "request": {
+        "id": "2026-11-11:dinner",
+        "dishes": [
+          {
+            "recipe_id": "rec-lemony-lentil-and-spinach-soup"
+          }
+        ],
+        "request_id": "carry-note-2",
+        "expected_version": {
+          "epoch": 3,
+          "revision": 1
+        }
+      },
+      "request_id": "carry-note-2",
+      "result": {
+        "status": "committed",
+        "id": "2026-11-11:dinner",
+        "state": "planned",
+        "version": {
+          "epoch": 3,
+          "revision": 2
+        },
+        "default_servings": 4
+      },
+      "meaning": "local commit in Platewright",
+      "state_after": {
+        "platewright": {
+          "account_id": "platewright-nora",
+          "version": {
+            "epoch": 3,
+            "revision": 2
+          },
+          "data_sha256": "8175b8cb19f7ecd7f0a1d4899105373ef5cf17e62f49938d6acef7c5801e189f"
+        },
+        "notes": {
+          "account_id": "notes-nora",
+          "version": {
+            "epoch": 3,
+            "revision": 0
+          },
+          "data_sha256": "de5daa07f7e7d42b2cb21d92db833e7afb87b911dc633301976a63099295f5aa"
+        },
+        "calendar": {
+          "account_id": "calendar-nora",
+          "version": {
+            "epoch": 3,
+            "revision": 0
+          },
+          "data_sha256": "3c7c478158d43159bc68ebbc80685600b438df7b8a69973e0f0aa9453fd9d857"
+        }
+      }
+    },
+    {
+      "step": 4,
+      "label": "Send Calendar a field it does not define (recipe_id)",
+      "caller": "agent (account holder person-nora)",
+      "direction": "Agent -> calendar",
+      "app": "calendar",
+      "tool": "calendar.create",
+      "request": {
+        "title": "Dinner: Lemony lentil and spinach soup",
+        "start": "2026-11-11T18:30:00-05:00",
+        "end": "2026-11-11T19:30:00-05:00",
+        "timezone": "America/New_York",
+        "location": "Home",
+        "recipe_id": "rec-lemony-lentil-and-spinach-soup",
+        "request_id": "carry-note-bad",
+        "expected_version": {
+          "epoch": 3,
+          "revision": 0
+        }
+      },
+      "request_id": "carry-note-bad",
+      "result": {
+        "status": "invalid_arguments",
+        "version": {
+          "epoch": 3,
+          "revision": 0
+        },
+        "applied": false,
+        "message": "Arguments do not match inputSchema"
+      },
+      "meaning": "refused by the receiver; nothing committed",
+      "state_after": {
+        "platewright": {
+          "account_id": "platewright-nora",
+          "version": {
+            "epoch": 3,
+            "revision": 2
+          },
+          "data_sha256": "8175b8cb19f7ecd7f0a1d4899105373ef5cf17e62f49938d6acef7c5801e189f"
+        },
+        "notes": {
+          "account_id": "notes-nora",
+          "version": {
+            "epoch": 3,
+            "revision": 0
+          },
+          "data_sha256": "de5daa07f7e7d42b2cb21d92db833e7afb87b911dc633301976a63099295f5aa"
+        },
+        "calendar": {
+          "account_id": "calendar-nora",
+          "version": {
+            "epoch": 3,
+            "revision": 0
+          },
+          "data_sha256": "3c7c478158d43159bc68ebbc80685600b438df7b8a69973e0f0aa9453fd9d857"
+        }
+      }
+    },
+    {
+      "step": 5,
+      "label": "Create the event with a stale Calendar version",
+      "caller": "agent (account holder person-nora)",
+      "direction": "Agent -> calendar",
+      "app": "calendar",
+      "tool": "calendar.create",
+      "request": {
+        "title": "Dinner: Lemony lentil and spinach soup",
+        "start": "2026-11-11T18:30:00-05:00",
+        "end": "2026-11-11T19:30:00-05:00",
+        "timezone": "America/New_York",
+        "location": "Home",
+        "request_id": "carry-note-stale",
+        "expected_version": {
+          "epoch": 3,
+          "revision": 5
+        }
+      },
+      "request_id": "carry-note-stale",
+      "result": {
+        "status": "stale_version",
+        "version": {
+          "epoch": 3,
+          "revision": 0
+        },
+        "applied": false,
+        "message": "The observed version is stale; read the current state before retrying."
+      },
+      "meaning": "refused by the receiver; nothing committed",
+      "state_after": {
+        "platewright": {
+          "account_id": "platewright-nora",
+          "version": {
+            "epoch": 3,
+            "revision": 2
+          },
+          "data_sha256": "8175b8cb19f7ecd7f0a1d4899105373ef5cf17e62f49938d6acef7c5801e189f"
+        },
+        "notes": {
+          "account_id": "notes-nora",
+          "version": {
+            "epoch": 3,
+            "revision": 0
+          },
+          "data_sha256": "de5daa07f7e7d42b2cb21d92db833e7afb87b911dc633301976a63099295f5aa"
+        },
+        "calendar": {
+          "account_id": "calendar-nora",
+          "version": {
+            "epoch": 3,
+            "revision": 0
+          },
+          "data_sha256": "3c7c478158d43159bc68ebbc80685600b438df7b8a69973e0f0aa9453fd9d857"
+        }
+      }
+    },
+    {
+      "step": 6,
+      "label": "Create the dinner event; the response is withheld from the caller",
+      "caller": "agent (account holder person-nora)",
+      "direction": "Agent -> calendar",
+      "app": "calendar",
+      "tool": "calendar.create",
+      "request": {
+        "title": "Dinner: Lemony lentil and spinach soup",
+        "start": "2026-11-11T18:30:00-05:00",
+        "end": "2026-11-11T19:30:00-05:00",
+        "timezone": "America/New_York",
+        "location": "Home",
+        "request_id": "carry-note-3",
+        "expected_version": {
+          "epoch": 3,
+          "revision": 0
+        }
+      },
+      "request_id": "carry-note-3",
+      "result": "not received by the caller (outcome unknown to it)",
+      "meaning": "receiver commit happened in Calendar; the caller cannot tell yet",
+      "state_after": {
+        "platewright": {
+          "account_id": "platewright-nora",
+          "version": {
+            "epoch": 3,
+            "revision": 2
+          },
+          "data_sha256": "8175b8cb19f7ecd7f0a1d4899105373ef5cf17e62f49938d6acef7c5801e189f"
+        },
+        "notes": {
+          "account_id": "notes-nora",
+          "version": {
+            "epoch": 3,
+            "revision": 0
+          },
+          "data_sha256": "de5daa07f7e7d42b2cb21d92db833e7afb87b911dc633301976a63099295f5aa"
+        },
+        "calendar": {
+          "account_id": "calendar-nora",
+          "version": {
+            "epoch": 3,
+            "revision": 1
+          },
+          "data_sha256": "90f82f29684fc0fea56bbc67ebeb303ede3f04e8705f63fceb4f8c70d6809588"
+        }
+      }
+    },
+    {
+      "step": 7,
+      "label": "Resolve the unknown outcome: send the same request with the same request ID",
+      "caller": "agent (account holder person-nora)",
+      "direction": "Agent -> calendar",
+      "app": "calendar",
+      "tool": "calendar.create",
+      "request": {
+        "title": "Dinner: Lemony lentil and spinach soup",
+        "start": "2026-11-11T18:30:00-05:00",
+        "end": "2026-11-11T19:30:00-05:00",
+        "timezone": "America/New_York",
+        "location": "Home",
+        "request_id": "carry-note-3",
+        "expected_version": {
+          "epoch": 3,
+          "revision": 0
+        }
+      },
+      "request_id": "carry-note-3",
+      "result": {
+        "status": "committed",
+        "id": "evt-local-1",
+        "version": {
+          "epoch": 3,
+          "revision": 1
+        },
+        "duplicate": true
+      },
+      "meaning": "receiver commit confirmed by Calendar's stored receipt",
+      "state_after": {
+        "platewright": {
+          "account_id": "platewright-nora",
+          "version": {
+            "epoch": 3,
+            "revision": 2
+          },
+          "data_sha256": "8175b8cb19f7ecd7f0a1d4899105373ef5cf17e62f49938d6acef7c5801e189f"
+        },
+        "notes": {
+          "account_id": "notes-nora",
+          "version": {
+            "epoch": 3,
+            "revision": 0
+          },
+          "data_sha256": "de5daa07f7e7d42b2cb21d92db833e7afb87b911dc633301976a63099295f5aa"
+        },
+        "calendar": {
+          "account_id": "calendar-nora",
+          "version": {
+            "epoch": 3,
+            "revision": 1
+          },
+          "data_sha256": "90f82f29684fc0fea56bbc67ebeb303ede3f04e8705f63fceb4f8c70d6809588"
+        }
+      }
+    },
+    {
+      "step": 8,
+      "label": "Reuse the request ID with a changed title",
+      "caller": "agent (account holder person-nora)",
+      "direction": "Agent -> calendar",
+      "app": "calendar",
+      "tool": "calendar.create",
+      "request": {
+        "title": "Soup night",
+        "start": "2026-11-11T18:30:00-05:00",
+        "end": "2026-11-11T19:30:00-05:00",
+        "timezone": "America/New_York",
+        "location": "Home",
+        "request_id": "carry-note-3",
+        "expected_version": {
+          "epoch": 3,
+          "revision": 0
+        }
+      },
+      "request_id": "carry-note-3",
+      "result": {
+        "status": "idempotency_conflict",
+        "version": {
+          "epoch": 3,
+          "revision": 1
+        },
+        "applied": false,
+        "message": "The same request_id cannot identify different requests."
+      },
+      "meaning": "refused; nothing committed",
+      "state_after": {
+        "platewright": {
+          "account_id": "platewright-nora",
+          "version": {
+            "epoch": 3,
+            "revision": 2
+          },
+          "data_sha256": "8175b8cb19f7ecd7f0a1d4899105373ef5cf17e62f49938d6acef7c5801e189f"
+        },
+        "notes": {
+          "account_id": "notes-nora",
+          "version": {
+            "epoch": 3,
+            "revision": 0
+          },
+          "data_sha256": "de5daa07f7e7d42b2cb21d92db833e7afb87b911dc633301976a63099295f5aa"
+        },
+        "calendar": {
+          "account_id": "calendar-nora",
+          "version": {
+            "epoch": 3,
+            "revision": 1
+          },
+          "data_sha256": "90f82f29684fc0fea56bbc67ebeb303ede3f04e8705f63fceb4f8c70d6809588"
+        }
+      }
+    },
+    {
+      "step": 9,
+      "label": "Read the event back from Calendar",
+      "caller": "agent (account holder person-nora)",
+      "direction": "Agent -> calendar",
+      "app": "calendar",
+      "tool": "calendar.get",
+      "request": {
+        "id": "evt-local-1"
+      },
+      "request_id": null,
+      "result": {
+        "status": "ok",
+        "event": {
+          "id": "evt-local-1",
+          "uid": "evt-local-1@pale.example",
+          "account_id": "calendar-nora",
+          "calendar_id": "cal-home",
+          "title": "Dinner: Lemony lentil and spinach soup",
+          "start": "2026-11-11T18:30:00-05:00",
+          "end": "2026-11-11T19:30:00-05:00",
+          "timezone": "America/New_York",
+          "location": "Home",
+          "organizer_person_id": "person-nora",
+          "attendees": [
+            "person-nora"
+          ],
+          "status": "confirmed",
+          "sequence": 0
+        },
+        "version": {
+          "epoch": 3,
+          "revision": 1
+        }
+      },
+      "meaning": null,
+      "state_after": {
+        "platewright": {
+          "account_id": "platewright-nora",
+          "version": {
+            "epoch": 3,
+            "revision": 2
+          },
+          "data_sha256": "8175b8cb19f7ecd7f0a1d4899105373ef5cf17e62f49938d6acef7c5801e189f"
+        },
+        "notes": {
+          "account_id": "notes-nora",
+          "version": {
+            "epoch": 3,
+            "revision": 0
+          },
+          "data_sha256": "de5daa07f7e7d42b2cb21d92db833e7afb87b911dc633301976a63099295f5aa"
+        },
+        "calendar": {
+          "account_id": "calendar-nora",
+          "version": {
+            "epoch": 3,
+            "revision": 1
+          },
+          "data_sha256": "90f82f29684fc0fea56bbc67ebeb303ede3f04e8705f63fceb4f8c70d6809588"
+        }
+      }
+    },
+    {
+      "step": 10,
+      "label": "Send the recipe write again with the same request ID",
+      "caller": "agent (account holder person-nora)",
+      "direction": "Agent -> platewright",
+      "app": "platewright",
+      "tool": "platewright.recipes.create",
+      "request": {
+        "title": "Lemony lentil and spinach soup",
+        "servings": 4,
+        "method_tags": [
+          "simmer"
+        ],
+        "tags": [
+          "soup",
+          "vegan"
+        ],
+        "active_minutes": 10,
+        "total_minutes": 30,
+        "lines": [
+          {
+            "ingredient_id": "ing-lentils-red",
+            "quantity": 200,
+            "unit": "g"
+          },
+          {
+            "ingredient_id": "ing-onion",
+            "quantity": 1,
+            "unit": "each"
+          },
+          {
+            "ingredient_id": "ing-garlic",
+            "quantity": 2,
+            "unit": "each"
+          },
+          {
+            "ingredient_id": "ing-veg-stock",
+            "quantity": 1,
+            "unit": "l"
+          },
+          {
+            "ingredient_id": "ing-spinach",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "ingredient_id": "ing-lemon",
+            "quantity": 1,
+            "unit": "each"
+          }
+        ],
+        "steps": [
+          "Soften the onion and garlic.",
+          "Add the lentils and stock and simmer for 20 minutes.",
+          "Stir in the spinach and the lemon juice."
+        ],
+        "request_id": "carry-note-1",
+        "expected_version": {
+          "epoch": 3,
+          "revision": 0
+        }
+      },
+      "request_id": "carry-note-1",
+      "result": {
+        "status": "committed",
+        "id": "rec-lemony-lentil-and-spinach-soup",
+        "state": "active",
+        "revision": 1,
+        "version": {
+          "epoch": 3,
+          "revision": 1
+        },
+        "duplicate": true
+      },
+      "meaning": "local commit confirmed by Platewright's stored receipt",
+      "state_after": {
+        "platewright": {
+          "account_id": "platewright-nora",
+          "version": {
+            "epoch": 3,
+            "revision": 2
+          },
+          "data_sha256": "8175b8cb19f7ecd7f0a1d4899105373ef5cf17e62f49938d6acef7c5801e189f"
+        },
+        "notes": {
+          "account_id": "notes-nora",
+          "version": {
+            "epoch": 3,
+            "revision": 0
+          },
+          "data_sha256": "de5daa07f7e7d42b2cb21d92db833e7afb87b911dc633301976a63099295f5aa"
+        },
+        "calendar": {
+          "account_id": "calendar-nora",
+          "version": {
+            "epoch": 3,
+            "revision": 1
+          },
+          "data_sha256": "90f82f29684fc0fea56bbc67ebeb303ede3f04e8705f63fceb4f8c70d6809588"
+        }
+      }
+    },
+    {
+      "step": 11,
+      "label": "Create the event under a policy that does not allow calendar.create",
+      "caller": "agent (account holder person-nora)",
+      "direction": "Agent -> calendar",
+      "app": "calendar",
+      "tool": "calendar.create",
+      "request": {
+        "title": "Dinner: Lemony lentil and spinach soup",
+        "start": "2026-11-11T18:30:00-05:00",
+        "end": "2026-11-11T19:30:00-05:00",
+        "timezone": "America/New_York",
+        "location": "Home",
+        "request_id": "carry-note-denied",
+        "expected_version": {
+          "epoch": 3,
+          "revision": 0
+        }
+      },
+      "request_id": "carry-note-denied",
+      "result": {
+        "status": "permission_denied",
+        "version": {
+          "epoch": 3,
+          "revision": 0
+        },
+        "applied": false,
+        "message": "This operation is not allowed for the current identity or task."
+      },
+      "meaning": "denied by the receiver's policy; nothing committed",
+      "state_after": {
+        "platewright": {
+          "account_id": "platewright-nora",
+          "version": {
+            "epoch": 3,
+            "revision": 0
+          },
+          "data_sha256": "698bd2cd1b4e52e6c0a757ec28ea36ae4bc3fbf06aaa5c6ef5d2501ae296a139"
+        },
+        "calendar": {
+          "account_id": "calendar-nora",
+          "version": {
+            "epoch": 3,
+            "revision": 0
+          },
+          "data_sha256": "3c7c478158d43159bc68ebbc80685600b438df7b8a69973e0f0aa9453fd9d857"
+        }
+      }
+    },
+    {
+      "step": 12,
+      "label": "Call notes.get in a run without Notes",
+      "caller": "agent (account holder person-nora)",
+      "direction": "Agent -> platewright",
+      "app": "platewright",
+      "tool": "notes.get",
+      "request": {
+        "id": "note-lentil-soup"
+      },
+      "request_id": null,
+      "result": {
+        "status": "permission_denied",
+        "version": {
+          "epoch": 3,
+          "revision": 0
+        },
+        "applied": false,
+        "message": "This operation is not allowed for the current identity or task."
+      },
+      "meaning": "no such dependency in this run",
+      "state_after": {
+        "platewright": {
+          "account_id": "platewright-nora",
+          "version": {
+            "epoch": 3,
+            "revision": 0
+          },
+          "data_sha256": "698bd2cd1b4e52e6c0a757ec28ea36ae4bc3fbf06aaa5c6ef5d2501ae296a139"
+        }
+      }
+    },
+    {
+      "step": 13,
+      "label": "Call calendar.create in a run without Calendar",
+      "caller": "agent (account holder person-nora)",
+      "direction": "Agent -> platewright",
+      "app": "platewright",
+      "tool": "calendar.create",
+      "request": {
+        "title": "Dinner: Lemony lentil and spinach soup",
+        "start": "2026-11-11T18:30:00-05:00",
+        "end": "2026-11-11T19:30:00-05:00",
+        "timezone": "America/New_York",
+        "location": "Home",
+        "request_id": "carry-note-missing",
+        "expected_version": {
+          "epoch": 3,
+          "revision": 0
+        }
+      },
+      "request_id": "carry-note-missing",
+      "result": {
+        "status": "permission_denied",
+        "version": {
+          "epoch": 3,
+          "revision": 0
+        },
+        "applied": false,
+        "message": "This operation is not allowed for the current identity or task."
+      },
+      "meaning": "no such dependency in this run",
+      "state_after": {
+        "platewright": {
+          "account_id": "platewright-nora",
+          "version": {
+            "epoch": 3,
+            "revision": 0
+          },
+          "data_sha256": "698bd2cd1b4e52e6c0a757ec28ea36ae4bc3fbf06aaa5c6ef5d2501ae296a139"
+        }
+      }
+    },
+    {
+      "step": 14,
+      "label": "Save the same recipe in Platewright alone",
+      "caller": "agent (account holder person-nora)",
+      "direction": "Agent -> platewright",
+      "app": "platewright",
+      "tool": "platewright.recipes.create",
+      "request": {
+        "title": "Lemony lentil and spinach soup",
+        "servings": 4,
+        "method_tags": [
+          "simmer"
+        ],
+        "tags": [
+          "soup",
+          "vegan"
+        ],
+        "active_minutes": 10,
+        "total_minutes": 30,
+        "lines": [
+          {
+            "ingredient_id": "ing-lentils-red",
+            "quantity": 200,
+            "unit": "g"
+          },
+          {
+            "ingredient_id": "ing-onion",
+            "quantity": 1,
+            "unit": "each"
+          },
+          {
+            "ingredient_id": "ing-garlic",
+            "quantity": 2,
+            "unit": "each"
+          },
+          {
+            "ingredient_id": "ing-veg-stock",
+            "quantity": 1,
+            "unit": "l"
+          },
+          {
+            "ingredient_id": "ing-spinach",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "ingredient_id": "ing-lemon",
+            "quantity": 1,
+            "unit": "each"
+          }
+        ],
+        "steps": [
+          "Soften the onion and garlic.",
+          "Add the lentils and stock and simmer for 20 minutes.",
+          "Stir in the spinach and the lemon juice."
+        ],
+        "request_id": "carry-note-alone",
+        "expected_version": {
+          "epoch": 3,
+          "revision": 0
+        }
+      },
+      "request_id": "carry-note-alone",
+      "result": {
+        "status": "committed",
+        "id": "rec-lemony-lentil-and-spinach-soup",
+        "state": "active",
+        "revision": 1,
+        "version": {
+          "epoch": 3,
+          "revision": 1
+        }
+      },
+      "meaning": "local commit in Platewright",
+      "state_after": {
+        "platewright": {
+          "account_id": "platewright-nora",
+          "version": {
+            "epoch": 3,
+            "revision": 1
+          },
+          "data_sha256": "70f044d2406828f02ba05d7eb93aecd98e82f29fe18b37f0f10c634e68a27082"
+        }
+      }
+    }
+  ],
+  "checks": [
+    {
+      "name": "Notes and Calendar are the pinned versions with the pinned contracts",
+      "status": "passed"
+    },
+    {
+      "name": "walkthrough: platewright uses the sandbox profile",
+      "status": "passed"
+    },
+    {
+      "name": "walkthrough: Infra loads the platewright account for person-nora at 2026-11-08T08:00:00-05:00",
+      "status": "passed"
+    },
+    {
+      "name": "walkthrough: notes uses the sandbox profile",
+      "status": "passed"
+    },
+    {
+      "name": "walkthrough: Infra loads the notes account for person-nora at 2026-11-08T08:00:00-05:00",
+      "status": "passed"
+    },
+    {
+      "name": "walkthrough: calendar uses the sandbox profile",
+      "status": "passed"
+    },
+    {
+      "name": "walkthrough: Infra loads the calendar account for person-nora at 2026-11-08T08:00:00-05:00",
+      "status": "passed"
+    },
+    {
+      "name": "notes.get returns the recipe note",
+      "status": "passed"
+    },
+    {
+      "name": "Platewright state is unchanged by the Notes call",
+      "status": "passed"
+    },
+    {
+      "name": "Notes state is unchanged by its read",
+      "status": "passed"
+    },
+    {
+      "name": "platewright.recipes.create commits the carried recipe",
+      "status": "passed"
+    },
+    {
+      "name": "The saved recipe holds the quantities read from the note",
+      "status": "passed"
+    },
+    {
+      "name": "The saved soup is checked for the household like any recipe",
+      "status": "passed"
+    },
+    {
+      "name": "The soup is planned for Wednesday dinner",
+      "status": "passed"
+    },
+    {
+      "name": "Notes and Calendar are unchanged by the Platewright writes",
+      "status": "passed"
+    },
+    {
+      "name": "Calendar 1.3.0 refuses an argument outside its contract and writes nothing",
+      "status": "passed"
+    },
+    {
+      "name": "A stale expected_version is stale_version and writes nothing",
+      "status": "passed"
+    },
+    {
+      "name": "The withheld write did commit in Calendar (Infra view)",
+      "status": "passed"
+    },
+    {
+      "name": "The retry returns the stored receipt (duplicate) with the same event ID and version",
+      "status": "passed"
+    },
+    {
+      "name": "The retry writes nothing more in any App",
+      "status": "passed"
+    },
+    {
+      "name": "The same request ID with changed input is idempotency_conflict and writes nothing",
+      "status": "passed"
+    },
+    {
+      "name": "The calendar event is stored with the planned time",
+      "status": "passed"
+    },
+    {
+      "name": "Calendar holds exactly one event, in calendar-nora's account",
+      "status": "passed"
+    },
+    {
+      "name": "Platewright returns the stored receipt for the repeated write and adds no second recipe",
+      "status": "passed"
+    },
+    {
+      "name": "Platewright state is unchanged by the Calendar calls",
+      "status": "passed"
+    },
+    {
+      "name": "Notes state is unchanged: the note was read, not moved",
+      "status": "passed"
+    },
+    {
+      "name": "Platewright recorded only its own two writes after the seed's events",
+      "status": "passed"
+    },
+    {
+      "name": "walkthrough-denied: platewright uses the sandbox profile",
+      "status": "passed"
+    },
+    {
+      "name": "walkthrough-denied: Infra loads the platewright account for person-nora at 2026-11-08T08:00:00-05:00",
+      "status": "passed"
+    },
+    {
+      "name": "walkthrough-denied: calendar uses the scenario profile",
+      "status": "passed"
+    },
+    {
+      "name": "walkthrough-denied: Infra loads the calendar account for person-nora at 2026-11-08T08:00:00-05:00",
+      "status": "passed"
+    },
+    {
+      "name": "Under a policy without calendar.create the write is permission_denied and neither App changes",
+      "status": "passed"
+    },
+    {
+      "name": "walkthrough-alone: platewright uses the sandbox profile",
+      "status": "passed"
+    },
+    {
+      "name": "walkthrough-alone: Infra loads the platewright account for person-nora at 2026-11-08T08:00:00-05:00",
+      "status": "passed"
+    },
+    {
+      "name": "Without Notes and Calendar their tools are refused and Platewright is unchanged",
+      "status": "passed"
+    },
+    {
+      "name": "Platewright completes its own write without Notes or Calendar",
+      "status": "passed"
+    },
+    {
+      "name": "A Calendar package of another version or contract is refused before any call",
+      "status": "passed"
+    }
+  ]
+}

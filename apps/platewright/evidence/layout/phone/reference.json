@@ -1,0 +1,108 @@
+{
+ "p17-phone-week": {
+  "facts_version": 9,
+  "url": "https://demo.mealie.io/household/mealplan/planner/view?start=2026-11-29&end=2026-12-05",
+  "viewport": 390,
+  "scroll_h": 2845,
+  "top": {
+   "h": 48,
+   "bg": "rgb(229, 131, 37)"
+  },
+  "side": {
+   "w": 0
+  },
+  "columns": {
+   "n": 1,
+   "w": 310
+  },
+  "content": {
+   "x": 32,
+   "w": 310
+  },
+  "cards": {
+   "cols": 1,
+   "w": 358,
+   "h": 306
+  },
+  "rows": null,
+  "pictures": 0.133,
+  "type": {
+   "body_px": 16,
+   "heading_px": null
+  },
+  "palette": {
+   "page_bg": "rgb(255, 255, 255)",
+   "text": "rgb(0, 0, 0)"
+  },
+  "shot": "shots-ref/p17-phone-week-c769d5fcbb41e72cb127f60f865234ea9e55d2523e5d13fb357f3b40f2a5c436.jpg",
+  "captured_at": "2026-12-03 16:24:38 PST"
+ },
+ "p18-phone-recipe": {
+  "facts_version": 9,
+  "url": "https://demo.mealie.io/g/home/r/aalsterse-vlaaien",
+  "viewport": 390,
+  "scroll_h": 2269,
+  "top": {
+   "h": 48,
+   "bg": "rgb(229, 131, 37)"
+  },
+  "side": {
+   "w": 0
+  },
+  "columns": {
+   "n": 1,
+   "w": 342
+  },
+  "content": {
+   "x": 16,
+   "w": 342
+  },
+  "cards": null,
+  "rows": null,
+  "pictures": 0.096,
+  "type": {
+   "body_px": 16,
+   "heading_px": 21
+  },
+  "palette": {
+   "page_bg": "rgb(255, 255, 255)",
+   "text": "rgb(0, 0, 0)"
+  },
+  "shot": "shots-ref/p18-phone-recipe-4c415ee9b103fb2d89d465e43f9c5e1d48760b025cdb1f7592d98b5212988d4f.jpg",
+  "captured_at": "2026-12-03 16:24:45 PST"
+ },
+ "p19-phone-shopping": {
+  "facts_version": 9,
+  "url": "https://demo.mealie.io/shopping-lists/b94fc0ca-f3b4-4c03-8121-4760115fd651",
+  "viewport": 390,
+  "scroll_h": 1751,
+  "top": {
+   "h": 48,
+   "bg": "rgb(229, 131, 37)"
+  },
+  "side": {
+   "w": 0
+  },
+  "columns": {
+   "n": 1,
+   "w": 235
+  },
+  "content": {
+   "x": 58,
+   "w": 235
+  },
+  "cards": null,
+  "rows": null,
+  "pictures": 0,
+  "type": {
+   "body_px": 16,
+   "heading_px": 18
+  },
+  "palette": {
+   "page_bg": "rgb(255, 255, 255)",
+   "text": "rgb(0, 0, 0)"
+  },
+  "shot": "shots-ref/p19-phone-shopping-aa2cea8c0cc93fd35c105275e29f4eca04609d848e6f17eff4c54318685bc5a1.jpg",
+  "captured_at": "2026-12-03 16:24:52 PST"
+ }
+}

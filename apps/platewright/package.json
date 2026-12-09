@@ -1,0 +1,30 @@
+{
+  "name": "@pale/app-platewright",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test tests/business.test.cjs",
+    "test:deep": "node --test tests/deep.test.cjs",
+    "test:all": "npm test && npm run test:deep",
+    "example": "node examples/run.cjs",
+    "contracts:check": "node scripts/build-contracts.cjs --check",
+    "contracts:build": "node scripts/build-contracts.cjs",
+    "controller:build": "node scripts/build-controller.cjs",
+    "controller:check": "node scripts/build-controller.cjs --check",
+    "fixtures:check": "node scripts/check-fixtures.cjs",
+    "coverage": "node scripts/dataset-coverage.cjs",
+    "coverage:check": "node scripts/dataset-coverage.cjs --check",
+    "coverage:query": "node scripts/dataset-query.cjs",
+    "patterns": "node scripts/pattern-audit.cjs",
+    "patterns:check": "node scripts/pattern-audit.cjs --check",
+    "mcp": "node scripts/real-mcp.cjs",
+    "walkthrough": "node scripts/notes-calendar-walkthrough.cjs",
+    "test:web": "node tests/web-smoke.cjs",
+    "test:web:browser": "node tests/web-browser.cjs",
+    "evidence:gui": "node scripts/capture-gui-evidence.cjs --zopfli"
+  }
+}

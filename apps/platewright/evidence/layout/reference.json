@@ -1,0 +1,564 @@
+{
+ "p01-planner": {
+  "facts_version": 9,
+  "url": "https://demo.mealie.io/household/mealplan/planner/view?start=2026-11-29&end=2026-12-05",
+  "viewport": 1280,
+  "scroll_h": 1787,
+  "top": {
+   "h": 48,
+   "bg": "rgb(229, 131, 37)"
+  },
+  "side": {
+   "w": 256
+  },
+  "columns": {
+   "n": 2,
+   "w": 472
+  },
+  "content": {
+   "x": 48,
+   "w": 828
+  },
+  "cards": {
+   "cols": 2,
+   "w": 472,
+   "h": 516
+  },
+  "rows": null,
+  "pictures": 0.06,
+  "type": {
+   "body_px": 16,
+   "heading_px": null
+  },
+  "palette": {
+   "page_bg": "rgb(255, 255, 255)",
+   "text": "rgb(0, 0, 0)"
+  },
+  "shot": "shots-ref/p01-planner-96279ecfc64b5f90cf005090d15fea6828709dd5b446167668403d2339cf23c7.jpg",
+  "captured_at": "2026-12-03 16:22:33 PST"
+ },
+ "p02-this-week": {
+  "facts_version": 9,
+  "url": "https://demo.mealie.io/household/mealplan/planner/view?start=2026-11-29&end=2026-12-05",
+  "viewport": 1280,
+  "scroll_h": 1787,
+  "top": {
+   "h": 48,
+   "bg": "rgb(229, 131, 37)"
+  },
+  "side": {
+   "w": 256
+  },
+  "columns": {
+   "n": 2,
+   "w": 472
+  },
+  "content": {
+   "x": 48,
+   "w": 828
+  },
+  "cards": {
+   "cols": 2,
+   "w": 472,
+   "h": 516
+  },
+  "rows": null,
+  "pictures": 0.06,
+  "type": {
+   "body_px": 16,
+   "heading_px": null
+  },
+  "palette": {
+   "page_bg": "rgb(255, 255, 255)",
+   "text": "rgb(0, 0, 0)"
+  },
+  "shot": "shots-ref/p02-this-week-6c697f97c3146ef07dabef17bef818982893295a7b2a9295400f9d58a88ac948.jpg",
+  "captured_at": "2026-12-03 16:22:40 PST"
+ },
+ "p03-plan-form": {
+  "facts_version": 9,
+  "url": "https://demo.mealie.io/household/mealplan/planner/edit?start=2026-11-29&end=2026-12-05",
+  "viewport": 1280,
+  "scroll_h": 1665,
+  "top": {
+   "h": 48,
+   "bg": "rgb(229, 131, 37)"
+  },
+  "side": {
+   "w": 256
+  },
+  "columns": {
+   "n": 1,
+   "w": 818
+  },
+  "content": {
+   "x": -50,
+   "w": 818
+  },
+  "cards": {
+   "cols": 2,
+   "w": 472,
+   "h": 354
+  },
+  "rows": {
+   "w": 531,
+   "h": 48,
+   "cells": 1
+  },
+  "pictures": 0,
+  "type": {
+   "body_px": 16,
+   "heading_px": null
+  },
+  "palette": {
+   "page_bg": "rgb(255, 255, 255)",
+   "text": "rgb(0, 0, 0)"
+  },
+  "shot": "shots-ref/p03-plan-form-8037e3afcb1e2bcb5a51a65814086f2e015b58f995feb5704f710046bcec5602.jpg",
+  "captured_at": "2026-12-03 16:22:50 PST"
+ },
+ "p05-cook-form": {
+  "facts_version": 9,
+  "url": "https://demo.mealie.io/g/home/r/aalsterse-vlaaien",
+  "viewport": 1280,
+  "scroll_h": 1629,
+  "top": {
+   "h": 48,
+   "bg": "rgb(229, 131, 37)"
+  },
+  "side": {
+   "w": 256
+  },
+  "columns": {
+   "n": 2,
+   "w": 500
+  },
+  "content": {
+   "x": 62,
+   "w": 918
+  },
+  "cards": null,
+  "rows": null,
+  "pictures": 0.104,
+  "type": {
+   "body_px": 16,
+   "heading_px": 21
+  },
+  "palette": {
+   "page_bg": "rgb(255, 255, 255)",
+   "text": "rgb(0, 0, 0)"
+  },
+  "shot": "shots-ref/p05-cook-form-b1d71b5c9bb21bde18a57f7d1a4561057aad954de5b1da3649994eac1ab4fedc.jpg",
+  "captured_at": "2026-12-03 16:22:58 PST"
+ },
+ "p06-recipe-box": {
+  "facts_version": 9,
+  "url": "https://demo.mealie.io/g/home",
+  "viewport": 1280,
+  "scroll_h": 11528,
+  "top": {
+   "h": 48,
+   "bg": "rgb(229, 131, 37)"
+  },
+  "side": {
+   "w": 256
+  },
+  "columns": {
+   "n": 1,
+   "w": 837
+  },
+  "content": {
+   "x": 52,
+   "w": 837
+  },
+  "cards": {
+   "cols": 3,
+   "w": 301,
+   "h": 325
+  },
+  "rows": null,
+  "pictures": 0.404,
+  "type": {
+   "body_px": 16,
+   "heading_px": null
+  },
+  "palette": {
+   "page_bg": "rgb(255, 255, 255)",
+   "text": "rgb(0, 0, 0)"
+  },
+  "shot": "shots-ref/p06-recipe-box-c21197b673db3aa30c59caccd23bc11f0d87af6e92d31094385743a67c9922ea.jpg",
+  "captured_at": "2026-12-03 16:23:06 PST"
+ },
+ "p07-recipe": {
+  "facts_version": 9,
+  "url": "https://demo.mealie.io/g/home/r/aalsterse-vlaaien",
+  "viewport": 1280,
+  "scroll_h": 1629,
+  "top": {
+   "h": 48,
+   "bg": "rgb(229, 131, 37)"
+  },
+  "side": {
+   "w": 256
+  },
+  "columns": {
+   "n": 2,
+   "w": 500
+  },
+  "content": {
+   "x": 62,
+   "w": 918
+  },
+  "cards": null,
+  "rows": null,
+  "pictures": 0.104,
+  "type": {
+   "body_px": 16,
+   "heading_px": 21
+  },
+  "palette": {
+   "page_bg": "rgb(255, 255, 255)",
+   "text": "rgb(0, 0, 0)"
+  },
+  "shot": "shots-ref/p07-recipe-7a3d4fa5c7d40143ad08db0b843855bc7af2b3dcb84f688b329848bbdb4d1033.jpg",
+  "captured_at": "2026-12-03 16:23:13 PST"
+ },
+ "p08-edit-form": {
+  "facts_version": 9,
+  "url": "https://demo.mealie.io/g/home/r/aalsterse-vlaaien?edit=true",
+  "viewport": 1280,
+  "scroll_h": 3349,
+  "top": {
+   "h": 48,
+   "bg": "rgb(229, 131, 37)"
+  },
+  "side": {
+   "w": 256
+  },
+  "columns": {
+   "n": 2,
+   "w": 637
+  },
+  "content": {
+   "x": 28,
+   "w": 826
+  },
+  "cards": null,
+  "rows": {
+   "w": 968,
+   "h": 64,
+   "cells": 2
+  },
+  "pictures": 0.071,
+  "type": {
+   "body_px": 16,
+   "heading_px": 21
+  },
+  "palette": {
+   "page_bg": "rgb(255, 255, 255)",
+   "text": "rgb(0, 0, 0)"
+  },
+  "shot": "shots-ref/p08-edit-form-41b997d4c3f043f9fe81a29aedd5465a029ac0e5b262b6f9e3751a5fe5d1de4e.jpg",
+  "captured_at": "2026-12-03 16:23:21 PST"
+ },
+ "p09-archive-confirm": {
+  "facts_version": 9,
+  "url": "https://demo.mealie.io/g/home/r/aalsterse-vlaaien?edit=true",
+  "viewport": 1280,
+  "scroll_h": 3349,
+  "top": {
+   "h": 48,
+   "bg": "rgb(229, 131, 37)"
+  },
+  "side": {
+   "w": 256
+  },
+  "columns": {
+   "n": 2,
+   "w": 637
+  },
+  "content": {
+   "x": 28,
+   "w": 826
+  },
+  "cards": null,
+  "rows": {
+   "w": 968,
+   "h": 64,
+   "cells": 2
+  },
+  "pictures": 0.071,
+  "type": {
+   "body_px": 16,
+   "heading_px": 21
+  },
+  "palette": {
+   "page_bg": "rgb(255, 255, 255)",
+   "text": "rgb(0, 0, 0)"
+  },
+  "shot": "shots-ref/p09-archive-confirm-cfd7a97a87e763c1a4cb2be44dab260293f1a10e681a87c652aed6eccc3be07b.jpg",
+  "captured_at": "2026-12-03 16:23:31 PST"
+ },
+ "p11-household": {
+  "facts_version": 9,
+  "url": "https://demo.mealie.io/household/members",
+  "viewport": 1280,
+  "scroll_h": 900,
+  "top": {
+   "h": 48,
+   "bg": "rgb(229, 131, 37)"
+  },
+  "side": {
+   "w": 256
+  },
+  "columns": {
+   "n": 1,
+   "w": 929
+  },
+  "content": {
+   "x": 28,
+   "w": 929
+  },
+  "cards": null,
+  "rows": null,
+  "pictures": 0,
+  "type": {
+   "body_px": 16,
+   "heading_px": 24
+  },
+  "palette": {
+   "page_bg": "rgb(255, 255, 255)",
+   "text": "rgb(0, 0, 0)"
+  },
+  "shot": "shots-ref/p11-household-aa47a6e8f610579cfb1407c084b5050f37e0b8e021ca7c22c39e4eea2e5328b9.jpg",
+  "captured_at": "2026-12-03 16:23:37 PST"
+ },
+ "p12-shopping": {
+  "facts_version": 9,
+  "url": "https://demo.mealie.io/shopping-lists/b94fc0ca-f3b4-4c03-8121-4760115fd651",
+  "viewport": 1280,
+  "scroll_h": 1599,
+  "top": {
+   "h": 48,
+   "bg": "rgb(229, 131, 37)"
+  },
+  "side": {
+   "w": 256
+  },
+  "columns": {
+   "n": 1,
+   "w": 692
+  },
+  "content": {
+   "x": 95,
+   "w": 692
+  },
+  "cards": null,
+  "rows": {
+   "w": 906,
+   "h": 32,
+   "cells": 2
+  },
+  "pictures": 0,
+  "type": {
+   "body_px": 16,
+   "heading_px": 18
+  },
+  "palette": {
+   "page_bg": "rgb(255, 255, 255)",
+   "text": "rgb(0, 0, 0)"
+  },
+  "shot": "shots-ref/p12-shopping-50dc456b263834cc512bba53ebf8bb8a9c474882be5e0d51d5c99098b76388fb.jpg",
+  "captured_at": "2026-12-03 16:23:44 PST"
+ },
+ "p12b-lists": {
+  "facts_version": 9,
+  "url": "https://demo.mealie.io/shopping-lists",
+  "viewport": 1280,
+  "scroll_h": 1408,
+  "top": {
+   "h": 48,
+   "bg": "rgb(229, 131, 37)"
+  },
+  "side": {
+   "w": 256
+  },
+  "columns": {
+   "n": 1,
+   "w": 593
+  },
+  "content": {
+   "x": 190,
+   "w": 593
+  },
+  "cards": null,
+  "rows": {
+   "w": 768,
+   "h": 64,
+   "cells": 1
+  },
+  "pictures": 0,
+  "type": {
+   "body_px": 16,
+   "heading_px": 24
+  },
+  "palette": {
+   "page_bg": "rgb(255, 255, 255)",
+   "text": "rgb(0, 0, 0)"
+  },
+  "shot": "shots-ref/p12b-lists-cb10737306647536e38df43132e5cc45d298c7786911bad6036e6b78887f7159.jpg",
+  "captured_at": "2026-12-03 16:23:50 PST"
+ },
+ "p13-add-item": {
+  "facts_version": 9,
+  "url": "https://demo.mealie.io/shopping-lists/b94fc0ca-f3b4-4c03-8121-4760115fd651",
+  "viewport": 1280,
+  "scroll_h": 1599,
+  "top": {
+   "h": 48,
+   "bg": "rgb(229, 131, 37)"
+  },
+  "side": {
+   "w": 256
+  },
+  "columns": {
+   "n": 1,
+   "w": 692
+  },
+  "content": {
+   "x": 95,
+   "w": 692
+  },
+  "cards": null,
+  "rows": {
+   "w": 906,
+   "h": 32,
+   "cells": 2
+  },
+  "pictures": 0,
+  "type": {
+   "body_px": 16,
+   "heading_px": 18
+  },
+  "palette": {
+   "page_bg": "rgb(255, 255, 255)",
+   "text": "rgb(0, 0, 0)"
+  },
+  "shot": "shots-ref/p13-add-item-85156a27a0948db6d61eecab70aadbb00079a0a17a62cfceed38c1b320f06b56.jpg",
+  "captured_at": "2026-12-03 16:23:58 PST"
+ },
+ "p14-update-confirm": {
+  "facts_version": 9,
+  "url": "https://demo.mealie.io/shopping-lists/b94fc0ca-f3b4-4c03-8121-4760115fd651",
+  "viewport": 1280,
+  "scroll_h": 1664,
+  "top": {
+   "h": 48,
+   "bg": "rgb(229, 131, 37)"
+  },
+  "side": {
+   "w": 256
+  },
+  "columns": {
+   "n": 1,
+   "w": 523
+  },
+  "content": {
+   "x": 95,
+   "w": 523
+  },
+  "cards": null,
+  "rows": {
+   "w": 906,
+   "h": 32,
+   "cells": 2
+  },
+  "pictures": 0,
+  "type": {
+   "body_px": 16,
+   "heading_px": 18
+  },
+  "palette": {
+   "page_bg": "rgb(255, 255, 255)",
+   "text": "rgb(0, 0, 0)"
+  },
+  "shot": "shots-ref/p14-update-confirm-52cc456e17d1886007e88ca36950d20490d7d84649db0b77139289484f00bdd7.jpg",
+  "captured_at": "2026-12-03 16:24:07 PST"
+ },
+ "p15-pantry": {
+  "facts_version": 9,
+  "url": "https://demo.mealie.io/group/data/foods",
+  "viewport": 1280,
+  "scroll_h": 2218,
+  "top": {
+   "h": 48,
+   "bg": "rgb(229, 131, 37)"
+  },
+  "side": {
+   "w": 256
+  },
+  "columns": {
+   "n": 1,
+   "w": 805
+  },
+  "content": {
+   "x": 44,
+   "w": 805
+  },
+  "cards": null,
+  "rows": {
+   "w": 968,
+   "h": 97,
+   "cells": 9
+  },
+  "pictures": 0.009,
+  "type": {
+   "body_px": 16,
+   "heading_px": 24
+  },
+  "palette": {
+   "page_bg": "rgb(255, 255, 255)",
+   "text": "rgb(0, 0, 0)"
+  },
+  "shot": "shots-ref/p15-pantry-dbecd84ac83d942032335674be103a1cd584d72c2dfcd1abe9a0c639cdc3d92e.jpg",
+  "captured_at": "2026-12-03 16:24:14 PST"
+ },
+ "p16-activity": {
+  "facts_version": 9,
+  "url": "https://demo.mealie.io/g/home/recipes/timeline",
+  "viewport": 1280,
+  "scroll_h": 10089,
+  "top": {
+   "h": 48,
+   "bg": "rgb(229, 131, 37)"
+  },
+  "side": {
+   "w": 256
+  },
+  "columns": {
+   "n": 1,
+   "w": 771
+  },
+  "content": {
+   "x": 201,
+   "w": 771
+  },
+  "cards": {
+   "cols": 1,
+   "w": 477,
+   "h": 280
+  },
+  "rows": null,
+  "pictures": 0.053,
+  "type": {
+   "body_px": 16,
+   "heading_px": 24
+  },
+  "palette": {
+   "page_bg": "rgb(255, 255, 255)",
+   "text": "rgb(0, 0, 0)"
+  },
+  "shot": "shots-ref/p16-activity-259f34299b81c53331b6ad01d72d3743223eccab3b98fcf8d582542494c6d4b4.jpg",
+  "captured_at": "2026-12-03 16:24:21 PST"
+ }
+}

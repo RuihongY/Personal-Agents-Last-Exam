@@ -1,0 +1,112 @@
+{
+ "p17-phone-week": {
+  "facts_version": 9,
+  "url": "http://127.0.0.1:29433/#/mealplan",
+  "viewport": 390,
+  "scroll_h": 3293,
+  "top": {
+   "h": 48,
+   "bg": "rgb(46, 125, 87)"
+  },
+  "side": {
+   "w": 0
+  },
+  "columns": {
+   "n": 1,
+   "w": 330
+  },
+  "content": {
+   "x": 24,
+   "w": 330
+  },
+  "cards": {
+   "cols": 1,
+   "w": 358,
+   "h": 240
+  },
+  "rows": null,
+  "pictures": 0.079,
+  "type": {
+   "body_px": 14,
+   "heading_px": 18
+  },
+  "palette": {
+   "page_bg": "rgb(255, 255, 255)",
+   "text": "rgb(37, 49, 68)"
+  },
+  "shot": "shots-app/p17-phone-week-c769d5fcbb41e72cb127f60f865234ea9e55d2523e5d13fb357f3b40f2a5c436.jpg",
+  "captured_at": "2026-12-03 16:26:52 PST"
+ },
+ "p18-phone-recipe": {
+  "facts_version": 9,
+  "url": "http://127.0.0.1:29433/#/recipes/rec-green-curry",
+  "viewport": 390,
+  "scroll_h": 2700,
+  "top": {
+   "h": 48,
+   "bg": "rgb(46, 125, 87)"
+  },
+  "side": {
+   "w": 0
+  },
+  "columns": {
+   "n": 1,
+   "w": 342
+  },
+  "content": {
+   "x": 22,
+   "w": 342
+  },
+  "cards": {
+   "cols": 1,
+   "w": 346,
+   "h": 122
+  },
+  "rows": null,
+  "pictures": 0.117,
+  "type": {
+   "body_px": 14,
+   "heading_px": 18
+  },
+  "palette": {
+   "page_bg": "rgb(255, 255, 255)",
+   "text": "rgb(37, 49, 68)"
+  },
+  "shot": "shots-app/p18-phone-recipe-4c415ee9b103fb2d89d465e43f9c5e1d48760b025cdb1f7592d98b5212988d4f.jpg",
+  "captured_at": "2026-12-03 16:26:58 PST"
+ },
+ "p19-phone-shopping": {
+  "facts_version": 9,
+  "url": "http://127.0.0.1:29433/#/shopping-lists/current",
+  "viewport": 390,
+  "scroll_h": 3862,
+  "top": {
+   "h": 48,
+   "bg": "rgb(46, 125, 87)"
+  },
+  "side": {
+   "w": 0
+  },
+  "columns": {
+   "n": 1,
+   "w": 313
+  },
+  "content": {
+   "x": 26,
+   "w": 313
+  },
+  "cards": null,
+  "rows": null,
+  "pictures": 0,
+  "type": {
+   "body_px": 14,
+   "heading_px": 18
+  },
+  "palette": {
+   "page_bg": "rgb(255, 255, 255)",
+   "text": "rgb(37, 49, 68)"
+  },
+  "shot": "shots-app/p19-phone-shopping-aa2cea8c0cc93fd35c105275e29f4eca04609d848e6f17eff4c54318685bc5a1.jpg",
+  "captured_at": "2026-12-03 16:27:05 PST"
+ }
+}

@@ -1,0 +1,35 @@
+
+p17-phone-week   0.92  (similarity 0.891, ceiling 0.97)
+   fact                 candidate  reference  agree
+   top bar height              48         48   100%  ####################
+   content starts at           24         32    92%  ##################
+   content width              330        310    94%  ###################
+   cards across                 1          1   100%  ####################
+   card width                 358        358   100%  ####################
+   card height                240        306    78%  ################
+   picture share               8%        13%    59%  ############
+   on neither page (not compared): side rail width, columns, widest column, list row width, list row height, cells per row
+   style, not scored: top bar colour #2e7d57 / #e58325; page colour #ffffff / #ffffff; text colour #253144 / #000000; body text size 14 / 16; heading size 18 / -
+
+p18-phone-recipe   0.55  (similarity 0.537, ceiling 0.97)
+   more alike the reference page p17-phone-week (0.89): check that this pair shows the same page
+   fact                 candidate  reference  agree
+   top bar height              48         48   100%  ####################
+   content starts at           22         16    94%  ###################
+   content width              342        342   100%  ####################
+   cards across                 1          -     0%  
+   card width                 346          -     0%  
+   card height                122          -     0%  
+   picture share              12%        10%    82%  ################
+   on neither page (not compared): side rail width, columns, widest column, list row width, list row height, cells per row
+   style, not scored: top bar colour #2e7d57 / #e58325; page colour #ffffff / #ffffff; text colour #253144 / #000000; body text size 14 / 16; heading size 18 / 21
+
+p19-phone-shopping   0.84  (similarity 0.810, ceiling 0.97)
+   fact                 candidate  reference  agree
+   top bar height              48         48   100%  ####################
+   content starts at           26         58    68%  ##############
+   content width              313        235    75%  ###############
+   on neither page (not compared): side rail width, columns, widest column, cards across, card width, card height, list row width, list row height, cells per row, picture share
+   style, not scored: top bar colour #2e7d57 / #e58325; page colour #ffffff / #ffffff; text colour #253144 / #000000; body text size 14 / 16; heading size 18 / 18
+
+average 0.77 over 3 page(s), pass mark 0.50  ->  pass
