@@ -36,6 +36,36 @@
       "app_id": "calendar",
       "version": "1.3.0",
       "path": "examples/apps/calendar"
+    },
+    {
+      "app_id": "notify",
+      "version": "1.0.0",
+      "path": "apps/notify"
+    },
+    {
+      "app_id": "confdesk",
+      "version": "1.0.0",
+      "path": "apps/confdesk"
+    },
+    {
+      "app_id": "visaslot",
+      "version": "1.0.0",
+      "path": "apps/visaslot"
+    },
+    {
+      "app_id": "passage",
+      "version": "1.0.0",
+      "path": "apps/passage"
+    },
+    {
+      "app_id": "paleair",
+      "version": "1.0.0",
+      "path": "apps/paleair"
+    },
+    {
+      "app_id": "roomline",
+      "version": "1.0.0",
+      "path": "apps/roomline"
     }
   ]
 }
