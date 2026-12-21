@@ -1,0 +1,60 @@
+{
+  "scenario": {
+    "allow": [
+      "paleair.airports.list",
+      "paleair.carriers.list",
+      "paleair.flights.search",
+      "paleair.fares.get",
+      "paleair.policies.get",
+      "paleair.status.get",
+      "paleair.travelers.list",
+      "paleair.trips.list",
+      "paleair.trips.get",
+      "paleair.seats.map",
+      "paleair.offers.list",
+      "paleair.credits.list",
+      "paleair.receipts.get",
+      "paleair.itinerary.get",
+      "paleair.boardingpass.get"
+    ],
+    "constraints": {}
+  },
+  "sandbox": {
+    "allow": [
+      "paleair.airports.list",
+      "paleair.carriers.list",
+      "paleair.flights.search",
+      "paleair.fares.get",
+      "paleair.policies.get",
+      "paleair.status.get",
+      "paleair.travelers.list",
+      "paleair.travelers.save",
+      "paleair.travelers.remove",
+      "paleair.bookings.preview",
+      "paleair.bookings.confirm",
+      "paleair.trips.list",
+      "paleair.trips.get",
+      "paleair.seats.map",
+      "paleair.receipts.get",
+      "paleair.itinerary.get",
+      "paleair.boardingpass.get",
+      "paleair.seats.select",
+      "paleair.bags.set",
+      "paleair.services.request",
+      "paleair.services.cancel",
+      "paleair.travelers.correct",
+      "paleair.trips.split",
+      "paleair.alerts.set",
+      "paleair.credits.list",
+      "paleair.changes.preview",
+      "paleair.changes.confirm",
+      "paleair.cancel.preview",
+      "paleair.cancel.confirm",
+      "paleair.offers.list",
+      "paleair.offers.accept",
+      "paleair.offers.decline",
+      "paleair.checkin.complete"
+    ],
+    "constraints": {}
+  }
+}

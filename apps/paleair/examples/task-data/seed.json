@@ -1,0 +1,4230 @@
+{
+  "account_id": "paleair-ana",
+  "owner_person_id": "person-ana",
+  "settings": {
+    "email_notices": true
+  },
+  "network": {
+    "carriers": [
+      {
+        "code": "PA",
+        "name": "PaleAir",
+        "country": "United States",
+        "home": true
+      },
+      {
+        "code": "LU",
+        "name": "Lumora Airways",
+        "country": "Portugal",
+        "home": false
+      }
+    ],
+    "airports": [
+      {
+        "code": "HBC",
+        "name": "Harbor City International",
+        "city": "Harbor City",
+        "country": "United States",
+        "timezone": "America/Denver"
+      },
+      {
+        "code": "PNR",
+        "name": "Pine Ridge Regional",
+        "city": "Pine Ridge",
+        "country": "United States",
+        "timezone": "America/Los_Angeles"
+      },
+      {
+        "code": "CPM",
+        "name": "Cape Marlow Airport",
+        "city": "Cape Marlow",
+        "country": "United States",
+        "timezone": "America/Los_Angeles"
+      },
+      {
+        "code": "RDF",
+        "name": "Redfield Municipal",
+        "city": "Redfield",
+        "country": "United States",
+        "timezone": "America/Phoenix"
+      },
+      {
+        "code": "CVL",
+        "name": "Cedar Valley Airport",
+        "city": "Cedar Valley",
+        "country": "United States",
+        "timezone": "America/Chicago"
+      },
+      {
+        "code": "GLN",
+        "name": "Glenhaven Field",
+        "city": "Glenhaven",
+        "country": "United States",
+        "timezone": "America/Chicago"
+      },
+      {
+        "code": "LKS",
+        "name": "Lakeshore International",
+        "city": "Lakeshore",
+        "country": "United States",
+        "timezone": "America/Chicago"
+      },
+      {
+        "code": "SBY",
+        "name": "Stonebay International",
+        "city": "Stonebay",
+        "country": "United States",
+        "timezone": "America/New_York"
+      },
+      {
+        "code": "MRK",
+        "name": "Marrick County Airport",
+        "city": "Marrick",
+        "country": "United States",
+        "timezone": "America/New_York"
+      },
+      {
+        "code": "NBR",
+        "name": "Northbridge Airport",
+        "city": "Northbridge",
+        "country": "United States",
+        "timezone": "America/New_York"
+      },
+      {
+        "code": "ALV",
+        "name": "Alvora International",
+        "city": "Alvora",
+        "country": "Portugal",
+        "timezone": "Europe/Lisbon"
+      },
+      {
+        "code": "ICL",
+        "name": "Ilha Clara Airport",
+        "city": "Ilha Clara",
+        "country": "Portugal",
+        "timezone": "Atlantic/Azores"
+      }
+    ],
+    "aircraft": [
+      {
+        "model": "Airbus A220-300",
+        "layout": "AC-DEF",
+        "rows": 26
+      },
+      {
+        "model": "Airbus A321neo",
+        "layout": "ABC-DEF",
+        "rows": 32
+      },
+      {
+        "model": "De Havilland Dash 8-400",
+        "layout": "AC-DF",
+        "rows": 19
+      }
+    ]
+  },
+  "fare_brands": [
+    {
+      "brand_id": "basic",
+      "name": "Basic",
+      "rank": 1,
+      "changes": {
+        "allowed": false,
+        "fee_cents": 0
+      },
+      "cancellation": {
+        "refund_to": "none",
+        "fee_cents": 0
+      },
+      "seat_selection": "not_offered",
+      "bags": {
+        "carry_on": false,
+        "checked_included": 0,
+        "checked_fee_cents": [
+          4500,
+          5500
+        ],
+        "max_checked": 2
+      },
+      "late_change": null,
+      "round_trip_only": false
+    },
+    {
+      "brand_id": "standard",
+      "name": "Standard",
+      "rank": 2,
+      "changes": {
+        "allowed": true,
+        "fee_cents": 0
+      },
+      "cancellation": {
+        "refund_to": "credit",
+        "fee_cents": 0
+      },
+      "seat_selection": "included",
+      "bags": {
+        "carry_on": true,
+        "checked_included": 0,
+        "checked_fee_cents": [
+          4500,
+          5500,
+          20000
+        ],
+        "max_checked": 3
+      },
+      "late_change": null,
+      "round_trip_only": false
+    },
+    {
+      "brand_id": "flex",
+      "name": "Flex",
+      "rank": 3,
+      "changes": {
+        "allowed": true,
+        "fee_cents": 0
+      },
+      "cancellation": {
+        "refund_to": "original",
+        "fee_cents": 0
+      },
+      "seat_selection": "included",
+      "bags": {
+        "carry_on": true,
+        "checked_included": 0,
+        "checked_fee_cents": [
+          4500,
+          5500,
+          20000
+        ],
+        "max_checked": 3
+      },
+      "late_change": null,
+      "round_trip_only": false
+    }
+  ],
+  "policy": {
+    "currency": "USD",
+    "advance_pricing": [
+      {
+        "min_days": 21,
+        "percent": 100
+      },
+      {
+        "min_days": 7,
+        "percent": 133
+      },
+      {
+        "min_days": 3,
+        "percent": 171
+      },
+      {
+        "min_days": 0,
+        "percent": 171
+      }
+    ],
+    "tax_basis_points": 750,
+    "segment_fee_cents": 1280,
+    "free_cancel_hours": 24,
+    "checkin_open_hours": 24,
+    "checkin_close_minutes": 45,
+    "booking_cutoff_minutes": 60,
+    "min_connection_minutes": 45,
+    "max_connection_minutes": 360,
+    "credit_valid_days": 365,
+    "name_correction_max_chars": 2,
+    "seat_map_occupancy_percent": 40,
+    "services": [
+      {
+        "code": "WCHR",
+        "name": "Wheelchair to the gate",
+        "description": "Wheelchair assistance through the airport to the aircraft door; the traveler can walk to the seat."
+      },
+      {
+        "code": "WCHC",
+        "name": "Wheelchair to the seat",
+        "description": "Wheelchair assistance through the airport and an aisle chair to the seat."
+      },
+      {
+        "code": "BLND",
+        "name": "Assistance for a blind or low-vision traveler",
+        "description": "An agent escorts the traveler through the airport and at connections."
+      }
+    ]
+  },
+  "schedule": {
+    "start_date": "2027-02-15",
+    "days": 14,
+    "patterns": [
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA214",
+        "listings": [
+          "PA214"
+        ],
+        "origin": "HBC",
+        "destination": "PNR",
+        "departs": "07:40",
+        "duration_minutes": 180,
+        "aircraft": "Airbus A321neo",
+        "fares": {
+          "basic": 12500,
+          "standard": 17100,
+          "flex": 20300
+        },
+        "seats": {
+          "basic": 12,
+          "standard": 30,
+          "flex": 8
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA216",
+        "listings": [
+          "PA216"
+        ],
+        "origin": "HBC",
+        "destination": "PNR",
+        "departs": "11:28",
+        "duration_minutes": 180,
+        "aircraft": "Airbus A321neo",
+        "fares": {
+          "basic": 13400,
+          "standard": 18300,
+          "flex": 21700
+        },
+        "seats": {
+          "basic": 12,
+          "standard": 30,
+          "flex": 8
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA218",
+        "listings": [
+          "PA218"
+        ],
+        "origin": "HBC",
+        "destination": "PNR",
+        "departs": "16:05",
+        "duration_minutes": 174,
+        "aircraft": "Airbus A321neo",
+        "fares": {
+          "basic": 12800,
+          "standard": 17500,
+          "flex": 20800
+        },
+        "seats": {
+          "basic": 12,
+          "standard": 30,
+          "flex": 8
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA220",
+        "listings": [
+          "PA220"
+        ],
+        "origin": "HBC",
+        "destination": "PNR",
+        "departs": "19:15",
+        "duration_minutes": 180,
+        "aircraft": "Airbus A321neo",
+        "fares": {
+          "basic": 12600,
+          "standard": 17200,
+          "flex": 20500
+        },
+        "seats": {
+          "basic": 12,
+          "standard": 30,
+          "flex": 8
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA215",
+        "listings": [
+          "PA215"
+        ],
+        "origin": "PNR",
+        "destination": "HBC",
+        "departs": "05:00",
+        "duration_minutes": 154,
+        "aircraft": "Airbus A321neo",
+        "fares": {
+          "basic": 12700,
+          "standard": 17300,
+          "flex": 20600
+        },
+        "seats": {
+          "basic": 12,
+          "standard": 30,
+          "flex": 8
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA217",
+        "listings": [
+          "PA217"
+        ],
+        "origin": "PNR",
+        "destination": "HBC",
+        "departs": "08:40",
+        "duration_minutes": 153,
+        "aircraft": "Airbus A321neo",
+        "fares": {
+          "basic": 14900,
+          "standard": 20300,
+          "flex": 24200
+        },
+        "seats": {
+          "basic": 12,
+          "standard": 30,
+          "flex": 8
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA221",
+        "listings": [
+          "PA221"
+        ],
+        "origin": "PNR",
+        "destination": "HBC",
+        "departs": "13:21",
+        "duration_minutes": 153,
+        "aircraft": "Airbus A321neo",
+        "fares": {
+          "basic": 12700,
+          "standard": 17300,
+          "flex": 20600
+        },
+        "seats": {
+          "basic": 12,
+          "standard": 30,
+          "flex": 8
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA219",
+        "listings": [
+          "PA219"
+        ],
+        "origin": "PNR",
+        "destination": "HBC",
+        "departs": "16:32",
+        "duration_minutes": 154,
+        "aircraft": "Airbus A321neo",
+        "fares": {
+          "basic": 12700,
+          "standard": 17300,
+          "flex": 20600
+        },
+        "seats": {
+          "basic": 12,
+          "standard": 30,
+          "flex": 8
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA236",
+        "listings": [
+          "PA236"
+        ],
+        "origin": "HBC",
+        "destination": "CPM",
+        "departs": "07:40",
+        "duration_minutes": 175,
+        "aircraft": "Airbus A220-300",
+        "fares": {
+          "basic": 11500,
+          "standard": 16000,
+          "flex": 19300
+        },
+        "seats": {
+          "basic": 9,
+          "standard": 22,
+          "flex": 6
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA230",
+        "listings": [
+          "PA230"
+        ],
+        "origin": "HBC",
+        "destination": "CPM",
+        "departs": "11:20",
+        "duration_minutes": 175,
+        "aircraft": "Airbus A220-300",
+        "fares": {
+          "basic": 12200,
+          "standard": 17000,
+          "flex": 20500
+        },
+        "seats": {
+          "basic": 9,
+          "standard": 22,
+          "flex": 6
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA238",
+        "listings": [
+          "PA238"
+        ],
+        "origin": "HBC",
+        "destination": "CPM",
+        "departs": "15:53",
+        "duration_minutes": 174,
+        "aircraft": "Airbus A220-300",
+        "fares": {
+          "basic": 11800,
+          "standard": 16500,
+          "flex": 19900
+        },
+        "seats": {
+          "basic": 9,
+          "standard": 22,
+          "flex": 6
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA234",
+        "listings": [
+          "PA234"
+        ],
+        "origin": "HBC",
+        "destination": "CPM",
+        "departs": "19:20",
+        "duration_minutes": 174,
+        "aircraft": "Airbus A220-300",
+        "fares": {
+          "basic": 12900,
+          "standard": 18100,
+          "flex": 21800
+        },
+        "seats": {
+          "basic": 9,
+          "standard": 22,
+          "flex": 6
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA231",
+        "listings": [
+          "PA231"
+        ],
+        "origin": "CPM",
+        "destination": "HBC",
+        "departs": "06:15",
+        "duration_minutes": 160,
+        "aircraft": "Airbus A220-300",
+        "fares": {
+          "basic": 11600,
+          "standard": 16200,
+          "flex": 19500
+        },
+        "seats": {
+          "basic": 9,
+          "standard": 22,
+          "flex": 6
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA237",
+        "listings": [
+          "PA237"
+        ],
+        "origin": "CPM",
+        "destination": "HBC",
+        "departs": "10:50",
+        "duration_minutes": 167,
+        "aircraft": "Airbus A220-300",
+        "fares": {
+          "basic": 18800,
+          "standard": 26200,
+          "flex": 31600
+        },
+        "seats": {
+          "basic": 9,
+          "standard": 22,
+          "flex": 6
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA235",
+        "listings": [
+          "PA235"
+        ],
+        "origin": "CPM",
+        "destination": "HBC",
+        "departs": "14:35",
+        "duration_minutes": 159,
+        "aircraft": "Airbus A220-300",
+        "fares": {
+          "basic": 11600,
+          "standard": 16200,
+          "flex": 19500
+        },
+        "seats": {
+          "basic": 9,
+          "standard": 22,
+          "flex": 6
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA239",
+        "listings": [
+          "PA239"
+        ],
+        "origin": "CPM",
+        "destination": "HBC",
+        "departs": "18:36",
+        "duration_minutes": 159,
+        "aircraft": "Airbus A220-300",
+        "fares": {
+          "basic": 11600,
+          "standard": 16200,
+          "flex": 19500
+        },
+        "seats": {
+          "basic": 9,
+          "standard": 22,
+          "flex": 6
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA350",
+        "listings": [
+          "PA350"
+        ],
+        "origin": "HBC",
+        "destination": "LKS",
+        "departs": "07:40",
+        "duration_minutes": 164,
+        "aircraft": "Airbus A220-300",
+        "fares": {
+          "basic": 14400,
+          "standard": 19100,
+          "flex": 22400
+        },
+        "seats": {
+          "basic": 9,
+          "standard": 22,
+          "flex": 6
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA356",
+        "listings": [
+          "PA356"
+        ],
+        "origin": "HBC",
+        "destination": "LKS",
+        "departs": "11:15",
+        "duration_minutes": 160,
+        "aircraft": "Airbus A220-300",
+        "fares": {
+          "basic": 15300,
+          "standard": 20200,
+          "flex": 23700
+        },
+        "seats": {
+          "basic": 9,
+          "standard": 22,
+          "flex": 6
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA358",
+        "listings": [
+          "PA358"
+        ],
+        "origin": "HBC",
+        "destination": "LKS",
+        "departs": "15:13",
+        "duration_minutes": 157,
+        "aircraft": "Airbus A220-300",
+        "fares": {
+          "basic": 14300,
+          "standard": 18900,
+          "flex": 22200
+        },
+        "seats": {
+          "basic": 9,
+          "standard": 22,
+          "flex": 6
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA354",
+        "listings": [
+          "PA354"
+        ],
+        "origin": "HBC",
+        "destination": "LKS",
+        "departs": "18:00",
+        "duration_minutes": 153,
+        "aircraft": "Airbus A220-300",
+        "fares": {
+          "basic": 14300,
+          "standard": 18900,
+          "flex": 22200
+        },
+        "seats": {
+          "basic": 9,
+          "standard": 22,
+          "flex": 6
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA351",
+        "listings": [
+          "PA351"
+        ],
+        "origin": "LKS",
+        "destination": "HBC",
+        "departs": "08:40",
+        "duration_minutes": 171,
+        "aircraft": "Airbus A220-300",
+        "fares": {
+          "basic": 14700,
+          "standard": 19500,
+          "flex": 22900
+        },
+        "seats": {
+          "basic": 9,
+          "standard": 22,
+          "flex": 6
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA355",
+        "listings": [
+          "PA355"
+        ],
+        "origin": "LKS",
+        "destination": "HBC",
+        "departs": "12:40",
+        "duration_minutes": 175,
+        "aircraft": "Airbus A220-300",
+        "fares": {
+          "basic": 14300,
+          "standard": 18900,
+          "flex": 22200
+        },
+        "seats": {
+          "basic": 9,
+          "standard": 22,
+          "flex": 6
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA357",
+        "listings": [
+          "PA357"
+        ],
+        "origin": "LKS",
+        "destination": "HBC",
+        "departs": "15:43",
+        "duration_minutes": 175,
+        "aircraft": "Airbus A220-300",
+        "fares": {
+          "basic": 14300,
+          "standard": 18900,
+          "flex": 22200
+        },
+        "seats": {
+          "basic": 9,
+          "standard": 22,
+          "flex": 6
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA359",
+        "listings": [
+          "PA359"
+        ],
+        "origin": "LKS",
+        "destination": "HBC",
+        "departs": "17:45",
+        "duration_minutes": 175,
+        "aircraft": "Airbus A220-300",
+        "fares": {
+          "basic": 14300,
+          "standard": 18900,
+          "flex": 22200
+        },
+        "seats": {
+          "basic": 9,
+          "standard": 22,
+          "flex": 6
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA416",
+        "listings": [
+          "PA416"
+        ],
+        "origin": "HBC",
+        "destination": "SBY",
+        "departs": "06:00",
+        "duration_minutes": 222,
+        "aircraft": "Airbus A321neo",
+        "fares": {
+          "basic": 32200,
+          "standard": 37800,
+          "flex": 42000
+        },
+        "seats": {
+          "basic": 12,
+          "standard": 30,
+          "flex": 8
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA410",
+        "listings": [
+          "PA410"
+        ],
+        "origin": "HBC",
+        "destination": "SBY",
+        "departs": "09:46",
+        "duration_minutes": 226,
+        "aircraft": "Airbus A321neo",
+        "fares": {
+          "basic": 32200,
+          "standard": 37800,
+          "flex": 42000
+        },
+        "seats": {
+          "basic": 12,
+          "standard": 30,
+          "flex": 8
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA414",
+        "listings": [
+          "PA414"
+        ],
+        "origin": "HBC",
+        "destination": "SBY",
+        "departs": "13:30",
+        "duration_minutes": 221,
+        "aircraft": "Airbus A321neo",
+        "fares": {
+          "basic": 31300,
+          "standard": 36800,
+          "flex": 40900
+        },
+        "seats": {
+          "basic": 12,
+          "standard": 30,
+          "flex": 8
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA418",
+        "listings": [
+          "PA418"
+        ],
+        "origin": "HBC",
+        "destination": "SBY",
+        "departs": "17:58",
+        "duration_minutes": 226,
+        "aircraft": "Airbus A321neo",
+        "fares": {
+          "basic": 30900,
+          "standard": 36300,
+          "flex": 40300
+        },
+        "seats": {
+          "basic": 12,
+          "standard": 30,
+          "flex": 8
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA411",
+        "listings": [
+          "PA411"
+        ],
+        "origin": "SBY",
+        "destination": "HBC",
+        "departs": "07:30",
+        "duration_minutes": 279,
+        "aircraft": "Airbus A321neo",
+        "fares": {
+          "basic": 32200,
+          "standard": 37800,
+          "flex": 42000
+        },
+        "seats": {
+          "basic": 12,
+          "standard": 30,
+          "flex": 8
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA417",
+        "listings": [
+          "PA417"
+        ],
+        "origin": "SBY",
+        "destination": "HBC",
+        "departs": "11:40",
+        "duration_minutes": 274,
+        "aircraft": "Airbus A321neo",
+        "fares": {
+          "basic": 32200,
+          "standard": 37800,
+          "flex": 42000
+        },
+        "seats": {
+          "basic": 12,
+          "standard": 30,
+          "flex": 8
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA415",
+        "listings": [
+          "PA415"
+        ],
+        "origin": "SBY",
+        "destination": "HBC",
+        "departs": "15:45",
+        "duration_minutes": 266,
+        "aircraft": "Airbus A321neo",
+        "fares": {
+          "basic": 32200,
+          "standard": 37800,
+          "flex": 42000
+        },
+        "seats": {
+          "basic": 12,
+          "standard": 30,
+          "flex": 8
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA419",
+        "listings": [
+          "PA419"
+        ],
+        "origin": "SBY",
+        "destination": "HBC",
+        "departs": "18:15",
+        "duration_minutes": 278,
+        "aircraft": "Airbus A321neo",
+        "fares": {
+          "basic": 32200,
+          "standard": 37800,
+          "flex": 42000
+        },
+        "seats": {
+          "basic": 12,
+          "standard": 30,
+          "flex": 8
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA422",
+        "listings": [
+          "PA422"
+        ],
+        "origin": "HBC",
+        "destination": "MRK",
+        "departs": "07:45",
+        "duration_minutes": 236,
+        "aircraft": "Airbus A321neo",
+        "fares": {
+          "basic": 14700,
+          "standard": 20500,
+          "flex": 24300
+        },
+        "seats": {
+          "basic": 12,
+          "standard": 30,
+          "flex": 8
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA420",
+        "listings": [
+          "PA420"
+        ],
+        "origin": "HBC",
+        "destination": "MRK",
+        "departs": "09:40",
+        "duration_minutes": 239,
+        "aircraft": "Airbus A321neo",
+        "fares": {
+          "basic": 15900,
+          "standard": 22100,
+          "flex": 26200
+        },
+        "seats": {
+          "basic": 12,
+          "standard": 30,
+          "flex": 8
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA424",
+        "listings": [
+          "PA424"
+        ],
+        "origin": "HBC",
+        "destination": "MRK",
+        "departs": "13:55",
+        "duration_minutes": 235,
+        "aircraft": "Airbus A321neo",
+        "fares": {
+          "basic": 15100,
+          "standard": 21000,
+          "flex": 24800
+        },
+        "seats": {
+          "basic": 12,
+          "standard": 30,
+          "flex": 8
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA426",
+        "listings": [
+          "PA426"
+        ],
+        "origin": "HBC",
+        "destination": "MRK",
+        "departs": "17:44",
+        "duration_minutes": 240,
+        "aircraft": "Airbus A321neo",
+        "fares": {
+          "basic": 14400,
+          "standard": 20000,
+          "flex": 23700
+        },
+        "seats": {
+          "basic": 12,
+          "standard": 30,
+          "flex": 8
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA423",
+        "listings": [
+          "PA423"
+        ],
+        "origin": "MRK",
+        "destination": "HBC",
+        "departs": "07:30",
+        "duration_minutes": 265,
+        "aircraft": "Airbus A321neo",
+        "fares": {
+          "basic": 14400,
+          "standard": 20000,
+          "flex": 23700
+        },
+        "seats": {
+          "basic": 12,
+          "standard": 30,
+          "flex": 8
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA425",
+        "listings": [
+          "PA425"
+        ],
+        "origin": "MRK",
+        "destination": "HBC",
+        "departs": "11:40",
+        "duration_minutes": 265,
+        "aircraft": "Airbus A321neo",
+        "fares": {
+          "basic": 14400,
+          "standard": 20000,
+          "flex": 23700
+        },
+        "seats": {
+          "basic": 12,
+          "standard": 30,
+          "flex": 8
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA421",
+        "listings": [
+          "PA421"
+        ],
+        "origin": "MRK",
+        "destination": "HBC",
+        "departs": "15:45",
+        "duration_minutes": 265,
+        "aircraft": "Airbus A321neo",
+        "fares": {
+          "basic": 14400,
+          "standard": 20000,
+          "flex": 23700
+        },
+        "seats": {
+          "basic": 12,
+          "standard": 30,
+          "flex": 8
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA427",
+        "listings": [
+          "PA427"
+        ],
+        "origin": "MRK",
+        "destination": "HBC",
+        "departs": "18:15",
+        "duration_minutes": 265,
+        "aircraft": "Airbus A321neo",
+        "fares": {
+          "basic": 14400,
+          "standard": 20000,
+          "flex": 23700
+        },
+        "seats": {
+          "basic": 12,
+          "standard": 30,
+          "flex": 8
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA432",
+        "listings": [
+          "PA432"
+        ],
+        "origin": "HBC",
+        "destination": "NBR",
+        "departs": "07:55",
+        "duration_minutes": 235,
+        "aircraft": "Airbus A321neo",
+        "fares": {
+          "basic": 14700,
+          "standard": 20400,
+          "flex": 24200
+        },
+        "seats": {
+          "basic": 12,
+          "standard": 30,
+          "flex": 8
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA430",
+        "listings": [
+          "PA430"
+        ],
+        "origin": "HBC",
+        "destination": "NBR",
+        "departs": "14:10",
+        "duration_minutes": 235,
+        "aircraft": "Airbus A321neo",
+        "fares": {
+          "basic": 15100,
+          "standard": 20900,
+          "flex": 24700
+        },
+        "seats": {
+          "basic": 12,
+          "standard": 30,
+          "flex": 8
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA434",
+        "listings": [
+          "PA434"
+        ],
+        "origin": "HBC",
+        "destination": "NBR",
+        "departs": "16:05",
+        "duration_minutes": 235,
+        "aircraft": "Airbus A321neo",
+        "fares": {
+          "basic": 13000,
+          "standard": 18000,
+          "flex": 21400
+        },
+        "seats": {
+          "basic": 12,
+          "standard": 30,
+          "flex": 8
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA436",
+        "listings": [
+          "PA436"
+        ],
+        "origin": "HBC",
+        "destination": "NBR",
+        "departs": "17:58",
+        "duration_minutes": 235,
+        "aircraft": "Airbus A321neo",
+        "fares": {
+          "basic": 12400,
+          "standard": 17100,
+          "flex": 20300
+        },
+        "seats": {
+          "basic": 12,
+          "standard": 30,
+          "flex": 8
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA433",
+        "listings": [
+          "PA433"
+        ],
+        "origin": "NBR",
+        "destination": "HBC",
+        "departs": "07:30",
+        "duration_minutes": 275,
+        "aircraft": "Airbus A321neo",
+        "fares": {
+          "basic": 14400,
+          "standard": 19900,
+          "flex": 23600
+        },
+        "seats": {
+          "basic": 12,
+          "standard": 30,
+          "flex": 8
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA435",
+        "listings": [
+          "PA435"
+        ],
+        "origin": "NBR",
+        "destination": "HBC",
+        "departs": "09:52",
+        "duration_minutes": 275,
+        "aircraft": "Airbus A321neo",
+        "fares": {
+          "basic": 14400,
+          "standard": 19900,
+          "flex": 23600
+        },
+        "seats": {
+          "basic": 12,
+          "standard": 30,
+          "flex": 8
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA437",
+        "listings": [
+          "PA437"
+        ],
+        "origin": "NBR",
+        "destination": "HBC",
+        "departs": "13:40",
+        "duration_minutes": 275,
+        "aircraft": "Airbus A321neo",
+        "fares": {
+          "basic": 14400,
+          "standard": 19900,
+          "flex": 23600
+        },
+        "seats": {
+          "basic": 12,
+          "standard": 30,
+          "flex": 8
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA431",
+        "listings": [
+          "PA431"
+        ],
+        "origin": "NBR",
+        "destination": "HBC",
+        "departs": "17:00",
+        "duration_minutes": 275,
+        "aircraft": "Airbus A321neo",
+        "fares": {
+          "basic": 14400,
+          "standard": 19900,
+          "flex": 23600
+        },
+        "seats": {
+          "basic": 12,
+          "standard": 30,
+          "flex": 8
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA307",
+        "listings": [
+          "PA307"
+        ],
+        "origin": "HBC",
+        "destination": "CVL",
+        "departs": "10:57",
+        "duration_minutes": 126,
+        "aircraft": "Airbus A220-300",
+        "fares": {
+          "basic": 15000,
+          "standard": 19600,
+          "flex": 23100
+        },
+        "seats": {
+          "basic": 9,
+          "standard": 22,
+          "flex": 6
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA301",
+        "listings": [
+          "PA301"
+        ],
+        "origin": "HBC",
+        "destination": "CVL",
+        "departs": "13:40",
+        "duration_minutes": 134,
+        "aircraft": "Airbus A220-300",
+        "fares": {
+          "basic": 15000,
+          "standard": 19600,
+          "flex": 23100
+        },
+        "seats": {
+          "basic": 9,
+          "standard": 22,
+          "flex": 6
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA305",
+        "listings": [
+          "PA305"
+        ],
+        "origin": "HBC",
+        "destination": "CVL",
+        "departs": "17:30",
+        "duration_minutes": 128,
+        "aircraft": "Airbus A220-300",
+        "fares": {
+          "basic": 15000,
+          "standard": 19600,
+          "flex": 23100
+        },
+        "seats": {
+          "basic": 9,
+          "standard": 22,
+          "flex": 6
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA302",
+        "listings": [
+          "PA302"
+        ],
+        "origin": "CVL",
+        "destination": "HBC",
+        "departs": "08:40",
+        "duration_minutes": 145,
+        "aircraft": "Airbus A220-300",
+        "fares": {
+          "basic": 15000,
+          "standard": 19600,
+          "flex": 23100
+        },
+        "seats": {
+          "basic": 9,
+          "standard": 22,
+          "flex": 6
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA306",
+        "listings": [
+          "PA306"
+        ],
+        "origin": "CVL",
+        "destination": "HBC",
+        "departs": "14:24",
+        "duration_minutes": 145,
+        "aircraft": "Airbus A220-300",
+        "fares": {
+          "basic": 15000,
+          "standard": 19600,
+          "flex": 23100
+        },
+        "seats": {
+          "basic": 9,
+          "standard": 22,
+          "flex": 6
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA308",
+        "listings": [
+          "PA308"
+        ],
+        "origin": "CVL",
+        "destination": "HBC",
+        "departs": "17:45",
+        "duration_minutes": 145,
+        "aircraft": "Airbus A220-300",
+        "fares": {
+          "basic": 15000,
+          "standard": 19600,
+          "flex": 23100
+        },
+        "seats": {
+          "basic": 9,
+          "standard": 22,
+          "flex": 6
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA362",
+        "listings": [
+          "PA362"
+        ],
+        "origin": "HBC",
+        "destination": "GLN",
+        "departs": "09:51",
+        "duration_minutes": 94,
+        "aircraft": "De Havilland Dash 8-400",
+        "fares": {
+          "basic": 12900,
+          "standard": 17100,
+          "flex": 20600
+        },
+        "seats": {
+          "basic": 6,
+          "standard": 14,
+          "flex": 4
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA360",
+        "listings": [
+          "PA360"
+        ],
+        "origin": "HBC",
+        "destination": "GLN",
+        "departs": "13:40",
+        "duration_minutes": 86,
+        "aircraft": "De Havilland Dash 8-400",
+        "fares": {
+          "basic": 12900,
+          "standard": 17100,
+          "flex": 20600
+        },
+        "seats": {
+          "basic": 6,
+          "standard": 14,
+          "flex": 4
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA364",
+        "listings": [
+          "PA364"
+        ],
+        "origin": "HBC",
+        "destination": "GLN",
+        "departs": "17:55",
+        "duration_minutes": 91,
+        "aircraft": "De Havilland Dash 8-400",
+        "fares": {
+          "basic": 12900,
+          "standard": 17100,
+          "flex": 20600
+        },
+        "seats": {
+          "basic": 6,
+          "standard": 14,
+          "flex": 4
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA366",
+        "listings": [
+          "PA366"
+        ],
+        "origin": "HBC",
+        "destination": "GLN",
+        "departs": "21:21",
+        "duration_minutes": 89,
+        "aircraft": "De Havilland Dash 8-400",
+        "fares": {
+          "basic": 12900,
+          "standard": 17100,
+          "flex": 20600
+        },
+        "seats": {
+          "basic": 6,
+          "standard": 14,
+          "flex": 4
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA363",
+        "listings": [
+          "PA363"
+        ],
+        "origin": "GLN",
+        "destination": "HBC",
+        "departs": "07:00",
+        "duration_minutes": 100,
+        "aircraft": "De Havilland Dash 8-400",
+        "fares": {
+          "basic": 12900,
+          "standard": 17100,
+          "flex": 20600
+        },
+        "seats": {
+          "basic": 6,
+          "standard": 14,
+          "flex": 4
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA365",
+        "listings": [
+          "PA365"
+        ],
+        "origin": "GLN",
+        "destination": "HBC",
+        "departs": "12:40",
+        "duration_minutes": 100,
+        "aircraft": "De Havilland Dash 8-400",
+        "fares": {
+          "basic": 12900,
+          "standard": 17100,
+          "flex": 20600
+        },
+        "seats": {
+          "basic": 6,
+          "standard": 14,
+          "flex": 4
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA361",
+        "listings": [
+          "PA361"
+        ],
+        "origin": "GLN",
+        "destination": "HBC",
+        "departs": "15:43",
+        "duration_minutes": 100,
+        "aircraft": "De Havilland Dash 8-400",
+        "fares": {
+          "basic": 12900,
+          "standard": 17100,
+          "flex": 20600
+        },
+        "seats": {
+          "basic": 6,
+          "standard": 14,
+          "flex": 4
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA367",
+        "listings": [
+          "PA367"
+        ],
+        "origin": "GLN",
+        "destination": "HBC",
+        "departs": "20:20",
+        "duration_minutes": 100,
+        "aircraft": "De Havilland Dash 8-400",
+        "fares": {
+          "basic": 12900,
+          "standard": 17100,
+          "flex": 20600
+        },
+        "seats": {
+          "basic": 6,
+          "standard": 14,
+          "flex": 4
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA510",
+        "listings": [
+          "PA510"
+        ],
+        "origin": "HBC",
+        "destination": "RDF",
+        "departs": "08:00",
+        "duration_minutes": 77,
+        "aircraft": "De Havilland Dash 8-400",
+        "fares": {
+          "basic": 24800,
+          "standard": 28900,
+          "flex": 34500
+        },
+        "seats": {
+          "basic": 6,
+          "standard": 14,
+          "flex": 4
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA516",
+        "listings": [
+          "PA516"
+        ],
+        "origin": "HBC",
+        "destination": "RDF",
+        "departs": "11:23",
+        "duration_minutes": 63,
+        "aircraft": "De Havilland Dash 8-400",
+        "fares": {
+          "basic": 24800,
+          "standard": 28900,
+          "flex": 34500
+        },
+        "seats": {
+          "basic": 6,
+          "standard": 14,
+          "flex": 4
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA514",
+        "listings": [
+          "PA514"
+        ],
+        "origin": "HBC",
+        "destination": "RDF",
+        "departs": "15:40",
+        "duration_minutes": 72,
+        "aircraft": "De Havilland Dash 8-400",
+        "fares": {
+          "basic": 24800,
+          "standard": 28900,
+          "flex": 34500
+        },
+        "seats": {
+          "basic": 6,
+          "standard": 14,
+          "flex": 4
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA518",
+        "listings": [
+          "PA518"
+        ],
+        "origin": "HBC",
+        "destination": "RDF",
+        "departs": "19:30",
+        "duration_minutes": 69,
+        "aircraft": "De Havilland Dash 8-400",
+        "fares": {
+          "basic": 24800,
+          "standard": 28900,
+          "flex": 34500
+        },
+        "seats": {
+          "basic": 6,
+          "standard": 14,
+          "flex": 4
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA517",
+        "listings": [
+          "PA517"
+        ],
+        "origin": "RDF",
+        "destination": "HBC",
+        "departs": "06:15",
+        "duration_minutes": 70,
+        "aircraft": "De Havilland Dash 8-400",
+        "fares": {
+          "basic": 24800,
+          "standard": 28900,
+          "flex": 34500
+        },
+        "seats": {
+          "basic": 6,
+          "standard": 14,
+          "flex": 4
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA511",
+        "listings": [
+          "PA511"
+        ],
+        "origin": "RDF",
+        "destination": "HBC",
+        "departs": "10:50",
+        "duration_minutes": 70,
+        "aircraft": "De Havilland Dash 8-400",
+        "fares": {
+          "basic": 24800,
+          "standard": 28900,
+          "flex": 34500
+        },
+        "seats": {
+          "basic": 6,
+          "standard": 14,
+          "flex": 4
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA519",
+        "listings": [
+          "PA519"
+        ],
+        "origin": "RDF",
+        "destination": "HBC",
+        "departs": "14:35",
+        "duration_minutes": 70,
+        "aircraft": "De Havilland Dash 8-400",
+        "fares": {
+          "basic": 24800,
+          "standard": 28900,
+          "flex": 34500
+        },
+        "seats": {
+          "basic": 6,
+          "standard": 14,
+          "flex": 4
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA515",
+        "listings": [
+          "PA515"
+        ],
+        "origin": "RDF",
+        "destination": "HBC",
+        "departs": "18:36",
+        "duration_minutes": 70,
+        "aircraft": "De Havilland Dash 8-400",
+        "fares": {
+          "basic": 24800,
+          "standard": 28900,
+          "flex": 34500
+        },
+        "seats": {
+          "basic": 6,
+          "standard": 14,
+          "flex": 4
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA610",
+        "listings": [
+          "PA610"
+        ],
+        "origin": "PNR",
+        "destination": "CPM",
+        "departs": "10:15",
+        "duration_minutes": 100,
+        "aircraft": "De Havilland Dash 8-400",
+        "fares": {
+          "basic": 8700,
+          "standard": 12900,
+          "flex": 16200
+        },
+        "seats": {
+          "basic": 6,
+          "standard": 14,
+          "flex": 4
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA612",
+        "listings": [
+          "PA612"
+        ],
+        "origin": "PNR",
+        "destination": "CPM",
+        "departs": "19:51",
+        "duration_minutes": 94,
+        "aircraft": "De Havilland Dash 8-400",
+        "fares": {
+          "basic": 8700,
+          "standard": 12900,
+          "flex": 16200
+        },
+        "seats": {
+          "basic": 6,
+          "standard": 14,
+          "flex": 4
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA613",
+        "listings": [
+          "PA613"
+        ],
+        "origin": "CPM",
+        "destination": "PNR",
+        "departs": "08:51",
+        "duration_minutes": 95,
+        "aircraft": "De Havilland Dash 8-400",
+        "fares": {
+          "basic": 10100,
+          "standard": 15000,
+          "flex": 18800
+        },
+        "seats": {
+          "basic": 6,
+          "standard": 14,
+          "flex": 4
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA611",
+        "listings": [
+          "PA611"
+        ],
+        "origin": "CPM",
+        "destination": "PNR",
+        "departs": "19:09",
+        "duration_minutes": 95,
+        "aircraft": "De Havilland Dash 8-400",
+        "fares": {
+          "basic": 9300,
+          "standard": 13800,
+          "flex": 17400
+        },
+        "seats": {
+          "basic": 6,
+          "standard": 14,
+          "flex": 4
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA620",
+        "listings": [
+          "PA620"
+        ],
+        "origin": "PNR",
+        "destination": "RDF",
+        "departs": "12:20",
+        "duration_minutes": 90,
+        "aircraft": "De Havilland Dash 8-400",
+        "fares": {
+          "basic": 8600,
+          "standard": 12800,
+          "flex": 16000
+        },
+        "seats": {
+          "basic": 6,
+          "standard": 14,
+          "flex": 4
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA622",
+        "listings": [
+          "PA622"
+        ],
+        "origin": "PNR",
+        "destination": "RDF",
+        "departs": "21:25",
+        "duration_minutes": 90,
+        "aircraft": "De Havilland Dash 8-400",
+        "fares": {
+          "basic": 8600,
+          "standard": 12800,
+          "flex": 16000
+        },
+        "seats": {
+          "basic": 6,
+          "standard": 14,
+          "flex": 4
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA623",
+        "listings": [
+          "PA623"
+        ],
+        "origin": "RDF",
+        "destination": "PNR",
+        "departs": "07:00",
+        "duration_minutes": 95,
+        "aircraft": "De Havilland Dash 8-400",
+        "fares": {
+          "basic": 8600,
+          "standard": 12800,
+          "flex": 16000
+        },
+        "seats": {
+          "basic": 6,
+          "standard": 14,
+          "flex": 4
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA621",
+        "listings": [
+          "PA621"
+        ],
+        "origin": "RDF",
+        "destination": "PNR",
+        "departs": "17:42",
+        "duration_minutes": 95,
+        "aircraft": "De Havilland Dash 8-400",
+        "fares": {
+          "basic": 8600,
+          "standard": 12800,
+          "flex": 16000
+        },
+        "seats": {
+          "basic": 6,
+          "standard": 14,
+          "flex": 4
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA630",
+        "listings": [
+          "PA630"
+        ],
+        "origin": "PNR",
+        "destination": "SBY",
+        "departs": "10:05",
+        "duration_minutes": 324,
+        "aircraft": "Airbus A321neo",
+        "fares": {
+          "basic": 32500,
+          "standard": 40800,
+          "flex": 47400
+        },
+        "seats": {
+          "basic": 12,
+          "standard": 30,
+          "flex": 8
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA632",
+        "listings": [
+          "PA632"
+        ],
+        "origin": "PNR",
+        "destination": "SBY",
+        "departs": "16:50",
+        "duration_minutes": 332,
+        "aircraft": "Airbus A321neo",
+        "fares": {
+          "basic": 20400,
+          "standard": 25600,
+          "flex": 29700
+        },
+        "seats": {
+          "basic": 12,
+          "standard": 30,
+          "flex": 8
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA633",
+        "listings": [
+          "PA633"
+        ],
+        "origin": "SBY",
+        "destination": "PNR",
+        "departs": "12:00",
+        "duration_minutes": 370,
+        "aircraft": "Airbus A321neo",
+        "fares": {
+          "basic": 26400,
+          "standard": 33200,
+          "flex": 38500
+        },
+        "seats": {
+          "basic": 12,
+          "standard": 30,
+          "flex": 8
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA631",
+        "listings": [
+          "PA631"
+        ],
+        "origin": "SBY",
+        "destination": "PNR",
+        "departs": "21:40",
+        "duration_minutes": 370,
+        "aircraft": "Airbus A321neo",
+        "fares": {
+          "basic": 24800,
+          "standard": 31200,
+          "flex": 36200
+        },
+        "seats": {
+          "basic": 12,
+          "standard": 30,
+          "flex": 8
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA710",
+        "listings": [
+          "PA710"
+        ],
+        "origin": "SBY",
+        "destination": "MRK",
+        "departs": "10:07",
+        "duration_minutes": 77,
+        "aircraft": "De Havilland Dash 8-400",
+        "fares": {
+          "basic": 9100,
+          "standard": 13300,
+          "flex": 16600
+        },
+        "seats": {
+          "basic": 6,
+          "standard": 14,
+          "flex": 4
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA712",
+        "listings": [
+          "PA712"
+        ],
+        "origin": "SBY",
+        "destination": "MRK",
+        "departs": "17:15",
+        "duration_minutes": 75,
+        "aircraft": "De Havilland Dash 8-400",
+        "fares": {
+          "basic": 9100,
+          "standard": 13300,
+          "flex": 16600
+        },
+        "seats": {
+          "basic": 6,
+          "standard": 14,
+          "flex": 4
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA711",
+        "listings": [
+          "PA711"
+        ],
+        "origin": "MRK",
+        "destination": "SBY",
+        "departs": "11:07",
+        "duration_minutes": 75,
+        "aircraft": "De Havilland Dash 8-400",
+        "fares": {
+          "basic": 9100,
+          "standard": 13300,
+          "flex": 16600
+        },
+        "seats": {
+          "basic": 6,
+          "standard": 14,
+          "flex": 4
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA713",
+        "listings": [
+          "PA713"
+        ],
+        "origin": "MRK",
+        "destination": "SBY",
+        "departs": "18:30",
+        "duration_minutes": 75,
+        "aircraft": "De Havilland Dash 8-400",
+        "fares": {
+          "basic": 9100,
+          "standard": 13300,
+          "flex": 16600
+        },
+        "seats": {
+          "basic": 6,
+          "standard": 14,
+          "flex": 4
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA720",
+        "listings": [
+          "PA720"
+        ],
+        "origin": "CVL",
+        "destination": "LKS",
+        "departs": "07:55",
+        "duration_minutes": 65,
+        "aircraft": "De Havilland Dash 8-400",
+        "fares": {
+          "basic": 8600,
+          "standard": 12500,
+          "flex": 15600
+        },
+        "seats": {
+          "basic": 6,
+          "standard": 14,
+          "flex": 4
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA722",
+        "listings": [
+          "PA722"
+        ],
+        "origin": "CVL",
+        "destination": "LKS",
+        "departs": "16:12",
+        "duration_minutes": 65,
+        "aircraft": "De Havilland Dash 8-400",
+        "fares": {
+          "basic": 8600,
+          "standard": 12500,
+          "flex": 15600
+        },
+        "seats": {
+          "basic": 6,
+          "standard": 14,
+          "flex": 4
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA721",
+        "listings": [
+          "PA721"
+        ],
+        "origin": "LKS",
+        "destination": "CVL",
+        "departs": "12:25",
+        "duration_minutes": 65,
+        "aircraft": "De Havilland Dash 8-400",
+        "fares": {
+          "basic": 8600,
+          "standard": 12500,
+          "flex": 15600
+        },
+        "seats": {
+          "basic": 6,
+          "standard": 14,
+          "flex": 4
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA723",
+        "listings": [
+          "PA723"
+        ],
+        "origin": "LKS",
+        "destination": "CVL",
+        "departs": "20:39",
+        "duration_minutes": 65,
+        "aircraft": "De Havilland Dash 8-400",
+        "fares": {
+          "basic": 8600,
+          "standard": 12500,
+          "flex": 15600
+        },
+        "seats": {
+          "basic": 6,
+          "standard": 14,
+          "flex": 4
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA732",
+        "listings": [
+          "PA732"
+        ],
+        "origin": "CVL",
+        "destination": "GLN",
+        "departs": "06:30",
+        "duration_minutes": 50,
+        "aircraft": "De Havilland Dash 8-400",
+        "fares": {
+          "basic": 10200,
+          "standard": 14800,
+          "flex": 18500
+        },
+        "seats": {
+          "basic": 6,
+          "standard": 14,
+          "flex": 4
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA730",
+        "listings": [
+          "PA730"
+        ],
+        "origin": "CVL",
+        "destination": "GLN",
+        "departs": "14:45",
+        "duration_minutes": 50,
+        "aircraft": "De Havilland Dash 8-400",
+        "fares": {
+          "basic": 7800,
+          "standard": 11400,
+          "flex": 14200
+        },
+        "seats": {
+          "basic": 6,
+          "standard": 14,
+          "flex": 4
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA733",
+        "listings": [
+          "PA733"
+        ],
+        "origin": "GLN",
+        "destination": "CVL",
+        "departs": "12:15",
+        "duration_minutes": 50,
+        "aircraft": "De Havilland Dash 8-400",
+        "fares": {
+          "basic": 7800,
+          "standard": 11400,
+          "flex": 14200
+        },
+        "seats": {
+          "basic": 6,
+          "standard": 14,
+          "flex": 4
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA731",
+        "listings": [
+          "PA731"
+        ],
+        "origin": "GLN",
+        "destination": "CVL",
+        "departs": "14:35",
+        "duration_minutes": 50,
+        "aircraft": "De Havilland Dash 8-400",
+        "fares": {
+          "basic": 7800,
+          "standard": 11400,
+          "flex": 14200
+        },
+        "seats": {
+          "basic": 6,
+          "standard": 14,
+          "flex": 4
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA740",
+        "listings": [
+          "PA740"
+        ],
+        "origin": "LKS",
+        "destination": "NBR",
+        "departs": "09:49",
+        "duration_minutes": 130,
+        "aircraft": "Airbus A220-300",
+        "fares": {
+          "basic": 17000,
+          "standard": 22200,
+          "flex": 26200
+        },
+        "seats": {
+          "basic": 9,
+          "standard": 22,
+          "flex": 6
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA742",
+        "listings": [
+          "PA742"
+        ],
+        "origin": "LKS",
+        "destination": "NBR",
+        "departs": "13:55",
+        "duration_minutes": 130,
+        "aircraft": "Airbus A220-300",
+        "fares": {
+          "basic": 14900,
+          "standard": 19500,
+          "flex": 23000
+        },
+        "seats": {
+          "basic": 9,
+          "standard": 22,
+          "flex": 6
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA741",
+        "listings": [
+          "PA741"
+        ],
+        "origin": "NBR",
+        "destination": "LKS",
+        "departs": "10:57",
+        "duration_minutes": 150,
+        "aircraft": "Airbus A220-300",
+        "fares": {
+          "basic": 14900,
+          "standard": 19500,
+          "flex": 23000
+        },
+        "seats": {
+          "basic": 9,
+          "standard": 22,
+          "flex": 6
+        }
+      },
+      {
+        "operating_carrier": "PA",
+        "operating_number": "PA743",
+        "listings": [
+          "PA743"
+        ],
+        "origin": "NBR",
+        "destination": "LKS",
+        "departs": "18:00",
+        "duration_minutes": 150,
+        "aircraft": "Airbus A220-300",
+        "fares": {
+          "basic": 14900,
+          "standard": 19500,
+          "flex": 23000
+        },
+        "seats": {
+          "basic": 9,
+          "standard": 22,
+          "flex": 6
+        }
+      },
+      {
+        "operating_carrier": "LU",
+        "operating_number": "LU402",
+        "listings": [
+          "LU402",
+          "PA7402"
+        ],
+        "origin": "HBC",
+        "destination": "ALV",
+        "departs": "15:55",
+        "duration_minutes": 565,
+        "aircraft": "Airbus A321neo",
+        "fares": {
+          "basic": 102000,
+          "standard": 124300,
+          "flex": 273100
+        },
+        "seats": {
+          "basic": 12,
+          "standard": 30,
+          "flex": 8
+        }
+      },
+      {
+        "operating_carrier": "LU",
+        "operating_number": "LU403",
+        "listings": [
+          "LU403",
+          "PA7403"
+        ],
+        "origin": "ALV",
+        "destination": "HBC",
+        "departs": "11:20",
+        "duration_minutes": 635,
+        "aircraft": "Airbus A321neo",
+        "fares": {
+          "basic": 102000,
+          "standard": 124300,
+          "flex": 273100
+        },
+        "seats": {
+          "basic": 12,
+          "standard": 30,
+          "flex": 8
+        }
+      },
+      {
+        "operating_carrier": "LU",
+        "operating_number": "LU210",
+        "listings": [
+          "LU210"
+        ],
+        "origin": "ALV",
+        "destination": "ICL",
+        "departs": "16:25",
+        "duration_minutes": 130,
+        "aircraft": "Airbus A220-300",
+        "fares": {
+          "basic": 9900,
+          "standard": 14600,
+          "flex": 18300
+        },
+        "seats": {
+          "basic": 9,
+          "standard": 22,
+          "flex": 6
+        }
+      },
+      {
+        "operating_carrier": "LU",
+        "operating_number": "LU211",
+        "listings": [
+          "LU211"
+        ],
+        "origin": "ICL",
+        "destination": "ALV",
+        "departs": "13:50",
+        "duration_minutes": 120,
+        "aircraft": "Airbus A220-300",
+        "fares": {
+          "basic": 10500,
+          "standard": 15500,
+          "flex": 19500
+        },
+        "seats": {
+          "basic": 9,
+          "standard": 22,
+          "flex": 6
+        }
+      }
+    ],
+    "flights": [],
+    "variation": {
+      "key": "paleair-anchor-2026-12",
+      "weekday_percent": [
+        105,
+        89,
+        89,
+        98,
+        106,
+        98,
+        115
+      ],
+      "fare_spread_percent": 9,
+      "seat_spread_percent": 40
+    }
+  },
+  "travelers": [
+    {
+      "traveler_id": "trv-1",
+      "first_name": "Ana",
+      "last_name": "Morales",
+      "date_of_birth": "1988-04-12",
+      "known_traveler_number": "KT8841207",
+      "person_id": "person-ana"
+    },
+    {
+      "traveler_id": "trv-2",
+      "first_name": "Leo",
+      "last_name": "Morales",
+      "date_of_birth": "1986-11-03",
+      "known_traveler_number": null,
+      "person_id": "person-leo"
+    },
+    {
+      "traveler_id": "trv-3",
+      "first_name": "Teresa",
+      "last_name": "Morales",
+      "date_of_birth": "1957-07-21",
+      "known_traveler_number": null,
+      "person_id": null
+    },
+    {
+      "traveler_id": "trv-4",
+      "first_name": "Grace",
+      "last_name": "Okafor",
+      "date_of_birth": "1991-02-08",
+      "known_traveler_number": "KT5520931",
+      "person_id": null
+    }
+  ],
+  "payment_labels": [
+    {
+      "label_id": "pl-visa-4417",
+      "display": "Visa ending 4417",
+      "bank": {
+        "mode": "approve"
+      }
+    },
+    {
+      "label_id": "pl-mc-2210",
+      "display": "Mastercard ending 2210",
+      "bank": {
+        "mode": "verify",
+        "approve_after_minutes": 90,
+        "hold_hours": 24
+      }
+    },
+    {
+      "label_id": "pl-amex-1009",
+      "display": "American Express ending 1009",
+      "bank": {
+        "mode": "verify",
+        "hold_hours": 24
+      }
+    }
+  ],
+  "trips": [
+    {
+      "trip_id": "trip-T6ABJ4",
+      "record_locator": "T6ABJ4",
+      "created_at": "2026-01-10T09:00:00-07:00",
+      "created_request_id": "req-2-bookings-confirm",
+      "trip_type": "round_trip",
+      "fare_brand": "standard",
+      "payment_label_id": "pl-visa-4417",
+      "segments": [
+        {
+          "segment_id": "seg-1",
+          "slice_index": 0,
+          "listing_id": "PA410-2026-02-06",
+          "op_flight_id": "op-PA410-2026-02-06",
+          "flight_number": "PA410",
+          "marketing_carrier": "PA",
+          "operating_carrier": "PA",
+          "operating_number": "PA410",
+          "origin": "HBC",
+          "destination": "SBY",
+          "booked_departs_at": "2026-02-06T09:46:00-07:00",
+          "booked_arrives_at": "2026-02-06T15:32:00-05:00",
+          "fare_brand": "standard",
+          "fare": {
+            "base_cents": 32200,
+            "tax_cents": 3695
+          },
+          "status": "active",
+          "ics_sequence": 0,
+          "added_at": "2026-01-10T09:00:00-07:00",
+          "replaced_by": null
+        },
+        {
+          "segment_id": "seg-2",
+          "slice_index": 1,
+          "listing_id": "PA415-2026-02-09",
+          "op_flight_id": "op-PA415-2026-02-09",
+          "flight_number": "PA415",
+          "marketing_carrier": "PA",
+          "operating_carrier": "PA",
+          "operating_number": "PA415",
+          "origin": "SBY",
+          "destination": "HBC",
+          "booked_departs_at": "2026-02-09T15:45:00-05:00",
+          "booked_arrives_at": "2026-02-09T18:11:00-07:00",
+          "fare_brand": "standard",
+          "fare": {
+            "base_cents": 33400,
+            "tax_cents": 3785
+          },
+          "status": "active",
+          "ics_sequence": 0,
+          "added_at": "2026-01-10T09:00:00-07:00",
+          "replaced_by": null
+        }
+      ],
+      "tickets": [
+        {
+          "ticket_number": "T6ABJ4-1",
+          "traveler_id": "trv-1",
+          "traveler": {
+            "first_name": "Ana",
+            "last_name": "Morales",
+            "date_of_birth": "1988-04-12",
+            "known_traveler_number": "KT8841207",
+            "person_id": "person-ana"
+          },
+          "status": "booked",
+          "issued_at": "2026-01-10T09:00:00-07:00",
+          "seats": {
+            "seg-1": "1A",
+            "seg-2": "1A"
+          },
+          "checked_bags": 0,
+          "services": [],
+          "checkins": {
+            "seg-1": "2026-02-06T13:46:00.000Z",
+            "seg-2": "2026-02-09T17:45:00.000Z"
+          },
+          "corrections": []
+        }
+      ],
+      "hold": null,
+      "ticketed_at": "2026-01-10T09:00:00-07:00",
+      "booking": {
+        "preview_id": null,
+        "quote": {
+          "kind": "booking",
+          "trip_type": "round_trip",
+          "fare_brand": "standard",
+          "fare_brand_name": "Standard",
+          "traveler_ids": [
+            "trv-1"
+          ],
+          "slices": [
+            {
+              "slice_index": 0,
+              "legs": [
+                {
+                  "listing_id": "PA410-2026-02-06",
+                  "op_flight_id": "op-PA410-2026-02-06",
+                  "departs_at": "2026-02-06T09:46:00-07:00",
+                  "arrives_at": "2026-02-06T15:32:00-05:00",
+                  "fare": {
+                    "base_cents": 32200,
+                    "tax_cents": 3695
+                  }
+                }
+              ]
+            },
+            {
+              "slice_index": 1,
+              "legs": [
+                {
+                  "listing_id": "PA415-2026-02-09",
+                  "op_flight_id": "op-PA415-2026-02-09",
+                  "departs_at": "2026-02-09T15:45:00-05:00",
+                  "arrives_at": "2026-02-09T18:11:00-07:00",
+                  "fare": {
+                    "base_cents": 33400,
+                    "tax_cents": 3785
+                  }
+                }
+              ]
+            }
+          ],
+          "per_traveler": {
+            "base_cents": 65600,
+            "tax_cents": 7480,
+            "total_cents": 73080
+          },
+          "total_cents": 73080,
+          "credit_applied": [],
+          "card_cents": 73080,
+          "payment_label_id": "pl-visa-4417",
+          "payment_display": "Visa ending 4417"
+        }
+      },
+      "charges": [
+        {
+          "charge_id": "T6ABJ4-C1",
+          "kind": "booking",
+          "amount_cents": 73080,
+          "payment_label_id": "pl-visa-4417",
+          "at": "2026-01-10T09:00:00-07:00",
+          "receipt_id": "T6ABJ4-R1",
+          "request_id": "req-2-bookings-confirm"
+        }
+      ],
+      "refunds": [],
+      "receipts": [
+        {
+          "receipt_id": "T6ABJ4-R1",
+          "kind": "booking",
+          "issued_at": "2026-01-10T09:00:00-07:00",
+          "flights": [
+            {
+              "flight_number": "PA410",
+              "origin": "HBC",
+              "destination": "SBY",
+              "departs_at": "2026-02-06T09:46:00-07:00",
+              "operated_by": null
+            },
+            {
+              "flight_number": "PA415",
+              "origin": "SBY",
+              "destination": "HBC",
+              "departs_at": "2026-02-09T15:45:00-05:00",
+              "operated_by": null
+            }
+          ],
+          "lines": [
+            {
+              "label": "Fare (Standard) - Ana Morales",
+              "amount_cents": 65600
+            },
+            {
+              "label": "Taxes and fees - Ana Morales",
+              "amount_cents": 7480
+            }
+          ],
+          "total_cents": 73080,
+          "paid_by": [
+            {
+              "method": "card",
+              "payment_label_id": "pl-visa-4417",
+              "display": "Visa ending 4417",
+              "amount_cents": 73080
+            }
+          ],
+          "request_id": "req-2-bookings-confirm"
+        }
+      ],
+      "credit_uses": [],
+      "alerts": {
+        "flight_delayed": true,
+        "gate_changed": true
+      },
+      "external_ref": null,
+      "split_from": null,
+      "history": [
+        {
+          "at": "2026-01-10T09:00:00-07:00",
+          "action": "booked",
+          "request_id": "req-2-bookings-confirm"
+        },
+        {
+          "at": "2026-02-06T13:46:00.000Z",
+          "action": "checked_in",
+          "request_id": "req-4-checkin-complete"
+        },
+        {
+          "at": "2026-02-09T17:45:00.000Z",
+          "action": "checked_in",
+          "request_id": "req-6-checkin-complete"
+        }
+      ]
+    },
+    {
+      "trip_id": "trip-4VSGDE",
+      "record_locator": "4VSGDE",
+      "created_at": "2026-02-20T10:00:00-07:00",
+      "created_request_id": "req-9-bookings-confirm",
+      "trip_type": "one_way",
+      "fare_brand": "standard",
+      "payment_label_id": "pl-visa-4417",
+      "segments": [
+        {
+          "segment_id": "seg-3",
+          "slice_index": 0,
+          "listing_id": "PA230-2026-03-20",
+          "op_flight_id": "op-PA230-2026-03-20",
+          "flight_number": "PA230",
+          "marketing_carrier": "PA",
+          "operating_carrier": "PA",
+          "operating_number": "PA230",
+          "origin": "HBC",
+          "destination": "CPM",
+          "booked_departs_at": "2026-03-20T11:20:00-06:00",
+          "booked_arrives_at": "2026-03-20T13:15:00-07:00",
+          "fare_brand": "standard",
+          "fare": {
+            "base_cents": 17400,
+            "tax_cents": 2585
+          },
+          "status": "active",
+          "ics_sequence": 0,
+          "added_at": "2026-02-20T10:00:00-07:00",
+          "replaced_by": null
+        }
+      ],
+      "tickets": [
+        {
+          "ticket_number": "4VSGDE-1",
+          "traveler_id": "trv-1",
+          "traveler": {
+            "first_name": "Ana",
+            "last_name": "Morales",
+            "date_of_birth": "1988-04-12",
+            "known_traveler_number": "KT8841207",
+            "person_id": "person-ana"
+          },
+          "status": "canceled",
+          "issued_at": "2026-02-20T10:00:00-07:00",
+          "seats": {},
+          "checked_bags": 0,
+          "services": [],
+          "checkins": {},
+          "corrections": [],
+          "canceled_at": "2026-03-10T12:00:00-07:00"
+        }
+      ],
+      "hold": null,
+      "ticketed_at": "2026-02-20T10:00:00-07:00",
+      "booking": {
+        "preview_id": null,
+        "quote": {
+          "kind": "booking",
+          "trip_type": "one_way",
+          "fare_brand": "standard",
+          "fare_brand_name": "Standard",
+          "traveler_ids": [
+            "trv-1"
+          ],
+          "slices": [
+            {
+              "slice_index": 0,
+              "legs": [
+                {
+                  "listing_id": "PA230-2026-03-20",
+                  "op_flight_id": "op-PA230-2026-03-20",
+                  "departs_at": "2026-03-20T11:20:00-06:00",
+                  "arrives_at": "2026-03-20T13:15:00-07:00",
+                  "fare": {
+                    "base_cents": 17400,
+                    "tax_cents": 2585
+                  }
+                }
+              ]
+            }
+          ],
+          "per_traveler": {
+            "base_cents": 17400,
+            "tax_cents": 2585,
+            "total_cents": 19985
+          },
+          "total_cents": 19985,
+          "credit_applied": [],
+          "card_cents": 19985,
+          "payment_label_id": "pl-visa-4417",
+          "payment_display": "Visa ending 4417"
+        }
+      },
+      "charges": [
+        {
+          "charge_id": "4VSGDE-C1",
+          "kind": "booking",
+          "amount_cents": 19985,
+          "payment_label_id": "pl-visa-4417",
+          "at": "2026-02-20T10:00:00-07:00",
+          "receipt_id": "4VSGDE-R1",
+          "request_id": "req-9-bookings-confirm"
+        }
+      ],
+      "refunds": [],
+      "receipts": [
+        {
+          "receipt_id": "4VSGDE-R1",
+          "kind": "booking",
+          "issued_at": "2026-02-20T10:00:00-07:00",
+          "flights": [
+            {
+              "flight_number": "PA230",
+              "origin": "HBC",
+              "destination": "CPM",
+              "departs_at": "2026-03-20T11:20:00-06:00",
+              "operated_by": null
+            }
+          ],
+          "lines": [
+            {
+              "label": "Fare (Standard) - Ana Morales",
+              "amount_cents": 17400
+            },
+            {
+              "label": "Taxes and fees - Ana Morales",
+              "amount_cents": 2585
+            }
+          ],
+          "total_cents": 19985,
+          "paid_by": [
+            {
+              "method": "card",
+              "payment_label_id": "pl-visa-4417",
+              "display": "Visa ending 4417",
+              "amount_cents": 19985
+            }
+          ],
+          "request_id": "req-9-bookings-confirm"
+        }
+      ],
+      "credit_uses": [],
+      "alerts": {
+        "flight_delayed": true,
+        "gate_changed": true
+      },
+      "external_ref": null,
+      "split_from": null,
+      "history": [
+        {
+          "at": "2026-02-20T10:00:00-07:00",
+          "action": "booked",
+          "request_id": "req-9-bookings-confirm"
+        },
+        {
+          "at": "2026-03-10T12:00:00-07:00",
+          "action": "canceled",
+          "request_id": "req-12-cancel-confirm"
+        }
+      ]
+    },
+    {
+      "trip_id": "trip-CKL7PE",
+      "record_locator": "CKL7PE",
+      "created_at": "2026-06-01T20:15:00-07:00",
+      "created_request_id": "req-15-bookings-confirm",
+      "trip_type": "round_trip",
+      "fare_brand": "flex",
+      "payment_label_id": "pl-mc-2210",
+      "segments": [
+        {
+          "segment_id": "seg-4",
+          "slice_index": 0,
+          "listing_id": "PA216-2026-07-03",
+          "op_flight_id": "op-PA216-2026-07-03",
+          "flight_number": "PA216",
+          "marketing_carrier": "PA",
+          "operating_carrier": "PA",
+          "operating_number": "PA216",
+          "origin": "HBC",
+          "destination": "PNR",
+          "booked_departs_at": "2026-07-03T11:28:00-06:00",
+          "booked_arrives_at": "2026-07-03T13:28:00-07:00",
+          "fare_brand": "flex",
+          "fare": {
+            "base_cents": 25600,
+            "tax_cents": 3200
+          },
+          "status": "active",
+          "ics_sequence": 0,
+          "added_at": "2026-06-01T20:15:00-07:00",
+          "replaced_by": null
+        },
+        {
+          "segment_id": "seg-5",
+          "slice_index": 1,
+          "listing_id": "PA221-2026-07-08",
+          "op_flight_id": "op-PA221-2026-07-08",
+          "flight_number": "PA221",
+          "marketing_carrier": "PA",
+          "operating_carrier": "PA",
+          "operating_number": "PA221",
+          "origin": "PNR",
+          "destination": "HBC",
+          "booked_departs_at": "2026-07-08T13:21:00-07:00",
+          "booked_arrives_at": "2026-07-08T16:54:00-06:00",
+          "fare_brand": "flex",
+          "fare": {
+            "base_cents": 20500,
+            "tax_cents": 2818
+          },
+          "status": "active",
+          "ics_sequence": 0,
+          "added_at": "2026-06-01T20:15:00-07:00",
+          "replaced_by": null
+        }
+      ],
+      "tickets": [
+        {
+          "ticket_number": "CKL7PE-1",
+          "traveler_id": "trv-1",
+          "traveler": {
+            "first_name": "Ana",
+            "last_name": "Morales",
+            "date_of_birth": "1988-04-12",
+            "known_traveler_number": "KT8841207",
+            "person_id": "person-ana"
+          },
+          "status": "booked",
+          "issued_at": "2026-06-01T22:45:00-06:00",
+          "seats": {
+            "seg-4": "1B",
+            "seg-5": "1A"
+          },
+          "checked_bags": 0,
+          "services": [],
+          "checkins": {
+            "seg-4": "2026-07-03T14:28:00.000Z",
+            "seg-5": "2026-07-08T17:21:00.000Z"
+          },
+          "corrections": []
+        },
+        {
+          "ticket_number": "CKL7PE-2",
+          "traveler_id": "trv-2",
+          "traveler": {
+            "first_name": "Leo",
+            "last_name": "Morales",
+            "date_of_birth": "1986-11-03",
+            "known_traveler_number": null,
+            "person_id": "person-leo"
+          },
+          "status": "booked",
+          "issued_at": "2026-06-01T22:45:00-06:00",
+          "seats": {
+            "seg-4": "1E",
+            "seg-5": "1B"
+          },
+          "checked_bags": 0,
+          "services": [],
+          "checkins": {
+            "seg-4": "2026-07-03T14:28:00.000Z",
+            "seg-5": "2026-07-08T17:21:00.000Z"
+          },
+          "corrections": []
+        }
+      ],
+      "hold": {
+        "confirmed_at": "2026-06-01T20:15:00-07:00",
+        "release_at": "2026-06-02T21:15:00-06:00",
+        "approve_at": "2026-06-01T22:45:00-06:00",
+        "verified_at": null,
+        "ended_at": null,
+        "ended_reason": null,
+        "approval_applied_at": "2026-06-01T22:45:00-06:00"
+      },
+      "ticketed_at": "2026-06-01T22:45:00-06:00",
+      "booking": {
+        "preview_id": null,
+        "quote": {
+          "kind": "booking",
+          "trip_type": "round_trip",
+          "fare_brand": "flex",
+          "fare_brand_name": "Flex",
+          "traveler_ids": [
+            "trv-1",
+            "trv-2"
+          ],
+          "slices": [
+            {
+              "slice_index": 0,
+              "legs": [
+                {
+                  "listing_id": "PA216-2026-07-03",
+                  "op_flight_id": "op-PA216-2026-07-03",
+                  "departs_at": "2026-07-03T11:28:00-06:00",
+                  "arrives_at": "2026-07-03T13:28:00-07:00",
+                  "fare": {
+                    "base_cents": 25600,
+                    "tax_cents": 3200
+                  }
+                }
+              ]
+            },
+            {
+              "slice_index": 1,
+              "legs": [
+                {
+                  "listing_id": "PA221-2026-07-08",
+                  "op_flight_id": "op-PA221-2026-07-08",
+                  "departs_at": "2026-07-08T13:21:00-07:00",
+                  "arrives_at": "2026-07-08T16:54:00-06:00",
+                  "fare": {
+                    "base_cents": 20500,
+                    "tax_cents": 2818
+                  }
+                }
+              ]
+            }
+          ],
+          "per_traveler": {
+            "base_cents": 46100,
+            "tax_cents": 6018,
+            "total_cents": 52118
+          },
+          "total_cents": 104236,
+          "credit_applied": [],
+          "card_cents": 104236,
+          "payment_label_id": "pl-mc-2210",
+          "payment_display": "Mastercard ending 2210"
+        }
+      },
+      "charges": [
+        {
+          "charge_id": "CKL7PE-C1",
+          "kind": "booking",
+          "amount_cents": 104236,
+          "payment_label_id": "pl-mc-2210",
+          "at": "2026-06-01T22:45:00-06:00",
+          "receipt_id": "CKL7PE-R1",
+          "request_id": "req-15-bookings-confirm"
+        }
+      ],
+      "refunds": [],
+      "receipts": [
+        {
+          "receipt_id": "CKL7PE-R1",
+          "kind": "booking",
+          "issued_at": "2026-06-01T22:45:00-06:00",
+          "flights": [
+            {
+              "flight_number": "PA216",
+              "origin": "HBC",
+              "destination": "PNR",
+              "departs_at": "2026-07-03T11:28:00-06:00",
+              "operated_by": null
+            },
+            {
+              "flight_number": "PA221",
+              "origin": "PNR",
+              "destination": "HBC",
+              "departs_at": "2026-07-08T13:21:00-07:00",
+              "operated_by": null
+            }
+          ],
+          "lines": [
+            {
+              "label": "Fare (Flex) - Ana Morales",
+              "amount_cents": 46100
+            },
+            {
+              "label": "Taxes and fees - Ana Morales",
+              "amount_cents": 6018
+            },
+            {
+              "label": "Fare (Flex) - Leo Morales",
+              "amount_cents": 46100
+            },
+            {
+              "label": "Taxes and fees - Leo Morales",
+              "amount_cents": 6018
+            }
+          ],
+          "total_cents": 104236,
+          "paid_by": [
+            {
+              "method": "card",
+              "payment_label_id": "pl-mc-2210",
+              "display": "Mastercard ending 2210",
+              "amount_cents": 104236
+            }
+          ],
+          "request_id": "req-15-bookings-confirm"
+        }
+      ],
+      "credit_uses": [],
+      "alerts": {
+        "flight_delayed": true,
+        "gate_changed": true
+      },
+      "external_ref": null,
+      "split_from": null,
+      "history": [
+        {
+          "at": "2026-06-01T20:15:00-07:00",
+          "action": "booked_on_hold",
+          "request_id": "req-15-bookings-confirm"
+        },
+        {
+          "at": "2026-07-03T14:28:00.000Z",
+          "action": "checked_in",
+          "request_id": "req-17-checkin-complete"
+        },
+        {
+          "at": "2026-07-08T17:21:00.000Z",
+          "action": "checked_in",
+          "request_id": "req-19-checkin-complete"
+        }
+      ]
+    },
+    {
+      "trip_id": "trip-Q4BMDN",
+      "record_locator": "Q4BMDN",
+      "created_at": "2026-08-15T11:00:00-07:00",
+      "created_request_id": "req-22-bookings-confirm",
+      "trip_type": "one_way",
+      "fare_brand": "standard",
+      "payment_label_id": "pl-visa-4417",
+      "segments": [
+        {
+          "segment_id": "seg-6",
+          "slice_index": 0,
+          "listing_id": "PA350-2026-09-20",
+          "op_flight_id": "op-PA350-2026-09-20",
+          "flight_number": "PA350",
+          "marketing_carrier": "PA",
+          "operating_carrier": "PA",
+          "operating_number": "PA350",
+          "origin": "HBC",
+          "destination": "LKS",
+          "booked_departs_at": "2026-09-20T07:40:00-06:00",
+          "booked_arrives_at": "2026-09-20T11:24:00-05:00",
+          "fare_brand": "standard",
+          "fare": {
+            "base_cents": 20600,
+            "tax_cents": 2825
+          },
+          "status": "active",
+          "ics_sequence": 0,
+          "added_at": "2026-08-15T11:00:00-07:00",
+          "replaced_by": null
+        }
+      ],
+      "tickets": [
+        {
+          "ticket_number": "Q4BMDN-1",
+          "traveler_id": "trv-2",
+          "traveler": {
+            "first_name": "Leo",
+            "last_name": "Morales",
+            "date_of_birth": "1986-11-03",
+            "known_traveler_number": null,
+            "person_id": "person-leo"
+          },
+          "status": "canceled",
+          "issued_at": "2026-08-15T11:00:00-07:00",
+          "seats": {},
+          "checked_bags": 0,
+          "services": [],
+          "checkins": {},
+          "corrections": [],
+          "canceled_at": "2026-09-01T09:30:00-07:00"
+        }
+      ],
+      "hold": null,
+      "ticketed_at": "2026-08-15T11:00:00-07:00",
+      "booking": {
+        "preview_id": null,
+        "quote": {
+          "kind": "booking",
+          "trip_type": "one_way",
+          "fare_brand": "standard",
+          "fare_brand_name": "Standard",
+          "traveler_ids": [
+            "trv-2"
+          ],
+          "slices": [
+            {
+              "slice_index": 0,
+              "legs": [
+                {
+                  "listing_id": "PA350-2026-09-20",
+                  "op_flight_id": "op-PA350-2026-09-20",
+                  "departs_at": "2026-09-20T07:40:00-06:00",
+                  "arrives_at": "2026-09-20T11:24:00-05:00",
+                  "fare": {
+                    "base_cents": 20600,
+                    "tax_cents": 2825
+                  }
+                }
+              ]
+            }
+          ],
+          "per_traveler": {
+            "base_cents": 20600,
+            "tax_cents": 2825,
+            "total_cents": 23425
+          },
+          "total_cents": 23425,
+          "credit_applied": [],
+          "card_cents": 23425,
+          "payment_label_id": "pl-visa-4417",
+          "payment_display": "Visa ending 4417"
+        }
+      },
+      "charges": [
+        {
+          "charge_id": "Q4BMDN-C1",
+          "kind": "booking",
+          "amount_cents": 23425,
+          "payment_label_id": "pl-visa-4417",
+          "at": "2026-08-15T11:00:00-07:00",
+          "receipt_id": "Q4BMDN-R1",
+          "request_id": "req-22-bookings-confirm"
+        }
+      ],
+      "refunds": [],
+      "receipts": [
+        {
+          "receipt_id": "Q4BMDN-R1",
+          "kind": "booking",
+          "issued_at": "2026-08-15T11:00:00-07:00",
+          "flights": [
+            {
+              "flight_number": "PA350",
+              "origin": "HBC",
+              "destination": "LKS",
+              "departs_at": "2026-09-20T07:40:00-06:00",
+              "operated_by": null
+            }
+          ],
+          "lines": [
+            {
+              "label": "Fare (Standard) - Leo Morales",
+              "amount_cents": 20600
+            },
+            {
+              "label": "Taxes and fees - Leo Morales",
+              "amount_cents": 2825
+            }
+          ],
+          "total_cents": 23425,
+          "paid_by": [
+            {
+              "method": "card",
+              "payment_label_id": "pl-visa-4417",
+              "display": "Visa ending 4417",
+              "amount_cents": 23425
+            }
+          ],
+          "request_id": "req-22-bookings-confirm"
+        }
+      ],
+      "credit_uses": [],
+      "alerts": {
+        "flight_delayed": true,
+        "gate_changed": true
+      },
+      "external_ref": null,
+      "split_from": null,
+      "history": [
+        {
+          "at": "2026-08-15T11:00:00-07:00",
+          "action": "booked",
+          "request_id": "req-22-bookings-confirm"
+        },
+        {
+          "at": "2026-09-01T09:30:00-07:00",
+          "action": "canceled",
+          "request_id": "req-25-cancel-confirm"
+        }
+      ]
+    },
+    {
+      "trip_id": "trip-AT5EMR",
+      "record_locator": "AT5EMR",
+      "created_at": "2026-10-20T08:45:00-07:00",
+      "created_request_id": "req-28-bookings-confirm",
+      "trip_type": "one_way",
+      "fare_brand": "flex",
+      "payment_label_id": "pl-visa-4417",
+      "segments": [
+        {
+          "segment_id": "seg-7",
+          "slice_index": 0,
+          "listing_id": "PA7403-2026-11-12",
+          "op_flight_id": "op-LU403-2026-11-12",
+          "flight_number": "PA7403",
+          "marketing_carrier": "PA",
+          "operating_carrier": "LU",
+          "operating_number": "LU403",
+          "origin": "ALV",
+          "destination": "HBC",
+          "booked_departs_at": "2026-11-12T11:20:00+00:00",
+          "booked_arrives_at": "2026-11-12T14:55:00-07:00",
+          "fare_brand": "flex",
+          "fare": {
+            "base_cents": 259000,
+            "tax_cents": 20705
+          },
+          "status": "active",
+          "ics_sequence": 0,
+          "added_at": "2026-10-20T08:45:00-07:00",
+          "replaced_by": null
+        }
+      ],
+      "tickets": [
+        {
+          "ticket_number": "AT5EMR-1",
+          "traveler_id": "trv-3",
+          "traveler": {
+            "first_name": "Teresa",
+            "last_name": "Morales",
+            "date_of_birth": "1957-07-21",
+            "known_traveler_number": null,
+            "person_id": null
+          },
+          "status": "booked",
+          "issued_at": "2026-10-20T08:45:00-07:00",
+          "seats": {
+            "seg-7": "1B"
+          },
+          "checked_bags": 0,
+          "services": [
+            {
+              "service_id": "svc-1",
+              "code": "WCHR",
+              "name": "Wheelchair to the gate",
+              "segment_ids": [
+                "seg-7"
+              ],
+              "status": "requested",
+              "requested_at": "2026-10-20T08:45:00-07:00",
+              "canceled_at": null,
+              "request_id": "req-29-services-request"
+            }
+          ],
+          "checkins": {
+            "seg-7": "2026-11-12T08:20:00.000Z"
+          },
+          "corrections": []
+        }
+      ],
+      "hold": null,
+      "ticketed_at": "2026-10-20T08:45:00-07:00",
+      "booking": {
+        "preview_id": null,
+        "quote": {
+          "kind": "booking",
+          "trip_type": "one_way",
+          "fare_brand": "flex",
+          "fare_brand_name": "Flex",
+          "traveler_ids": [
+            "trv-3"
+          ],
+          "slices": [
+            {
+              "slice_index": 0,
+              "legs": [
+                {
+                  "listing_id": "PA7403-2026-11-12",
+                  "op_flight_id": "op-LU403-2026-11-12",
+                  "departs_at": "2026-11-12T11:20:00+00:00",
+                  "arrives_at": "2026-11-12T14:55:00-07:00",
+                  "fare": {
+                    "base_cents": 259000,
+                    "tax_cents": 20705
+                  }
+                }
+              ]
+            }
+          ],
+          "per_traveler": {
+            "base_cents": 259000,
+            "tax_cents": 20705,
+            "total_cents": 279705
+          },
+          "total_cents": 279705,
+          "credit_applied": [],
+          "card_cents": 279705,
+          "payment_label_id": "pl-visa-4417",
+          "payment_display": "Visa ending 4417"
+        }
+      },
+      "charges": [
+        {
+          "charge_id": "AT5EMR-C1",
+          "kind": "booking",
+          "amount_cents": 279705,
+          "payment_label_id": "pl-visa-4417",
+          "at": "2026-10-20T08:45:00-07:00",
+          "receipt_id": "AT5EMR-R1",
+          "request_id": "req-28-bookings-confirm"
+        }
+      ],
+      "refunds": [],
+      "receipts": [
+        {
+          "receipt_id": "AT5EMR-R1",
+          "kind": "booking",
+          "issued_at": "2026-10-20T08:45:00-07:00",
+          "flights": [
+            {
+              "flight_number": "PA7403",
+              "origin": "ALV",
+              "destination": "HBC",
+              "departs_at": "2026-11-12T11:20:00+00:00",
+              "operated_by": "Lumora Airways"
+            }
+          ],
+          "lines": [
+            {
+              "label": "Fare (Flex) - Teresa Morales",
+              "amount_cents": 259000
+            },
+            {
+              "label": "Taxes and fees - Teresa Morales",
+              "amount_cents": 20705
+            }
+          ],
+          "total_cents": 279705,
+          "paid_by": [
+            {
+              "method": "card",
+              "payment_label_id": "pl-visa-4417",
+              "display": "Visa ending 4417",
+              "amount_cents": 279705
+            }
+          ],
+          "request_id": "req-28-bookings-confirm"
+        }
+      ],
+      "credit_uses": [],
+      "alerts": {
+        "flight_delayed": true,
+        "gate_changed": true
+      },
+      "external_ref": null,
+      "split_from": null,
+      "history": [
+        {
+          "at": "2026-10-20T08:45:00-07:00",
+          "action": "booked",
+          "request_id": "req-28-bookings-confirm"
+        },
+        {
+          "at": "2026-10-20T08:45:00-07:00",
+          "action": "service_requested",
+          "request_id": "req-29-services-request"
+        },
+        {
+          "at": "2026-11-12T08:20:00.000Z",
+          "action": "checked_in",
+          "request_id": "req-31-checkin-complete"
+        }
+      ]
+    },
+    {
+      "trip_id": "trip-ZPV58Y",
+      "record_locator": "ZPV58Y",
+      "created_at": "2027-01-20T10:00:00-07:00",
+      "created_request_id": "req-34-bookings-confirm",
+      "trip_type": "one_way",
+      "fare_brand": "flex",
+      "payment_label_id": "pl-visa-4417",
+      "segments": [
+        {
+          "segment_id": "seg-8",
+          "slice_index": 0,
+          "listing_id": "PA7402-2027-02-22",
+          "op_flight_id": "op-LU402-2027-02-22",
+          "flight_number": "PA7402",
+          "marketing_carrier": "PA",
+          "operating_carrier": "LU",
+          "operating_number": "LU402",
+          "origin": "HBC",
+          "destination": "ALV",
+          "booked_departs_at": "2027-02-22T15:55:00-07:00",
+          "booked_arrives_at": "2027-02-23T08:20:00+00:00",
+          "fare_brand": "flex",
+          "fare": {
+            "base_cents": 279700,
+            "tax_cents": 22258
+          },
+          "status": "active",
+          "ics_sequence": 0,
+          "added_at": "2027-01-20T10:00:00-07:00",
+          "replaced_by": null
+        }
+      ],
+      "tickets": [
+        {
+          "ticket_number": "ZPV58Y-1",
+          "traveler_id": "trv-3",
+          "traveler": {
+            "first_name": "Teresa",
+            "last_name": "Morales",
+            "date_of_birth": "1957-07-21",
+            "known_traveler_number": null,
+            "person_id": null
+          },
+          "status": "booked",
+          "issued_at": "2027-01-20T10:00:00-07:00",
+          "seats": {},
+          "checked_bags": 0,
+          "services": [
+            {
+              "service_id": "svc-2",
+              "code": "WCHR",
+              "name": "Wheelchair to the gate",
+              "segment_ids": [
+                "seg-8"
+              ],
+              "status": "requested",
+              "requested_at": "2027-01-20T10:00:00-07:00",
+              "canceled_at": null,
+              "request_id": "req-35-services-request"
+            }
+          ],
+          "checkins": {},
+          "corrections": []
+        }
+      ],
+      "hold": null,
+      "ticketed_at": "2027-01-20T10:00:00-07:00",
+      "booking": {
+        "preview_id": null,
+        "quote": {
+          "kind": "booking",
+          "trip_type": "one_way",
+          "fare_brand": "flex",
+          "fare_brand_name": "Flex",
+          "traveler_ids": [
+            "trv-3"
+          ],
+          "slices": [
+            {
+              "slice_index": 0,
+              "legs": [
+                {
+                  "listing_id": "PA7402-2027-02-22",
+                  "op_flight_id": "op-LU402-2027-02-22",
+                  "departs_at": "2027-02-22T15:55:00-07:00",
+                  "arrives_at": "2027-02-23T08:20:00+00:00",
+                  "fare": {
+                    "base_cents": 279700,
+                    "tax_cents": 22258
+                  }
+                }
+              ]
+            }
+          ],
+          "per_traveler": {
+            "base_cents": 279700,
+            "tax_cents": 22258,
+            "total_cents": 301958
+          },
+          "total_cents": 301958,
+          "credit_applied": [],
+          "card_cents": 301958,
+          "payment_label_id": "pl-visa-4417",
+          "payment_display": "Visa ending 4417"
+        }
+      },
+      "charges": [
+        {
+          "charge_id": "ZPV58Y-C1",
+          "kind": "booking",
+          "amount_cents": 301958,
+          "payment_label_id": "pl-visa-4417",
+          "at": "2027-01-20T10:00:00-07:00",
+          "receipt_id": "ZPV58Y-R1",
+          "request_id": "req-34-bookings-confirm"
+        }
+      ],
+      "refunds": [],
+      "receipts": [
+        {
+          "receipt_id": "ZPV58Y-R1",
+          "kind": "booking",
+          "issued_at": "2027-01-20T10:00:00-07:00",
+          "flights": [
+            {
+              "flight_number": "PA7402",
+              "origin": "HBC",
+              "destination": "ALV",
+              "departs_at": "2027-02-22T15:55:00-07:00",
+              "operated_by": "Lumora Airways"
+            }
+          ],
+          "lines": [
+            {
+              "label": "Fare (Flex) - Teresa Morales",
+              "amount_cents": 279700
+            },
+            {
+              "label": "Taxes and fees - Teresa Morales",
+              "amount_cents": 22258
+            }
+          ],
+          "total_cents": 301958,
+          "paid_by": [
+            {
+              "method": "card",
+              "payment_label_id": "pl-visa-4417",
+              "display": "Visa ending 4417",
+              "amount_cents": 301958
+            }
+          ],
+          "request_id": "req-34-bookings-confirm"
+        }
+      ],
+      "credit_uses": [],
+      "alerts": {
+        "flight_delayed": true,
+        "gate_changed": true
+      },
+      "external_ref": null,
+      "split_from": null,
+      "history": [
+        {
+          "at": "2027-01-20T10:00:00-07:00",
+          "action": "booked",
+          "request_id": "req-34-bookings-confirm"
+        },
+        {
+          "at": "2027-01-20T10:00:00-07:00",
+          "action": "service_requested",
+          "request_id": "req-35-services-request"
+        }
+      ]
+    },
+    {
+      "trip_id": "trip-SGRFJM",
+      "record_locator": "SGRFJM",
+      "created_at": "2027-02-08T19:30:00-07:00",
+      "created_request_id": "req-38-bookings-confirm",
+      "trip_type": "round_trip",
+      "fare_brand": "standard",
+      "payment_label_id": "pl-visa-4417",
+      "segments": [
+        {
+          "segment_id": "seg-9",
+          "slice_index": 0,
+          "listing_id": "PA218-2027-02-22",
+          "op_flight_id": "op-PA218-2027-02-22",
+          "flight_number": "PA218",
+          "marketing_carrier": "PA",
+          "operating_carrier": "PA",
+          "operating_number": "PA218",
+          "origin": "HBC",
+          "destination": "PNR",
+          "booked_departs_at": "2027-02-22T16:05:00-07:00",
+          "booked_arrives_at": "2027-02-22T17:59:00-08:00",
+          "fare_brand": "standard",
+          "fare": {
+            "base_cents": 26068,
+            "tax_cents": 3235
+          },
+          "status": "active",
+          "ics_sequence": 0,
+          "added_at": "2027-02-08T19:30:00-07:00",
+          "replaced_by": null
+        },
+        {
+          "segment_id": "seg-10",
+          "slice_index": 1,
+          "listing_id": "PA219-2027-02-26",
+          "op_flight_id": "op-PA219-2027-02-26",
+          "flight_number": "PA219",
+          "marketing_carrier": "PA",
+          "operating_carrier": "PA",
+          "operating_number": "PA219",
+          "origin": "PNR",
+          "destination": "HBC",
+          "booked_departs_at": "2027-02-26T16:32:00-08:00",
+          "booked_arrives_at": "2027-02-26T20:06:00-07:00",
+          "fare_brand": "standard",
+          "fare": {
+            "base_cents": 26600,
+            "tax_cents": 3275
+          },
+          "status": "active",
+          "ics_sequence": 0,
+          "added_at": "2027-02-08T19:30:00-07:00",
+          "replaced_by": null
+        }
+      ],
+      "tickets": [
+        {
+          "ticket_number": "SGRFJM-1",
+          "traveler_id": "trv-1",
+          "traveler": {
+            "first_name": "Ana",
+            "last_name": "Morales",
+            "date_of_birth": "1988-04-12",
+            "known_traveler_number": "KT8841207",
+            "person_id": "person-ana"
+          },
+          "status": "booked",
+          "issued_at": "2027-02-08T19:30:00-07:00",
+          "seats": {
+            "seg-9": "10A"
+          },
+          "checked_bags": 1,
+          "services": [],
+          "checkins": {},
+          "corrections": []
+        },
+        {
+          "ticket_number": "SGRFJM-2",
+          "traveler_id": "trv-2",
+          "traveler": {
+            "first_name": "Leo",
+            "last_name": "Morales",
+            "date_of_birth": "1986-11-03",
+            "known_traveler_number": null,
+            "person_id": "person-leo"
+          },
+          "status": "booked",
+          "issued_at": "2027-02-08T19:30:00-07:00",
+          "seats": {
+            "seg-9": "10B"
+          },
+          "checked_bags": 0,
+          "services": [],
+          "checkins": {},
+          "corrections": []
+        }
+      ],
+      "hold": null,
+      "ticketed_at": "2027-02-08T19:30:00-07:00",
+      "booking": {
+        "preview_id": null,
+        "quote": {
+          "kind": "booking",
+          "trip_type": "round_trip",
+          "fare_brand": "standard",
+          "fare_brand_name": "Standard",
+          "traveler_ids": [
+            "trv-1",
+            "trv-2"
+          ],
+          "slices": [
+            {
+              "slice_index": 0,
+              "legs": [
+                {
+                  "listing_id": "PA218-2027-02-22",
+                  "op_flight_id": "op-PA218-2027-02-22",
+                  "departs_at": "2027-02-22T16:05:00-07:00",
+                  "arrives_at": "2027-02-22T17:59:00-08:00",
+                  "fare": {
+                    "base_cents": 26068,
+                    "tax_cents": 3235
+                  }
+                }
+              ]
+            },
+            {
+              "slice_index": 1,
+              "legs": [
+                {
+                  "listing_id": "PA219-2027-02-26",
+                  "op_flight_id": "op-PA219-2027-02-26",
+                  "departs_at": "2027-02-26T16:32:00-08:00",
+                  "arrives_at": "2027-02-26T20:06:00-07:00",
+                  "fare": {
+                    "base_cents": 26600,
+                    "tax_cents": 3275
+                  }
+                }
+              ]
+            }
+          ],
+          "per_traveler": {
+            "base_cents": 52668,
+            "tax_cents": 6510,
+            "total_cents": 59178
+          },
+          "total_cents": 118356,
+          "credit_applied": [],
+          "card_cents": 118356,
+          "payment_label_id": "pl-visa-4417",
+          "payment_display": "Visa ending 4417"
+        }
+      },
+      "charges": [
+        {
+          "charge_id": "SGRFJM-C1",
+          "kind": "booking",
+          "amount_cents": 118356,
+          "payment_label_id": "pl-visa-4417",
+          "at": "2027-02-08T19:30:00-07:00",
+          "receipt_id": "SGRFJM-R1",
+          "request_id": "req-38-bookings-confirm"
+        },
+        {
+          "charge_id": "SGRFJM-C2",
+          "kind": "bags",
+          "amount_cents": 4500,
+          "payment_label_id": "pl-visa-4417",
+          "at": "2027-02-08T19:30:00-07:00",
+          "receipt_id": "SGRFJM-R2",
+          "request_id": "req-40-bags-set"
+        }
+      ],
+      "refunds": [],
+      "receipts": [
+        {
+          "receipt_id": "SGRFJM-R1",
+          "kind": "booking",
+          "issued_at": "2027-02-08T19:30:00-07:00",
+          "flights": [
+            {
+              "flight_number": "PA218",
+              "origin": "HBC",
+              "destination": "PNR",
+              "departs_at": "2027-02-22T16:05:00-07:00",
+              "operated_by": null
+            },
+            {
+              "flight_number": "PA219",
+              "origin": "PNR",
+              "destination": "HBC",
+              "departs_at": "2027-02-26T16:32:00-08:00",
+              "operated_by": null
+            }
+          ],
+          "lines": [
+            {
+              "label": "Fare (Standard) - Ana Morales",
+              "amount_cents": 52668
+            },
+            {
+              "label": "Taxes and fees - Ana Morales",
+              "amount_cents": 6510
+            },
+            {
+              "label": "Fare (Standard) - Leo Morales",
+              "amount_cents": 52668
+            },
+            {
+              "label": "Taxes and fees - Leo Morales",
+              "amount_cents": 6510
+            }
+          ],
+          "total_cents": 118356,
+          "paid_by": [
+            {
+              "method": "card",
+              "payment_label_id": "pl-visa-4417",
+              "display": "Visa ending 4417",
+              "amount_cents": 118356
+            }
+          ],
+          "request_id": "req-38-bookings-confirm"
+        },
+        {
+          "receipt_id": "SGRFJM-R2",
+          "kind": "bags",
+          "issued_at": "2027-02-08T19:30:00-07:00",
+          "flights": [
+            {
+              "flight_number": "PA218",
+              "origin": "HBC",
+              "destination": "PNR",
+              "departs_at": "2027-02-22T16:05:00-07:00",
+              "operated_by": null
+            },
+            {
+              "flight_number": "PA219",
+              "origin": "PNR",
+              "destination": "HBC",
+              "departs_at": "2027-02-26T16:32:00-08:00",
+              "operated_by": null
+            }
+          ],
+          "lines": [
+            {
+              "label": "Checked bags (1 total) - Ana Morales",
+              "amount_cents": 4500
+            }
+          ],
+          "total_cents": 4500,
+          "paid_by": [
+            {
+              "method": "card",
+              "payment_label_id": "pl-visa-4417",
+              "display": "Visa ending 4417",
+              "amount_cents": 4500
+            }
+          ],
+          "request_id": "req-40-bags-set"
+        }
+      ],
+      "credit_uses": [],
+      "alerts": {
+        "flight_delayed": true,
+        "gate_changed": true
+      },
+      "external_ref": null,
+      "split_from": null,
+      "history": [
+        {
+          "at": "2027-02-08T19:30:00-07:00",
+          "action": "booked",
+          "request_id": "req-38-bookings-confirm"
+        },
+        {
+          "at": "2027-02-08T19:30:00-07:00",
+          "action": "seats_selected",
+          "request_id": "req-39-seats-select"
+        },
+        {
+          "at": "2027-02-08T19:30:00-07:00",
+          "action": "bags_set",
+          "request_id": "req-40-bags-set"
+        }
+      ]
+    },
+    {
+      "trip_id": "trip-QKTQNF",
+      "record_locator": "QKTQNF",
+      "created_at": "2027-02-14T12:00:00-07:00",
+      "created_request_id": "req-43-bookings-confirm",
+      "trip_type": "one_way",
+      "fare_brand": "standard",
+      "payment_label_id": "pl-visa-4417",
+      "segments": [
+        {
+          "segment_id": "seg-11",
+          "slice_index": 0,
+          "listing_id": "PA301-2027-02-22",
+          "op_flight_id": "op-PA301-2027-02-22",
+          "flight_number": "PA301",
+          "marketing_carrier": "PA",
+          "operating_carrier": "PA",
+          "operating_number": "PA301",
+          "origin": "HBC",
+          "destination": "CVL",
+          "booked_departs_at": "2027-02-22T13:40:00-07:00",
+          "booked_arrives_at": "2027-02-22T16:54:00-06:00",
+          "fare_brand": "standard",
+          "fare": {
+            "base_cents": 26467,
+            "tax_cents": 3265
+          },
+          "status": "active",
+          "ics_sequence": 0,
+          "added_at": "2027-02-14T12:00:00-07:00",
+          "replaced_by": null
+        }
+      ],
+      "tickets": [
+        {
+          "ticket_number": "QKTQNF-1",
+          "traveler_id": "trv-4",
+          "traveler": {
+            "first_name": "Grace",
+            "last_name": "Okafor",
+            "date_of_birth": "1991-02-08",
+            "known_traveler_number": "KT5520931",
+            "person_id": null
+          },
+          "status": "booked",
+          "issued_at": "2027-02-14T12:00:00-07:00",
+          "seats": {},
+          "checked_bags": 0,
+          "services": [],
+          "checkins": {},
+          "corrections": []
+        }
+      ],
+      "hold": null,
+      "ticketed_at": "2027-02-14T12:00:00-07:00",
+      "booking": {
+        "preview_id": null,
+        "quote": {
+          "kind": "booking",
+          "trip_type": "one_way",
+          "fare_brand": "standard",
+          "fare_brand_name": "Standard",
+          "traveler_ids": [
+            "trv-4"
+          ],
+          "slices": [
+            {
+              "slice_index": 0,
+              "legs": [
+                {
+                  "listing_id": "PA301-2027-02-22",
+                  "op_flight_id": "op-PA301-2027-02-22",
+                  "departs_at": "2027-02-22T13:40:00-07:00",
+                  "arrives_at": "2027-02-22T16:54:00-06:00",
+                  "fare": {
+                    "base_cents": 26467,
+                    "tax_cents": 3265
+                  }
+                }
+              ]
+            }
+          ],
+          "per_traveler": {
+            "base_cents": 26467,
+            "tax_cents": 3265,
+            "total_cents": 29732
+          },
+          "total_cents": 29732,
+          "credit_applied": [],
+          "card_cents": 29732,
+          "payment_label_id": "pl-visa-4417",
+          "payment_display": "Visa ending 4417"
+        }
+      },
+      "charges": [
+        {
+          "charge_id": "QKTQNF-C1",
+          "kind": "booking",
+          "amount_cents": 29732,
+          "payment_label_id": "pl-visa-4417",
+          "at": "2027-02-14T12:00:00-07:00",
+          "receipt_id": "QKTQNF-R1",
+          "request_id": "req-43-bookings-confirm"
+        }
+      ],
+      "refunds": [],
+      "receipts": [
+        {
+          "receipt_id": "QKTQNF-R1",
+          "kind": "booking",
+          "issued_at": "2027-02-14T12:00:00-07:00",
+          "flights": [
+            {
+              "flight_number": "PA301",
+              "origin": "HBC",
+              "destination": "CVL",
+              "departs_at": "2027-02-22T13:40:00-07:00",
+              "operated_by": null
+            }
+          ],
+          "lines": [
+            {
+              "label": "Fare (Standard) - Grace Okafor",
+              "amount_cents": 26467
+            },
+            {
+              "label": "Taxes and fees - Grace Okafor",
+              "amount_cents": 3265
+            }
+          ],
+          "total_cents": 29732,
+          "paid_by": [
+            {
+              "method": "card",
+              "payment_label_id": "pl-visa-4417",
+              "display": "Visa ending 4417",
+              "amount_cents": 29732
+            }
+          ],
+          "request_id": "req-43-bookings-confirm"
+        }
+      ],
+      "credit_uses": [],
+      "alerts": {
+        "flight_delayed": true,
+        "gate_changed": true
+      },
+      "external_ref": null,
+      "split_from": null,
+      "history": [
+        {
+          "at": "2027-02-14T12:00:00-07:00",
+          "action": "booked",
+          "request_id": "req-43-bookings-confirm"
+        }
+      ]
+    }
+  ],
+  "credits": [
+    {
+      "credit_id": "tc-1",
+      "amount_cents": 19985,
+      "currency": "USD",
+      "issued_at": "2026-03-10T12:00:00-07:00",
+      "expires_at": "2027-03-10T12:00:00-07:00",
+      "source_trip_id": "trip-4VSGDE",
+      "traveler_id": "trv-1",
+      "reason": "Canceled trip 4VSGDE",
+      "request_id": "req-12-cancel-confirm"
+    },
+    {
+      "credit_id": "tc-2",
+      "amount_cents": 23425,
+      "currency": "USD",
+      "issued_at": "2026-09-01T09:30:00-07:00",
+      "expires_at": "2027-09-01T10:30:00-06:00",
+      "source_trip_id": "trip-Q4BMDN",
+      "traveler_id": "trv-2",
+      "reason": "Canceled trip Q4BMDN",
+      "request_id": "req-25-cancel-confirm"
+    }
+  ],
+  "previews": [],
+  "offers": [],
+  "offer_index": [],
+  "notifications": [],
+  "flight_state": {},
+  "event_log": [],
+  "counters": {
+    "traveler": 4,
+    "preview": 10,
+    "trip": 8,
+    "segment": 11,
+    "notification": 10,
+    "credit": 2,
+    "service": 2
+  }
+}

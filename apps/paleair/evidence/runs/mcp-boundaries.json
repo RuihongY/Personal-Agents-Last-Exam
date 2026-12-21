@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "app": "paleair 1.0.0",
+  "run": "paleair-mcp-1928c946",
+  "final_clock": "2027-02-22T19:40:00-07:00",
+  "version": {
+    "epoch": 4,
+    "revision": 18
+  },
+  "checks": [
+    "The 2025-2026 dataset in data/ passes env.validate_bundle and loads with env.load_seed (54 trips)",
+    "examples/task-data passes env.validate_bundle",
+    "examples/task-data loads with env.load_seed",
+    "Agent discovers 33 PaleAir tools and no env.* operation",
+    "Agent cannot move the clock (permission_denied)",
+    "flights.search from HBC to PNR on 2027-02-23 lists PA216 with a Standard fare",
+    "fares.get and bookings.preview quote the price the search showed",
+    "A Mastercard booking is on hold, nothing charged",
+    "At 89:59 minutes the hold still reads on_hold",
+    "At 90 minutes the bank approval reads ticketed with its charge",
+    "env.advance_time wrote no business record (raw trip unchanged, hold kept)",
+    "The exported derive function gives graders the read status from the raw snapshot",
+    "An event dated before the App clock is rejected",
+    "A stale expected_version is refused",
+    "A rejected business call changes neither data nor version",
+    "One second before 24 hours the cancellation is free and refunds the card",
+    "At 24 hours the Standard fare rule applies instead",
+    "Infra applies a schedule change with an offer",
+    "One second before expires_at the offer is open",
+    "At expires_at accepting the offer is rejected",
+    "One second before the window opens check-in is rejected",
+    "At 24 hours before departure check-in commits",
+    "One second before departure the coupons read booked",
+    "At departure the checked-in traveler reads flown and the other no_show",
+    "The clock cannot move backwards"
+  ]
+}

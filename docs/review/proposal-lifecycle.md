@@ -7,7 +7,7 @@ One PR carries the proposal, implementation and validation through to final acce
 ## Reviewer workflow
 
 1. Review the proposal in **Files changed**. Submit comments or **Request changes**, and let the author revise it in the same PR.
-2. When the plan is sound, post `/approve-plan <commit-sha>` as a new PR conversation comment. Use the full current 40-character commit SHA from the PR's **Commits** tab. This records the exact proposal you reviewed. If processing is delayed, the reviewed commit must still be an ancestor of the current head and the proposal file must be identical; changed proposals require a new review. Final implementation acceptance always requires the current head SHA.
+2. When the plan is sound, post `/approve-plan <commit-sha>` as a new PR conversation comment. Use the full current 40-character commit SHA from the PR's **Commits** tab. This records the exact proposal you reviewed. Until the bot records approval, the reviewed commit must remain an ancestor of the current head and the proposal file must be identical. Final implementation acceptance always requires the current head SHA.
 3. The bot records the reviewer, approval time, approved commit and proposal content, then adds `plan-approved`. The PR stays open. GitHub's **Approve** button alone does not advance the plan stage.
 4. The author implements the agreed scope in the same PR and supplies runnable code, tests and evidence. Final implementation approval is separate from design approval.
 5. A maintainer verifies the implementation, records acceptance for the current commit, submits the final GitHub approval, and manually merges once all required checks pass.
@@ -31,15 +31,31 @@ Post one command per new conversation comment, outside code fences or quotations
 
 Evidence should link to the reproducible run report, logs or validation attachments, including the commands and versions used. An HTTPS link is an index to evidence, not proof that its content is correct; reviewers must inspect and reproduce the relevant results.
 
-Changing the approved proposal file requires another design review. Keep routine progress and implementation links in PR comments or the PR description so they do not silently alter the approved scope. Reapproval does not reset the original delivery deadline. Any new commit invalidates final implementation acceptance, so submit and accept the new commit before merging.
+**One plan approval per PR.** Once the bot records approval, update the same proposal file in the same Track during implementation. Routine edits need no further approval. Describe substantial changes such as a different task goal, scoring rule or core App workflow in the PR and include evidence for the revised behavior. Reviewers compare the new scope against the approved version during implementation review. Use **Request changes** for outstanding work. Only an explicit `/revoke-plan` withdraws approval.
 
-Commands are recovered from immutable PR comments in chronological order. The automation writers share a serialized queue that can retain up to 100 waiting runs. Hourly recovery revisits recently updated PRs and a rotating shard of older PRs, covering every open PR daily. Maintainers can use **Actions → Proposal lifecycle → Run workflow**, optionally supplying comma-separated PR numbers, to reconcile immediately. Comment history remains the durable recovery source if the queue fills or an API call fails.
+The bot retains the approved version, first approval date, deadline and first delivery record. Proposal edits or a new commit after submission move work to `in-progress` until the author submits the current commit and its evidence. A maintainer must accept that same version before merge. A missing, unreadable, renamed or extra proposal, or a Track mismatch, blocks delivery until corrected.
 
-Repeated approval of an unchanged plan preserves implementation progress, final acceptance and the existing deadline. New approval and submission records use the original command timestamp, not the delayed processing time. Existing deadlines remain unchanged. Historical commands older than an already processed decision cannot undo that decision.
+For older PRs marked `plan-needs-review` after edits, run **Proposal lifecycle** with the affected PR numbers. Reconciliation uses the active approval in the trusted bot record. Leave `recover_rejected` off. Labels, a historic approval date and a GitHub review alone cannot restore a revoked or missing approval.
+
+Commands are recovered from immutable PR comments in chronological order. The automation writers share a serialized queue that can retain up to 100 waiting runs. Scheduled recovery uses durable audit records on trusted contribution checks rather than the wall-clock hour: it prioritizes missing or changed-head gates and recent activity, while reserving capacity for the least recently attempted heads. Every PR sharing a head is reconciled together. Delayed or missed schedules therefore do not permanently skip a numeric shard. Maintainers can use **Actions → Proposal lifecycle → Run workflow**, optionally supplying up to 50 comma-separated PR numbers, to reconcile immediately. Comment history remains the durable recovery source if the queue fills or an API call fails.
+
+Repeated approval of an active plan preserves implementation progress, final acceptance and the existing deadline. New approval and submission records use the original command timestamp, not the delayed processing time. Existing deadlines remain unchanged. Historical commands older than an already processed decision cannot undo that decision.
 
 For the November automation incident, maintainers can select explicit PR numbers and enable **recover_rejected**. This revalidates only legacy SHA-mismatch or missing-plan rejections using live permissions, commit ancestry and identical proposal content, and annotates recovered bot responses. It does not bypass scope, authorship, evidence, CI or final acceptance requirements. Unrelated rejections are not replayed.
 
 Rate-limit failures report quota/reset and request identifiers without tokens or response bodies. Short limits and transient read failures receive bounded retries. Incomplete work fails visibly and remains eligible for recovery; uncertain writes are not blindly repeated. The proposal index caches unchanged display records, while lifecycle authority and merge checks always use live state.
+
+## Recovery and health checks
+
+GitHub may block a workflow before any runner starts. In particular, public repositories need an explicit event policy for the two trusted `pull_request_target` metadata workflows. The narrowly scoped policy definitions and installation procedure live in [`.github/actions-policies/`](../../.github/actions-policies/README.md). Workflow settings are independent of repository code, so changing YAML or passing unit tests alone does not repair a platform policy failure.
+
+The **Proposal automation health** workflow runs independently with read-only permissions. It reports startup failures, missing or inconsistent current-head contribution checks and commit statuses, missing review ownership, and stale recovery/index execution in its run summary and JSON artifact. A matching `pending` status and `action_required` check mean human review or implementation is still required; they are not a broken gate. Submitted reviews count as review ownership even after GitHub clears the outstanding request. The health check does not post comments, approve proposals, change labels, or merge PRs.
+
+Recovery audit records distinguish a completed reconciliation from an unsuccessful attempt. Only a fully reconciled head group receives a successful audit marker; an error can record a retry attempt for fair scheduling without claiming that recovery succeeded. Approval remains derived from authenticated reviewer commands and the reviewed proposal content, never from these scheduling records.
+
+After an incident, inspect the health report and dispatch lifecycle recovery for the affected current PRs in batches of at most 50. Verify the resulting gate and reviewer ownership rather than asking contributors to resubmit or make empty commits. A design-only PR should remain open and pending. Fix metadata errors reported by recovery separately; do not suppress them or manually mark the contribution gate successful. Confirm a subsequent real PR event starts both metadata workflows before declaring the event-policy problem resolved.
+
+To exercise the scheduled recovery path immediately, dispatch **Proposal lifecycle** with `scheduled_scan=true` and leave `pr_numbers` blank. This runs the same bounded selection used by cron and records actual audit progress. Explicit PR numbers and a bounded scan are mutually exclusive. A successful manual scan can verify recovery logic and writes, but cannot by itself verify the `pull_request_target` event policy.
 
 ## Environment first-version deadline
 
@@ -60,7 +76,7 @@ When no first version has been submitted by the deadline, the bot adds `v1-overd
 
 The `contribution-ready` check is supplied by the trusted default-branch lifecycle workflow. Labels and ordinary comments cannot make it pass. For an Environment or Task contribution, it requires:
 
-1. Exactly one completed proposal and a recorded approval matching its current content.
+1. Exactly one completed proposal at the approved path in the same Track, with an active plan approval. Review changes since approval before accepting the implementation.
 2. Implementation changes under `apps/` for Environment or `lifepacks/<package>/` for Task, rather than only a proposal, screenshots or documentation. LifePack tasks live at `lifepacks/<package>/tasks/<task-id>/`; the package also owns its manifest and evidence. The legacy root `tasks/` remains recognized so older contributions cannot bypass review.
 3. An implementation submission and maintainer acceptance for the exact current commit, each linked to evidence. Acceptance must be non-author except for the explicit DavidZWZ owner exception.
 4. For Environment contributions, successful `public-runtime (18)`, `public-runtime (22)` and `base-runtime-compatibility` checks for that commit. Missing, failed, skipped or stale checks do not pass. Task validation currently requires maintainer review of the task's submitted harness results; this gate does not claim to run a universal Task evaluator.

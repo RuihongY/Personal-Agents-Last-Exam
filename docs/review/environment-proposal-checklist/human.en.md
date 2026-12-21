@@ -56,7 +56,7 @@ When judging H4.2, use [the evidence contract](../../submission-evidence.md): pl
 
 Template: §4 License and external dependencies: the license for code and assets, what is hosted instead of redistributed, and how run-time services are replayed or controlled.
 
-- [ ] H5.1 Nothing in the data or assets looks risky to publish: sources, brand use and licenses all hold up. (D6.3)
+- [ ] H5.1 Sources, brand use and licenses support publication. Apply the [field-level guidance](../../submission-evidence.md#public-facts-and-private-fields). Keep permitted public business facts, synthesize private data and redact personal details in screenshots. (D6.3)
 - [ ] H5.2 The replay or stand-in plan for any outside service is believable, so runs will not depend on the live internet. (D7.1)
 
 **Recommendation** (tick one; it does not approve or merge the PR)

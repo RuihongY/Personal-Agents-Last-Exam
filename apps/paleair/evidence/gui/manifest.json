@@ -1,0 +1,651 @@
+{
+  "schema": "paleair.gui-screenshots.v1",
+  "captured_at": "2026-12-16T21:03:11.870Z",
+  "app": {
+    "id": "paleair",
+    "version": "1.0.0",
+    "commit": "941e367d240264361b09fd13accbc33a3e2bb41d",
+    "uncommitted_changes": true
+  },
+  "host": "runtime/web/server.cjs",
+  "runtime": "1.6.0",
+  "browser": "chromium 141.0.7390.37",
+  "node": "v22.24.0",
+  "run": {
+    "name": "gui-screenshots",
+    "registry": "apps/paleair.registry.json",
+    "virtual_now": "2027-02-15T08:00:00-07:00",
+    "account": "seed account (synthetic travelers trv-1 to trv-4, payment labels pl-*)"
+  },
+  "script": "apps/paleair/scripts/gui-screenshots.cjs",
+  "problems": [],
+  "shots": [
+    {
+      "file": "home-phone.png",
+      "page": "home",
+      "state": "Home: book, my trips, flight status",
+      "route": "/",
+      "viewport": {
+        "name": "phone",
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "file": "home-narrow.png",
+      "page": "home",
+      "state": "Home: book, my trips, flight status",
+      "route": "/",
+      "viewport": {
+        "name": "narrow",
+        "width": 768,
+        "height": 1024
+      }
+    },
+    {
+      "file": "home-desktop.png",
+      "page": "home",
+      "state": "Home: book, my trips, flight status",
+      "route": "/",
+      "viewport": {
+        "name": "desktop",
+        "width": 1280,
+        "height": 900
+      }
+    },
+    {
+      "file": "results-phone.png",
+      "page": "results",
+      "state": "Flight results, Harbor City to Pine Ridge, one traveler",
+      "route": "/flights?from=HBC&to=PNR&depart=2027-02-20&travelers=1",
+      "viewport": {
+        "name": "phone",
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "file": "results-narrow.png",
+      "page": "results",
+      "state": "Flight results, Harbor City to Pine Ridge, one traveler",
+      "route": "/flights?from=HBC&to=PNR&depart=2027-02-20&travelers=1",
+      "viewport": {
+        "name": "narrow",
+        "width": 768,
+        "height": 1024
+      }
+    },
+    {
+      "file": "results-desktop.png",
+      "page": "results",
+      "state": "Flight results, Harbor City to Pine Ridge, one traveler",
+      "route": "/flights?from=HBC&to=PNR&depart=2027-02-20&travelers=1",
+      "viewport": {
+        "name": "desktop",
+        "width": 1280,
+        "height": 900
+      }
+    },
+    {
+      "file": "results-details-phone.png",
+      "page": "results-details",
+      "state": "Flight results with the first flight's details open",
+      "route": "/flights?from=HBC&to=PNR&depart=2027-02-20&travelers=1",
+      "viewport": {
+        "name": "phone",
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "file": "results-details-narrow.png",
+      "page": "results-details",
+      "state": "Flight results with the first flight's details open",
+      "route": "/flights?from=HBC&to=PNR&depart=2027-02-20&travelers=1",
+      "viewport": {
+        "name": "narrow",
+        "width": 768,
+        "height": 1024
+      }
+    },
+    {
+      "file": "results-details-desktop.png",
+      "page": "results-details",
+      "state": "Flight results with the first flight's details open",
+      "route": "/flights?from=HBC&to=PNR&depart=2027-02-20&travelers=1",
+      "viewport": {
+        "name": "desktop",
+        "width": 1280,
+        "height": 900
+      }
+    },
+    {
+      "file": "results-compare-phone.png",
+      "page": "results-compare",
+      "state": "Compare fare types dialog",
+      "route": "/flights?from=HBC&to=PNR&depart=2027-02-20&travelers=1",
+      "viewport": {
+        "name": "phone",
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "file": "results-compare-narrow.png",
+      "page": "results-compare",
+      "state": "Compare fare types dialog",
+      "route": "/flights?from=HBC&to=PNR&depart=2027-02-20&travelers=1",
+      "viewport": {
+        "name": "narrow",
+        "width": 768,
+        "height": 1024
+      }
+    },
+    {
+      "file": "results-compare-desktop.png",
+      "page": "results-compare",
+      "state": "Compare fare types dialog",
+      "route": "/flights?from=HBC&to=PNR&depart=2027-02-20&travelers=1",
+      "viewport": {
+        "name": "desktop",
+        "width": 1280,
+        "height": 900
+      }
+    },
+    {
+      "file": "review-phone.png",
+      "page": "review",
+      "state": "Review trip and pay, fare chosen, Visa selected, price reviewed",
+      "route": "/book/review?from=HBC&to=PNR&depart=2027-02-22&travelers=1&brand=standard&out=PA214-2027-02-22",
+      "viewport": {
+        "name": "phone",
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "file": "review-narrow.png",
+      "page": "review",
+      "state": "Review trip and pay, fare chosen, Visa selected, price reviewed",
+      "route": "/book/review?from=HBC&to=PNR&depart=2027-02-22&travelers=1&brand=standard&out=PA214-2027-02-22",
+      "viewport": {
+        "name": "narrow",
+        "width": 768,
+        "height": 1024
+      }
+    },
+    {
+      "file": "review-desktop.png",
+      "page": "review",
+      "state": "Review trip and pay, fare chosen, Visa selected, price reviewed",
+      "route": "/book/review?from=HBC&to=PNR&depart=2027-02-22&travelers=1&brand=standard&out=PA214-2027-02-22",
+      "viewport": {
+        "name": "desktop",
+        "width": 1280,
+        "height": 900
+      }
+    },
+    {
+      "file": "confirmation-phone.png",
+      "page": "confirmation",
+      "state": "Confirmation after a ticketed purchase",
+      "route": "/trips/trip-GWGA9X/confirmation",
+      "viewport": {
+        "name": "phone",
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "file": "confirmation-narrow.png",
+      "page": "confirmation",
+      "state": "Confirmation after a ticketed purchase",
+      "route": "/trips/trip-GWGA9X/confirmation",
+      "viewport": {
+        "name": "narrow",
+        "width": 768,
+        "height": 1024
+      }
+    },
+    {
+      "file": "confirmation-desktop.png",
+      "page": "confirmation",
+      "state": "Confirmation after a ticketed purchase",
+      "route": "/trips/trip-GWGA9X/confirmation",
+      "viewport": {
+        "name": "desktop",
+        "width": 1280,
+        "height": 900
+      }
+    },
+    {
+      "file": "trips-phone.png",
+      "page": "trips",
+      "state": "My trips: upcoming trips",
+      "route": "/trips",
+      "viewport": {
+        "name": "phone",
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "file": "trips-narrow.png",
+      "page": "trips",
+      "state": "My trips: upcoming trips",
+      "route": "/trips",
+      "viewport": {
+        "name": "narrow",
+        "width": 768,
+        "height": 1024
+      }
+    },
+    {
+      "file": "trips-desktop.png",
+      "page": "trips",
+      "state": "My trips: upcoming trips",
+      "route": "/trips",
+      "viewport": {
+        "name": "desktop",
+        "width": 1280,
+        "height": 900
+      }
+    },
+    {
+      "file": "trip-details-phone.png",
+      "page": "trip-details",
+      "state": "Trip details: round trip, two travelers, outbound delayed 50 minutes, gate B7",
+      "route": "/trips/trip-T8VV42",
+      "viewport": {
+        "name": "phone",
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "file": "trip-details-narrow.png",
+      "page": "trip-details",
+      "state": "Trip details: round trip, two travelers, outbound delayed 50 minutes, gate B7",
+      "route": "/trips/trip-T8VV42",
+      "viewport": {
+        "name": "narrow",
+        "width": 768,
+        "height": 1024
+      }
+    },
+    {
+      "file": "trip-details-desktop.png",
+      "page": "trip-details",
+      "state": "Trip details: round trip, two travelers, outbound delayed 50 minutes, gate B7",
+      "route": "/trips/trip-T8VV42",
+      "viewport": {
+        "name": "desktop",
+        "width": 1280,
+        "height": 900
+      }
+    },
+    {
+      "file": "trip-correction-phone.png",
+      "page": "trip-correction",
+      "state": "Trip details with the ticket correction form open",
+      "route": "/trips/trip-T8VV42",
+      "viewport": {
+        "name": "phone",
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "file": "trip-correction-narrow.png",
+      "page": "trip-correction",
+      "state": "Trip details with the ticket correction form open",
+      "route": "/trips/trip-T8VV42",
+      "viewport": {
+        "name": "narrow",
+        "width": 768,
+        "height": 1024
+      }
+    },
+    {
+      "file": "trip-correction-desktop.png",
+      "page": "trip-correction",
+      "state": "Trip details with the ticket correction form open",
+      "route": "/trips/trip-T8VV42",
+      "viewport": {
+        "name": "desktop",
+        "width": 1280,
+        "height": 900
+      }
+    },
+    {
+      "file": "trip-split-phone.png",
+      "page": "trip-split",
+      "state": "Trip details with the split booking form open",
+      "route": "/trips/trip-T8VV42",
+      "viewport": {
+        "name": "phone",
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "file": "trip-split-narrow.png",
+      "page": "trip-split",
+      "state": "Trip details with the split booking form open",
+      "route": "/trips/trip-T8VV42",
+      "viewport": {
+        "name": "narrow",
+        "width": 768,
+        "height": 1024
+      }
+    },
+    {
+      "file": "trip-split-desktop.png",
+      "page": "trip-split",
+      "state": "Trip details with the split booking form open",
+      "route": "/trips/trip-T8VV42",
+      "viewport": {
+        "name": "desktop",
+        "width": 1280,
+        "height": 900
+      }
+    },
+    {
+      "file": "seats-phone.png",
+      "page": "seats",
+      "state": "Seats for the outbound flight",
+      "route": "/trips/trip-T8VV42/seats",
+      "viewport": {
+        "name": "phone",
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "file": "seats-narrow.png",
+      "page": "seats",
+      "state": "Seats for the outbound flight",
+      "route": "/trips/trip-T8VV42/seats",
+      "viewport": {
+        "name": "narrow",
+        "width": 768,
+        "height": 1024
+      }
+    },
+    {
+      "file": "seats-desktop.png",
+      "page": "seats",
+      "state": "Seats for the outbound flight",
+      "route": "/trips/trip-T8VV42/seats",
+      "viewport": {
+        "name": "desktop",
+        "width": 1280,
+        "height": 900
+      }
+    },
+    {
+      "file": "change-phone.png",
+      "page": "change",
+      "state": "Change flight: flights on the booked date for the outbound flight",
+      "route": "/trips/trip-T8VV42/change",
+      "viewport": {
+        "name": "phone",
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "file": "change-narrow.png",
+      "page": "change",
+      "state": "Change flight: flights on the booked date for the outbound flight",
+      "route": "/trips/trip-T8VV42/change",
+      "viewport": {
+        "name": "narrow",
+        "width": 768,
+        "height": 1024
+      }
+    },
+    {
+      "file": "change-desktop.png",
+      "page": "change",
+      "state": "Change flight: flights on the booked date for the outbound flight",
+      "route": "/trips/trip-T8VV42/change",
+      "viewport": {
+        "name": "desktop",
+        "width": 1280,
+        "height": 900
+      }
+    },
+    {
+      "file": "change-preview-phone.png",
+      "page": "change-preview",
+      "state": "Change flight: price of the change previewed",
+      "route": "/trips/trip-T8VV42/change",
+      "viewport": {
+        "name": "phone",
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "file": "change-preview-narrow.png",
+      "page": "change-preview",
+      "state": "Change flight: price of the change previewed",
+      "route": "/trips/trip-T8VV42/change",
+      "viewport": {
+        "name": "narrow",
+        "width": 768,
+        "height": 1024
+      }
+    },
+    {
+      "file": "change-preview-desktop.png",
+      "page": "change-preview",
+      "state": "Change flight: price of the change previewed",
+      "route": "/trips/trip-T8VV42/change",
+      "viewport": {
+        "name": "desktop",
+        "width": 1280,
+        "height": 900
+      }
+    },
+    {
+      "file": "cancel-phone.png",
+      "page": "cancel",
+      "state": "Cancel trip: refund reviewed before canceling",
+      "route": "/trips/trip-T8VV42/cancel",
+      "viewport": {
+        "name": "phone",
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "file": "cancel-narrow.png",
+      "page": "cancel",
+      "state": "Cancel trip: refund reviewed before canceling",
+      "route": "/trips/trip-T8VV42/cancel",
+      "viewport": {
+        "name": "narrow",
+        "width": 768,
+        "height": 1024
+      }
+    },
+    {
+      "file": "cancel-desktop.png",
+      "page": "cancel",
+      "state": "Cancel trip: refund reviewed before canceling",
+      "route": "/trips/trip-T8VV42/cancel",
+      "viewport": {
+        "name": "desktop",
+        "width": 1280,
+        "height": 900
+      }
+    },
+    {
+      "file": "offer-phone.png",
+      "page": "offer",
+      "state": "PaleAir's offer after a schedule change",
+      "route": "/trips/trip-ZMYSS8/offer",
+      "viewport": {
+        "name": "phone",
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "file": "offer-narrow.png",
+      "page": "offer",
+      "state": "PaleAir's offer after a schedule change",
+      "route": "/trips/trip-ZMYSS8/offer",
+      "viewport": {
+        "name": "narrow",
+        "width": 768,
+        "height": 1024
+      }
+    },
+    {
+      "file": "offer-desktop.png",
+      "page": "offer",
+      "state": "PaleAir's offer after a schedule change",
+      "route": "/trips/trip-ZMYSS8/offer",
+      "viewport": {
+        "name": "desktop",
+        "width": 1280,
+        "height": 900
+      }
+    },
+    {
+      "file": "checkin-phone.png",
+      "page": "checkin",
+      "state": "Check-in open for tomorrow morning's flight",
+      "route": "/trips/trip-58QACU/checkin",
+      "viewport": {
+        "name": "phone",
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "file": "checkin-narrow.png",
+      "page": "checkin",
+      "state": "Check-in open for tomorrow morning's flight",
+      "route": "/trips/trip-58QACU/checkin",
+      "viewport": {
+        "name": "narrow",
+        "width": 768,
+        "height": 1024
+      }
+    },
+    {
+      "file": "checkin-desktop.png",
+      "page": "checkin",
+      "state": "Check-in open for tomorrow morning's flight",
+      "route": "/trips/trip-58QACU/checkin",
+      "viewport": {
+        "name": "desktop",
+        "width": 1280,
+        "height": 900
+      }
+    },
+    {
+      "file": "checkin-done-phone.png",
+      "page": "checkin-done",
+      "state": "Check-in done, boarding pass ready",
+      "route": "/trips/trip-58QACU/checkin",
+      "viewport": {
+        "name": "phone",
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "file": "checkin-done-narrow.png",
+      "page": "checkin-done",
+      "state": "Check-in done, boarding pass ready",
+      "route": "/trips/trip-58QACU/checkin",
+      "viewport": {
+        "name": "narrow",
+        "width": 768,
+        "height": 1024
+      }
+    },
+    {
+      "file": "checkin-done-desktop.png",
+      "page": "checkin-done",
+      "state": "Check-in done, boarding pass ready",
+      "route": "/trips/trip-58QACU/checkin",
+      "viewport": {
+        "name": "desktop",
+        "width": 1280,
+        "height": 900
+      }
+    },
+    {
+      "file": "status-phone.png",
+      "page": "status",
+      "state": "Flight status of a delayed flight with a new gate",
+      "route": "/status?flight=PA214&date=2027-02-20",
+      "viewport": {
+        "name": "phone",
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "file": "status-narrow.png",
+      "page": "status",
+      "state": "Flight status of a delayed flight with a new gate",
+      "route": "/status?flight=PA214&date=2027-02-20",
+      "viewport": {
+        "name": "narrow",
+        "width": 768,
+        "height": 1024
+      }
+    },
+    {
+      "file": "status-desktop.png",
+      "page": "status",
+      "state": "Flight status of a delayed flight with a new gate",
+      "route": "/status?flight=PA214&date=2027-02-20",
+      "viewport": {
+        "name": "desktop",
+        "width": 1280,
+        "height": 900
+      }
+    },
+    {
+      "file": "account-phone.png",
+      "page": "account",
+      "state": "Account: saved travelers, payment, credits, notices",
+      "route": "/account",
+      "viewport": {
+        "name": "phone",
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "file": "account-narrow.png",
+      "page": "account",
+      "state": "Account: saved travelers, payment, credits, notices",
+      "route": "/account",
+      "viewport": {
+        "name": "narrow",
+        "width": 768,
+        "height": 1024
+      }
+    },
+    {
+      "file": "account-desktop.png",
+      "page": "account",
+      "state": "Account: saved travelers, payment, credits, notices",
+      "route": "/account",
+      "viewport": {
+        "name": "desktop",
+        "width": 1280,
+        "height": 900
+      }
+    }
+  ]
+}

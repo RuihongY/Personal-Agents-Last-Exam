@@ -1,0 +1,113 @@
+[
+  {
+    "url": "https://www.united.com/en/us/fly/travel/inflight/basic-economy.html",
+    "collected_at": "2026-12-08T18:15:07Z",
+    "page_sha256": "7c7dfcce5750007a27b5c20e4cd0832deb8ba87b3459e2112123566de925b91d",
+    "values": {
+      "basic.carry_on": "personal item only on domestic flights",
+      "basic.gate_check_fee_cents": 7500,
+      "basic.seat_selection": "assigned by the airline before boarding",
+      "basic.changes_allowed": false,
+      "basic.cancel_within_24_hours": "full refund",
+      "basic.cancel_after_24_hours": "partial travel credit"
+    }
+  },
+  {
+    "url": "https://www.united.com/en/us/fly/travel/trip-planning/flexible-booking-options.html",
+    "collected_at": "2026-12-08T18:15:29Z",
+    "page_sha256": "832fd8cb2ea8eb84fe70fe7974279c8e7ecbf2b446bf56b096db11c85abed6ee",
+    "values": {
+      "economy.change_fee_cents": 0,
+      "economy.change_fee_waived_for": ["domestic U.S.", "U.S.-Mexico", "U.S.-Caribbean", "international flights that start in the U.S."],
+      "economy.change_pays_fare_difference": true,
+      "basic.changes_allowed": false,
+      "free_cancel.hours_after_booking": 24,
+      "free_cancel.min_days_before_departure": 7,
+      "free_cancel.whole_reservation_only": true
+    }
+  },
+  {
+    "url": "https://www.united.com/ual/en/us/fly/reservations/refunds/24-hour-booking-policy.html",
+    "collected_at": "2026-12-08T18:15:33Z",
+    "page_sha256": "35465173f99c5c190f045bdc0a4039a8c536a937649ca2592847282df8f33eed",
+    "values": {
+      "free_cancel.hours_after_booking": 24,
+      "free_cancel.whole_reservation_only": true,
+      "free_cancel.applies_to_basic": true
+    }
+  },
+  {
+    "url": "https://www.united.com/en/us/fly/company/schedule-change-policies.html",
+    "collected_at": "2026-12-08T18:15:36Z",
+    "page_sha256": "52f7d9bd931c7294bcfb8aab992506089e6ac8dd4aa575d438de72e5c8d0c3c0",
+    "values": {
+      "schedule_change.free_rebooking_min_change_minutes": 30,
+      "schedule_change.free_rebooking_window_hours": 24,
+      "schedule_change.refund": "on request when departure or arrival changes significantly or the same cabin is unavailable"
+    }
+  },
+  {
+    "url": "https://www.united.com/en/us/fly/travel/inflight/united-economy.html",
+    "collected_at": "2026-12-08T18:16:03Z",
+    "page_sha256": "eae0735ea220f325d16b95f2768dea3895072981de62d213de4c4db4c9e98483",
+    "values": {
+      "economy.seat_selection": "traveler chooses; preferred seats cost extra"
+    }
+  },
+  {
+    "url": "https://www.united.com/en/us/fly/travel/airport/airport-process.html",
+    "collected_at": "2026-12-08T18:17:26Z",
+    "page_sha256": "4f014f1743c5b9cdca99c1944638405143891a75b61c07de5aab71fd5e5734d9",
+    "values": {
+      "checkin.opens_hours_before": 24,
+      "checkin.closes_minutes_before_domestic_no_bags": 30,
+      "checkin.closes_minutes_before_domestic_with_bags": 45,
+      "checkin.closes_minutes_before_international": 60
+    }
+  },
+  {
+    "url": "https://www.united.com/en/us/checked-bag-fee-calculator/any-flights",
+    "collected_at": "2026-12-08T18:18:20Z",
+    "page_sha256": "a6478e97f5e796a4b2f303f48628da911145fa15ca7e0a8d29fb0c66dfc63fd5",
+    "values": {
+      "bags.query": "DEN to PDX, 2027-01-22, Economy",
+      "bags.first_cents": 5000,
+      "bags.first_prepaid_cents": 4500,
+      "bags.second_cents": 6000,
+      "bags.second_prepaid_cents": 5500,
+      "bags.third_or_more_cents": 20000,
+      "bags.basic_same_as_economy": true,
+      "bags.prepaid_min_hours_before": 24
+    }
+  },
+  {
+    "url": "https://www.united.com/en/us/fly/travel/refund-policy.html",
+    "collected_at": "2026-12-08T18:18:51Z",
+    "page_sha256": "1ecbd0bf0cce6fb64d8eae5ca88e8ce134b560f8fc19f7e66276c6e92b64e56f",
+    "values": {
+      "refund.significant_change_hours_domestic": 3,
+      "refund.significant_change_hours_international": 6,
+      "refund.on_cancellation": true
+    }
+  },
+  {
+    "url": "https://www.united.com/en/us/fly/travel/trip-planning/flight-change.html",
+    "collected_at": "2026-12-08T18:19:11Z",
+    "page_sha256": "076c3e92264d0eed3f0a369525aae149e5a37d79d3883c6b8fac4399581ef957",
+    "values": {
+      "change.other_flight_window_hours": 24,
+      "change.pays_fare_difference": true,
+      "cancel.outcome": "travel credit, or a refund where the fare allows"
+    }
+  },
+  {
+    "url": "https://www.united.com/en/us/fsr/choose-flights?f=DEN&t=PDX&d=2027-01-12&tt=1&sc=7&px=1&taxng=1&newHP=True&clm=7&st=bestmatches",
+    "collected_at": "2026-12-08T17:58:23Z",
+    "page_sha256": "61958dd73e3ac6a8684086422a7c9800c5ad028580c29399fec62ce196d5003f",
+    "values": {
+      "fare.basic": { "refundable": false, "changes": false, "seat_selection": "for a fee", "carry_on": false },
+      "fare.standard": { "refundable": false, "change_fee_cents": 0, "seat_selection": "included", "carry_on": true },
+      "fare.flexible": { "refundable": true, "change_fee_cents": 0, "seat_selection": "included", "carry_on": true }
+    }
+  }
+]

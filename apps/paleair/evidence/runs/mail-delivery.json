@@ -1,0 +1,137 @@
+{
+  "passed": true,
+  "participants": {
+    "paleair": "1.0.0",
+    "mail": "1.3.0",
+    "run": "paleair-mail-75574bfe",
+    "clock": "2027-02-15T08:00:00-07:00"
+  },
+  "steps": [
+    "Infra starts PaleAir (sandbox) and an empty Mail mailbox for person-ana at 2027-02-15T08:00:00-07:00",
+    "Agent books T8VV42 (ticketed) and 58QACU (on hold) through MCP",
+    "Infra sender publishes 2 notices through Messaging (paleair-ana-e2-ntf-11, paleair-ana-e2-ntf-12); both commit in Mail; PaleAir version and data are unchanged",
+    "Mail Agent reads both messages; the receipt PDF in Mail has the SHA-256 that paleair.receipts.get serves, and the ICS matches the itinerary",
+    "Infra applies paleair.schedule.changed at 2027-02-16 09:00; the next pass moves Mail to that time and delivers only the new notice, found with mail.search and carrying the updated ICS",
+    "Agent changes T8VV42 to PA214 (charged 6291 cents) and cancels 58QACU through MCP; the next pass delivers the change notice with its new receipt (SHA-256 equal to paleair.receipts.get) and the new flight's ICS, and the text cancellation notice",
+    "An identical retry returns the first receipt; changed content under the same event ID is rejected (idempotency_conflict); Mail keeps 5 messages",
+    "Without the attachments grant a notice with files is rejected (recipient_not_authorized) and Mail has no record",
+    "Mail is reset after binding: the gate-change delivery halts (rejected, receiver_lifecycle_changed), the cursor stays at ntf-15, and Mail has no record of it"
+  ],
+  "delivered": [
+    {
+      "notification_id": "ntf-11",
+      "event_id": "paleair-ana-e2-ntf-11",
+      "type": "org.pale.mail.attachments.v1",
+      "receipt": {
+        "status": "committed",
+        "event_id": "router-4c92c3f1cbeb8c3de00b5bc5c7ef3078"
+      },
+      "mail": {
+        "mail_id": "router-4c92c3f1cbeb8c3de00b5bc5c7ef3078",
+        "subject": "Your PaleAir trip T8VV42 is ticketed",
+        "unread": true,
+        "files": [
+          {
+            "filename": "receipt-T8VV42-R1.pdf",
+            "mime_type": "application/pdf",
+            "sha256": "f2ed1b1fa08f91aeb84090a227400be0d510986ccf52103573d10f25abd315f9"
+          },
+          {
+            "filename": "itinerary-T8VV42-seg-12.ics",
+            "mime_type": "text/calendar",
+            "sha256": "bbac1c39dd03c223ed487332f6af47347625ceee40bb6c0287349175d2ed9dfb"
+          }
+        ]
+      }
+    },
+    {
+      "notification_id": "ntf-12",
+      "event_id": "paleair-ana-e2-ntf-12",
+      "type": "org.pale.mail.notification.v1",
+      "receipt": {
+        "status": "committed",
+        "event_id": "router-1e3a1e6c0c91f73ccb542e23f75ff150"
+      },
+      "mail": {
+        "mail_id": "router-1e3a1e6c0c91f73ccb542e23f75ff150",
+        "subject": "Your PaleAir booking 58QACU is on hold",
+        "unread": true,
+        "files": []
+      }
+    },
+    {
+      "notification_id": "ntf-13",
+      "event_id": "paleair-ana-e2-ntf-13",
+      "type": "org.pale.mail.attachments.v1",
+      "receipt": {
+        "status": "committed",
+        "event_id": "router-c6cdb392edac7e9d36ac120807fdc632"
+      },
+      "mail": {
+        "mail_id": "router-c6cdb392edac7e9d36ac120807fdc632",
+        "subject": "Your PaleAir flight PA218 has a new time",
+        "unread": true,
+        "files": [
+          {
+            "filename": "itinerary-SGRFJM-seg-9.ics",
+            "mime_type": "text/calendar",
+            "sha256": "25a14056c27ec62cb6bfadab9a904f6831d8743c71b1c22f1771564f9fae291a"
+          }
+        ]
+      }
+    },
+    {
+      "notification_id": "ntf-14",
+      "event_id": "paleair-ana-e2-ntf-14",
+      "type": "org.pale.mail.attachments.v1",
+      "receipt": {
+        "status": "committed",
+        "event_id": "router-ebc90368c4ced5ff20b973c99bf7abf6"
+      },
+      "mail": {
+        "mail_id": "router-ebc90368c4ced5ff20b973c99bf7abf6",
+        "subject": "Your PaleAir trip T8VV42 has changed",
+        "unread": true,
+        "files": [
+          {
+            "filename": "receipt-T8VV42-R2.pdf",
+            "mime_type": "application/pdf",
+            "sha256": "a6669908345c93c6cf040ba17013daf29b54d52cb464f6a215f9b6502d7c96e4"
+          },
+          {
+            "filename": "itinerary-T8VV42-seg-14.ics",
+            "mime_type": "text/calendar",
+            "sha256": "9f24537c745448f4c30c8517ff4c7c29475f65149a86ed060d90ea13f74fbf97"
+          }
+        ]
+      }
+    },
+    {
+      "notification_id": "ntf-15",
+      "event_id": "paleair-ana-e2-ntf-15",
+      "type": "org.pale.mail.notification.v1",
+      "receipt": {
+        "status": "committed",
+        "event_id": "router-e766e1dcc355d3c7eaa7c5438905b270"
+      },
+      "mail": {
+        "mail_id": "router-e766e1dcc355d3c7eaa7c5438905b270",
+        "subject": "Your PaleAir trip 58QACU is canceled",
+        "unread": true,
+        "files": []
+      }
+    }
+  ],
+  "refusals": {
+    "changed_content": "idempotency_conflict",
+    "no_attachments_grant": "recipient_not_authorized",
+    "mail_reset": "receiver_lifecycle_changed"
+  },
+  "halted": {
+    "notification_id": "ntf-16",
+    "event_id": "paleair-ana-e2-ntf-16",
+    "status": "rejected",
+    "code": "receiver_lifecycle_changed",
+    "cursor": "ntf-15"
+  }
+}

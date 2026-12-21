@@ -1,0 +1,339 @@
+{
+  "schema_version": "pale.dataset.v1",
+  "dataset_id": "paleair-minimal",
+  "version": "2.0.0",
+  "description": "PaleAir fixture: an invented airline network whose schedule and fares are calibrated to values read from united.com in December 2026, a 14-day generated schedule and one account's trips, travel credits and saved travelers, written by running the App's own tools. Not a benchmark task.",
+  "record_source_ids": [
+    "generated",
+    "calibrated-network"
+  ],
+  "sources": [
+    {
+      "source_id": "generated",
+      "kind": "synthetic",
+      "description": "Invented people; past and upcoming trips booked, checked in and canceled through PaleAir's tools on a simulated clock. No real booking, payment or personal data.",
+      "uri": null,
+      "license": "MIT",
+      "usage": "permitted",
+      "collection": null,
+      "generation": {
+        "method": "scripted",
+        "tool": "scripts/build-fixture.cjs",
+        "tool_version": "2.0.0",
+        "seed": null,
+        "parameters": {
+          "schedule_start": "2027-02-15",
+          "schedule_days": 14,
+          "history_from": "2026-01-10"
+        }
+      }
+    },
+    {
+      "source_id": "calibrated-network",
+      "kind": "synthetic",
+      "description": "The invented PaleAir network fitted to the united.com anchor; all generated PaleAir flights are labeled synthetic. Each PaleAir route is paired with the sampled United route closest in distance and kind: its daily frequency, departure times and block time follow that route, and its Basic, Standard and Flex base fares are the median fares observed 21 or more days out, net of the 7.5 % tax and the $12.80 segment fee, scaled by distance where the pair differs. Advance-purchase multipliers are the geometric mean over routes of the fare at each lead time against 21 days out; fares vary by weekday as observed on one route over seven days, and by flight and date within the spread observed among a page's flights. The fare brands take United's published bag fees, change fee and 24-hour rule. Before November 2026 fares are the calibrated fares times a stated monthly level, since no past fares are published. The aircraft stay PaleAir's own.",
+      "uri": null,
+      "license": "MIT",
+      "usage": "permitted",
+      "collection": null,
+      "generation": {
+        "method": "fitted to the anchor by a script, then expanded into the schedule by the fixture generator",
+        "tool": "scripts/calibrate.cjs",
+        "tool_version": "1.0.0",
+        "seed": "paleair-anchor-2026-12",
+        "parameters": {
+          "anchor": "data/anchor/united-2026-12.json",
+          "output": "data/anchor/calibration.json",
+          "route_pairs": [
+            "HBC-PNR ~ DEN-PDX",
+            "HBC-CPM ~ DEN-SFO",
+            "HBC-LKS ~ DEN-ORD",
+            "HBC-SBY ~ DEN-EWR",
+            "HBC-MRK ~ DEN-BOS",
+            "HBC-NBR ~ DEN-BOS (scaled by distance)",
+            "HBC-CVL ~ DEN-STL",
+            "HBC-GLN ~ DEN-ICT",
+            "HBC-RDF ~ DEN-GJT",
+            "PNR-CPM ~ SFO-LAX",
+            "PNR-RDF ~ SFO-LAX (scaled by distance)",
+            "PNR-SBY ~ SFO-EWR",
+            "SBY-MRK ~ EWR-BOS",
+            "CVL-LKS ~ EWR-BOS (scaled by distance)",
+            "CVL-GLN ~ EWR-BOS (scaled by distance)",
+            "LKS-NBR ~ DEN-STL (scaled by distance)",
+            "HBC-ALV ~ DEN-FRA",
+            "ALV-ICL ~ SFO-LAX (scaled by distance)"
+          ],
+          "flights_per_day": 102,
+          "advance_percent_by_days_before": {
+            "21+": 100,
+            "7+": 133,
+            "3+": 171,
+            "0+": 171
+          },
+          "distance_elasticity": 0.386,
+          "weekday_percent_mon_to_sun": [
+            105,
+            89,
+            89,
+            98,
+            106,
+            98,
+            115
+          ],
+          "fare_spread_percent": 9,
+          "seat_spread_percent": 40,
+          "seasonal_fare_percent_by_month_before": {
+            "before": "2026-11-01",
+            "jan_to_dec": [
+              90,
+              88,
+              98,
+              96,
+              102,
+              112,
+              116,
+              106,
+              94,
+              97,
+              100,
+              104
+            ]
+          },
+          "labels": {
+            "real": "bts-ontime flight_state delay and cancellation updates loaded into data/seed.json (all fields observed)",
+            "mixed": "bts-ontime flights (filled-in fares, seats, aircraft placeholder, runtime gate) and united-anchor flights (filled-in seats, runtime gate, and unobserved fares on 290 flights)",
+            "synthetic": "generated PaleAir network flights and every person, booking and payment"
+          }
+        }
+      }
+    },
+    {
+      "source_id": "united-anchor",
+      "kind": "collected",
+      "description": "Observed flights loaded directly into data/seed.json (schedule.flights, labeled mixed) and used to calibrate the PaleAir network: public united.com pages read on 2026-12-08. 84 flight results pages on 18 routes for departures from 2026-12-09 to 2027-01-22 (one adult, one way, prices with taxes and fees), giving 589 nonstop flight observations, and 10 pages of published fees, time limits and rules. Values only (departure and arrival times, block minutes, flight numbers, aircraft, operating carrier, fares, fees and limits), each with its page URL, read time and the SHA-256 of the page HTML, in data/anchor/united-2026-12.json; the values as written while each page was open are in data/anchor/united-fsr-2026-12-08.txt and united-terms-2026-12-08.json. No page text, image, branding or account data is stored. Loaded flight records are labeled mixed because united.com flight results pages do not publish remaining seat counts (generated on all 589 flights) or gates (runtime default), and 290 of the 589 flights had no observed basic fare (113 showed no basic fare, 171 showed only the lowest economy fare on the results row, and 6 showed no fare, so missing brand fares are derived or populated from calibrated route fares); united.com publishes no past schedules or fares.",
+      "uri": "https://www.united.com",
+      "license": "Factual values only (times, prices, fees and limits); no united.com text, images or branding is stored or redistributed.",
+      "usage": "permitted",
+      "collection": {
+        "method": "Public pages read in one interactive session in a signed-out desktop Chrome window, operated page by page through a browser extension (no headless browser); consecutive page reads were spaced by a median of 40 seconds (range 5 seconds to 11.5 minutes; 30 of 89 gaps were under 30 seconds, 38 were 30 to 45 seconds, and 21 were over 45 seconds including pauses after errors); the flight results pages were read with data/anchor/extractor.js. No account, traveler or payment data was entered. Pages were read from 2026-12-08T17:58:23Z to 2026-12-08T19:14:39Z.",
+        "collected_at": "2026-12-08T17:58:23Z"
+      },
+      "generation": null
+    },
+    {
+      "source_id": "photo-hbc",
+      "kind": "reused",
+      "description": "Destination photo for HBC shown by the GUI: \"Callville Bay Marina (b29e7137-d88e-4280-9c8c-9ea23416e096).jpg\" by Andrew Cattoir, National Park Service (Lake Mead National Recreation Area), resized to 1200 x 800 (192868 bytes, SHA-256 3ad972e21a0df90fe20627630fc1c4ce912cc4616c1ece39be9af6d3af2de159), gui/public/photos/hbc.jpg. Houseboats and boats moored at a marina on a desert reservoir, with layered brown mountains under a partly cloudy sky behind.",
+      "uri": "https://commons.wikimedia.org/wiki/File:Callville_Bay_Marina_(b29e7137-d88e-4280-9c8c-9ea23416e096).jpg",
+      "license": "Public domain",
+      "usage": "permitted",
+      "collection": {
+        "method": "Downloaded one at a time from Wikimedia Commons, checked at full size for landmarks, text and airline markings, and resized.",
+        "collected_at": "2026-12-08T12:00:00Z"
+      },
+      "generation": null
+    },
+    {
+      "source_id": "photo-pnr",
+      "kind": "reused",
+      "description": "Destination photo for PNR shown by the GUI: \"Looking at Ridges (11407704306).jpg\" by Bureau of Land Management Oregon and Washington, resized to 1200 x 800 (192157 bytes, SHA-256 d1f8fe610dd0e54b8a6a01cc43657f05d56040334450897c731c9a49107e96e7), gui/public/photos/pnr.jpg. Layered, densely conifer-forested mountain ridges under a blue sky with a few clouds.",
+      "uri": "https://commons.wikimedia.org/wiki/File:Looking_at_Ridges_(11407704306).jpg",
+      "license": "Public domain",
+      "usage": "permitted",
+      "collection": {
+        "method": "Downloaded one at a time from Wikimedia Commons, checked at full size for landmarks, text and airline markings, and resized.",
+        "collected_at": "2026-12-08T12:00:00Z"
+      },
+      "generation": null
+    },
+    {
+      "source_id": "photo-cpm",
+      "kind": "reused",
+      "description": "Destination photo for CPM shown by the GUI: \"DuncansPoint3265.jpg\" by Stepheng3, resized to 1200 x 570 (185088 bytes, SHA-256 f500ad72900b04daca5da789b428c3b51407e65b0ccba25f8228f2f723471a03), gui/public/photos/cpm.jpg. A grassy, cliff-edged rocky headland jutting into calm blue-green Pacific water, with open ocean to the horizon.",
+      "uri": "https://commons.wikimedia.org/wiki/File:DuncansPoint3265.jpg",
+      "license": "Public domain",
+      "usage": "permitted",
+      "collection": {
+        "method": "Downloaded one at a time from Wikimedia Commons, checked at full size for landmarks, text and airline markings, and resized.",
+        "collected_at": "2026-12-08T12:00:00Z"
+      },
+      "generation": null
+    },
+    {
+      "source_id": "photo-rdf",
+      "kind": "reused",
+      "description": "Destination photo for RDF shown by the GUI: \"Navajo Nation, Hwy160 W, AZ 9-11 (15543224245).jpg\" by inkknife_2000, resized to 1200 x 1019 (198947 bytes, SHA-256 abfbabf47b38d6d39b74be6d9a5e9e661dc71f4c52752a7258ba6c192179a8f7), gui/public/photos/rdf.jpg. Red and cream sandstone cliffs and mesas rising above red slickrock and sagebrush flats under a bright sky with white clouds. Credited in the GUI.",
+      "uri": "https://commons.wikimedia.org/wiki/File:Navajo_Nation,_Hwy160_W,_AZ_9-11_(15543224245).jpg",
+      "license": "CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)",
+      "usage": "permitted",
+      "collection": {
+        "method": "Downloaded one at a time from Wikimedia Commons, checked at full size for landmarks, text and airline markings, and resized.",
+        "collected_at": "2026-12-08T12:00:00Z"
+      },
+      "generation": null
+    },
+    {
+      "source_id": "photo-cvl",
+      "kind": "reused",
+      "description": "Destination photo for CVL shown by the GUI: \"Historic Bluff Country Scenic Byway - Bluffs of the Root River Valley - NARA - 7719121.jpg\" by A. E. Crane, U.S. Department of Transportation, resized to 1200 x 798 (190563 bytes, SHA-256 fd5c72dd39a9abe52faeb4f8b873984a68b2171e73c076370585921fe436bacd), gui/public/photos/cvl.jpg. A green soybean field in a river valley floor bordered by trees, with wooded bluffs rising behind under a light cloudy sky.",
+      "uri": "https://commons.wikimedia.org/wiki/File:Historic_Bluff_Country_Scenic_Byway_-_Bluffs_of_the_Root_River_Valley_-_NARA_-_7719121.jpg",
+      "license": "Public domain",
+      "usage": "permitted",
+      "collection": {
+        "method": "Downloaded one at a time from Wikimedia Commons, checked at full size for landmarks, text and airline markings, and resized.",
+        "collected_at": "2026-12-08T12:00:00Z"
+      },
+      "generation": null
+    },
+    {
+      "source_id": "photo-gln",
+      "kind": "reused",
+      "description": "Destination photo for GLN shown by the GUI: \"Grassland in Flint Hills, Kansas (53662060097).jpg\" by Greg Kramos, U.S. Fish and Wildlife Service, resized to 1200 x 800 (193335 bytes, SHA-256 73f08e603342117a35440b656d4a132bb06cd2aa8024a423d398e2dfb7cbdcbd), gui/public/photos/gln.jpg. Tall green prairie grasses and wildflowers in the foreground with gently rolling green hills behind in soft evening light.",
+      "uri": "https://commons.wikimedia.org/wiki/File:Grassland_in_Flint_Hills,_Kansas_(53662060097).jpg",
+      "license": "Public domain",
+      "usage": "permitted",
+      "collection": {
+        "method": "Downloaded one at a time from Wikimedia Commons, checked at full size for landmarks, text and airline markings, and resized.",
+        "collected_at": "2026-12-08T12:00:00Z"
+      },
+      "generation": null
+    },
+    {
+      "source_id": "photo-lks",
+      "kind": "reused",
+      "description": "Destination photo for LKS shown by the GUI: \"Beach at Lake Superior Overlook (83254bde-3905-46f6-8ceb-c6d7415cc99b).jpeg\" by National Park Service, resized to 1000 x 750 (195600 bytes, SHA-256 7d9e3b34dac81aac70161c4234bb364a5b3a20c75dcb04a7be4df156506067cf), gui/public/photos/lks.jpg. A long pebble beach curving along clear blue lake water with small waves, backed by a line of pines and birches.",
+      "uri": "https://commons.wikimedia.org/wiki/File:Beach_at_Lake_Superior_Overlook_(83254bde-3905-46f6-8ceb-c6d7415cc99b).jpeg",
+      "license": "Public domain",
+      "usage": "permitted",
+      "collection": {
+        "method": "Downloaded one at a time from Wikimedia Commons, checked at full size for landmarks, text and airline markings, and resized.",
+        "collected_at": "2026-12-08T12:00:00Z"
+      },
+      "generation": null
+    },
+    {
+      "source_id": "photo-sby",
+      "kind": "reused",
+      "description": "Destination photo for SBY shown by the GUI: \"Great Head and Sand Beach across Newport Cove with a pine on the granite, Acadia National Park, Maine.jpg\" by Z3lvs, resized to 1200 x 884 (194106 bytes, SHA-256 8081c27f0ffd77d2a87d65cf11c9046aa32df5a6d89226ece710bbf6d62edbac), gui/public/photos/sby.jpg. Pink granite ledges and windswept pines overlooking a calm gray-blue bay with a low forested headland across the water.",
+      "uri": "https://commons.wikimedia.org/wiki/File:Great_Head_and_Sand_Beach_across_Newport_Cove_with_a_pine_on_the_granite,_Acadia_National_Park,_Maine.jpg",
+      "license": "CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en)",
+      "usage": "permitted",
+      "collection": {
+        "method": "Downloaded one at a time from Wikimedia Commons, checked at full size for landmarks, text and airline markings, and resized.",
+        "collected_at": "2026-12-08T12:00:00Z"
+      },
+      "generation": null
+    },
+    {
+      "source_id": "photo-mrk",
+      "kind": "reused",
+      "description": "Destination photo for MRK shown by the GUI: \"Hillside farmland in Lincoln Twp., Bedford Co., PA, Aug. 2024.jpg\" by Mr. Matté, resized to 1200 x 900 (197317 bytes, SHA-256 4c342ac7d8ee99a8628da63b7057f5cf2d2587121b7e5abe13d6feb3205e7aa9), gui/public/photos/mrk.jpg. A red barn and white farmhouse on a green hillside farm with a cornfield, wooded ridge behind and a curving rural road in the foreground. Credited in the GUI.",
+      "uri": "https://commons.wikimedia.org/wiki/File:Hillside_farmland_in_Lincoln_Twp.,_Bedford_Co.,_PA,_Aug._2024.jpg",
+      "license": "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)",
+      "usage": "permitted",
+      "collection": {
+        "method": "Downloaded one at a time from Wikimedia Commons, checked at full size for landmarks, text and airline markings, and resized.",
+        "collected_at": "2026-12-08T12:00:00Z"
+      },
+      "generation": null
+    },
+    {
+      "source_id": "photo-nbr",
+      "kind": "reused",
+      "description": "Destination photo for NBR shown by the GUI: \"Loyalsock Creek Panorama.JPG\" by Ruhrfisch, resized to 1200 x 930 (195228 bytes, SHA-256 7e66d47549a1c584add9effbee927adeed0a936edef8fb4022e5420610e0ed35), gui/public/photos/nbr.jpg. A calm creek bending through a deep wooded valley, with forested hillsides and a gravel bar, framed by overhanging branches. Credited in the GUI.",
+      "uri": "https://commons.wikimedia.org/wiki/File:Loyalsock_Creek_Panorama.JPG",
+      "license": "CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/)",
+      "usage": "permitted",
+      "collection": {
+        "method": "Downloaded one at a time from Wikimedia Commons, checked at full size for landmarks, text and airline markings, and resized.",
+        "collected_at": "2026-12-08T12:00:00Z"
+      },
+      "generation": null
+    },
+    {
+      "source_id": "photo-alv",
+      "kind": "reused",
+      "description": "Destination photo for ALV shown by the GUI: \"Golden cliffs (Almograve).jpg\" by Hteixeira, resized to 1200 x 900 (193722 bytes, SHA-256 1a2554049ecc9742d922c5525363f58d83e06c2d008234e88b5a1d94332ef198), gui/public/photos/alv.jpg. Eroded golden and cream sandstone sea cliffs with low scrub above a deep blue Atlantic under a clear warm sky. Credited in the GUI.",
+      "uri": "https://commons.wikimedia.org/wiki/File:Golden_cliffs_(Almograve).jpg",
+      "license": "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)",
+      "usage": "permitted",
+      "collection": {
+        "method": "Downloaded one at a time from Wikimedia Commons, checked at full size for landmarks, text and airline markings, and resized.",
+        "collected_at": "2026-12-08T12:00:00Z"
+      },
+      "generation": null
+    },
+    {
+      "source_id": "photo-icl",
+      "kind": "reused",
+      "description": "Destination photo for ICL shown by the GUI: \"Atlantic coast of Sao Miguel island - Azores - panoramio.jpg\" by Sergey Ashmarin, resized to 1200 x 785 (196709 bytes, SHA-256 d25739ecdf707438d02d8da05fa159454f96bcd73b1626951363b9d578f5f6c1), gui/public/photos/icl.jpg. Bright green pastures and grassy volcanic cones running down to the sea under a cloudy sky. Credited in the GUI.",
+      "uri": "https://commons.wikimedia.org/wiki/File:Atlantic_coast_of_Sao_Miguel_island_-_Azores_-_panoramio.jpg",
+      "license": "CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)",
+      "usage": "permitted",
+      "collection": {
+        "method": "Downloaded one at a time from Wikimedia Commons, checked at full size for landmarks, text and airline markings, and resized.",
+        "collected_at": "2026-12-08T12:00:00Z"
+      },
+      "generation": null
+    },
+    {
+      "source_id": "photo-a220",
+      "kind": "reused",
+      "description": "Photo of the Airbus A220-300 shown by the GUI: \"Airbus A220-300.jpg\" by Romain COUPY, resized to 1200 x 800 (84442 bytes, SHA-256 e1bbd277a6c60768b5224591b8056c41ec21392eb9b8c5d14abc26e40c1036ed), gui/public/photos/a220.jpg. An Airbus A220-300 in Airbus house livery (white with dark blue tail and 'AIRBUS A220-300' titles) climbing against a clear blue sky. Credited in the GUI.",
+      "uri": "https://commons.wikimedia.org/wiki/File:Airbus_A220-300.jpg",
+      "license": "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)",
+      "usage": "permitted",
+      "collection": {
+        "method": "Downloaded one at a time from Wikimedia Commons, checked at full size for landmarks, text and airline markings, and resized.",
+        "collected_at": "2026-12-08T12:00:00Z"
+      },
+      "generation": null
+    },
+    {
+      "source_id": "photo-a321neo",
+      "kind": "reused",
+      "description": "Photo of the Airbus A321neo shown by the GUI: \"D-AVXB - Airbus A321 NEO - Airbus (48929182187).jpg\" by Dylan Agbagni, resized to 1200 x 800 (117973 bytes, SHA-256 f3aa97cda043f93a087ff4d8b389bb1ad038d85e77929f195c623a2ac9a1fab7), gui/public/photos/a321neo.jpg. Airbus A321neo test aircraft D-AVXB in Airbus 'neo' house livery on approach with gear down against a gray sky.",
+      "uri": "https://commons.wikimedia.org/wiki/File:D-AVXB_-_Airbus_A321_NEO_-_Airbus_(48929182187).jpg",
+      "license": "CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en)",
+      "usage": "permitted",
+      "collection": {
+        "method": "Downloaded one at a time from Wikimedia Commons, checked at full size for landmarks, text and airline markings, and resized.",
+        "collected_at": "2026-12-08T12:00:00Z"
+      },
+      "generation": null
+    },
+    {
+      "source_id": "photo-dash8",
+      "kind": "reused",
+      "description": "Photo of the De Havilland Dash 8-400 shown by the GUI: \"Bombardier Q400 at the MAKS-2011 (01).jpg\" by Doomych, resized to 1200 x 545 (115065 bytes, SHA-256 0cc67a160a8d4a5a414fb0c342554630b80a8667c34ee54e203dbc3524b5ae63), gui/public/photos/dash8.jpg. A De Havilland (Bombardier) Dash 8-400 parked on an air show apron, white with a blue cheatline and blue tail, under a cloudy blue sky.",
+      "uri": "https://commons.wikimedia.org/wiki/File:Bombardier_Q400_at_the_MAKS-2011_(01).jpg",
+      "license": "Public domain",
+      "usage": "permitted",
+      "collection": {
+        "method": "Downloaded one at a time from Wikimedia Commons, checked at full size for landmarks, text and airline markings, and resized.",
+        "collected_at": "2026-12-08T12:00:00Z"
+      },
+      "generation": null
+    }
+  ],
+  "transformations": [
+    "The schedule patterns and fares come from data/anchor/calibration.json, fitted to the united.com anchor by scripts/calibrate.cjs.",
+    "Temporary explicit flights for past dates are removed after booking; past trips keep their booked times.",
+    "Previews, notification records and the event log are cleared from the seed; ID counters are kept."
+  ],
+  "expected_counts": {
+    "records": 8,
+    "assets": 0
+  },
+  "quality_policy": {
+    "duplicate_records": "reject",
+    "duplicate_assets": "reject",
+    "missing_assets": "allow_declared"
+  },
+  "review": {
+    "status": "pending",
+    "reviewer": null,
+    "notes": "Automated checks do not replace human review of realism and variation, or of the reuse terms of the united.com values and the photographs."
+  }
+}

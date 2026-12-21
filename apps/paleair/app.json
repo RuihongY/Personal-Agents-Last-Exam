@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "app_id": "paleair",
+  "version": "1.0.0",
+  "core_api_version": "1.2.0",
+  "maintainer": {
+    "contact": "Repository issue / PR tagged app:paleair"
+  },
+  "license": "MIT",
+  "entrypoint": "plugin.cjs",
+  "service": "service.cjs",
+  "tools": "tools.json",
+  "schemas": {
+    "seed": "schemas/seed.schema.json",
+    "state": "schemas/state.schema.json",
+    "events": "schemas/events.schema.json"
+  },
+  "fixtures": {
+    "seed": "fixtures/minimal.json",
+    "binding": "fixtures/binding.json",
+    "policies": "fixtures/policies.json"
+  },
+  "dependencies": [],
+  "event_types": [
+    "paleair.seats.sold",
+    "paleair.fare.changed",
+    "paleair.schedule.changed",
+    "paleair.flight.delayed",
+    "paleair.flight.canceled",
+    "paleair.gate.changed",
+    "paleair.payment.verified",
+    "paleair.offer.issued",
+    "paleair.offer.expired",
+    "paleair.credit.expiring"
+  ],
+  "capabilities": {
+    "modes": [
+      "synthetic"
+    ],
+    "resources": true,
+    "ui": "none (MCP only)",
+    "real_delivery": false
+  },
+  "limitations": [
+    "Invented airline, airports and flights; no real booking, payment or airline system.",
+    "Receipts, boarding passes and itineraries are generated documents, not stored assets."
+  ],
+  "dataset": "contribution/dataset.json",
+  "resources": {
+    "catalog": "contribution/assets.catalog.json",
+    "directory": "assets"
+  },
+  "contribution": "contribution/contribution.json"
+}

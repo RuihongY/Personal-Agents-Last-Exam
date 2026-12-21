@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "initial_time": "2027-02-15T08:00:00-07:00",
+  "apps": [
+    {"app_id": "paleair", "version": "1.0.0", "path": "paleair"}
+  ]
+}

@@ -263,7 +263,7 @@ Guide: “A schema accepting a MIME string does not establish runtime support or
 
 #### D6.3 · Provenance, licenses, synthesis and missing data
 
-- **What to check:** Collected and synthetic data have provenance and licenses, and missing data has defined behavior.
+- **What to check:** Check provenance, licenses, missing-data behavior and the [field-level privacy plan](../../submission-evidence.md#public-facts-and-private-fields). Keep permitted public business names, locations and contacts, including small merchants. Check synthetic private fields and screenshot redaction separately.
 - **Look at:** §4 Data and image collection; Synthetic data and assets; License and external dependencies.
 - **✓ Approve:** Each source has provenance and reuse terms, synthetic data has a stated method, any reused brand assets have an explicit permitted basis, and the App’s behavior when data is missing is defined.
 - **◐ Partial approve:** Provenance and licenses are stated; missing-data behavior is not.

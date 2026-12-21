@@ -243,12 +243,11 @@ def progress(pr, changes_requested):
         return "Closed"
     if pr.get("draft"):
         return "Draft"
-    if changes_requested:
-        return "Changes requested"
+    # The review column reports change requests independently of delivery progress.
     for label, state in [("validation", "Validation"), ("in-progress", "Implementation"), ("plan-approved", "Plan approved")]:
         if label in labels(pr):
             return state
-    return "Design review"
+    return "Changes requested" if changes_requested else "Design review"
 
 
 def proposal_text(api, pr, kind):

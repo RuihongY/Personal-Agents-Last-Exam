@@ -1,0 +1,496 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:pale:paleair:events:1",
+  "anyOf": [
+    {
+      "type": "object",
+      "properties": {
+        "event_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "operation": {
+          "const": "paleair.seats.sold"
+        },
+        "payload": {
+          "type": "object",
+          "properties": {
+            "flight_id": {
+              "type": "string",
+              "pattern": "^op-[A-Z0-9]{2}\\d{1,4}-\\d{4}-\\d{2}-\\d{2}$"
+            },
+            "fare_brand": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+            },
+            "seats": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 500
+            }
+          },
+          "required": [
+            "flight_id",
+            "fare_brand",
+            "seats"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "event_id",
+        "at",
+        "operation",
+        "payload"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "event_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "operation": {
+          "const": "paleair.fare.changed"
+        },
+        "payload": {
+          "type": "object",
+          "properties": {
+            "flight_id": {
+              "type": "string",
+              "pattern": "^op-[A-Z0-9]{2}\\d{1,4}-\\d{4}-\\d{2}-\\d{2}$"
+            },
+            "fare_brand": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+            },
+            "base_fare_cents": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 10000000
+            }
+          },
+          "required": [
+            "flight_id",
+            "fare_brand",
+            "base_fare_cents"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "event_id",
+        "at",
+        "operation",
+        "payload"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "event_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "operation": {
+          "const": "paleair.schedule.changed"
+        },
+        "payload": {
+          "type": "object",
+          "properties": {
+            "flight_id": {
+              "type": "string",
+              "pattern": "^op-[A-Z0-9]{2}\\d{1,4}-\\d{4}-\\d{2}-\\d{2}$"
+            },
+            "new_departure": {
+              "type": "string",
+              "format": "date-time"
+            },
+            "new_arrival": {
+              "type": "string",
+              "format": "date-time"
+            },
+            "offer": {
+              "type": "object",
+              "properties": {
+                "offer_id": {
+                  "type": "string",
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+                },
+                "alternatives": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^[A-Z0-9]{2}\\d{1,4}-\\d{4}-\\d{2}-\\d{2}$"
+                  },
+                  "minItems": 0,
+                  "maxItems": 10
+                },
+                "expires_at": {
+                  "type": "string",
+                  "format": "date-time"
+                }
+              },
+              "required": [
+                "offer_id",
+                "alternatives",
+                "expires_at"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "flight_id",
+            "new_departure",
+            "new_arrival"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "event_id",
+        "at",
+        "operation",
+        "payload"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "event_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "operation": {
+          "const": "paleair.flight.delayed"
+        },
+        "payload": {
+          "type": "object",
+          "properties": {
+            "flight_id": {
+              "type": "string",
+              "pattern": "^op-[A-Z0-9]{2}\\d{1,4}-\\d{4}-\\d{2}-\\d{2}$"
+            },
+            "new_departure": {
+              "type": "string",
+              "format": "date-time"
+            },
+            "new_arrival": {
+              "type": "string",
+              "format": "date-time"
+            }
+          },
+          "required": [
+            "flight_id",
+            "new_departure",
+            "new_arrival"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "event_id",
+        "at",
+        "operation",
+        "payload"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "event_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "operation": {
+          "const": "paleair.flight.canceled"
+        },
+        "payload": {
+          "type": "object",
+          "properties": {
+            "flight_id": {
+              "type": "string",
+              "pattern": "^op-[A-Z0-9]{2}\\d{1,4}-\\d{4}-\\d{2}-\\d{2}$"
+            },
+            "offer": {
+              "type": "object",
+              "properties": {
+                "offer_id": {
+                  "type": "string",
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+                },
+                "alternatives": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^[A-Z0-9]{2}\\d{1,4}-\\d{4}-\\d{2}-\\d{2}$"
+                  },
+                  "minItems": 0,
+                  "maxItems": 10
+                },
+                "expires_at": {
+                  "type": "string",
+                  "format": "date-time"
+                }
+              },
+              "required": [
+                "offer_id",
+                "alternatives",
+                "expires_at"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "flight_id"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "event_id",
+        "at",
+        "operation",
+        "payload"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "event_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "operation": {
+          "const": "paleair.gate.changed"
+        },
+        "payload": {
+          "type": "object",
+          "properties": {
+            "flight_id": {
+              "type": "string",
+              "pattern": "^op-[A-Z0-9]{2}\\d{1,4}-\\d{4}-\\d{2}-\\d{2}$"
+            },
+            "gate": {
+              "type": "string",
+              "pattern": "^[A-Z0-9]{1,5}$"
+            }
+          },
+          "required": [
+            "flight_id",
+            "gate"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "event_id",
+        "at",
+        "operation",
+        "payload"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "event_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "operation": {
+          "const": "paleair.payment.verified"
+        },
+        "payload": {
+          "type": "object",
+          "properties": {
+            "payment_label_id": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+            },
+            "flight_id": {
+              "type": "string",
+              "pattern": "^op-[A-Z0-9]{2}\\d{1,4}-\\d{4}-\\d{2}-\\d{2}$"
+            }
+          },
+          "required": [
+            "payment_label_id"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "event_id",
+        "at",
+        "operation",
+        "payload"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "event_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "operation": {
+          "const": "paleair.offer.issued"
+        },
+        "payload": {
+          "type": "object",
+          "properties": {
+            "offer_id": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+            },
+            "flight_id": {
+              "type": "string",
+              "pattern": "^op-[A-Z0-9]{2}\\d{1,4}-\\d{4}-\\d{2}-\\d{2}$"
+            },
+            "alternatives": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^[A-Z0-9]{2}\\d{1,4}-\\d{4}-\\d{2}-\\d{2}$"
+              },
+              "minItems": 1,
+              "maxItems": 10
+            },
+            "expires_at": {
+              "type": "string",
+              "format": "date-time"
+            },
+            "listed_only": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "offer_id",
+            "flight_id",
+            "alternatives",
+            "expires_at"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "event_id",
+        "at",
+        "operation",
+        "payload"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "event_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "operation": {
+          "const": "paleair.offer.expired"
+        },
+        "payload": {
+          "type": "object",
+          "properties": {
+            "offer_id": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+            }
+          },
+          "required": [
+            "offer_id"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "event_id",
+        "at",
+        "operation",
+        "payload"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "event_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "operation": {
+          "const": "paleair.credit.expiring"
+        },
+        "payload": {
+          "type": "object",
+          "properties": {
+            "expires_before": {
+              "type": "string",
+              "format": "date-time"
+            }
+          },
+          "required": [
+            "expires_before"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "event_id",
+        "at",
+        "operation",
+        "payload"
+      ],
+      "additionalProperties": false
+    }
+  ]
+}

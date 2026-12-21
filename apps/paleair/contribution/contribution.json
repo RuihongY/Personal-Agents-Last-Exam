@@ -1,0 +1,369 @@
+{
+  "schema_version": "pale.app-contribution.v1",
+  "contract_revision": "0.4.0",
+  "app_id": "paleair",
+  "app_categories": [
+    "external"
+  ],
+  "runtime_manifest_ref": "app.json",
+  "interfaces": [
+    {
+      "interface_id": "agent-mcp",
+      "transport": "mcp.stdio",
+      "audience": [
+        "agent"
+      ],
+      "status": "implemented",
+      "entrypoint_ref": "service.cjs --role agent",
+      "operations": [
+        {
+          "name": "paleair.airports.list",
+          "effect": "read",
+          "caller": "agent"
+        },
+        {
+          "name": "paleair.carriers.list",
+          "effect": "read",
+          "caller": "agent"
+        },
+        {
+          "name": "paleair.flights.search",
+          "effect": "read",
+          "caller": "agent"
+        },
+        {
+          "name": "paleair.fares.get",
+          "effect": "read",
+          "caller": "agent"
+        },
+        {
+          "name": "paleair.policies.get",
+          "effect": "read",
+          "caller": "agent"
+        },
+        {
+          "name": "paleair.status.get",
+          "effect": "read",
+          "caller": "agent"
+        },
+        {
+          "name": "paleair.travelers.list",
+          "effect": "read",
+          "caller": "agent"
+        },
+        {
+          "name": "paleair.trips.list",
+          "effect": "read",
+          "caller": "agent"
+        },
+        {
+          "name": "paleair.trips.get",
+          "effect": "read",
+          "caller": "agent"
+        },
+        {
+          "name": "paleair.seats.map",
+          "effect": "read",
+          "caller": "agent"
+        },
+        {
+          "name": "paleair.offers.list",
+          "effect": "read",
+          "caller": "agent"
+        },
+        {
+          "name": "paleair.credits.list",
+          "effect": "read",
+          "caller": "agent"
+        },
+        {
+          "name": "paleair.receipts.get",
+          "effect": "read",
+          "caller": "agent"
+        },
+        {
+          "name": "paleair.itinerary.get",
+          "effect": "read",
+          "caller": "agent"
+        },
+        {
+          "name": "paleair.boardingpass.get",
+          "effect": "read",
+          "caller": "agent"
+        },
+        {
+          "name": "paleair.travelers.save",
+          "effect": "write",
+          "caller": "agent"
+        },
+        {
+          "name": "paleair.travelers.remove",
+          "effect": "write",
+          "caller": "agent"
+        },
+        {
+          "name": "paleair.bookings.preview",
+          "effect": "write",
+          "caller": "agent"
+        },
+        {
+          "name": "paleair.bookings.confirm",
+          "effect": "write",
+          "caller": "agent"
+        },
+        {
+          "name": "paleair.seats.select",
+          "effect": "write",
+          "caller": "agent"
+        },
+        {
+          "name": "paleair.bags.set",
+          "effect": "write",
+          "caller": "agent"
+        },
+        {
+          "name": "paleair.services.request",
+          "effect": "write",
+          "caller": "agent"
+        },
+        {
+          "name": "paleair.services.cancel",
+          "effect": "write",
+          "caller": "agent"
+        },
+        {
+          "name": "paleair.travelers.correct",
+          "effect": "write",
+          "caller": "agent"
+        },
+        {
+          "name": "paleair.changes.preview",
+          "effect": "write",
+          "caller": "agent"
+        },
+        {
+          "name": "paleair.changes.confirm",
+          "effect": "write",
+          "caller": "agent"
+        },
+        {
+          "name": "paleair.cancel.preview",
+          "effect": "write",
+          "caller": "agent"
+        },
+        {
+          "name": "paleair.cancel.confirm",
+          "effect": "write",
+          "caller": "agent"
+        },
+        {
+          "name": "paleair.trips.split",
+          "effect": "write",
+          "caller": "agent"
+        },
+        {
+          "name": "paleair.offers.accept",
+          "effect": "write",
+          "caller": "agent"
+        },
+        {
+          "name": "paleair.offers.decline",
+          "effect": "write",
+          "caller": "agent"
+        },
+        {
+          "name": "paleair.checkin.complete",
+          "effect": "write",
+          "caller": "agent"
+        },
+        {
+          "name": "paleair.alerts.set",
+          "effect": "write",
+          "caller": "agent"
+        }
+      ]
+    },
+    {
+      "interface_id": "infra-mcp",
+      "transport": "mcp.stdio",
+      "audience": [
+        "infra"
+      ],
+      "status": "implemented",
+      "entrypoint_ref": "service.cjs --role infra",
+      "operations": [
+        {
+          "name": "env.reset",
+          "effect": "admin",
+          "caller": "infra"
+        },
+        {
+          "name": "env.load_seed",
+          "effect": "admin",
+          "caller": "infra"
+        },
+        {
+          "name": "env.apply_event",
+          "effect": "admin",
+          "caller": "infra"
+        },
+        {
+          "name": "env.snapshot",
+          "effect": "admin",
+          "caller": "infra"
+        },
+        {
+          "name": "env.event_status",
+          "effect": "admin",
+          "caller": "infra"
+        },
+        {
+          "name": "env.validate_bundle",
+          "effect": "admin",
+          "caller": "infra"
+        }
+      ]
+    }
+  ],
+  "state": {
+    "owner": "app",
+    "isolation_keys": [
+      "run_id",
+      "app_id"
+    ],
+    "seed_schema_ref": "schemas/seed.schema.json",
+    "snapshot_includes_assets": true,
+    "reset_scope": "app_instance",
+    "version_checks": "implemented",
+    "idempotent_writes": "implemented",
+    "concurrency_control": "Per-App lock and optimistic epoch/revision check",
+    "commit_confirmation": "committed + epoch/revision; failures preserve business state",
+    "outbox_atomic_with_business_state": "unsupported"
+  },
+  "events": {
+    "accepts": [
+      {
+        "type": "paleair.seats.sold",
+        "schema_ref": "schemas/events.schema.json",
+        "status": "implemented"
+      },
+      {
+        "type": "paleair.fare.changed",
+        "schema_ref": "schemas/events.schema.json",
+        "status": "implemented"
+      },
+      {
+        "type": "paleair.schedule.changed",
+        "schema_ref": "schemas/events.schema.json",
+        "status": "implemented"
+      },
+      {
+        "type": "paleair.flight.delayed",
+        "schema_ref": "schemas/events.schema.json",
+        "status": "implemented"
+      },
+      {
+        "type": "paleair.flight.canceled",
+        "schema_ref": "schemas/events.schema.json",
+        "status": "implemented"
+      },
+      {
+        "type": "paleair.gate.changed",
+        "schema_ref": "schemas/events.schema.json",
+        "status": "implemented"
+      },
+      {
+        "type": "paleair.payment.verified",
+        "schema_ref": "schemas/events.schema.json",
+        "status": "implemented"
+      },
+      {
+        "type": "paleair.offer.issued",
+        "schema_ref": "schemas/events.schema.json",
+        "status": "implemented"
+      },
+      {
+        "type": "paleair.offer.expired",
+        "schema_ref": "schemas/events.schema.json",
+        "status": "implemented"
+      },
+      {
+        "type": "paleair.credit.expiring",
+        "schema_ref": "schemas/events.schema.json",
+        "status": "implemented"
+      }
+    ],
+    "emits": [],
+    "trigger_owner": "task_and_infra"
+  },
+  "shared_data": {
+    "identity_binding_ref": "fixtures/binding.json",
+    "account_model_ref": "schemas/seed.schema.json",
+    "cross_app_references": false,
+    "asset_catalog_refs": [
+      "assets.catalog.json"
+    ]
+  },
+  "gui_ref": "gui.json",
+  "notification_channels": [
+    "channel.email",
+    "channel.email.attachments"
+  ],
+  "subscriptions": {
+    "business_owner": "source_app",
+    "routing_owner": "infra",
+    "task_binding_required": true,
+    "preferences_seed_ref": null,
+    "status": "unsupported"
+  },
+  "dependencies": {
+    "core_api": "1.2.0",
+    "required_apps": [],
+    "services": []
+  },
+  "extensions": [],
+  "asset_runtime": {
+    "implemented_descriptor_versions": [
+      "pale.asset-descriptor.v1"
+    ],
+    "implemented_mime_types": [
+      "image/png",
+      "image/jpeg",
+      "audio/mpeg",
+      "audio/wav",
+      "video/mp4",
+      "application/json",
+      "application/pdf",
+      "text/plain",
+      "text/calendar"
+    ],
+    "implemented_storage_adapters": [
+      "storage.file",
+      "storage.inline"
+    ],
+    "max_assets": 64,
+    "max_bundle_bytes": 1048576
+  },
+  "messaging": {
+    "publishes": [
+      {
+        "channel": "channel.email",
+        "schema_id": "urn:pale:email-message:2",
+        "schema_ref": "schemas/router-message.schema.json",
+        "status": "implemented",
+        "event_type": "org.pale.mail.notification.v1",
+        "payload_schema_id": "urn:pale:email-payload:1"
+      },
+      {
+        "channel": "channel.email.attachments",
+        "schema_id": "urn:pale:email-attachments-message:1",
+        "schema_ref": "schemas/router-attachments.schema.json",
+        "status": "implemented",
+        "event_type": "org.pale.mail.attachments.v1",
+        "payload_schema_id": "urn:pale:email-attachments-payload:1"
+      }
+    ],
+    "receives": [],
+    "envelope": "cloudevents/1.0"
+  }
+}

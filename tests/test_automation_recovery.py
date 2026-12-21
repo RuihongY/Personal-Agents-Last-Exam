@@ -1,4 +1,5 @@
 """Recovery regressions for delayed commands and interrupted GitHub calls."""
+import base64
 import copy
 from datetime import datetime, timezone
 from email.message import Message
@@ -11,7 +12,7 @@ from urllib.error import HTTPError
 
 from scripts import proposal_lifecycle as life
 from scripts import sync_proposals as sync
-from test_proposal_lifecycle import pr, files, initial, approved, submitted, accepted, apply, HEAD, NEXT, BLOB, PATH, RULES
+from test_proposal_lifecycle import pr, files, initial, approved, submitted, accepted, apply, bot_comment, HEAD, NEXT, BLOB, NEW_BLOB, PATH, RULES
 
 
 def comment(n, body, actor="Jasonya"):
@@ -24,21 +25,25 @@ class MemoryAPI:
 
     def __init__(self, comments, head=HEAD):
         self.pr = pr(head={"sha": head})
+        self.files = files(True)
         self.comments = copy.deepcopy(comments)
         self.writes = []
         self.old_blob = BLOB
+        self.current_blob = BLOB
+        self.proposal = b"# Example proposal"
         self.ancestry = "ahead"
         self.permission = "read"
 
     def pages(self, path, **kwargs):
         if path.endswith("/pulls"):return [copy.deepcopy(self.pr)]
-        if path.endswith("/files"):return files(True)
+        if path.endswith("/files"):return copy.deepcopy(self.files)
         if path.endswith("/comments"):return copy.deepcopy(self.comments)
         if path.endswith("/timeline"):return [{"event": "review_requested", "requested_reviewer": {"login": "Jasonya"}}]
         raise AssertionError(path)
 
     def contents(self, path, ref):
-        return {"sha": BLOB if ref == self.pr["head"]["sha"] else self.old_blob, "encoding": "base64", "content": ""}
+        return {"sha": self.current_blob if ref == self.pr["head"]["sha"] else self.old_blob,
+                "encoding": "base64", "content": base64.b64encode(self.proposal).decode()}
 
     def request(self, path, method="GET", data=None):
         if method != "GET": self.writes.append((path, method, data))
@@ -109,7 +114,7 @@ class RecoveryTests(unittest.TestCase):
         self.assertEqual(api.state()["stage"], "validation")
         self.assertTrue(any("Recovered after" in c['body'] for c in api.comments))
 
-    def test_changed_proposal_or_unrelated_commit_never_inherits_approval(self):
+    def test_unrecorded_delayed_approval_still_requires_unchanged_proposal_and_ancestry(self):
         for option in ["changed", "unrelated", "no-permission"]:
             api = MemoryAPI([comment(1, "/approve-plan " + HEAD)], NEXT)
             if option == "changed":api.old_blob = "different"
@@ -117,6 +122,91 @@ class RecoveryTests(unittest.TestCase):
             if option == "no-permission":api.permission = "none"
             self.runner(api).reconcile({123})
             self.assertNotIn("approval", api.state(), option)
+
+    def test_reconcile_previously_flagged_plan_without_replaying_approval(self):
+        before = approved()
+        api = MemoryAPI([bot_comment(before)], NEXT)
+        api.current_blob = NEW_BLOB
+        api.pr["labels"] = [{"name": "plan-needs-review"}]
+        runner = self.runner(api)
+        runner.reconcile({123})
+        self.assertEqual({x["name"] for x in api.pr["labels"]}, {"plan-approved", "in-progress"})
+        self.assertEqual(api.state(), {**before, "repository": api.repository, "stage": "in-progress"})
+        self.assertIn(f"/compare/{HEAD}..{NEXT}", api.comments[0]["body"])
+        api.writes.clear()
+        runner.reconcile({123})
+        self.assertFalse(any("/labels" in p or "/comments" in p for p, _, _ in api.writes))
+
+    def test_blank_proposal_blocks_delivery_without_losing_the_baseline(self):
+        api = MemoryAPI([bot_comment(approved())], NEXT)
+        api.current_blob, api.proposal = NEW_BLOB, b"  "
+        self.runner(api).reconcile({123})
+        self.assertEqual(api.state()["approval"], approved()["approval"])
+        self.assertIn("Restore the proposal content", api.comments[0]["body"])
+        self.assertIn("pending", [data["state"] for path, _, data in api.writes if "/statuses/" in path])
+
+    def test_legacy_reapproval_after_submission_restores_implementation_only(self):
+        before = submitted()
+        del before["submission"]
+        before["stage"] = "plan-approved"
+        before["approval"].update(head_sha=NEXT, blob_sha=NEW_BLOB)
+        api = MemoryAPI([bot_comment(before)], NEXT)
+        api.current_blob = NEW_BLOB
+        self.runner(api).reconcile({123})
+        self.assertEqual(api.state(), {**before, "stage": "in-progress", "repository": api.repository})
+        self.assertEqual({x["name"] for x in api.pr["labels"]}, {"plan-approved", "in-progress"})
+
+    def test_extra_proposal_retains_approval_and_blocks_submission_until_corrected(self):
+        before = approved()
+        api = MemoryAPI([bot_comment(before)], NEXT)
+        api.pr["labels"] = [{"name": "plan-needs-review"}]
+        runner = self.runner(api)
+        api.files.append({"filename": "proposals/environment/extra.md", "status": "added"})
+        runner.reconcile({123})
+        self.assertEqual(api.state(), {**before, "stage": "in-progress", "repository": api.repository})
+        self.assertEqual({x["name"] for x in api.pr["labels"]}, {"plan-approved", "in-progress"})
+        self.assertIn("Exactly one completed proposal", api.comments[0]["body"])
+        self.assertIn("pending", [data["state"] for path, _, data in api.writes if "/statuses/" in path])
+        api.files.pop()
+        api.comments.append(comment(2, "/submit-implementation " + NEXT + " https://example.org/run", "author"))
+        runner.reconcile({123})
+        self.assertEqual(api.state()["stage"], "validation")
+        self.assertEqual(api.state()["approval"], before["approval"])
+
+    def test_recorded_approval_survives_content_changes_and_allows_current_delivery(self):
+        before = approved()
+        api = MemoryAPI([bot_comment(before),
+                         comment(2, "/start-implementation", "author"),
+                         comment(3, "/submit-implementation " + NEXT + " https://example.org/new-run", "author"),
+                         comment(4, "/accept-implementation " + NEXT + " https://example.org/new-review", "maintainer")], NEXT)
+        api.current_blob = NEW_BLOB
+        api.permission = "write"
+        self.runner(api).reconcile({123})
+        state = api.state()
+        self.assertEqual(state["processed"], [1, 2, 3, 4])
+        self.assertEqual(state["stage"], "ready-to-merge")
+        for key in ("approval", "first_approved_at", "environment_v1_due_at"):
+            self.assertEqual(state[key], before[key])
+        for key in ("submission", "acceptance"):
+            self.assertEqual((state[key]["head_sha"], state[key]["proposal_blob_sha"]), (NEXT, NEW_BLOB))
+        self.runner(api).reconcile({123})
+        self.assertEqual(api.state(), state)
+
+    def test_reconciliation_keeps_old_evidence_but_not_old_delivery_labels(self):
+        for before in (submitted(), accepted()):
+            with self.subTest(stage=before["stage"]):
+                api = MemoryAPI([bot_comment(before)], NEXT)
+                api.current_blob = NEW_BLOB
+                api.pr["labels"] = [{"name": x} for x in ("plan-approved", before["stage"])]
+                self.runner(api).reconcile({123})
+                state = api.state()
+                self.assertEqual({x["name"] for x in api.pr["labels"]}, {"plan-approved", "in-progress"})
+                for key in ("approval", "submission", "first_submission", "environment_v1_due_at"):
+                    self.assertEqual(state[key], before[key])
+                if "acceptance" in before:
+                    self.assertEqual(state["acceptance"], before["acceptance"])
+                statuses = [data for path, method, data in api.writes if "/statuses/" in path]
+                self.assertEqual(statuses[-1]["state"], "pending")
 
     def test_duplicate_start_does_not_revoke_final_acceptance(self):
         before = accepted()

@@ -17,6 +17,11 @@ on:
         description: 'PR numbers to reconcile, separated by commas. Blank reconciles all open PRs.'
         required: false
         type: string
+      scheduled_scan:
+        description: 'Run one bounded recovery batch using durable audit history. Leave PR numbers blank.'
+        required: false
+        type: boolean
+        default: false
       recover_rejected:
         description: 'Revalidate legacy SHA/order rejections for the selected PRs'
         required: false
@@ -54,5 +59,6 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PR_NUMBERS: ${{ inputs.pr_numbers }}
+          SCHEDULED_SCAN: ${{ inputs.scheduled_scan }}
           RECOVER_REJECTED: ${{ inputs.recover_rejected }}
         run: python3 scripts/proposal_lifecycle.py

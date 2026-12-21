@@ -1,0 +1,3476 @@
+{
+  "schema": "paleair.gui-demos.v1",
+  "captured_at": "2026-12-16T21:03:54.374Z",
+  "duration_seconds": 42,
+  "app": {
+    "id": "paleair",
+    "version": "1.0.0",
+    "commit": "941e367d240264361b09fd13accbc33a3e2bb41d",
+    "uncommitted_changes": true
+  },
+  "host": "runtime/web/server.cjs",
+  "runtime": "1.6.0",
+  "browser": "Chromium 141.0.7390.37",
+  "node": "v22.24.0",
+  "viewport": {
+    "width": 1280,
+    "height": 900
+  },
+  "jpeg_quality": 80,
+  "run": {
+    "name": "gui-demos",
+    "registry": "apps/paleair.registry.json",
+    "clock": "2027-02-15T08:00:00-07:00",
+    "clock_text": "Mon, Feb 15, 2027, 8:00 AM (Harbor City time)",
+    "account": "seed account (synthetic travelers trv-1 to trv-4, payment labels pl-*)"
+  },
+  "script": "apps/paleair/scripts/gui-demos.cjs",
+  "problems": [],
+  "workflows": [
+    {
+      "id": "w1",
+      "title": "Search and fare details",
+      "intro": "A person searches for flights, filters the results, opens a flight's details and compares the fare types.",
+      "setup": [
+        "The run starts on the home page, signed in with the run's access link. Nothing is booked in this workflow."
+      ],
+      "tests_file": "apps/paleair/tests/gui-browser.cjs",
+      "tests": [
+        "search form and page addresses: edge inputs give clear messages, never a broken page",
+        "interaction rules, booking: home tabs and facts, fare names, too few seats, a departing flight gone, choices locked while pricing",
+        "phone-sized screen: menu reachable, no sideways scrolling, booking works by touch"
+      ],
+      "steps": 8
+    },
+    {
+      "id": "w2",
+      "title": "Booking and the bank",
+      "intro": "A person reviews a fare, has PaleAir price it, and buys it with a Visa card that is charged at once. A second booking uses a Mastercard: the bank holds it until it approves, and only then is it ticketed and charged.",
+      "setup": [
+        "The page shows the flights for Tue, Feb 23, from Harbor City to Pine Ridge, for one traveler. The account has 11 trips.",
+        "Before the last step, Infra sold all but one Flex seat on PA218 on Feb 23 (event paleair.seats.sold)."
+      ],
+      "tests_file": "apps/paleair/tests/gui-browser.cjs",
+      "tests": [
+        "booking: a one-way Visa booking is ticketed, listed in My trips and identical over MCP",
+        "booking: a round trip for two with travel credit charges the card only the rest",
+        "bank hold: on hold, not ticketed and nothing charged, until a bank approval event tickets it on the open page",
+        "price and seats change while reviewing: the preview is dropped, a stale purchase charges nothing",
+        "two browsers race for the last seat: one booking, the other is refused with nothing charged",
+        "lost answers and double clicks: a purchase and a bag fee happen once",
+        "time passes: banks approve or holds are released, a canceled trip shows its credit, flown trips become past"
+      ],
+      "steps": 12
+    },
+    {
+      "id": "w3",
+      "title": "Manage a trip: details, bags and seats",
+      "intro": "A person opens a trip from My trips, adds checked bags and pays for them, and chooses and saves seats for two travelers. A reload shows the saved seats.",
+      "setup": [
+        "Trip T8VV42 was booked by the Agent: Ana Morales and Leo Morales, Harbor City to Pine Ridge on Sat, Feb 20 (PA214), returning Wed, Feb 24, PaleAir Standard, Visa ending 4417. Infra delayed PA214 by 50 minutes and moved it to gate B7.",
+        "The Agent also booked trip AKAK8M for another traveler, Teresa Morales, on the same flight, and trip UB9BCS for Grace Okafor in PaleAir Basic on Tue, Feb 23."
+      ],
+      "tests_file": "apps/paleair/tests/gui-browser.cjs",
+      "tests": [
+        "trip details: bags, services and notices; an agent writing at the same moment loses nothing",
+        "seats: the map marks window, middle and aisle; seats are chosen, swapped, and lost to another customer with a clear message",
+        "seats: a round trip keeps unsaved seats per flight; Basic fares and held bookings cannot choose seats",
+        "files: the receipt PDF and the calendar file download from trip details",
+        "trip details: ticket names corrected within PaleAir's limit, larger changes refused, and a booking split, with lost answers",
+        "account: travelers added, edited and removed with edge inputs; credits and notices match PaleAir; agents' changes show; section links"
+      ],
+      "steps": 12
+    },
+    {
+      "id": "w4",
+      "title": "Change and cancel, with travel credit",
+      "intro": "A person moves a trip to a cheaper flight and gets the difference back as travel credit. Then a trip booked weeks ago is canceled; after the free 24 hours, PaleAir Standard returns travel credit.",
+      "setup": [
+        "The Agent booked trip K9G6UP for Leo Morales on PA216, Fri, Feb 26 at 11:28 AM, PaleAir Standard, $291.60 charged to Visa ending 4417.",
+        "Trip SGRFJM comes with the synthetic account: Ana and Leo Morales, Harbor City to Pine Ridge on Mon, Feb 22 (PA218), returning Fri, Feb 26 (PA219), PaleAir Standard, ticketed on Mon, Feb 8, 2027. It cost $1,183.56 in fares and $45.00 for a checked bag."
+      ],
+      "tests_file": "apps/paleair/tests/gui-browser.cjs",
+      "tests": [
+        "change flight: search a new date, an itemized price that is charged or returned as credit, and every refusal explained",
+        "change flight: a round trip changes one flight; a stale preview and a lost answer charge once",
+        "cancel: free within 24 hours with credit restored, ending a hold, and an agent canceling first",
+        "time passes: the 24-hour window ends during a cancellation, each fare cancels by its rule, departed flights lock seats and changes",
+        "interaction rules, manage: an open offer named before paying, a codeshare twin is your flight, a canceled flight can be changed, drafts follow outside changes"
+      ],
+      "steps": 12
+    },
+    {
+      "id": "w5",
+      "title": "Disruption and PaleAir's offer",
+      "intro": "PaleAir moves a flight to a later time and offers other flights. The person reviews the offer and moves to another flight at no charge.",
+      "setup": [
+        "Trip ZMYSS8 was booked by the Agent: Grace Okafor on PA215, Pine Ridge to Harbor City, Sat, Feb 27 at 5:00 AM, PaleAir Standard. Infra then moved PA215 to 6:30 AM (event paleair.schedule.changed) with PaleAir's offer of-shots-1/ZMYSS8: PA217 at no charge.",
+        "For the last step, the Agent booked trip K8H6QM for Teresa Morales on PA215, Fri, Feb 26, and Infra moved that flight two hours later to 7:00 AM, with PaleAir's offer of PA217."
+      ],
+      "tests_file": "apps/paleair/tests/gui-browser.cjs",
+      "tests": [
+        "disruptions: a schedule change with an offer and a delay show on the open trip page",
+        "offers: a schedule change is kept or moved to another flight at no charge; a full flight and an agent answering first change nothing",
+        "offers: a canceled flight is refunded in full, a voluntary offer is declined once despite a lost answer, and odd addresses"
+      ],
+      "steps": 8
+    },
+    {
+      "id": "w6",
+      "title": "Check-in and flight status",
+      "intro": "A person checks in for tomorrow morning's flight and saves the boarding pass, then looks up the status of a delayed flight. A further delay then moves that flight's check-in window while its page is open.",
+      "setup": [
+        "Trip 58QACU was booked by the Agent: Teresa Morales on PA214, Tue, Feb 16 at 7:40 AM, with no seat chosen. The clock is Mon, Feb 15, 8:00 AM, so check-in is open.",
+        "The Agent also booked trip ZE9MB4 for Grace Okafor on the same flight. Trip T8VV42 (workflow W3) flies PA214 on Sat, Feb 20, delayed 50 minutes, gate B7."
+      ],
+      "tests_file": "apps/paleair/tests/gui-browser.cjs",
+      "tests": [
+        "check-in: travelers one at a time, a seat given at check-in, boarding passes, a window not yet open, an agent first and a lost answer",
+        "flight status: on time, delayed, new time, canceled and departed; gate changes and delays show on the open page; your flights; edge inputs"
+      ],
+      "steps": 9
+    }
+  ],
+  "steps": [
+    {
+      "workflow": "w1",
+      "n": 1,
+      "file": "w1-01-home.jpg",
+      "kind": "main",
+      "action": "Open the home page.",
+      "expected": "The \"Book a flight\" form, from Harbor City (HBC) to Pine Ridge (PNR), with a \"Find flights\" button.",
+      "observed": "Form \"Book a flight\": From HBC, To PNR, Depart 2027-02-22, Return 2027-02-25.",
+      "page": "/",
+      "mcp_calls": [
+        {
+          "tool": "paleair.airports.list",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.travelers.list",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.flights.search",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.policies.get",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.carriers.list",
+          "status": "ok"
+        }
+      ],
+      "agent_infra_writes": [],
+      "version_before": "1.9",
+      "version_after": "1.9",
+      "record": {
+        "unchanged": true,
+        "version": "1.9"
+      }
+    },
+    {
+      "workflow": "w1",
+      "n": 2,
+      "file": "w1-02-search.jpg",
+      "kind": "main",
+      "action": "Choose \"One-way\", set Depart to Feb 22, 2027, and choose \"Find flights\".",
+      "expected": "The flights page for Monday, February 22, 2027, with all 9 itineraries PaleAir sells that day, in order of departure.",
+      "observed": "Depart on: Monday, February 22, 2027. 9 of 9 itineraries shown, first PA214 at 7:40 AM.",
+      "page": "/flights?from=HBC&to=PNR&depart=2027-02-22&travelers=1",
+      "mcp_calls": [
+        {
+          "tool": "paleair.airports.list",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.travelers.list",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.flights.search",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.policies.get",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.flights.search",
+          "status": "ok"
+        }
+      ],
+      "agent_infra_writes": [],
+      "version_before": "1.9",
+      "version_after": "1.9",
+      "record": {
+        "unchanged": true,
+        "version": "1.9"
+      }
+    },
+    {
+      "workflow": "w1",
+      "n": 3,
+      "file": "w1-03-compare.jpg",
+      "kind": "main",
+      "action": "Choose \"Compare fare types\".",
+      "expected": "A dialog that compares Basic, Standard, Flex on changes, cancellation, seat selection and bags, in PaleAir's words.",
+      "observed": "Dialog \"Compare fare types\". Columns: Basic, Standard, Flex. Rows: Changes, Cancellation, Seat selection, Bags. Basic, Changes: \"Changes are not allowed; within 24 hours of ticketing the trip can still be canceled free.\"",
+      "page": "/flights?from=HBC&to=PNR&depart=2027-02-22&travelers=1",
+      "mcp_calls": [],
+      "agent_infra_writes": [],
+      "version_before": "1.9",
+      "version_after": "1.9",
+      "record": {
+        "unchanged": true,
+        "version": "1.9"
+      }
+    },
+    {
+      "workflow": "w1",
+      "n": 4,
+      "file": "w1-04-compare-close.jpg",
+      "kind": "edit",
+      "action": "Close the comparison (×).",
+      "expected": "The dialog closes. The flights page is as it was: same address, nothing chosen.",
+      "observed": "No dialog. 9 of 9 itineraries shown; address /flights?from=HBC&to=PNR&depart=2027-02-22&travelers=1.",
+      "page": "/flights?from=HBC&to=PNR&depart=2027-02-22&travelers=1",
+      "mcp_calls": [],
+      "agent_infra_writes": [],
+      "version_before": "1.9",
+      "version_after": "1.9",
+      "record": {
+        "unchanged": true,
+        "version": "1.9"
+      }
+    },
+    {
+      "workflow": "w1",
+      "n": 5,
+      "file": "w1-05-nonstop.jpg",
+      "kind": "main",
+      "action": "Set \"Stops\" to \"Nonstop only\".",
+      "expected": "Only the nonstops: 4 of 9 itineraries shown (PA214, PA216, PA218, PA220), still in order of departure.",
+      "observed": "Address has stops=nonstop. 4 of 9 itineraries shown: PA214, PA216, PA218, PA220, each marked \"Nonstop\".",
+      "page": "/flights?from=HBC&to=PNR&depart=2027-02-22&travelers=1&stops=nonstop",
+      "mcp_calls": [
+        {
+          "tool": "paleair.airports.list",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.travelers.list",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.flights.search",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.policies.get",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.flights.search",
+          "status": "ok"
+        }
+      ],
+      "agent_infra_writes": [],
+      "version_before": "1.9",
+      "version_after": "1.9",
+      "record": {
+        "unchanged": true,
+        "version": "1.9"
+      }
+    },
+    {
+      "workflow": "w1",
+      "n": 6,
+      "file": "w1-06-details.jpg",
+      "kind": "main",
+      "action": "Choose \"Details\" on PA214.",
+      "expected": "The flight's details open: Harbor City to Pine Ridge, operated by PaleAir, aircraft Airbus A321neo, flight time 3h 00m.",
+      "observed": "PA214 Harbor City (HBC) 7:40 AM → Pine Ridge (PNR) 9:40 AM Operated by PaleAir (United States) Aircraft Airbus A321neo Flight time 3h 00m",
+      "page": "/flights?from=HBC&to=PNR&depart=2027-02-22&travelers=1&stops=nonstop",
+      "mcp_calls": [
+        {
+          "tool": "paleair.flights.search",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.fares.get",
+          "status": "ok"
+        }
+      ],
+      "agent_infra_writes": [],
+      "version_before": "1.9",
+      "version_after": "1.9",
+      "record": {
+        "unchanged": true,
+        "version": "1.9"
+      }
+    },
+    {
+      "workflow": "w1",
+      "n": 7,
+      "file": "w1-07-same-airports.jpg",
+      "kind": "denied",
+      "action": "In the search bar, set To to Harbor City (HBC), the same as From, and choose \"Update\".",
+      "expected": "The search is not sent. The bar says \"Choose different airports for From and To.\" The results for HBC to PNR stay.",
+      "observed": "The search bar says: \"Choose different airports for From and To.\" The address still reads to=PNR and 4 of 9 itineraries are shown.",
+      "page": "/flights?from=HBC&to=PNR&depart=2027-02-22&travelers=1&stops=nonstop",
+      "mcp_calls": [],
+      "agent_infra_writes": [],
+      "version_before": "1.9",
+      "version_after": "1.9",
+      "record": {
+        "unchanged": true,
+        "version": "1.9"
+      }
+    },
+    {
+      "workflow": "w1",
+      "n": 8,
+      "file": "w1-08-sold-out.jpg",
+      "kind": "stale",
+      "action": "With the page open, Infra sells the last 6 Flex seats on PA218 (event paleair.seats.sold). The page re-reads PaleAir when the window gets focus.",
+      "expected": "The page does not keep the old fare: PA218's Flex fare now reads \"Sold out\" and cannot be chosen.",
+      "observed": "PA218, Flex: \"Sold out\", disabled. Standard on PA218 is still $293.03.",
+      "page": "/flights?from=HBC&to=PNR&depart=2027-02-22&travelers=1&stops=nonstop",
+      "mcp_calls": [
+        {
+          "tool": "paleair.flights.search",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.fares.get",
+          "status": "ok"
+        }
+      ],
+      "agent_infra_writes": [
+        {
+          "client": "infra",
+          "tool": "env.apply_event paleair.seats.sold",
+          "status": "committed"
+        }
+      ],
+      "version_before": "1.9",
+      "version_after": "1.10",
+      "record": {
+        "read": "paleair.flights.search HBC to PNR, 2027-02-22",
+        "fields": {
+          "PA218 Flex seats left": 0,
+          "PA218 Flex available": false
+        },
+        "version": "1.10"
+      }
+    },
+    {
+      "workflow": "w2",
+      "n": 1,
+      "file": "w2-01-choose-fare.jpg",
+      "kind": "main",
+      "action": "On the flights page, choose \"From $245.85 Standard\" on PA216 (11:28 AM).",
+      "expected": "The \"Review trip and pay\" page: PA216 (11:28 AM) in PaleAir Standard, the first saved traveler (Ana Morales) and Visa ending 4417 chosen, and a total of $245.85 before review.",
+      "observed": "Review trip and pay for PA216 (11:28 AM). Traveler: Ana Morales (chosen). Payment: Visa ending 4417 (chosen). Price per traveler $245.85; Travelers × 1; Total $245.85.",
+      "page": "/book/review?from=HBC&to=PNR&depart=2027-02-23&travelers=1&brand=standard&out=PA216-2027-02-23",
+      "mcp_calls": [
+        {
+          "tool": "paleair.airports.list",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.travelers.list",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.flights.search",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.policies.get",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.flights.search",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.credits.list",
+          "status": "ok"
+        }
+      ],
+      "agent_infra_writes": [],
+      "version_before": "1.10",
+      "version_after": "1.10",
+      "record": {
+        "unchanged": true,
+        "version": "1.10"
+      }
+    },
+    {
+      "workflow": "w2",
+      "n": 2,
+      "file": "w2-02-review-price.jpg",
+      "kind": "main",
+      "action": "Choose \"Review price\".",
+      "expected": "PaleAir prices the trip: fare and taxes per traveler, trip total $245.85, \"Charged to Visa ending 4417 $245.85\", and a \"Purchase\" button. Nothing is charged yet.",
+      "observed": "Fare per traveler $216.79; Taxes and fees per traveler $29.06; Travelers × 1; Trip total $245.85; Charged to Visa ending 4417 $245.85. Buttons: Purchase, Edit choices.",
+      "page": "/book/review?from=HBC&to=PNR&depart=2027-02-23&travelers=1&brand=standard&out=PA216-2027-02-23",
+      "mcp_calls": [
+        {
+          "tool": "paleair.bookings.preview",
+          "status": "committed"
+        }
+      ],
+      "agent_infra_writes": [],
+      "version_before": "1.10",
+      "version_after": "1.11",
+      "record": {
+        "read": "paleair.trips.list",
+        "fields": {
+          "trips": 11,
+          "new trips": 0
+        },
+        "version": "1.11"
+      }
+    },
+    {
+      "workflow": "w2",
+      "n": 3,
+      "file": "w2-03-edit-choices.jpg",
+      "kind": "edit",
+      "action": "Choose \"Edit choices\".",
+      "expected": "The reviewed price is dropped and \"Review price\" is offered again. Nothing is booked or charged.",
+      "observed": "\"Review price\" is back; no \"Purchase\" button. Price per traveler $245.85; Travelers × 1; Total $245.85.",
+      "page": "/book/review?from=HBC&to=PNR&depart=2027-02-23&travelers=1&brand=standard&out=PA216-2027-02-23",
+      "mcp_calls": [],
+      "agent_infra_writes": [],
+      "version_before": "1.11",
+      "version_after": "1.11",
+      "record": {
+        "read": "paleair.trips.list",
+        "fields": {
+          "new trips": 0
+        },
+        "unchanged": true,
+        "version": "1.11"
+      }
+    },
+    {
+      "workflow": "w2",
+      "n": 4,
+      "file": "w2-04-review-again.jpg",
+      "kind": "main",
+      "action": "Choose \"Review price\" again.",
+      "expected": "The same price: \"Charged to Visa ending 4417 $245.85\".",
+      "observed": "Fare per traveler $216.79; Taxes and fees per traveler $29.06; Travelers × 1; Trip total $245.85; Charged to Visa ending 4417 $245.85.",
+      "page": "/book/review?from=HBC&to=PNR&depart=2027-02-23&travelers=1&brand=standard&out=PA216-2027-02-23",
+      "mcp_calls": [
+        {
+          "tool": "paleair.bookings.preview",
+          "status": "committed"
+        }
+      ],
+      "agent_infra_writes": [],
+      "version_before": "1.11",
+      "version_after": "1.12",
+      "record": null
+    },
+    {
+      "workflow": "w2",
+      "n": 5,
+      "file": "w2-05-purchase-stale.jpg",
+      "kind": "stale",
+      "action": "Choose \"Purchase\". Before PaleAir gets it, Infra changes the Standard fare on PA216 (event paleair.fare.changed).",
+      "expected": "PaleAir refuses the purchase because the price changed (preview_stale). The page says so and offers \"Review price\" again. Nothing is booked or charged.",
+      "observed": "Price box: \"Prices, fees, schedule or status changed since the preview. Preview again.\" \"Review price\" is back.",
+      "page": "/book/review?from=HBC&to=PNR&depart=2027-02-23&travelers=1&brand=standard&out=PA216-2027-02-23",
+      "mcp_calls": [
+        {
+          "tool": "paleair.bookings.confirm",
+          "status": "stale_version"
+        },
+        {
+          "tool": "paleair.bookings.confirm",
+          "status": "preview_stale"
+        },
+        {
+          "tool": "paleair.flights.search",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.credits.list",
+          "status": "ok"
+        }
+      ],
+      "agent_infra_writes": [
+        {
+          "client": "infra",
+          "tool": "env.apply_event paleair.fare.changed",
+          "status": "committed"
+        }
+      ],
+      "version_before": "1.12",
+      "version_after": "1.13",
+      "record": {
+        "read": "paleair.trips.list",
+        "fields": {
+          "new trips": 0,
+          "trips on PA216-2027-02-23": 0
+        },
+        "version": "1.13"
+      }
+    },
+    {
+      "workflow": "w2",
+      "n": 6,
+      "file": "w2-06-review-new-price.jpg",
+      "kind": "main",
+      "action": "Choose \"Review price\".",
+      "expected": "PaleAir quotes the new fare: \"Charged to Visa ending 4417 $384.54\" instead of $245.85.",
+      "observed": "Fare per traveler $345.80; Taxes and fees per traveler $38.74; Travelers × 1; Trip total $384.54; Charged to Visa ending 4417 $384.54.",
+      "page": "/book/review?from=HBC&to=PNR&depart=2027-02-23&travelers=1&brand=standard&out=PA216-2027-02-23",
+      "mcp_calls": [
+        {
+          "tool": "paleair.bookings.preview",
+          "status": "committed"
+        }
+      ],
+      "agent_infra_writes": [],
+      "version_before": "1.13",
+      "version_after": "1.14",
+      "record": null
+    },
+    {
+      "workflow": "w2",
+      "n": 7,
+      "file": "w2-07-purchase.jpg",
+      "kind": "main",
+      "action": "Choose \"Purchase\".",
+      "expected": "The confirmation: \"Your trip is booked\", a confirmation number, and $384.54 charged to Visa ending 4417. The trip is ticketed.",
+      "observed": "Your trip is booked. Confirmation number GWGA9X. \"Your tickets are issued. You paid $384.54 with Visa ending 4417.\"",
+      "page": "/trips/trip-GWGA9X/confirmation",
+      "mcp_calls": [
+        {
+          "tool": "paleair.bookings.confirm",
+          "status": "committed"
+        },
+        {
+          "tool": "paleair.airports.list",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.travelers.list",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.flights.search",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.policies.get",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.trips.get",
+          "status": "ok"
+        }
+      ],
+      "agent_infra_writes": [],
+      "version_before": "1.14",
+      "version_after": "1.15",
+      "record": {
+        "read": "paleair.trips.get trip-GWGA9X",
+        "fields": {
+          "status": "ticketed",
+          "locator": "GWGA9X",
+          "flight": "PA216-2027-02-23",
+          "fare": "standard",
+          "traveler": "Ana Morales, ticket GWGA9X-1",
+          "paid": "$384.54",
+          "charges": "booking $384.54"
+        },
+        "version": "1.15"
+      }
+    },
+    {
+      "workflow": "w2",
+      "n": 8,
+      "file": "w2-08-mastercard-review.jpg",
+      "kind": "main",
+      "action": "On the review page for PaleAir Flex on PA214 on Thu, Feb 25 (one traveler), choose \"Mastercard ending 2210\", then \"Review price\".",
+      "expected": "\"Charged to Mastercard ending 2210 $318.77\" and a \"Purchase\" button.",
+      "observed": "Fare per traveler $284.62; Taxes and fees per traveler $34.15; Travelers × 1; Trip total $318.77; Charged to Mastercard ending 2210 $318.77.",
+      "page": "/book/review?from=HBC&to=PNR&depart=2027-02-25&travelers=1&brand=flex&out=PA214-2027-02-25",
+      "mcp_calls": [
+        {
+          "tool": "paleair.bookings.preview",
+          "status": "committed"
+        }
+      ],
+      "agent_infra_writes": [],
+      "version_before": "1.15",
+      "version_after": "1.16",
+      "record": null
+    },
+    {
+      "workflow": "w2",
+      "n": 9,
+      "file": "w2-09-hold.jpg",
+      "kind": "main",
+      "action": "Choose \"Purchase\".",
+      "expected": "\"Your booking is on hold: not ticketed yet\". The bank verifies the Mastercard first; nothing is charged.",
+      "observed": "Your booking is on hold: not ticketed yet. Confirmation number VLJWCA. \"Your seats and fare are held, but nothing is charged and no ticket is issued until the bank approves. If it has not approved by Tue, Feb 16 at 8:00 AM (Harbor City time), the booking is released and nothing is charged.\"",
+      "page": "/trips/trip-VLJWCA/confirmation",
+      "mcp_calls": [
+        {
+          "tool": "paleair.bookings.confirm",
+          "status": "committed"
+        },
+        {
+          "tool": "paleair.airports.list",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.travelers.list",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.flights.search",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.policies.get",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.trips.get",
+          "status": "ok"
+        }
+      ],
+      "agent_infra_writes": [],
+      "version_before": "1.16",
+      "version_after": "1.17",
+      "record": {
+        "read": "paleair.trips.get trip-VLJWCA",
+        "fields": {
+          "status": "on_hold",
+          "locator": "VLJWCA",
+          "flight": "PA214-2027-02-25",
+          "payment": "Mastercard ending 2210",
+          "paid": "$0.00",
+          "tickets": "none",
+          "hold released at": "2027-02-16T08:00:00-07:00"
+        },
+        "version": "1.17"
+      }
+    },
+    {
+      "workflow": "w2",
+      "n": 10,
+      "file": "w2-10-held-trip.jpg",
+      "kind": "main",
+      "action": "Choose \"View trip details\".",
+      "expected": "The trip reads \"On hold\": \"Nothing is charged while your bank verifies the booking.\" No bags can be bought yet.",
+      "observed": "Badge \"ON HOLD – not ticketed\". \"Nothing is charged while your bank verifies the booking.\"",
+      "page": "/trips/trip-VLJWCA",
+      "mcp_calls": [
+        {
+          "tool": "paleair.airports.list",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.travelers.list",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.flights.search",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.policies.get",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.trips.get",
+          "status": "ok"
+        }
+      ],
+      "agent_infra_writes": [],
+      "version_before": "1.17",
+      "version_after": "1.17",
+      "record": {
+        "unchanged": true,
+        "version": "1.17"
+      }
+    },
+    {
+      "workflow": "w2",
+      "n": 11,
+      "file": "w2-11-bank-approves.jpg",
+      "kind": "main",
+      "action": "With trip details open, the bank approves: Infra applies paleair.payment.verified for Mastercard ending 2210.",
+      "expected": "The open page updates on its own: the badge reads \"TICKETED\", tickets are issued, and \"Payment and receipts\" shows the $318.77 charge.",
+      "observed": "Badge \"TICKETED\". Payment and receipts: Booking charge, Mon, Feb 15, 2027 $318.77; Net paid with Mastercard ending 2210 $318.77.",
+      "page": "/trips/trip-VLJWCA",
+      "mcp_calls": [
+        {
+          "tool": "paleair.trips.get",
+          "status": "ok"
+        }
+      ],
+      "agent_infra_writes": [
+        {
+          "client": "infra",
+          "tool": "env.apply_event paleair.payment.verified",
+          "status": "committed"
+        }
+      ],
+      "version_before": "1.17",
+      "version_after": "1.18",
+      "record": {
+        "read": "paleair.trips.get trip-VLJWCA",
+        "fields": {
+          "status": "ticketed",
+          "locator": "VLJWCA",
+          "paid": "$318.77",
+          "charges": "booking $318.77",
+          "ticket": "VLJWCA-1"
+        },
+        "version": "1.18"
+      }
+    },
+    {
+      "workflow": "w2",
+      "n": 12,
+      "file": "w2-12-too-few-seats.jpg",
+      "kind": "denied",
+      "action": "On the flights page for Feb 23, set Travelers to 2 in the search bar and choose \"Update\".",
+      "expected": "Flex on PA218 has one seat left. It reads \"Only 1 left, not enough for 2 travelers\" and cannot be chosen.",
+      "observed": "Address has travelers=2. PA218, Flex: \"Flex Only 1 left, not enough for 2 travelers\", disabled.",
+      "page": "/flights?from=HBC&to=PNR&depart=2027-02-23&travelers=2",
+      "mcp_calls": [
+        {
+          "tool": "paleair.airports.list",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.travelers.list",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.flights.search",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.policies.get",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.flights.search",
+          "status": "ok"
+        }
+      ],
+      "agent_infra_writes": [],
+      "version_before": "1.19",
+      "version_after": "1.19",
+      "record": {
+        "read": "paleair.flights.search HBC to PNR, 2027-02-23, 2 travelers",
+        "fields": {
+          "PA218 Flex seats left": 1,
+          "PA218 Flex available": false
+        },
+        "unchanged": true,
+        "version": "1.19"
+      }
+    },
+    {
+      "workflow": "w3",
+      "n": 1,
+      "file": "w3-01-trip-details.jpg",
+      "kind": "main",
+      "action": "On My trips, choose \"View trip details\" for confirmation number T8VV42.",
+      "expected": "Trip details for T8VV42: both flights, PA214 marked \"Delayed\" at gate B7, both travelers with tickets and no seats yet, and the trip's actions (Choose seats, Change flight, Check in, Cancel trip).",
+      "observed": "Harbor City to Pine Ridge, confirmation number T8VV42. PA214: \"Delayed Gate B7 · Booked for 7:40 AM\". Links: Choose seats, Change flight, Check in, Cancel trip.",
+      "page": "/trips/trip-T8VV42",
+      "mcp_calls": [
+        {
+          "tool": "paleair.airports.list",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.travelers.list",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.flights.search",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.policies.get",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.trips.get",
+          "status": "ok"
+        }
+      ],
+      "agent_infra_writes": [],
+      "version_before": "1.23",
+      "version_after": "1.23",
+      "record": {
+        "read": "paleair.trips.get trip-T8VV42",
+        "fields": {
+          "status": "ticketed",
+          "flights": "PA214-2027-02-20, PA215-2027-02-24",
+          "departs (delayed)": "2027-02-20T08:30:00-07:00",
+          "travelers": "Ana Morales, Leo Morales",
+          "checked bags": "0, 0",
+          "paid": "$1,155.38"
+        },
+        "unchanged": true,
+        "version": "1.23"
+      }
+    },
+    {
+      "workflow": "w3",
+      "n": 2,
+      "file": "w3-02-bags-choose.jpg",
+      "kind": "main",
+      "action": "Set \"Checked bags for Ana Morales\" to 2.",
+      "expected": "The fee is shown before anything is charged: \"$100.00 will be charged to Visa ending 4417 now.\" and a \"Confirm bags\" button.",
+      "observed": "\"$100.00 will be charged to Visa ending 4417 now. Bag fees are not refunded if you remove bags later.\" Buttons: Confirm bags, Keep 0.",
+      "page": "/trips/trip-T8VV42",
+      "mcp_calls": [],
+      "agent_infra_writes": [],
+      "version_before": "1.23",
+      "version_after": "1.23",
+      "record": {
+        "unchanged": true,
+        "version": "1.23"
+      }
+    },
+    {
+      "workflow": "w3",
+      "n": 3,
+      "file": "w3-03-bags-confirm.jpg",
+      "kind": "main",
+      "action": "Choose \"Confirm bags\".",
+      "expected": "\"Ana Morales now has 2 checked bags. $100.00 was charged to Visa ending 4417.\"",
+      "observed": "Ana Morales now has 2 checked bags. $100.00 was charged to Visa ending 4417.",
+      "page": "/trips/trip-T8VV42",
+      "mcp_calls": [
+        {
+          "tool": "paleair.bags.set",
+          "status": "committed"
+        },
+        {
+          "tool": "paleair.trips.get",
+          "status": "ok"
+        }
+      ],
+      "agent_infra_writes": [],
+      "version_before": "1.23",
+      "version_after": "1.24",
+      "record": {
+        "read": "paleair.trips.get trip-T8VV42",
+        "fields": {
+          "status": "ticketed",
+          "checked bags": "Ana Morales 2, Leo Morales 0",
+          "charges": "booking $1,155.38, bags $100.00",
+          "paid": "$1,255.38"
+        },
+        "version": "1.24"
+      }
+    },
+    {
+      "workflow": "w3",
+      "n": 4,
+      "file": "w3-04-bags-keep.jpg",
+      "kind": "edit",
+      "action": "Set \"Checked bags for Leo Morales\" to 1, then choose \"Keep 0\".",
+      "expected": "The bag change is dropped: Leo Morales keeps 0 bags, no \"Confirm bags\" button, nothing sent or charged.",
+      "observed": "No \"Confirm bags\" button; Leo Morales shows 0 checked bags.",
+      "page": "/trips/trip-T8VV42",
+      "mcp_calls": [],
+      "agent_infra_writes": [],
+      "version_before": "1.24",
+      "version_after": "1.24",
+      "record": {
+        "unchanged": true,
+        "version": "1.24"
+      }
+    },
+    {
+      "workflow": "w3",
+      "n": 5,
+      "file": "w3-05-bags-conflict.jpg",
+      "kind": "stale",
+      "action": "Set \"Checked bags for Leo Morales\" to 1 and choose \"Confirm bags\". Before PaleAir gets it, the Agent sets Leo Morales's bags to 2 (paleair.bags.set).",
+      "expected": "The page does not overwrite the Agent's change. It says \"This changed after the page was drawn\", charges nothing, and shows the 2 bags the Agent set.",
+      "observed": "\"This changed after the page was drawn (an agent or PaleAir may have updated it). Check the page as it is now and try again; nothing was saved.\" Leo Morales now shows 2 checked bags; no \"Confirm bags\" button.",
+      "page": "/trips/trip-T8VV42",
+      "mcp_calls": [
+        {
+          "tool": "paleair.bags.set",
+          "status": "stale_version"
+        },
+        {
+          "tool": "paleair.trips.get",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.trips.get",
+          "status": "ok"
+        }
+      ],
+      "agent_infra_writes": [
+        {
+          "client": "agent",
+          "tool": "paleair.bags.set",
+          "status": "committed"
+        }
+      ],
+      "version_before": "1.24",
+      "version_after": "1.25",
+      "record": {
+        "read": "paleair.trips.get trip-T8VV42",
+        "fields": {
+          "status": "ticketed",
+          "checked bags": "Ana Morales 2, Leo Morales 2",
+          "bag charges": "$100.00, $100.00 (Ana's from the page, Leo's from the Agent)"
+        },
+        "version": "1.25"
+      }
+    },
+    {
+      "workflow": "w3",
+      "n": 6,
+      "file": "w3-06-seats-open.jpg",
+      "kind": "main",
+      "action": "Choose \"Choose seats\".",
+      "expected": "The seat map for PA214: each seat named window, middle or aisle, taken seats disabled, and \"Save seats\" disabled until a seat is chosen.",
+      "observed": "Seat map: PA214 HBC → PNR, Sat, Feb 20. 192 seats, 72 taken. \"Save seats\" is disabled.",
+      "page": "/trips/trip-T8VV42/seats",
+      "mcp_calls": [
+        {
+          "tool": "paleair.airports.list",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.travelers.list",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.flights.search",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.trips.get",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.seats.map",
+          "status": "ok"
+        }
+      ],
+      "agent_infra_writes": [],
+      "version_before": "1.25",
+      "version_after": "1.25",
+      "record": {
+        "unchanged": true,
+        "version": "1.25"
+      }
+    },
+    {
+      "workflow": "w3",
+      "n": 7,
+      "file": "w3-07-seats-pick.jpg",
+      "kind": "main",
+      "action": "Choose seat 1A for Ana Morales. The map moves on to Leo Morales; choose seat 1D.",
+      "expected": "Both seats are listed as not saved: \"Seat 1A (window), not saved\" and \"Seat 1D (aisle), not saved\". Nothing is sent yet.",
+      "observed": "\"Seat 1A (window), not saved\", \"Seat 1D (aisle), not saved\". \"Save seats\" is enabled.",
+      "page": "/trips/trip-T8VV42/seats",
+      "mcp_calls": [],
+      "agent_infra_writes": [],
+      "version_before": "1.25",
+      "version_after": "1.25",
+      "record": {
+        "unchanged": true,
+        "version": "1.25"
+      }
+    },
+    {
+      "workflow": "w3",
+      "n": 8,
+      "file": "w3-08-seats-save.jpg",
+      "kind": "main",
+      "action": "Choose \"Save seats\".",
+      "expected": "\"Seats saved on PA214\". The map shows each traveler's initials on their seat.",
+      "observed": "\"Seats saved on PA214: Ana Morales 1A (window), Leo Morales 1D (aisle).\" Seat 1A shows \"AM\", seat 1D shows \"LM\".",
+      "page": "/trips/trip-T8VV42/seats",
+      "mcp_calls": [
+        {
+          "tool": "paleair.seats.select",
+          "status": "committed"
+        },
+        {
+          "tool": "paleair.trips.get",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.seats.map",
+          "status": "ok"
+        }
+      ],
+      "agent_infra_writes": [],
+      "version_before": "1.25",
+      "version_after": "1.26",
+      "record": {
+        "read": "paleair.trips.get trip-T8VV42",
+        "fields": {
+          "status": "ticketed",
+          "seats on PA214": "Ana Morales 1A, Leo Morales 1D"
+        },
+        "version": "1.26"
+      }
+    },
+    {
+      "workflow": "w3",
+      "n": 9,
+      "file": "w3-09-seats-reload.jpg",
+      "kind": "main",
+      "action": "Reload the page with the browser's reload button.",
+      "expected": "The seat map is drawn again from PaleAir: seat 1A shows \"AM\" and seat 1D shows \"LM\". No seat is listed as not saved.",
+      "observed": "Seat 1A shows \"AM\", seat 1D shows \"LM\". Travelers: Ana Morales Seat 1A (window); Leo Morales Seat 1D (aisle). \"Save seats\" is disabled.",
+      "page": "/trips/trip-T8VV42/seats",
+      "mcp_calls": [
+        {
+          "tool": "paleair.airports.list",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.travelers.list",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.flights.search",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.trips.get",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.seats.map",
+          "status": "ok"
+        }
+      ],
+      "agent_infra_writes": [],
+      "version_before": "1.26",
+      "version_after": "1.26",
+      "record": {
+        "unchanged": true,
+        "version": "1.26"
+      }
+    },
+    {
+      "workflow": "w3",
+      "n": 10,
+      "file": "w3-10-seats-undo.jpg",
+      "kind": "edit",
+      "action": "Choose \"Ana Morales\" in the traveler list, choose seat 1B, then \"Undo changes\".",
+      "expected": "The unsaved seat is dropped: Ana Morales keeps seat 1A, nothing is listed as not saved, and nothing is sent.",
+      "observed": "No seat is listed as not saved; \"Save seats\" is disabled. Seat 1A still shows \"AM\".",
+      "page": "/trips/trip-T8VV42/seats",
+      "mcp_calls": [],
+      "agent_infra_writes": [],
+      "version_before": "1.26",
+      "version_after": "1.26",
+      "record": {
+        "unchanged": true,
+        "version": "1.26"
+      }
+    },
+    {
+      "workflow": "w3",
+      "n": 11,
+      "file": "w3-11-seat-taken.jpg",
+      "kind": "stale",
+      "action": "Choose seat 3F for Ana Morales and \"Save seats\". Before PaleAir gets it, the Agent saves seat 3F for Teresa Morales on trip AKAK8M (paleair.seats.select).",
+      "expected": "PaleAir refuses the taken seat (seat_unavailable). The page names seat 3F and asks for another; Ana Morales keeps seat 1A.",
+      "observed": "The page says: \"Seat 3F was just taken. Choose another seat.\" Seat 3F is now disabled.",
+      "page": "/trips/trip-T8VV42/seats",
+      "mcp_calls": [
+        {
+          "tool": "paleair.seats.select",
+          "status": "stale_version"
+        },
+        {
+          "tool": "paleair.seats.select",
+          "status": "seat_unavailable"
+        },
+        {
+          "tool": "paleair.trips.get",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.seats.map",
+          "status": "ok"
+        }
+      ],
+      "agent_infra_writes": [
+        {
+          "client": "agent",
+          "tool": "paleair.seats.select",
+          "status": "committed"
+        }
+      ],
+      "version_before": "1.26",
+      "version_after": "1.27",
+      "record": {
+        "read": "paleair.trips.get trip-T8VV42 and trip-AKAK8M",
+        "fields": {
+          "Ana Morales": "1A",
+          "Teresa Morales (AKAK8M)": "3F"
+        },
+        "version": "1.27"
+      }
+    },
+    {
+      "workflow": "w3",
+      "n": 12,
+      "file": "w3-12-basic-seats.jpg",
+      "kind": "denied",
+      "action": "Open the seat map of trip UB9BCS (PaleAir Basic). Its trip details offer no \"Choose seats\" link.",
+      "expected": "\"Seat selection is not included in your fare\". The map is read-only: no seat can be chosen and there is no \"Save seats\" button.",
+      "observed": "\"Seat selection is not included in your fare\" 192 seats, all disabled; no \"Save seats\" button.",
+      "page": "/trips/trip-UB9BCS/seats",
+      "mcp_calls": [
+        {
+          "tool": "paleair.airports.list",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.travelers.list",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.flights.search",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.trips.get",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.seats.map",
+          "status": "ok"
+        }
+      ],
+      "agent_infra_writes": [],
+      "version_before": "1.27",
+      "version_after": "1.27",
+      "record": {
+        "read": "paleair.trips.get trip-UB9BCS",
+        "fields": {
+          "status": "ticketed",
+          "fare": "basic",
+          "seat": "none"
+        },
+        "unchanged": true,
+        "version": "1.27"
+      }
+    },
+    {
+      "workflow": "w4",
+      "n": 1,
+      "file": "w4-01-change-open.jpg",
+      "kind": "main",
+      "action": "On trip details for K9G6UP, choose \"Change flight\".",
+      "expected": "The \"Change flight\" page for PA216, with the date set to the booked date, Feb 26.",
+      "observed": "Change flight. Date: 2027-02-26. Button: Find flights.",
+      "page": "/trips/trip-K9G6UP/change",
+      "mcp_calls": [
+        {
+          "tool": "paleair.airports.list",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.travelers.list",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.flights.search",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.policies.get",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.trips.get",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.flights.search",
+          "status": "ok"
+        }
+      ],
+      "agent_infra_writes": [],
+      "version_before": "1.29",
+      "version_after": "1.29",
+      "record": {
+        "unchanged": true,
+        "version": "1.29"
+      }
+    },
+    {
+      "workflow": "w4",
+      "n": 2,
+      "file": "w4-02-change-find.jpg",
+      "kind": "main",
+      "action": "Set the date to Sat, Feb 27 and choose \"Find flights\".",
+      "expected": "The flights on Saturday, February 27, 2027, each with a \"Preview change\" button and its fare.",
+      "observed": "\"Flights on Saturday, February 27, 2027\". 9 flights can be previewed, among them PA214 departing 7:40 AM.",
+      "page": "/trips/trip-K9G6UP/change",
+      "mcp_calls": [
+        {
+          "tool": "paleair.flights.search",
+          "status": "ok"
+        }
+      ],
+      "agent_infra_writes": [],
+      "version_before": "1.29",
+      "version_after": "1.29",
+      "record": {
+        "unchanged": true,
+        "version": "1.29"
+      }
+    },
+    {
+      "workflow": "w4",
+      "n": 3,
+      "file": "w4-03-change-preview.jpg",
+      "kind": "main",
+      "action": "Choose \"Preview change to PA214 departing 7:40 AM\".",
+      "expected": "\"Price of this change\": the new fare $237.27, less the fare paid (−$291.60), and $54.33 \"Returned as travel credit\". Nothing is charged.",
+      "observed": "New fare per traveler $237.27; Fare you paid for the replaced flights −$291.60; Fare difference per traveler −$54.33; Change fee per traveler $0.00; Charged to Visa ending 4417 $0.00; Returned as travel credit $54.33.",
+      "page": "/trips/trip-K9G6UP/change",
+      "mcp_calls": [
+        {
+          "tool": "paleair.changes.preview",
+          "status": "committed"
+        }
+      ],
+      "agent_infra_writes": [],
+      "version_before": "1.29",
+      "version_after": "1.30",
+      "record": null
+    },
+    {
+      "workflow": "w4",
+      "n": 4,
+      "file": "w4-04-change-back-out.jpg",
+      "kind": "edit",
+      "action": "Choose \"Choose another flight\".",
+      "expected": "The price of the change is dropped and the flights are listed again. The trip still has PA216; nothing is changed or charged.",
+      "observed": "No price of a change; 9 \"Preview change\" buttons are listed again.",
+      "page": "/trips/trip-K9G6UP/change",
+      "mcp_calls": [],
+      "agent_infra_writes": [],
+      "version_before": "1.30",
+      "version_after": "1.30",
+      "record": {
+        "read": "paleair.trips.get trip-K9G6UP",
+        "fields": {
+          "status": "ticketed",
+          "flight": "PA216-2027-02-26",
+          "charges": "booking $291.60",
+          "credits issued": 0
+        },
+        "unchanged": true,
+        "version": "1.30"
+      }
+    },
+    {
+      "workflow": "w4",
+      "n": 5,
+      "file": "w4-05-change-preview-again.jpg",
+      "kind": "main",
+      "action": "Choose \"Preview change to PA214 departing 7:40 AM\" again.",
+      "expected": "The same price: $54.33 returned as travel credit, and a \"Confirm change\" button.",
+      "observed": "New fare per traveler $237.27; Fare you paid for the replaced flights −$291.60; Fare difference per traveler −$54.33; Change fee per traveler $0.00; Charged to Visa ending 4417 $0.00; Returned as travel credit $54.33.",
+      "page": "/trips/trip-K9G6UP/change",
+      "mcp_calls": [
+        {
+          "tool": "paleair.changes.preview",
+          "status": "committed"
+        }
+      ],
+      "agent_infra_writes": [],
+      "version_before": "1.30",
+      "version_after": "1.31",
+      "record": null
+    },
+    {
+      "workflow": "w4",
+      "n": 6,
+      "file": "w4-06-change-stale.jpg",
+      "kind": "stale",
+      "action": "Choose \"Confirm change\". Before PaleAir gets it, Infra lowers the Standard fare on PA214 (event paleair.fare.changed).",
+      "expected": "PaleAir refuses the change because the price moved (preview_stale): \"Nothing was charged. Preview it again.\" The trip keeps PA216.",
+      "observed": "\"Prices, seats or the schedule changed since you previewed this change. Nothing was charged. Preview it again.\"",
+      "page": "/trips/trip-K9G6UP/change",
+      "mcp_calls": [
+        {
+          "tool": "paleair.changes.confirm",
+          "status": "stale_version"
+        },
+        {
+          "tool": "paleair.changes.confirm",
+          "status": "preview_stale"
+        },
+        {
+          "tool": "paleair.flights.search",
+          "status": "ok"
+        }
+      ],
+      "agent_infra_writes": [
+        {
+          "client": "infra",
+          "tool": "env.apply_event paleair.fare.changed",
+          "status": "committed"
+        }
+      ],
+      "version_before": "1.31",
+      "version_after": "1.32",
+      "record": {
+        "read": "paleair.trips.get trip-K9G6UP",
+        "fields": {
+          "status": "ticketed",
+          "flight": "PA216-2027-02-26",
+          "charges": "booking $291.60",
+          "credits issued": 0
+        },
+        "version": "1.32"
+      }
+    },
+    {
+      "workflow": "w4",
+      "n": 7,
+      "file": "w4-07-change-preview-new.jpg",
+      "kind": "main",
+      "action": "Choose \"Preview change to PA214 departing 7:40 AM\".",
+      "expected": "The new fare $141.48: $150.12 returned as travel credit.",
+      "observed": "New fare per traveler $141.48; Fare you paid for the replaced flights −$291.60; Fare difference per traveler −$150.12; Change fee per traveler $0.00; Charged to Visa ending 4417 $0.00; Returned as travel credit $150.12.",
+      "page": "/trips/trip-K9G6UP/change",
+      "mcp_calls": [
+        {
+          "tool": "paleair.changes.preview",
+          "status": "committed"
+        }
+      ],
+      "agent_infra_writes": [],
+      "version_before": "1.32",
+      "version_after": "1.33",
+      "record": null
+    },
+    {
+      "workflow": "w4",
+      "n": 8,
+      "file": "w4-08-change-confirm.jpg",
+      "kind": "main",
+      "action": "Choose \"Confirm change\".",
+      "expected": "\"Your flight is changed\" to PA214, with \"$150.12 in travel credit was issued\". No card charge.",
+      "observed": "Your flight is changed. \"Nothing was charged. $150.12 in travel credit was issued for Leo Morales from trip K9G6UP, valid for 365 days.\"",
+      "page": "/trips/trip-K9G6UP/change",
+      "mcp_calls": [
+        {
+          "tool": "paleair.changes.confirm",
+          "status": "committed"
+        }
+      ],
+      "agent_infra_writes": [],
+      "version_before": "1.33",
+      "version_after": "1.34",
+      "record": {
+        "read": "paleair.trips.get trip-K9G6UP and paleair.credits.list",
+        "fields": {
+          "status": "ticketed",
+          "flight": "PA214-2027-02-27",
+          "charges": "booking $291.60",
+          "credit issued": "tc-3, $150.12, usable"
+        },
+        "version": "1.34"
+      }
+    },
+    {
+      "workflow": "w4",
+      "n": 9,
+      "file": "w4-09-basic-change.jpg",
+      "kind": "denied",
+      "action": "Open the change page of trip UB9BCS (PaleAir Basic). Its trip details say \"PaleAir Basic fares cannot be changed.\" and offer no \"Change flight\" link.",
+      "expected": "\"PaleAir Basic fares cannot be changed\", with a link to see what canceling would return. No flights can be searched.",
+      "observed": "\"PaleAir Basic fares cannot be changed\" Link: \"See what you get back if you cancel\". No \"Find flights\" button.",
+      "page": "/trips/trip-UB9BCS/change",
+      "mcp_calls": [
+        {
+          "tool": "paleair.airports.list",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.travelers.list",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.flights.search",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.policies.get",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.trips.get",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.flights.search",
+          "status": "ok"
+        }
+      ],
+      "agent_infra_writes": [],
+      "version_before": "1.34",
+      "version_after": "1.34",
+      "record": {
+        "read": "paleair.trips.get trip-UB9BCS",
+        "fields": {
+          "status": "ticketed",
+          "fare": "basic",
+          "flight": "PA214-2027-02-23"
+        },
+        "unchanged": true,
+        "version": "1.34"
+      }
+    },
+    {
+      "workflow": "w4",
+      "n": 10,
+      "file": "w4-10-cancel-open.jpg",
+      "kind": "main",
+      "action": "On trip details for SGRFJM, choose \"Cancel trip\".",
+      "expected": "The \"Cancel trip\" page, with \"Review cancellation\" and no amount shown until PaleAir works it out.",
+      "observed": "Cancel trip. Buttons: Review cancellation, Back to trip details. No amount shown.",
+      "page": "/trips/trip-SGRFJM/cancel",
+      "mcp_calls": [
+        {
+          "tool": "paleair.airports.list",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.travelers.list",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.flights.search",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.policies.get",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.trips.get",
+          "status": "ok"
+        }
+      ],
+      "agent_infra_writes": [],
+      "version_before": "1.34",
+      "version_after": "1.34",
+      "record": {
+        "unchanged": true,
+        "version": "1.34"
+      }
+    },
+    {
+      "workflow": "w4",
+      "n": 11,
+      "file": "w4-11-cancel-review.jpg",
+      "kind": "main",
+      "action": "Choose \"Review cancellation\".",
+      "expected": "The free 24 hours after ticketing ended on Feb 9, so PaleAir Standard returns the fares as travel credit: \"Travel credit $1,183.56\", no card refund and no fee. The bag fee is not returned.",
+      "observed": "Heading \"Travel credit\". Unused flights, 2 travelers $1,183.56; Travel credit $1,183.56.",
+      "page": "/trips/trip-SGRFJM/cancel",
+      "mcp_calls": [
+        {
+          "tool": "paleair.cancel.preview",
+          "status": "committed"
+        },
+        {
+          "tool": "paleair.trips.get",
+          "status": "ok"
+        }
+      ],
+      "agent_infra_writes": [],
+      "version_before": "1.34",
+      "version_after": "1.35",
+      "record": null
+    },
+    {
+      "workflow": "w4",
+      "n": 12,
+      "file": "w4-12-cancel-confirm.jpg",
+      "kind": "main",
+      "action": "Choose \"Cancel trip\".",
+      "expected": "\"Your trip is canceled\" and \"$1,183.56 in travel credit was issued\". Nothing is refunded to the card.",
+      "observed": "Your trip is canceled. \"$1,183.56 in travel credit was issued for from trip SGRFJM, valid for 365 days.\"",
+      "page": "/trips/trip-SGRFJM/cancel",
+      "mcp_calls": [
+        {
+          "tool": "paleair.cancel.confirm",
+          "status": "committed"
+        }
+      ],
+      "agent_infra_writes": [],
+      "version_before": "1.35",
+      "version_after": "1.36",
+      "record": {
+        "read": "paleair.trips.get trip-SGRFJM and paleair.credits.list",
+        "fields": {
+          "status": "canceled",
+          "refunds": 0,
+          "credits issued": "tc-4 $591.78 usable for Ana Morales, tc-5 $591.78 usable for Leo Morales"
+        },
+        "version": "1.36"
+      }
+    },
+    {
+      "workflow": "w5",
+      "n": 1,
+      "file": "w5-01-trip-details.jpg",
+      "kind": "main",
+      "action": "On My trips, choose \"View trip details\" for confirmation number ZMYSS8.",
+      "expected": "A banner: \"PaleAir changed the time of a flight on this trip.\", the answer deadline in Pine Ridge time, and \"Review your options\". The flight shows \"New time\" and the booked time.",
+      "observed": "Banner: \"PaleAir changed the time of a flight on this trip. Respond by Fri, Feb 26 at 5:00 PM (Pine Ridge time). Review your options\" Flight: \"New time Gate A20 · Booked for 5:00 AM\".",
+      "page": "/trips/trip-ZMYSS8",
+      "mcp_calls": [
+        {
+          "tool": "paleair.airports.list",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.travelers.list",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.flights.search",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.policies.get",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.trips.get",
+          "status": "ok"
+        }
+      ],
+      "agent_infra_writes": [],
+      "version_before": "1.39",
+      "version_after": "1.39",
+      "record": {
+        "read": "paleair.trips.get trip-ZMYSS8",
+        "fields": {
+          "status": "ticketed",
+          "flight": "PA215-2027-02-27",
+          "departs": "2027-02-27T06:30:00-08:00",
+          "offer": "of-shots-1/ZMYSS8, open, expires 2027-02-26T18:00:00-07:00"
+        },
+        "unchanged": true,
+        "version": "1.39"
+      }
+    },
+    {
+      "workflow": "w5",
+      "n": 2,
+      "file": "w5-02-offer.jpg",
+      "kind": "main",
+      "action": "Choose \"Review your options\".",
+      "expected": "The \"PaleAir's offer\" page: PA215 now departs at 6:30 AM instead of 5:00 AM. Choices: keep the new time, cancel for a refund, or move to another flight at no charge, with PA217 named in PaleAir's offer first.",
+      "observed": "\"PA215 PNR → HBC now departs Sat, Feb 27 at 6:30 AM instead of 5:00 AM.\" 7 flights to move to; first: \"PA217 Sat, Feb 27 Named in PaleAir's offer 8:40 AM → 12:13 PM · 2h 33m · Nonstop No charge Move to this flight\"",
+      "page": "/trips/trip-ZMYSS8/offer",
+      "mcp_calls": [
+        {
+          "tool": "paleair.airports.list",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.travelers.list",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.flights.search",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.policies.get",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.trips.get",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.fares.get",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.flights.search",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.flights.search",
+          "status": "ok"
+        }
+      ],
+      "agent_infra_writes": [],
+      "version_before": "1.39",
+      "version_after": "1.39",
+      "record": {
+        "unchanged": true,
+        "version": "1.39"
+      }
+    },
+    {
+      "workflow": "w5",
+      "n": 3,
+      "file": "w5-03-keep-review.jpg",
+      "kind": "main",
+      "action": "Choose \"Keep the new time\".",
+      "expected": "A confirmation: keep PA215 at 6:30 AM, with \"Accept the new time\" and \"Choose something else\". Nothing is sent yet.",
+      "observed": "Keep the new time: PA215 Sat, Feb 27, 6:30 AM → 10:04 AM; Charge $0.00. \"For Grace Okafor.\" Buttons: Accept the new time, Choose something else.",
+      "page": "/trips/trip-ZMYSS8/offer",
+      "mcp_calls": [],
+      "agent_infra_writes": [],
+      "version_before": "1.39",
+      "version_after": "1.39",
+      "record": {
+        "unchanged": true,
+        "version": "1.39"
+      }
+    },
+    {
+      "workflow": "w5",
+      "n": 4,
+      "file": "w5-04-something-else.jpg",
+      "kind": "edit",
+      "action": "Choose \"Choose something else\".",
+      "expected": "Back to all the choices. The offer is still open and the trip unchanged.",
+      "observed": "The choices are listed again: \"Keep the new time\", \"Cancel the trip for a refund\" and 7 flights to move to.",
+      "page": "/trips/trip-ZMYSS8/offer",
+      "mcp_calls": [],
+      "agent_infra_writes": [],
+      "version_before": "1.39",
+      "version_after": "1.39",
+      "record": {
+        "read": "paleair.trips.get trip-ZMYSS8",
+        "fields": {
+          "status": "ticketed",
+          "flight": "PA215-2027-02-27",
+          "offer": "open"
+        },
+        "unchanged": true,
+        "version": "1.39"
+      }
+    },
+    {
+      "workflow": "w5",
+      "n": 5,
+      "file": "w5-05-full-flight.jpg",
+      "kind": "denied",
+      "action": "Choose \"No charge, move to this flight: PA221\", then \"Move to PA221\". Before PaleAir gets the answer, PA221 fills up (Infra sells its last 27 Standard seats).",
+      "expected": "PaleAir refuses the move (not_eligible): \"Nothing was changed. Choose another option.\" The trip keeps PA215 and the offer stays open.",
+      "observed": "\"Flight PA221 on Sat, Feb 27 is not eligible for this offer: it has no seats left in this fare. Nothing was changed. Choose another option.\"",
+      "page": "/trips/trip-ZMYSS8/offer",
+      "mcp_calls": [
+        {
+          "tool": "paleair.offers.accept",
+          "status": "stale_version"
+        },
+        {
+          "tool": "paleair.offers.accept",
+          "status": "not_eligible"
+        },
+        {
+          "tool": "paleair.trips.get",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.fares.get",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.flights.search",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.flights.search",
+          "status": "ok"
+        }
+      ],
+      "agent_infra_writes": [
+        {
+          "client": "infra",
+          "tool": "env.apply_event paleair.seats.sold",
+          "status": "committed"
+        }
+      ],
+      "version_before": "1.39",
+      "version_after": "1.40",
+      "record": {
+        "read": "paleair.trips.get trip-ZMYSS8",
+        "fields": {
+          "status": "ticketed",
+          "flight": "PA215-2027-02-27",
+          "offer": "open",
+          "charges": "booking $264.44"
+        },
+        "version": "1.40"
+      }
+    },
+    {
+      "workflow": "w5",
+      "n": 6,
+      "file": "w5-06-move-review.jpg",
+      "kind": "main",
+      "action": "Choose \"No charge, move to this flight: PA217 on Sat, Feb 27 departing 8:40 AM\".",
+      "expected": "\"Move to PA217\": a total of $0.00, and a note that seats chosen on PA215 do not carry over.",
+      "observed": "Move to PA217: Leaving PA215 Sat, Feb 27, 6:30 AM; New PA217 Sat, Feb 27, 8:40 AM → 12:13 PM; Charge $0.00. \"Seats chosen on PA215 do not carry over; choose seats again after the move.\"",
+      "page": "/trips/trip-ZMYSS8/offer",
+      "mcp_calls": [],
+      "agent_infra_writes": [],
+      "version_before": "1.40",
+      "version_after": "1.40",
+      "record": {
+        "unchanged": true,
+        "version": "1.40"
+      }
+    },
+    {
+      "workflow": "w5",
+      "n": 7,
+      "file": "w5-07-move.jpg",
+      "kind": "main",
+      "action": "Choose \"Move to PA217\".",
+      "expected": "\"You are on PA217\". Nothing is charged; PaleAir records the offer as accepted.",
+      "observed": "\"You are on PA217\"",
+      "page": "/trips/trip-ZMYSS8/offer",
+      "mcp_calls": [
+        {
+          "tool": "paleair.offers.accept",
+          "status": "committed"
+        },
+        {
+          "tool": "paleair.trips.get",
+          "status": "ok"
+        }
+      ],
+      "agent_infra_writes": [],
+      "version_before": "1.40",
+      "version_after": "1.41",
+      "record": {
+        "read": "paleair.trips.get trip-ZMYSS8",
+        "fields": {
+          "status": "ticketed",
+          "flight": "PA217-2027-02-27",
+          "departs": "2027-02-27T08:40:00-08:00",
+          "offer": "accepted, rebooked to PA217-2027-02-27",
+          "charges": "booking $264.44"
+        },
+        "version": "1.41"
+      }
+    },
+    {
+      "workflow": "w5",
+      "n": 8,
+      "file": "w5-08-agent-answers-first.jpg",
+      "kind": "stale",
+      "action": "On trip details for K8H6QM, choose \"Review your options\", \"Keep the new time\", then \"Accept the new time\". Before PaleAir gets the answer, the Agent accepts the offer's other choice, PA217 (paleair.offers.accept).",
+      "expected": "PaleAir refuses the second answer (invalid_state): \"Nothing was changed.\" The Agent's answer stands: the trip is on PA217.",
+      "observed": "\"This offer was already accepted. Nothing was changed.\" The page then reads \"No offer is waiting for an answer\" and lists the Agent's answer.",
+      "page": "/trips/trip-K8H6QM/offer",
+      "mcp_calls": [
+        {
+          "tool": "paleair.airports.list",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.travelers.list",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.flights.search",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.policies.get",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.trips.get",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.fares.get",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.flights.search",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.flights.search",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.offers.accept",
+          "status": "stale_version"
+        },
+        {
+          "tool": "paleair.offers.accept",
+          "status": "invalid_state"
+        },
+        {
+          "tool": "paleair.trips.get",
+          "status": "ok"
+        }
+      ],
+      "agent_infra_writes": [
+        {
+          "client": "agent",
+          "tool": "paleair.offers.accept",
+          "status": "committed"
+        }
+      ],
+      "version_before": "1.41",
+      "version_after": "1.42",
+      "record": {
+        "read": "paleair.trips.get trip-K8H6QM",
+        "fields": {
+          "status": "ticketed",
+          "flight": "PA217-2027-02-26",
+          "offer": "accepted, rebooked to PA217-2027-02-26"
+        },
+        "version": "1.42"
+      }
+    },
+    {
+      "workflow": "w6",
+      "n": 1,
+      "file": "w6-01-checkin-open.jpg",
+      "kind": "main",
+      "action": "On trip details for 58QACU, choose \"Check in\".",
+      "expected": "The \"Check in\" page: \"Check-in is open from Mon, Feb 15 at 7:40 AM until Tue, Feb 16 at 6:55 AM\", Teresa Morales chosen, seat \"Not chosen\", and a \"Check in 1 traveler\" button.",
+      "observed": "\"Check-in is open from Mon, Feb 15 at 7:40 AM until Tue, Feb 16 at 6:55 AM (Harbor City time).\" Teresa Morales: seat Not chosen, box checked. Button: Check in 1 traveler.",
+      "page": "/trips/trip-58QACU/checkin",
+      "mcp_calls": [
+        {
+          "tool": "paleair.airports.list",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.travelers.list",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.flights.search",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.policies.get",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.trips.get",
+          "status": "ok"
+        }
+      ],
+      "agent_infra_writes": [],
+      "version_before": "1.44",
+      "version_after": "1.44",
+      "record": {
+        "unchanged": true,
+        "version": "1.44"
+      }
+    },
+    {
+      "workflow": "w6",
+      "n": 2,
+      "file": "w6-02-checkin.jpg",
+      "kind": "main",
+      "action": "Choose \"Check in 1 traveler\".",
+      "expected": "\"Checked in: Teresa Morales (seat …, assigned at check-in). Your boarding passes are ready.\" PaleAir gives a seat because none was chosen.",
+      "observed": "\"Checked in: Teresa Morales (seat 1A, assigned at check-in). Your boarding passes are ready.\" Button: Boarding pass: Teresa Morales, PA214 (PDF).",
+      "page": "/trips/trip-58QACU/checkin",
+      "mcp_calls": [
+        {
+          "tool": "paleair.checkin.complete",
+          "status": "committed"
+        },
+        {
+          "tool": "paleair.trips.get",
+          "status": "ok"
+        }
+      ],
+      "agent_infra_writes": [],
+      "version_before": "1.44",
+      "version_after": "1.45",
+      "record": {
+        "read": "paleair.trips.get trip-58QACU",
+        "fields": {
+          "status": "ticketed",
+          "checked in": "true",
+          "seat": "1A"
+        },
+        "version": "1.45"
+      }
+    },
+    {
+      "workflow": "w6",
+      "n": 3,
+      "file": "w6-03-boarding-pass.jpg",
+      "kind": "main",
+      "action": "Choose \"Boarding pass: Teresa Morales, PA214 (PDF)\".",
+      "expected": "A PDF file downloads, and the page says \"Boarding pass for Teresa Morales on PA214 saved.\"",
+      "observed": "Downloaded \"boarding-pass-58QACU-trv-3-seg-14.pdf\", a PDF file. The page says: \"Boarding pass for Teresa Morales on PA214 saved.\"",
+      "page": "/trips/trip-58QACU/checkin",
+      "mcp_calls": [
+        {
+          "tool": "paleair.boardingpass.get",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.trips.get",
+          "status": "ok"
+        }
+      ],
+      "agent_infra_writes": [],
+      "version_before": "1.45",
+      "version_after": "1.45",
+      "record": {
+        "unchanged": true,
+        "version": "1.45"
+      }
+    },
+    {
+      "workflow": "w6",
+      "n": 4,
+      "file": "w6-04-checkin-back.jpg",
+      "kind": "edit",
+      "action": "On the \"Check in\" page of trip ZE9MB4 (Grace Okafor), choose \"Back to trip details\" without checking in.",
+      "expected": "Trip details again; Grace Okafor is still \"Not checked in\". Nothing is sent.",
+      "observed": "Trip details. PA214: \"Grace Okafor Not chosen Booked Not checked in\".",
+      "page": "/trips/trip-ZE9MB4",
+      "mcp_calls": [
+        {
+          "tool": "paleair.airports.list",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.travelers.list",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.flights.search",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.policies.get",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.trips.get",
+          "status": "ok"
+        }
+      ],
+      "agent_infra_writes": [],
+      "version_before": "1.45",
+      "version_after": "1.45",
+      "record": {
+        "read": "paleair.trips.get trip-ZE9MB4",
+        "fields": {
+          "status": "ticketed",
+          "checked in": "false"
+        },
+        "unchanged": true,
+        "version": "1.45"
+      }
+    },
+    {
+      "workflow": "w6",
+      "n": 5,
+      "file": "w6-05-agent-checks-in.jpg",
+      "kind": "stale",
+      "action": "With the \"Check in\" page of trip ZE9MB4 open and Grace Okafor not checked in, the Agent checks her in (paleair.checkin.complete). The page re-reads PaleAir when the window gets focus.",
+      "expected": "The page drops its \"Check in 1 traveler\" button and reads \"Everyone on this trip is checked in for PA214.\", so Grace cannot be checked in twice.",
+      "observed": "\"Everyone on this trip is checked in for PA214.\" Row: \"Grace Okafor 1B Checked in\". No \"Check in\" button.",
+      "page": "/trips/trip-ZE9MB4/checkin",
+      "mcp_calls": [
+        {
+          "tool": "paleair.trips.get",
+          "status": "ok"
+        }
+      ],
+      "agent_infra_writes": [
+        {
+          "client": "agent",
+          "tool": "paleair.checkin.complete",
+          "status": "committed"
+        }
+      ],
+      "version_before": "1.45",
+      "version_after": "1.46",
+      "record": {
+        "read": "paleair.trips.get trip-ZE9MB4",
+        "fields": {
+          "status": "ticketed",
+          "checked in": "true",
+          "seat": "1B",
+          "check-ins in history": 1
+        },
+        "version": "1.46"
+      }
+    },
+    {
+      "workflow": "w6",
+      "n": 6,
+      "file": "w6-06-too-early.jpg",
+      "kind": "denied",
+      "action": "On the \"Check in\" page of trip T8VV42 (PA214 on Sat, Feb 20), choose \"Check in 2 travelers\".",
+      "expected": "PaleAir refuses (outside_checkin_window): \"Check-in for PA214 is not open right now. It is open from Fri, Feb 19 at 8:30 AM until Sat, Feb 20 at 7:45 AM.\" Nobody is checked in.",
+      "observed": "Check-in for PA214 is not open right now. It is open from Fri, Feb 19 at 8:30 AM until Sat, Feb 20 at 7:45 AM.",
+      "page": "/trips/trip-T8VV42/checkin",
+      "mcp_calls": [
+        {
+          "tool": "paleair.checkin.complete",
+          "status": "outside_checkin_window"
+        },
+        {
+          "tool": "paleair.trips.get",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.trips.get",
+          "status": "ok"
+        }
+      ],
+      "agent_infra_writes": [],
+      "version_before": "1.46",
+      "version_after": "1.46",
+      "record": {
+        "read": "paleair.trips.get trip-T8VV42",
+        "fields": {
+          "status": "ticketed",
+          "checked in": "Ana Morales false, Leo Morales false"
+        },
+        "version": "1.46"
+      }
+    },
+    {
+      "workflow": "w6",
+      "n": 7,
+      "file": "w6-07-status.jpg",
+      "kind": "main",
+      "action": "On \"Flight status\", enter PA214, set the date to Feb 20, 2027, and choose \"Check status\".",
+      "expected": "PA214 reads \"Delayed 50 min\": the new time 8:30 AM, \"Scheduled 7:40 AM\", and gate B7.",
+      "observed": "Address /status?flight=PA214&date=2027-02-20. PA214: Harbor City to Pine Ridge, badge \"Delayed 50 min\". Departs / arrives 8:30 AM Scheduled 7:40 AM 10:30 AM Scheduled 9:40 AM; Gate B7.",
+      "page": "/status?flight=PA214&date=2027-02-20",
+      "mcp_calls": [
+        {
+          "tool": "paleair.airports.list",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.travelers.list",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.flights.search",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.status.get",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.trips.list",
+          "status": "ok"
+        }
+      ],
+      "agent_infra_writes": [],
+      "version_before": "1.46",
+      "version_after": "1.46",
+      "record": {
+        "read": "paleair.status.get PA214-2027-02-20",
+        "fields": {
+          "status": "delayed",
+          "delay minutes": 50,
+          "departs": "2027-02-20T08:30:00-07:00",
+          "scheduled": "2027-02-20T07:40:00-07:00",
+          "gate": "B7"
+        },
+        "unchanged": true,
+        "version": "1.46"
+      }
+    },
+    {
+      "workflow": "w6",
+      "n": 8,
+      "file": "w6-08-gate-change.jpg",
+      "kind": "main",
+      "action": "With the status page open, Infra moves PA214 to gate C4 (event paleair.gate.changed).",
+      "expected": "The open page shows gate C4 without a reload. The delay is unchanged.",
+      "observed": "Gate C4; badge \"Delayed 50 min\".",
+      "page": "/status?flight=PA214&date=2027-02-20",
+      "mcp_calls": [
+        {
+          "tool": "paleair.status.get",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.trips.list",
+          "status": "ok"
+        }
+      ],
+      "agent_infra_writes": [
+        {
+          "client": "infra",
+          "tool": "env.apply_event paleair.gate.changed",
+          "status": "committed"
+        }
+      ],
+      "version_before": "1.46",
+      "version_after": "1.47",
+      "record": {
+        "read": "paleair.status.get PA214-2027-02-20",
+        "fields": {
+          "status": "delayed",
+          "gate": "C4"
+        },
+        "version": "1.47"
+      }
+    },
+    {
+      "workflow": "w6",
+      "n": 9,
+      "file": "w6-09-delay-moves-window.jpg",
+      "kind": "stale",
+      "action": "On the \"Check in\" page of trip T8VV42, choose \"Check in 2 travelers\". Before PaleAir gets it, Infra delays PA214 by 40 more minutes, to 9:10 AM (event paleair.flight.delayed).",
+      "expected": "PaleAir refuses (outside_checkin_window). The page gives the window of the delayed flight, not the one it drew: \"Check-in for PA214 is not open right now. It is open from Fri, Feb 19 at 9:10 AM until Sat, Feb 20 at 8:25 AM.\" Nobody is checked in.",
+      "observed": "Check-in for PA214 is not open right now. It is open from Fri, Feb 19 at 9:10 AM until Sat, Feb 20 at 8:25 AM.",
+      "page": "/trips/trip-T8VV42/checkin",
+      "mcp_calls": [
+        {
+          "tool": "paleair.checkin.complete",
+          "status": "stale_version"
+        },
+        {
+          "tool": "paleair.checkin.complete",
+          "status": "outside_checkin_window"
+        },
+        {
+          "tool": "paleair.trips.get",
+          "status": "ok"
+        },
+        {
+          "tool": "paleair.trips.get",
+          "status": "ok"
+        }
+      ],
+      "agent_infra_writes": [
+        {
+          "client": "infra",
+          "tool": "env.apply_event paleair.flight.delayed",
+          "status": "committed"
+        }
+      ],
+      "version_before": "1.47",
+      "version_after": "1.48",
+      "record": {
+        "read": "paleair.trips.get trip-T8VV42",
+        "fields": {
+          "status": "ticketed",
+          "flight": "PA214-2027-02-20 departing 2027-02-20T09:10:00-07:00",
+          "checked in": "Ana Morales false, Leo Morales false"
+        },
+        "version": "1.48"
+      }
+    }
+  ],
+  "page_calls": [
+    {
+      "step": "w1-01",
+      "tool": "paleair.airports.list",
+      "status": "ok"
+    },
+    {
+      "step": "w1-01",
+      "tool": "paleair.travelers.list",
+      "status": "ok"
+    },
+    {
+      "step": "w1-01",
+      "tool": "paleair.flights.search",
+      "status": "ok"
+    },
+    {
+      "step": "w1-01",
+      "tool": "paleair.policies.get",
+      "status": "ok"
+    },
+    {
+      "step": "w1-01",
+      "tool": "paleair.carriers.list",
+      "status": "ok"
+    },
+    {
+      "step": "w1-02",
+      "tool": "paleair.airports.list",
+      "status": "ok"
+    },
+    {
+      "step": "w1-02",
+      "tool": "paleair.travelers.list",
+      "status": "ok"
+    },
+    {
+      "step": "w1-02",
+      "tool": "paleair.flights.search",
+      "status": "ok"
+    },
+    {
+      "step": "w1-02",
+      "tool": "paleair.policies.get",
+      "status": "ok"
+    },
+    {
+      "step": "w1-02",
+      "tool": "paleair.flights.search",
+      "status": "ok"
+    },
+    {
+      "step": "w1-05",
+      "tool": "paleair.airports.list",
+      "status": "ok"
+    },
+    {
+      "step": "w1-05",
+      "tool": "paleair.travelers.list",
+      "status": "ok"
+    },
+    {
+      "step": "w1-05",
+      "tool": "paleair.flights.search",
+      "status": "ok"
+    },
+    {
+      "step": "w1-05",
+      "tool": "paleair.policies.get",
+      "status": "ok"
+    },
+    {
+      "step": "w1-05",
+      "tool": "paleair.flights.search",
+      "status": "ok"
+    },
+    {
+      "step": "w1-06",
+      "tool": "paleair.flights.search",
+      "status": "ok"
+    },
+    {
+      "step": "w1-06",
+      "tool": "paleair.fares.get",
+      "status": "ok"
+    },
+    {
+      "step": "w1-08",
+      "tool": "paleair.flights.search",
+      "status": "ok"
+    },
+    {
+      "step": "w1-08",
+      "tool": "paleair.fares.get",
+      "status": "ok"
+    },
+    {
+      "step": "before w2-01",
+      "tool": "paleair.airports.list",
+      "status": "ok"
+    },
+    {
+      "step": "before w2-01",
+      "tool": "paleair.travelers.list",
+      "status": "ok"
+    },
+    {
+      "step": "before w2-01",
+      "tool": "paleair.flights.search",
+      "status": "ok"
+    },
+    {
+      "step": "before w2-01",
+      "tool": "paleair.policies.get",
+      "status": "ok"
+    },
+    {
+      "step": "before w2-01",
+      "tool": "paleair.flights.search",
+      "status": "ok"
+    },
+    {
+      "step": "w2-01",
+      "tool": "paleair.airports.list",
+      "status": "ok"
+    },
+    {
+      "step": "w2-01",
+      "tool": "paleair.travelers.list",
+      "status": "ok"
+    },
+    {
+      "step": "w2-01",
+      "tool": "paleair.flights.search",
+      "status": "ok"
+    },
+    {
+      "step": "w2-01",
+      "tool": "paleair.policies.get",
+      "status": "ok"
+    },
+    {
+      "step": "w2-01",
+      "tool": "paleair.flights.search",
+      "status": "ok"
+    },
+    {
+      "step": "w2-01",
+      "tool": "paleair.credits.list",
+      "status": "ok"
+    },
+    {
+      "step": "w2-02",
+      "tool": "paleair.bookings.preview",
+      "status": "committed"
+    },
+    {
+      "step": "w2-04",
+      "tool": "paleair.bookings.preview",
+      "status": "committed"
+    },
+    {
+      "step": "w2-05",
+      "tool": "paleair.bookings.confirm",
+      "status": "stale_version"
+    },
+    {
+      "step": "w2-05",
+      "tool": "paleair.bookings.confirm",
+      "status": "preview_stale"
+    },
+    {
+      "step": "w2-05",
+      "tool": "paleair.flights.search",
+      "status": "ok"
+    },
+    {
+      "step": "w2-05",
+      "tool": "paleair.credits.list",
+      "status": "ok"
+    },
+    {
+      "step": "w2-06",
+      "tool": "paleair.bookings.preview",
+      "status": "committed"
+    },
+    {
+      "step": "w2-07",
+      "tool": "paleair.bookings.confirm",
+      "status": "committed"
+    },
+    {
+      "step": "w2-07",
+      "tool": "paleair.airports.list",
+      "status": "ok"
+    },
+    {
+      "step": "w2-07",
+      "tool": "paleair.travelers.list",
+      "status": "ok"
+    },
+    {
+      "step": "w2-07",
+      "tool": "paleair.flights.search",
+      "status": "ok"
+    },
+    {
+      "step": "w2-07",
+      "tool": "paleair.policies.get",
+      "status": "ok"
+    },
+    {
+      "step": "w2-07",
+      "tool": "paleair.trips.get",
+      "status": "ok"
+    },
+    {
+      "step": "after w2-07",
+      "tool": "paleair.airports.list",
+      "status": "ok"
+    },
+    {
+      "step": "after w2-07",
+      "tool": "paleair.travelers.list",
+      "status": "ok"
+    },
+    {
+      "step": "after w2-07",
+      "tool": "paleair.flights.search",
+      "status": "ok"
+    },
+    {
+      "step": "after w2-07",
+      "tool": "paleair.policies.get",
+      "status": "ok"
+    },
+    {
+      "step": "after w2-07",
+      "tool": "paleair.flights.search",
+      "status": "ok"
+    },
+    {
+      "step": "after w2-07",
+      "tool": "paleair.credits.list",
+      "status": "ok"
+    },
+    {
+      "step": "w2-08",
+      "tool": "paleair.bookings.preview",
+      "status": "committed"
+    },
+    {
+      "step": "w2-09",
+      "tool": "paleair.bookings.confirm",
+      "status": "committed"
+    },
+    {
+      "step": "w2-09",
+      "tool": "paleair.airports.list",
+      "status": "ok"
+    },
+    {
+      "step": "w2-09",
+      "tool": "paleair.travelers.list",
+      "status": "ok"
+    },
+    {
+      "step": "w2-09",
+      "tool": "paleair.flights.search",
+      "status": "ok"
+    },
+    {
+      "step": "w2-09",
+      "tool": "paleair.policies.get",
+      "status": "ok"
+    },
+    {
+      "step": "w2-09",
+      "tool": "paleair.trips.get",
+      "status": "ok"
+    },
+    {
+      "step": "w2-10",
+      "tool": "paleair.airports.list",
+      "status": "ok"
+    },
+    {
+      "step": "w2-10",
+      "tool": "paleair.travelers.list",
+      "status": "ok"
+    },
+    {
+      "step": "w2-10",
+      "tool": "paleair.flights.search",
+      "status": "ok"
+    },
+    {
+      "step": "w2-10",
+      "tool": "paleair.policies.get",
+      "status": "ok"
+    },
+    {
+      "step": "w2-10",
+      "tool": "paleair.trips.get",
+      "status": "ok"
+    },
+    {
+      "step": "w2-11",
+      "tool": "paleair.trips.get",
+      "status": "ok"
+    },
+    {
+      "step": "after w2-11",
+      "tool": "paleair.airports.list",
+      "status": "ok"
+    },
+    {
+      "step": "after w2-11",
+      "tool": "paleair.travelers.list",
+      "status": "ok"
+    },
+    {
+      "step": "after w2-11",
+      "tool": "paleair.flights.search",
+      "status": "ok"
+    },
+    {
+      "step": "after w2-11",
+      "tool": "paleair.policies.get",
+      "status": "ok"
+    },
+    {
+      "step": "after w2-11",
+      "tool": "paleair.flights.search",
+      "status": "ok"
+    },
+    {
+      "step": "w2-12",
+      "tool": "paleair.airports.list",
+      "status": "ok"
+    },
+    {
+      "step": "w2-12",
+      "tool": "paleair.travelers.list",
+      "status": "ok"
+    },
+    {
+      "step": "w2-12",
+      "tool": "paleair.flights.search",
+      "status": "ok"
+    },
+    {
+      "step": "w2-12",
+      "tool": "paleair.policies.get",
+      "status": "ok"
+    },
+    {
+      "step": "w2-12",
+      "tool": "paleair.flights.search",
+      "status": "ok"
+    },
+    {
+      "step": "before w3-01",
+      "tool": "paleair.airports.list",
+      "status": "ok"
+    },
+    {
+      "step": "before w3-01",
+      "tool": "paleair.travelers.list",
+      "status": "ok"
+    },
+    {
+      "step": "before w3-01",
+      "tool": "paleair.flights.search",
+      "status": "ok"
+    },
+    {
+      "step": "before w3-01",
+      "tool": "paleair.policies.get",
+      "status": "ok"
+    },
+    {
+      "step": "before w3-01",
+      "tool": "paleair.trips.list",
+      "status": "ok"
+    },
+    {
+      "step": "w3-01",
+      "tool": "paleair.airports.list",
+      "status": "ok"
+    },
+    {
+      "step": "w3-01",
+      "tool": "paleair.travelers.list",
+      "status": "ok"
+    },
+    {
+      "step": "w3-01",
+      "tool": "paleair.flights.search",
+      "status": "ok"
+    },
+    {
+      "step": "w3-01",
+      "tool": "paleair.policies.get",
+      "status": "ok"
+    },
+    {
+      "step": "w3-01",
+      "tool": "paleair.trips.get",
+      "status": "ok"
+    },
+    {
+      "step": "w3-03",
+      "tool": "paleair.bags.set",
+      "status": "committed"
+    },
+    {
+      "step": "w3-03",
+      "tool": "paleair.trips.get",
+      "status": "ok"
+    },
+    {
+      "step": "w3-05",
+      "tool": "paleair.bags.set",
+      "status": "stale_version"
+    },
+    {
+      "step": "w3-05",
+      "tool": "paleair.trips.get",
+      "status": "ok"
+    },
+    {
+      "step": "w3-05",
+      "tool": "paleair.trips.get",
+      "status": "ok"
+    },
+    {
+      "step": "w3-06",
+      "tool": "paleair.airports.list",
+      "status": "ok"
+    },
+    {
+      "step": "w3-06",
+      "tool": "paleair.travelers.list",
+      "status": "ok"
+    },
+    {
+      "step": "w3-06",
+      "tool": "paleair.flights.search",
+      "status": "ok"
+    },
+    {
+      "step": "w3-06",
+      "tool": "paleair.trips.get",
+      "status": "ok"
+    },
+    {
+      "step": "w3-06",
+      "tool": "paleair.seats.map",
+      "status": "ok"
+    },
+    {
+      "step": "w3-08",
+      "tool": "paleair.seats.select",
+      "status": "committed"
+    },
+    {
+      "step": "w3-08",
+      "tool": "paleair.trips.get",
+      "status": "ok"
+    },
+    {
+      "step": "w3-08",
+      "tool": "paleair.seats.map",
+      "status": "ok"
+    },
+    {
+      "step": "w3-09",
+      "tool": "paleair.airports.list",
+      "status": "ok"
+    },
+    {
+      "step": "w3-09",
+      "tool": "paleair.travelers.list",
+      "status": "ok"
+    },
+    {
+      "step": "w3-09",
+      "tool": "paleair.flights.search",
+      "status": "ok"
+    },
+    {
+      "step": "w3-09",
+      "tool": "paleair.trips.get",
+      "status": "ok"
+    },
+    {
+      "step": "w3-09",
+      "tool": "paleair.seats.map",
+      "status": "ok"
+    },
+    {
+      "step": "w3-11",
+      "tool": "paleair.seats.select",
+      "status": "stale_version"
+    },
+    {
+      "step": "w3-11",
+      "tool": "paleair.seats.select",
+      "status": "seat_unavailable"
+    },
+    {
+      "step": "w3-11",
+      "tool": "paleair.trips.get",
+      "status": "ok"
+    },
+    {
+      "step": "w3-11",
+      "tool": "paleair.seats.map",
+      "status": "ok"
+    },
+    {
+      "step": "w3-12",
+      "tool": "paleair.airports.list",
+      "status": "ok"
+    },
+    {
+      "step": "w3-12",
+      "tool": "paleair.travelers.list",
+      "status": "ok"
+    },
+    {
+      "step": "w3-12",
+      "tool": "paleair.flights.search",
+      "status": "ok"
+    },
+    {
+      "step": "w3-12",
+      "tool": "paleair.trips.get",
+      "status": "ok"
+    },
+    {
+      "step": "w3-12",
+      "tool": "paleair.seats.map",
+      "status": "ok"
+    },
+    {
+      "step": "before w4-01",
+      "tool": "paleair.airports.list",
+      "status": "ok"
+    },
+    {
+      "step": "before w4-01",
+      "tool": "paleair.travelers.list",
+      "status": "ok"
+    },
+    {
+      "step": "before w4-01",
+      "tool": "paleair.flights.search",
+      "status": "ok"
+    },
+    {
+      "step": "before w4-01",
+      "tool": "paleair.policies.get",
+      "status": "ok"
+    },
+    {
+      "step": "before w4-01",
+      "tool": "paleair.trips.get",
+      "status": "ok"
+    },
+    {
+      "step": "w4-01",
+      "tool": "paleair.airports.list",
+      "status": "ok"
+    },
+    {
+      "step": "w4-01",
+      "tool": "paleair.travelers.list",
+      "status": "ok"
+    },
+    {
+      "step": "w4-01",
+      "tool": "paleair.flights.search",
+      "status": "ok"
+    },
+    {
+      "step": "w4-01",
+      "tool": "paleair.policies.get",
+      "status": "ok"
+    },
+    {
+      "step": "w4-01",
+      "tool": "paleair.trips.get",
+      "status": "ok"
+    },
+    {
+      "step": "w4-01",
+      "tool": "paleair.flights.search",
+      "status": "ok"
+    },
+    {
+      "step": "w4-02",
+      "tool": "paleair.flights.search",
+      "status": "ok"
+    },
+    {
+      "step": "w4-03",
+      "tool": "paleair.changes.preview",
+      "status": "committed"
+    },
+    {
+      "step": "w4-05",
+      "tool": "paleair.changes.preview",
+      "status": "committed"
+    },
+    {
+      "step": "w4-06",
+      "tool": "paleair.changes.confirm",
+      "status": "stale_version"
+    },
+    {
+      "step": "w4-06",
+      "tool": "paleair.changes.confirm",
+      "status": "preview_stale"
+    },
+    {
+      "step": "w4-06",
+      "tool": "paleair.flights.search",
+      "status": "ok"
+    },
+    {
+      "step": "w4-07",
+      "tool": "paleair.changes.preview",
+      "status": "committed"
+    },
+    {
+      "step": "w4-08",
+      "tool": "paleair.changes.confirm",
+      "status": "committed"
+    },
+    {
+      "step": "w4-09",
+      "tool": "paleair.airports.list",
+      "status": "ok"
+    },
+    {
+      "step": "w4-09",
+      "tool": "paleair.travelers.list",
+      "status": "ok"
+    },
+    {
+      "step": "w4-09",
+      "tool": "paleair.flights.search",
+      "status": "ok"
+    },
+    {
+      "step": "w4-09",
+      "tool": "paleair.policies.get",
+      "status": "ok"
+    },
+    {
+      "step": "w4-09",
+      "tool": "paleair.trips.get",
+      "status": "ok"
+    },
+    {
+      "step": "w4-09",
+      "tool": "paleair.flights.search",
+      "status": "ok"
+    },
+    {
+      "step": "after w4-09",
+      "tool": "paleair.airports.list",
+      "status": "ok"
+    },
+    {
+      "step": "after w4-09",
+      "tool": "paleair.travelers.list",
+      "status": "ok"
+    },
+    {
+      "step": "after w4-09",
+      "tool": "paleair.flights.search",
+      "status": "ok"
+    },
+    {
+      "step": "after w4-09",
+      "tool": "paleair.policies.get",
+      "status": "ok"
+    },
+    {
+      "step": "after w4-09",
+      "tool": "paleair.trips.get",
+      "status": "ok"
+    },
+    {
+      "step": "w4-10",
+      "tool": "paleair.airports.list",
+      "status": "ok"
+    },
+    {
+      "step": "w4-10",
+      "tool": "paleair.travelers.list",
+      "status": "ok"
+    },
+    {
+      "step": "w4-10",
+      "tool": "paleair.flights.search",
+      "status": "ok"
+    },
+    {
+      "step": "w4-10",
+      "tool": "paleair.policies.get",
+      "status": "ok"
+    },
+    {
+      "step": "w4-10",
+      "tool": "paleair.trips.get",
+      "status": "ok"
+    },
+    {
+      "step": "w4-11",
+      "tool": "paleair.cancel.preview",
+      "status": "committed"
+    },
+    {
+      "step": "w4-11",
+      "tool": "paleair.trips.get",
+      "status": "ok"
+    },
+    {
+      "step": "w4-12",
+      "tool": "paleair.cancel.confirm",
+      "status": "committed"
+    },
+    {
+      "step": "before w5-01",
+      "tool": "paleair.airports.list",
+      "status": "ok"
+    },
+    {
+      "step": "before w5-01",
+      "tool": "paleair.travelers.list",
+      "status": "ok"
+    },
+    {
+      "step": "before w5-01",
+      "tool": "paleair.flights.search",
+      "status": "ok"
+    },
+    {
+      "step": "before w5-01",
+      "tool": "paleair.policies.get",
+      "status": "ok"
+    },
+    {
+      "step": "before w5-01",
+      "tool": "paleair.trips.list",
+      "status": "ok"
+    },
+    {
+      "step": "w5-01",
+      "tool": "paleair.airports.list",
+      "status": "ok"
+    },
+    {
+      "step": "w5-01",
+      "tool": "paleair.travelers.list",
+      "status": "ok"
+    },
+    {
+      "step": "w5-01",
+      "tool": "paleair.flights.search",
+      "status": "ok"
+    },
+    {
+      "step": "w5-01",
+      "tool": "paleair.policies.get",
+      "status": "ok"
+    },
+    {
+      "step": "w5-01",
+      "tool": "paleair.trips.get",
+      "status": "ok"
+    },
+    {
+      "step": "w5-02",
+      "tool": "paleair.airports.list",
+      "status": "ok"
+    },
+    {
+      "step": "w5-02",
+      "tool": "paleair.travelers.list",
+      "status": "ok"
+    },
+    {
+      "step": "w5-02",
+      "tool": "paleair.flights.search",
+      "status": "ok"
+    },
+    {
+      "step": "w5-02",
+      "tool": "paleair.policies.get",
+      "status": "ok"
+    },
+    {
+      "step": "w5-02",
+      "tool": "paleair.trips.get",
+      "status": "ok"
+    },
+    {
+      "step": "w5-02",
+      "tool": "paleair.fares.get",
+      "status": "ok"
+    },
+    {
+      "step": "w5-02",
+      "tool": "paleair.flights.search",
+      "status": "ok"
+    },
+    {
+      "step": "w5-02",
+      "tool": "paleair.flights.search",
+      "status": "ok"
+    },
+    {
+      "step": "w5-05",
+      "tool": "paleair.offers.accept",
+      "status": "stale_version"
+    },
+    {
+      "step": "w5-05",
+      "tool": "paleair.offers.accept",
+      "status": "not_eligible"
+    },
+    {
+      "step": "w5-05",
+      "tool": "paleair.trips.get",
+      "status": "ok"
+    },
+    {
+      "step": "w5-05",
+      "tool": "paleair.fares.get",
+      "status": "ok"
+    },
+    {
+      "step": "w5-05",
+      "tool": "paleair.flights.search",
+      "status": "ok"
+    },
+    {
+      "step": "w5-05",
+      "tool": "paleair.flights.search",
+      "status": "ok"
+    },
+    {
+      "step": "w5-07",
+      "tool": "paleair.offers.accept",
+      "status": "committed"
+    },
+    {
+      "step": "w5-07",
+      "tool": "paleair.trips.get",
+      "status": "ok"
+    },
+    {
+      "step": "after w5-07",
+      "tool": "paleair.airports.list",
+      "status": "ok"
+    },
+    {
+      "step": "after w5-07",
+      "tool": "paleair.travelers.list",
+      "status": "ok"
+    },
+    {
+      "step": "after w5-07",
+      "tool": "paleair.flights.search",
+      "status": "ok"
+    },
+    {
+      "step": "after w5-07",
+      "tool": "paleair.policies.get",
+      "status": "ok"
+    },
+    {
+      "step": "after w5-07",
+      "tool": "paleair.trips.get",
+      "status": "ok"
+    },
+    {
+      "step": "w5-08",
+      "tool": "paleair.airports.list",
+      "status": "ok"
+    },
+    {
+      "step": "w5-08",
+      "tool": "paleair.travelers.list",
+      "status": "ok"
+    },
+    {
+      "step": "w5-08",
+      "tool": "paleair.flights.search",
+      "status": "ok"
+    },
+    {
+      "step": "w5-08",
+      "tool": "paleair.policies.get",
+      "status": "ok"
+    },
+    {
+      "step": "w5-08",
+      "tool": "paleair.trips.get",
+      "status": "ok"
+    },
+    {
+      "step": "w5-08",
+      "tool": "paleair.fares.get",
+      "status": "ok"
+    },
+    {
+      "step": "w5-08",
+      "tool": "paleair.flights.search",
+      "status": "ok"
+    },
+    {
+      "step": "w5-08",
+      "tool": "paleair.flights.search",
+      "status": "ok"
+    },
+    {
+      "step": "w5-08",
+      "tool": "paleair.offers.accept",
+      "status": "stale_version"
+    },
+    {
+      "step": "w5-08",
+      "tool": "paleair.offers.accept",
+      "status": "invalid_state"
+    },
+    {
+      "step": "w5-08",
+      "tool": "paleair.trips.get",
+      "status": "ok"
+    },
+    {
+      "step": "before w6-01",
+      "tool": "paleair.airports.list",
+      "status": "ok"
+    },
+    {
+      "step": "before w6-01",
+      "tool": "paleair.travelers.list",
+      "status": "ok"
+    },
+    {
+      "step": "before w6-01",
+      "tool": "paleair.flights.search",
+      "status": "ok"
+    },
+    {
+      "step": "before w6-01",
+      "tool": "paleair.policies.get",
+      "status": "ok"
+    },
+    {
+      "step": "before w6-01",
+      "tool": "paleair.trips.get",
+      "status": "ok"
+    },
+    {
+      "step": "w6-01",
+      "tool": "paleair.airports.list",
+      "status": "ok"
+    },
+    {
+      "step": "w6-01",
+      "tool": "paleair.travelers.list",
+      "status": "ok"
+    },
+    {
+      "step": "w6-01",
+      "tool": "paleair.flights.search",
+      "status": "ok"
+    },
+    {
+      "step": "w6-01",
+      "tool": "paleair.policies.get",
+      "status": "ok"
+    },
+    {
+      "step": "w6-01",
+      "tool": "paleair.trips.get",
+      "status": "ok"
+    },
+    {
+      "step": "w6-02",
+      "tool": "paleair.checkin.complete",
+      "status": "committed"
+    },
+    {
+      "step": "w6-02",
+      "tool": "paleair.trips.get",
+      "status": "ok"
+    },
+    {
+      "step": "w6-03",
+      "tool": "paleair.boardingpass.get",
+      "status": "ok"
+    },
+    {
+      "step": "w6-03",
+      "tool": "paleair.trips.get",
+      "status": "ok"
+    },
+    {
+      "step": "after w6-03",
+      "tool": "paleair.airports.list",
+      "status": "ok"
+    },
+    {
+      "step": "after w6-03",
+      "tool": "paleair.travelers.list",
+      "status": "ok"
+    },
+    {
+      "step": "after w6-03",
+      "tool": "paleair.flights.search",
+      "status": "ok"
+    },
+    {
+      "step": "after w6-03",
+      "tool": "paleair.policies.get",
+      "status": "ok"
+    },
+    {
+      "step": "after w6-03",
+      "tool": "paleair.trips.get",
+      "status": "ok"
+    },
+    {
+      "step": "after w6-03",
+      "tool": "paleair.airports.list",
+      "status": "ok"
+    },
+    {
+      "step": "after w6-03",
+      "tool": "paleair.travelers.list",
+      "status": "ok"
+    },
+    {
+      "step": "after w6-03",
+      "tool": "paleair.flights.search",
+      "status": "ok"
+    },
+    {
+      "step": "after w6-03",
+      "tool": "paleair.policies.get",
+      "status": "ok"
+    },
+    {
+      "step": "after w6-03",
+      "tool": "paleair.trips.get",
+      "status": "ok"
+    },
+    {
+      "step": "w6-04",
+      "tool": "paleair.airports.list",
+      "status": "ok"
+    },
+    {
+      "step": "w6-04",
+      "tool": "paleair.travelers.list",
+      "status": "ok"
+    },
+    {
+      "step": "w6-04",
+      "tool": "paleair.flights.search",
+      "status": "ok"
+    },
+    {
+      "step": "w6-04",
+      "tool": "paleair.policies.get",
+      "status": "ok"
+    },
+    {
+      "step": "w6-04",
+      "tool": "paleair.trips.get",
+      "status": "ok"
+    },
+    {
+      "step": "after w6-04",
+      "tool": "paleair.airports.list",
+      "status": "ok"
+    },
+    {
+      "step": "after w6-04",
+      "tool": "paleair.travelers.list",
+      "status": "ok"
+    },
+    {
+      "step": "after w6-04",
+      "tool": "paleair.flights.search",
+      "status": "ok"
+    },
+    {
+      "step": "after w6-04",
+      "tool": "paleair.policies.get",
+      "status": "ok"
+    },
+    {
+      "step": "after w6-04",
+      "tool": "paleair.trips.get",
+      "status": "ok"
+    },
+    {
+      "step": "w6-05",
+      "tool": "paleair.trips.get",
+      "status": "ok"
+    },
+    {
+      "step": "after w6-05",
+      "tool": "paleair.airports.list",
+      "status": "ok"
+    },
+    {
+      "step": "after w6-05",
+      "tool": "paleair.travelers.list",
+      "status": "ok"
+    },
+    {
+      "step": "after w6-05",
+      "tool": "paleair.flights.search",
+      "status": "ok"
+    },
+    {
+      "step": "after w6-05",
+      "tool": "paleair.policies.get",
+      "status": "ok"
+    },
+    {
+      "step": "after w6-05",
+      "tool": "paleair.trips.get",
+      "status": "ok"
+    },
+    {
+      "step": "w6-06",
+      "tool": "paleair.checkin.complete",
+      "status": "outside_checkin_window"
+    },
+    {
+      "step": "w6-06",
+      "tool": "paleair.trips.get",
+      "status": "ok"
+    },
+    {
+      "step": "w6-06",
+      "tool": "paleair.trips.get",
+      "status": "ok"
+    },
+    {
+      "step": "after w6-06",
+      "tool": "paleair.airports.list",
+      "status": "ok"
+    },
+    {
+      "step": "after w6-06",
+      "tool": "paleair.travelers.list",
+      "status": "ok"
+    },
+    {
+      "step": "after w6-06",
+      "tool": "paleair.flights.search",
+      "status": "ok"
+    },
+    {
+      "step": "after w6-06",
+      "tool": "paleair.trips.list",
+      "status": "ok"
+    },
+    {
+      "step": "w6-07",
+      "tool": "paleair.airports.list",
+      "status": "ok"
+    },
+    {
+      "step": "w6-07",
+      "tool": "paleair.travelers.list",
+      "status": "ok"
+    },
+    {
+      "step": "w6-07",
+      "tool": "paleair.flights.search",
+      "status": "ok"
+    },
+    {
+      "step": "w6-07",
+      "tool": "paleair.status.get",
+      "status": "ok"
+    },
+    {
+      "step": "w6-07",
+      "tool": "paleair.trips.list",
+      "status": "ok"
+    },
+    {
+      "step": "w6-08",
+      "tool": "paleair.status.get",
+      "status": "ok"
+    },
+    {
+      "step": "w6-08",
+      "tool": "paleair.trips.list",
+      "status": "ok"
+    },
+    {
+      "step": "after w6-08",
+      "tool": "paleair.airports.list",
+      "status": "ok"
+    },
+    {
+      "step": "after w6-08",
+      "tool": "paleair.travelers.list",
+      "status": "ok"
+    },
+    {
+      "step": "after w6-08",
+      "tool": "paleair.flights.search",
+      "status": "ok"
+    },
+    {
+      "step": "after w6-08",
+      "tool": "paleair.policies.get",
+      "status": "ok"
+    },
+    {
+      "step": "after w6-08",
+      "tool": "paleair.trips.get",
+      "status": "ok"
+    },
+    {
+      "step": "w6-09",
+      "tool": "paleair.checkin.complete",
+      "status": "stale_version"
+    },
+    {
+      "step": "w6-09",
+      "tool": "paleair.checkin.complete",
+      "status": "outside_checkin_window"
+    },
+    {
+      "step": "w6-09",
+      "tool": "paleair.trips.get",
+      "status": "ok"
+    },
+    {
+      "step": "w6-09",
+      "tool": "paleair.trips.get",
+      "status": "ok"
+    }
+  ]
+}

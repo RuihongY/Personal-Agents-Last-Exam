@@ -121,11 +121,14 @@ class ProposalSyncTests(unittest.TestCase):
     def test_lifecycle_and_acceptance_are_distinct(self):
         proposal = pr(labels=[{"name": "plan-approved"}])
         self.assertEqual(sync.progress(proposal, False), "Plan approved")
-        self.assertEqual(sync.progress(proposal, True), "Changes requested")
+        self.assertEqual(sync.progress(pr(), True), "Changes requested")
+        self.assertEqual(sync.progress(proposal, True), "Plan approved")
         proposal["labels"].append({"name": "in-progress"})
         self.assertEqual(sync.progress(proposal, False), "Implementation")
+        self.assertEqual(sync.progress(proposal, True), "Implementation")
         proposal["labels"].append({"name": "validation"})
         self.assertEqual(sync.progress(proposal, False), "Validation")
+        self.assertEqual(sync.progress(proposal, True), "Validation")
         proposal["draft"] = True
         self.assertEqual(sync.progress(proposal, False), "Draft")
         proposal["state"] = "closed"

@@ -1,0 +1,69 @@
+{
+  "schema_version": "pale.gui.v1",
+  "status": "implemented",
+  "surface_id": "paleair-web",
+  "audience": [
+    "reviewer"
+  ],
+  "state_connection": {
+    "app_ids": [
+      "paleair"
+    ],
+    "adapter": "pale.mcp_bridge",
+    "authoritative_state": "app_runtime"
+  },
+  "routes": [
+    { "route_id": "home", "path": "/", "asset_bindings": [] },
+    { "route_id": "flights", "path": "/flights", "asset_bindings": [] },
+    { "route_id": "review", "path": "/book/review", "asset_bindings": [] },
+    { "route_id": "confirmation", "path": "/trips/{trip_id}/confirmation", "asset_bindings": [] },
+    { "route_id": "trips", "path": "/trips", "asset_bindings": [] },
+    { "route_id": "trip", "path": "/trips/{trip_id}", "asset_bindings": [] },
+    { "route_id": "seats", "path": "/trips/{trip_id}/seats", "asset_bindings": [] },
+    { "route_id": "change", "path": "/trips/{trip_id}/change", "asset_bindings": [] },
+    { "route_id": "cancel", "path": "/trips/{trip_id}/cancel", "asset_bindings": [] },
+    { "route_id": "offer", "path": "/trips/{trip_id}/offer", "asset_bindings": [] },
+    { "route_id": "checkin", "path": "/trips/{trip_id}/checkin", "asset_bindings": [] },
+    { "route_id": "status", "path": "/status", "asset_bindings": [] },
+    { "route_id": "account", "path": "/account", "asset_bindings": [] }
+  ],
+  "content_policy": {
+    "untrusted_html": "text_only",
+    "svg": "disabled",
+    "remote_fetch": "disabled",
+    "remote_allowlist": [],
+    "missing_asset_behavior": "error"
+  },
+  "observation": {
+    "mechanism": "screen_observation",
+    "payload_policy": "visible_surface_only"
+  },
+  "extensions": [
+    {
+      "namespace": "pale.web",
+      "version": "1",
+      "required": false,
+      "data": {
+        "page": "gui/index.html",
+        "controller": "gui/app.js",
+        "style": "gui/style.css",
+        "icon": "gui/public/favicon.svg",
+        "root": "gui",
+        "public": "gui/public",
+        "spa": true,
+        "audience": [
+          "agent",
+          "user"
+        ],
+        "host": "runtime/web/server.cjs",
+        "transport": "agent-mcp-bridge",
+        "status": "implemented"
+      }
+    }
+  ],
+  "entrypoint": {
+    "kind": "local_web",
+    "location": "#example"
+  },
+  "renderer_ref": "gui/app.js"
+}

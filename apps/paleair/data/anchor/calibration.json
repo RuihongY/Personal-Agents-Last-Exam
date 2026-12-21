@@ -1,0 +1,1851 @@
+{
+  "format": "paleair.calibration.v1",
+  "anchor": "data/anchor/united-2026-12.json",
+  "tax": {
+    "basis_points": 750,
+    "segment_fee_cents": 1280,
+    "note": "United prices include taxes; base fares are recovered with PaleAir's own tax rule: base = (total - segment fee) / 1.075."
+  },
+  "advance": {
+    "per_route": [
+      {
+        "route": "DEN-PDX",
+        "ratios": {
+          "1": 1.955,
+          "3": 1.955,
+          "7": 1.829,
+          "14": 1.477,
+          "21": 1.382,
+          "45": 1
+        }
+      },
+      {
+        "route": "DEN-SFO",
+        "ratios": {
+          "1": 2.772,
+          "3": 2.772,
+          "7": 2.392,
+          "14": 1.825,
+          "21": 1.423,
+          "45": 1
+        }
+      },
+      {
+        "route": "DEN-GJT",
+        "ratios": {
+          "1": 1.448,
+          "3": 1.448,
+          "7": 1.139,
+          "14": 1.046,
+          "21": 1,
+          "45": 1
+        }
+      },
+      {
+        "route": "DEN-ICT",
+        "ratios": {
+          "1": 2.838,
+          "3": 2.838,
+          "7": 2.396,
+          "14": 1.883,
+          "21": 1.552,
+          "45": 1
+        }
+      },
+      {
+        "route": "DEN-STL",
+        "ratios": {
+          "1": 3.13,
+          "3": 3.13,
+          "7": 2.272,
+          "14": 1.828,
+          "21": 1.651,
+          "45": 1
+        }
+      },
+      {
+        "route": "DEN-FRA",
+        "ratios": {
+          "7": 1.278,
+          "14": 1.218,
+          "21": 0.612,
+          "45": 1
+        }
+      },
+      {
+        "route": "DEN-ORD",
+        "ratios": {
+          "1": 1.41,
+          "3": 1.462,
+          "7": 1.41,
+          "14": 1.038,
+          "21": 1.038,
+          "45": 1
+        }
+      },
+      {
+        "route": "DEN-EWR",
+        "ratios": {
+          "1": 1.561,
+          "3": 2.112,
+          "7": 1.322,
+          "14": 1.072,
+          "21": 1,
+          "45": 1
+        }
+      },
+      {
+        "route": "DEN-BOS",
+        "ratios": {
+          "1": 1.53,
+          "3": 1.53,
+          "7": 1.299,
+          "14": 1.201,
+          "21": 0.944,
+          "45": 1
+        }
+      },
+      {
+        "route": "SFO-LAX",
+        "ratios": {
+          "1": 1.261,
+          "3": 1.41,
+          "7": 1.261,
+          "14": 1.261,
+          "21": 1.261,
+          "45": 1
+        }
+      },
+      {
+        "route": "EWR-BOS",
+        "ratios": {
+          "1": 1.576,
+          "3": 1.342,
+          "7": 1.133,
+          "14": 0.975,
+          "21": 0.975,
+          "45": 1
+        }
+      },
+      {
+        "route": "SFO-EWR",
+        "ratios": {
+          "1": 1.383,
+          "3": 1.948,
+          "7": 1.252,
+          "14": 2.13,
+          "21": 1.861,
+          "45": 1
+        }
+      },
+      {
+        "route": "PDX-DEN",
+        "ratios": {
+          "45": 1
+        }
+      },
+      {
+        "route": "SFO-DEN",
+        "ratios": {
+          "45": 1
+        }
+      },
+      {
+        "route": "EWR-DEN",
+        "ratios": {
+          "45": 1
+        }
+      },
+      {
+        "route": "ORD-DEN",
+        "ratios": {
+          "45": 1
+        }
+      }
+    ],
+    "observed": [
+      {
+        "days_before": 1,
+        "ratio": 1.801,
+        "routes": 11
+      },
+      {
+        "days_before": 3,
+        "ratio": 1.907,
+        "routes": 11
+      },
+      {
+        "days_before": 7,
+        "ratio": 1.518,
+        "routes": 12
+      },
+      {
+        "days_before": 14,
+        "ratio": 1.364,
+        "routes": 12
+      },
+      {
+        "days_before": 21,
+        "ratio": 1.175,
+        "routes": 12
+      },
+      {
+        "days_before": 45,
+        "ratio": 1,
+        "routes": 16
+      }
+    ],
+    "tiers_before_pooling": [
+      {
+        "min_days": 21,
+        "percent": 100
+      },
+      {
+        "min_days": 7,
+        "percent": 133
+      },
+      {
+        "min_days": 3,
+        "percent": 176
+      },
+      {
+        "min_days": 0,
+        "percent": 166
+      }
+    ],
+    "tiers": [
+      {
+        "min_days": 21,
+        "percent": 100
+      },
+      {
+        "min_days": 7,
+        "percent": 133
+      },
+      {
+        "min_days": 3,
+        "percent": 171
+      },
+      {
+        "min_days": 0,
+        "percent": 171
+      }
+    ]
+  },
+  "distance_elasticity": {
+    "fitted": 0.386,
+    "used": 0.386,
+    "points": [
+      {
+        "route": "DEN-PDX",
+        "block_minutes": 178,
+        "standard_base_cents": 17321
+      },
+      {
+        "route": "DEN-SFO",
+        "block_minutes": 174,
+        "standard_base_cents": 16205
+      },
+      {
+        "route": "DEN-GJT",
+        "block_minutes": 71,
+        "standard_base_cents": 28949
+      },
+      {
+        "route": "DEN-ICT",
+        "block_minutes": 92,
+        "standard_base_cents": 17088
+      },
+      {
+        "route": "DEN-STL",
+        "block_minutes": 128,
+        "standard_base_cents": 19647
+      },
+      {
+        "route": "DEN-ORD",
+        "block_minutes": 160,
+        "standard_base_cents": 18902
+      },
+      {
+        "route": "DEN-EWR",
+        "block_minutes": 224,
+        "standard_base_cents": 37786
+      },
+      {
+        "route": "DEN-BOS",
+        "block_minutes": 236,
+        "standard_base_cents": 19972
+      },
+      {
+        "route": "SFO-LAX",
+        "block_minutes": 96,
+        "standard_base_cents": 12902
+      },
+      {
+        "route": "EWR-BOS",
+        "block_minutes": 75,
+        "standard_base_cents": 13321
+      },
+      {
+        "route": "SFO-EWR",
+        "block_minutes": 329,
+        "standard_base_cents": 29414
+      },
+      {
+        "route": "PDX-DEN",
+        "block_minutes": 153.5,
+        "standard_base_cents": 17321
+      },
+      {
+        "route": "SFO-DEN",
+        "block_minutes": 160,
+        "standard_base_cents": 16391
+      },
+      {
+        "route": "EWR-DEN",
+        "block_minutes": 273,
+        "standard_base_cents": 37786
+      },
+      {
+        "route": "ORD-DEN",
+        "block_minutes": 175,
+        "standard_base_cents": 18530
+      }
+    ]
+  },
+  "block_east_over_west": {
+    "ratio": 0.888,
+    "samples": [
+      {
+        "outbound": "DEN-PDX",
+        "outbound_minutes": 178,
+        "back": "PDX-DEN",
+        "back_minutes": 153.5,
+        "east_over_west": 0.862
+      },
+      {
+        "outbound": "DEN-SFO",
+        "outbound_minutes": 174,
+        "back": "SFO-DEN",
+        "back_minutes": 160,
+        "east_over_west": 0.92
+      },
+      {
+        "outbound": "DEN-ORD",
+        "outbound_minutes": 160,
+        "back": "ORD-DEN",
+        "back_minutes": 175,
+        "east_over_west": 0.914
+      },
+      {
+        "outbound": "DEN-EWR",
+        "outbound_minutes": 224,
+        "back": "EWR-DEN",
+        "back_minutes": 273,
+        "east_over_west": 0.821
+      }
+    ]
+  },
+  "weekday": {
+    "route": "DEN-SFO",
+    "dates": [
+      "2027-01-11",
+      "2027-01-12",
+      "2027-01-13",
+      "2027-01-14",
+      "2027-01-15",
+      "2027-01-16",
+      "2027-01-17"
+    ],
+    "standard_cents_monday_to_sunday": [
+      18700,
+      15900,
+      15900,
+      17400,
+      18900,
+      17400,
+      20400
+    ],
+    "percent": [
+      105,
+      89,
+      89,
+      98,
+      106,
+      98,
+      115
+    ]
+  },
+  "fare_spread": {
+    "pages": 77,
+    "percent": 9
+  },
+  "routes": [
+    {
+      "route": "HBC-PNR",
+      "anchor": "DEN-PDX",
+      "kind": "hub to large city",
+      "scaled": false,
+      "partner": false,
+      "return_times": "sampled return route PDX-DEN",
+      "own_block_minutes": null,
+      "distance_factor": 1,
+      "base_fares_cents": {
+        "basic": 12700,
+        "standard": 17300,
+        "flex": 20600
+      },
+      "outbound": [
+        {
+          "number": "PA214",
+          "listings": [
+            "PA214"
+          ],
+          "departs": "07:40",
+          "minutes": 180,
+          "fare_factor": 0.986,
+          "anchor_flight": "UA1247",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA216",
+          "listings": [
+            "PA216"
+          ],
+          "departs": "11:28",
+          "minutes": 180,
+          "fare_factor": 1.055,
+          "anchor_flight": "UA644",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA218",
+          "listings": [
+            "PA218"
+          ],
+          "departs": "16:05",
+          "minutes": 174,
+          "fare_factor": 1.01,
+          "anchor_flight": "UA1337",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA220",
+          "listings": [
+            "PA220"
+          ],
+          "departs": "19:15",
+          "minutes": 180,
+          "fare_factor": 0.995,
+          "anchor_flight": "UA498",
+          "anchor_date": "2027-01-22"
+        }
+      ],
+      "inbound": [
+        {
+          "number": "PA215",
+          "listings": [
+            "PA215"
+          ],
+          "departs": "05:00",
+          "minutes": 154,
+          "fare_factor": 1,
+          "anchor_flight": "UA459",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA217",
+          "listings": [
+            "PA217"
+          ],
+          "departs": "08:40",
+          "minutes": 153,
+          "fare_factor": 1.174,
+          "anchor_flight": "UA2375",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA221",
+          "listings": [
+            "PA221"
+          ],
+          "departs": "13:21",
+          "minutes": 153,
+          "fare_factor": 1,
+          "anchor_flight": "UA2064",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA219",
+          "listings": [
+            "PA219"
+          ],
+          "departs": "16:32",
+          "minutes": 154,
+          "fare_factor": 1,
+          "anchor_flight": "UA423",
+          "anchor_date": "2027-01-22"
+        }
+      ]
+    },
+    {
+      "route": "HBC-CPM",
+      "anchor": "DEN-SFO",
+      "kind": "hub to large city",
+      "scaled": false,
+      "partner": false,
+      "return_times": "sampled return route SFO-DEN",
+      "own_block_minutes": null,
+      "distance_factor": 1,
+      "base_fares_cents": {
+        "basic": 11600,
+        "standard": 16200,
+        "flex": 19500
+      },
+      "outbound": [
+        {
+          "number": "PA236",
+          "listings": [
+            "PA236"
+          ],
+          "departs": "07:40",
+          "minutes": 175,
+          "fare_factor": 0.99,
+          "anchor_flight": "UA2391",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA230",
+          "listings": [
+            "PA230"
+          ],
+          "departs": "11:20",
+          "minutes": 175,
+          "fare_factor": 1.049,
+          "anchor_flight": "UA1561",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA238",
+          "listings": [
+            "PA238"
+          ],
+          "departs": "15:53",
+          "minutes": 174,
+          "fare_factor": 1.02,
+          "anchor_flight": "UA2633",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA234",
+          "listings": [
+            "PA234"
+          ],
+          "departs": "19:20",
+          "minutes": 174,
+          "fare_factor": 1.116,
+          "anchor_flight": "UA1389",
+          "anchor_date": "2027-01-22"
+        }
+      ],
+      "inbound": [
+        {
+          "number": "PA231",
+          "listings": [
+            "PA231"
+          ],
+          "departs": "06:15",
+          "minutes": 160,
+          "fare_factor": 1,
+          "anchor_flight": "UA2049",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA237",
+          "listings": [
+            "PA237"
+          ],
+          "departs": "10:50",
+          "minutes": 167,
+          "fare_factor": 1.619,
+          "anchor_flight": "UA1604",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA235",
+          "listings": [
+            "PA235"
+          ],
+          "departs": "14:35",
+          "minutes": 159,
+          "fare_factor": 1,
+          "anchor_flight": "UA2199",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA239",
+          "listings": [
+            "PA239"
+          ],
+          "departs": "18:36",
+          "minutes": 159,
+          "fare_factor": 1,
+          "anchor_flight": "UA1449",
+          "anchor_date": "2027-01-22"
+        }
+      ]
+    },
+    {
+      "route": "HBC-LKS",
+      "anchor": "DEN-ORD",
+      "kind": "hub to hub",
+      "scaled": false,
+      "partner": false,
+      "return_times": "sampled return route ORD-DEN",
+      "own_block_minutes": null,
+      "distance_factor": 1,
+      "base_fares_cents": {
+        "basic": 14300,
+        "standard": 18900,
+        "flex": 22200
+      },
+      "outbound": [
+        {
+          "number": "PA350",
+          "listings": [
+            "PA350"
+          ],
+          "departs": "07:40",
+          "minutes": 164,
+          "fare_factor": 1.008,
+          "anchor_flight": "UA1928",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA356",
+          "listings": [
+            "PA356"
+          ],
+          "departs": "11:15",
+          "minutes": 160,
+          "fare_factor": 1.068,
+          "anchor_flight": "UA2865",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA358",
+          "listings": [
+            "PA358"
+          ],
+          "departs": "15:13",
+          "minutes": 157,
+          "fare_factor": 1,
+          "anchor_flight": "UA2285",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA354",
+          "listings": [
+            "PA354"
+          ],
+          "departs": "18:00",
+          "minutes": 153,
+          "fare_factor": 1,
+          "anchor_flight": "UA478",
+          "anchor_date": "2027-01-22"
+        }
+      ],
+      "inbound": [
+        {
+          "number": "PA351",
+          "listings": [
+            "PA351"
+          ],
+          "departs": "08:40",
+          "minutes": 171,
+          "fare_factor": 1.031,
+          "anchor_flight": "UA1283",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA355",
+          "listings": [
+            "PA355"
+          ],
+          "departs": "12:40",
+          "minutes": 175,
+          "fare_factor": 1,
+          "anchor_flight": "UA1396",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA357",
+          "listings": [
+            "PA357"
+          ],
+          "departs": "15:43",
+          "minutes": 175,
+          "fare_factor": 1,
+          "anchor_flight": "UA1228",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA359",
+          "listings": [
+            "PA359"
+          ],
+          "departs": "17:45",
+          "minutes": 175,
+          "fare_factor": 1,
+          "anchor_flight": "UA2788",
+          "anchor_date": "2027-01-22"
+        }
+      ]
+    },
+    {
+      "route": "HBC-SBY",
+      "anchor": "DEN-EWR",
+      "kind": "hub to hub, coast to coast",
+      "scaled": false,
+      "partner": false,
+      "return_times": "sampled return route EWR-DEN",
+      "own_block_minutes": null,
+      "distance_factor": 1,
+      "base_fares_cents": {
+        "basic": 32200,
+        "standard": 37800,
+        "flex": 42000
+      },
+      "outbound": [
+        {
+          "number": "PA416",
+          "listings": [
+            "PA416"
+          ],
+          "departs": "06:00",
+          "minutes": 222,
+          "fare_factor": 1,
+          "anchor_flight": "UA2345",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA410",
+          "listings": [
+            "PA410"
+          ],
+          "departs": "09:46",
+          "minutes": 226,
+          "fare_factor": 1,
+          "anchor_flight": "UA263",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA414",
+          "listings": [
+            "PA414"
+          ],
+          "departs": "13:30",
+          "minutes": 221,
+          "fare_factor": 0.973,
+          "anchor_flight": "UA1505",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA418",
+          "listings": [
+            "PA418"
+          ],
+          "departs": "17:58",
+          "minutes": 226,
+          "fare_factor": 0.96,
+          "anchor_flight": "UA2470",
+          "anchor_date": "2027-01-22"
+        }
+      ],
+      "inbound": [
+        {
+          "number": "PA411",
+          "listings": [
+            "PA411"
+          ],
+          "departs": "07:30",
+          "minutes": 279,
+          "fare_factor": 1,
+          "anchor_flight": "UA2273",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA417",
+          "listings": [
+            "PA417"
+          ],
+          "departs": "11:40",
+          "minutes": 274,
+          "fare_factor": 1,
+          "anchor_flight": "UA1583",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA415",
+          "listings": [
+            "PA415"
+          ],
+          "departs": "15:45",
+          "minutes": 266,
+          "fare_factor": 1,
+          "anchor_flight": "UA287",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA419",
+          "listings": [
+            "PA419"
+          ],
+          "departs": "18:15",
+          "minutes": 278,
+          "fare_factor": 1,
+          "anchor_flight": "UA407",
+          "anchor_date": "2027-01-22"
+        }
+      ]
+    },
+    {
+      "route": "HBC-MRK",
+      "anchor": "DEN-BOS",
+      "kind": "hub to east-coast city",
+      "scaled": false,
+      "partner": false,
+      "return_times": "departure times of EWR-DEN, a sampled return of a similar route",
+      "own_block_minutes": null,
+      "distance_factor": 1,
+      "base_fares_cents": {
+        "basic": 14400,
+        "standard": 20000,
+        "flex": 23700
+      },
+      "outbound": [
+        {
+          "number": "PA422",
+          "listings": [
+            "PA422"
+          ],
+          "departs": "07:45",
+          "minutes": 236,
+          "fare_factor": 1.024,
+          "anchor_flight": "UA558",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA420",
+          "listings": [
+            "PA420"
+          ],
+          "departs": "09:40",
+          "minutes": 239,
+          "fare_factor": 1.105,
+          "anchor_flight": "UA1232",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA424",
+          "listings": [
+            "PA424"
+          ],
+          "departs": "13:55",
+          "minutes": 235,
+          "fare_factor": 1.048,
+          "anchor_flight": "UA597",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA426",
+          "listings": [
+            "PA426"
+          ],
+          "departs": "17:44",
+          "minutes": 240,
+          "fare_factor": 1,
+          "anchor_flight": "UA1788",
+          "anchor_date": "2027-01-22"
+        }
+      ],
+      "inbound": [
+        {
+          "number": "PA423",
+          "listings": [
+            "PA423"
+          ],
+          "departs": "07:30",
+          "minutes": 265,
+          "fare_factor": 1,
+          "anchor_flight": "UA2273",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA425",
+          "listings": [
+            "PA425"
+          ],
+          "departs": "11:40",
+          "minutes": 265,
+          "fare_factor": 1,
+          "anchor_flight": "UA1583",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA421",
+          "listings": [
+            "PA421"
+          ],
+          "departs": "15:45",
+          "minutes": 265,
+          "fare_factor": 1,
+          "anchor_flight": "UA287",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA427",
+          "listings": [
+            "PA427"
+          ],
+          "departs": "18:15",
+          "minutes": 265,
+          "fare_factor": 1,
+          "anchor_flight": "UA407",
+          "anchor_date": "2027-01-22"
+        }
+      ]
+    },
+    {
+      "route": "HBC-NBR",
+      "anchor": "DEN-BOS",
+      "kind": "hub to east-coast city",
+      "scaled": true,
+      "partner": false,
+      "return_times": "departure times of EWR-DEN, a sampled return of a similar route",
+      "own_block_minutes": 235,
+      "distance_factor": 0.998,
+      "base_fares_cents": {
+        "basic": 14400,
+        "standard": 19900,
+        "flex": 23600
+      },
+      "outbound": [
+        {
+          "number": "PA432",
+          "listings": [
+            "PA432"
+          ],
+          "departs": "07:55",
+          "minutes": 235,
+          "fare_factor": 1.024,
+          "anchor_flight": "UA558",
+          "anchor_date": "2026-12-29"
+        },
+        {
+          "number": "PA430",
+          "listings": [
+            "PA430"
+          ],
+          "departs": "14:10",
+          "minutes": 235,
+          "fare_factor": 1.048,
+          "anchor_flight": "UA597",
+          "anchor_date": "2026-12-29"
+        },
+        {
+          "number": "PA434",
+          "listings": [
+            "PA434"
+          ],
+          "departs": "16:05",
+          "minutes": 235,
+          "fare_factor": 0.906,
+          "anchor_flight": "UA779",
+          "anchor_date": "2026-12-29"
+        },
+        {
+          "number": "PA436",
+          "listings": [
+            "PA436"
+          ],
+          "departs": "17:58",
+          "minutes": 235,
+          "fare_factor": 0.861,
+          "anchor_flight": "UA2335",
+          "anchor_date": "2026-12-29"
+        }
+      ],
+      "inbound": [
+        {
+          "number": "PA433",
+          "listings": [
+            "PA433"
+          ],
+          "departs": "07:30",
+          "minutes": 275,
+          "fare_factor": 1,
+          "anchor_flight": "UA2273",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA435",
+          "listings": [
+            "PA435"
+          ],
+          "departs": "09:52",
+          "minutes": 275,
+          "fare_factor": 1,
+          "anchor_flight": "UA570",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA437",
+          "listings": [
+            "PA437"
+          ],
+          "departs": "13:40",
+          "minutes": 275,
+          "fare_factor": 1,
+          "anchor_flight": "UA2120",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA431",
+          "listings": [
+            "PA431"
+          ],
+          "departs": "17:00",
+          "minutes": 275,
+          "fare_factor": 1,
+          "anchor_flight": "UA1197",
+          "anchor_date": "2027-01-22"
+        }
+      ]
+    },
+    {
+      "route": "HBC-CVL",
+      "anchor": "DEN-STL",
+      "kind": "hub to mid-size city",
+      "scaled": false,
+      "partner": false,
+      "return_times": "departure times of ORD-DEN, a sampled return of a similar route",
+      "own_block_minutes": null,
+      "distance_factor": 1,
+      "base_fares_cents": {
+        "basic": 15000,
+        "standard": 19600,
+        "flex": 23100
+      },
+      "outbound": [
+        {
+          "number": "PA307",
+          "listings": [
+            "PA307"
+          ],
+          "departs": "10:57",
+          "minutes": 126,
+          "fare_factor": 1,
+          "anchor_flight": "UA1269",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA301",
+          "listings": [
+            "PA301"
+          ],
+          "departs": "13:40",
+          "minutes": 134,
+          "fare_factor": 1,
+          "anchor_flight": "UA5212",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA305",
+          "listings": [
+            "PA305"
+          ],
+          "departs": "17:30",
+          "minutes": 128,
+          "fare_factor": 1,
+          "anchor_flight": "UA1422",
+          "anchor_date": "2027-01-22"
+        }
+      ],
+      "inbound": [
+        {
+          "number": "PA302",
+          "listings": [
+            "PA302"
+          ],
+          "departs": "08:40",
+          "minutes": 145,
+          "fare_factor": 1,
+          "anchor_flight": "UA1283",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA306",
+          "listings": [
+            "PA306"
+          ],
+          "departs": "14:24",
+          "minutes": 145,
+          "fare_factor": 1,
+          "anchor_flight": "UA2803",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA308",
+          "listings": [
+            "PA308"
+          ],
+          "departs": "17:45",
+          "minutes": 145,
+          "fare_factor": 1,
+          "anchor_flight": "UA2788",
+          "anchor_date": "2027-01-22"
+        }
+      ]
+    },
+    {
+      "route": "HBC-GLN",
+      "anchor": "DEN-ICT",
+      "kind": "hub to regional airport",
+      "scaled": false,
+      "partner": false,
+      "return_times": "departure times of ORD-DEN, a sampled return of a similar route",
+      "own_block_minutes": null,
+      "distance_factor": 1,
+      "base_fares_cents": {
+        "basic": 12900,
+        "standard": 17100,
+        "flex": 20600
+      },
+      "outbound": [
+        {
+          "number": "PA362",
+          "listings": [
+            "PA362"
+          ],
+          "departs": "09:51",
+          "minutes": 94,
+          "fare_factor": 1,
+          "anchor_flight": "UA5497",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA360",
+          "listings": [
+            "PA360"
+          ],
+          "departs": "13:40",
+          "minutes": 86,
+          "fare_factor": 1,
+          "anchor_flight": "UA2263",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA364",
+          "listings": [
+            "PA364"
+          ],
+          "departs": "17:55",
+          "minutes": 91,
+          "fare_factor": 1,
+          "anchor_flight": "UA2166",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA366",
+          "listings": [
+            "PA366"
+          ],
+          "departs": "21:21",
+          "minutes": 89,
+          "fare_factor": 1,
+          "anchor_flight": "UA4633",
+          "anchor_date": "2027-01-22"
+        }
+      ],
+      "inbound": [
+        {
+          "number": "PA363",
+          "listings": [
+            "PA363"
+          ],
+          "departs": "07:00",
+          "minutes": 100,
+          "fare_factor": 1,
+          "anchor_flight": "UA1217",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA365",
+          "listings": [
+            "PA365"
+          ],
+          "departs": "12:40",
+          "minutes": 100,
+          "fare_factor": 1,
+          "anchor_flight": "UA1396",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA361",
+          "listings": [
+            "PA361"
+          ],
+          "departs": "15:43",
+          "minutes": 100,
+          "fare_factor": 1,
+          "anchor_flight": "UA1228",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA367",
+          "listings": [
+            "PA367"
+          ],
+          "departs": "20:20",
+          "minutes": 100,
+          "fare_factor": 1,
+          "anchor_flight": "UA767",
+          "anchor_date": "2027-01-22"
+        }
+      ]
+    },
+    {
+      "route": "HBC-RDF",
+      "anchor": "DEN-GJT",
+      "kind": "hub to turboprop regional airport",
+      "scaled": false,
+      "partner": false,
+      "return_times": "departure times of SFO-DEN, a sampled return of a similar route",
+      "own_block_minutes": null,
+      "distance_factor": 1,
+      "base_fares_cents": {
+        "basic": 24800,
+        "standard": 28900,
+        "flex": 34500
+      },
+      "outbound": [
+        {
+          "number": "PA510",
+          "listings": [
+            "PA510"
+          ],
+          "departs": "08:00",
+          "minutes": 77,
+          "fare_factor": 1,
+          "anchor_flight": "UA4704",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA516",
+          "listings": [
+            "PA516"
+          ],
+          "departs": "11:23",
+          "minutes": 63,
+          "fare_factor": 1,
+          "anchor_flight": "UA236",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA514",
+          "listings": [
+            "PA514"
+          ],
+          "departs": "15:40",
+          "minutes": 72,
+          "fare_factor": 1,
+          "anchor_flight": "UA4770",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA518",
+          "listings": [
+            "PA518"
+          ],
+          "departs": "19:30",
+          "minutes": 69,
+          "fare_factor": 1,
+          "anchor_flight": "UA1110",
+          "anchor_date": "2027-01-22"
+        }
+      ],
+      "inbound": [
+        {
+          "number": "PA517",
+          "listings": [
+            "PA517"
+          ],
+          "departs": "06:15",
+          "minutes": 70,
+          "fare_factor": 1,
+          "anchor_flight": "UA2049",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA511",
+          "listings": [
+            "PA511"
+          ],
+          "departs": "10:50",
+          "minutes": 70,
+          "fare_factor": 1,
+          "anchor_flight": "UA1604",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA519",
+          "listings": [
+            "PA519"
+          ],
+          "departs": "14:35",
+          "minutes": 70,
+          "fare_factor": 1,
+          "anchor_flight": "UA2199",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA515",
+          "listings": [
+            "PA515"
+          ],
+          "departs": "18:36",
+          "minutes": 70,
+          "fare_factor": 1,
+          "anchor_flight": "UA1449",
+          "anchor_date": "2027-01-22"
+        }
+      ]
+    },
+    {
+      "route": "PNR-CPM",
+      "anchor": "SFO-LAX",
+      "kind": "short coastal route between two spokes",
+      "scaled": false,
+      "partner": false,
+      "return_times": "other departure times of SFO-LAX",
+      "own_block_minutes": null,
+      "distance_factor": 1,
+      "base_fares_cents": {
+        "basic": 8700,
+        "standard": 12900,
+        "flex": 16200
+      },
+      "outbound": [
+        {
+          "number": "PA610",
+          "listings": [
+            "PA610"
+          ],
+          "departs": "10:15",
+          "minutes": 100,
+          "fare_factor": 1,
+          "anchor_flight": "UA1070",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA612",
+          "listings": [
+            "PA612"
+          ],
+          "departs": "19:51",
+          "minutes": 94,
+          "fare_factor": 1,
+          "anchor_flight": "UA2409",
+          "anchor_date": "2027-01-22"
+        }
+      ],
+      "inbound": [
+        {
+          "number": "PA613",
+          "listings": [
+            "PA613"
+          ],
+          "departs": "08:51",
+          "minutes": 95,
+          "fare_factor": 1.162,
+          "anchor_flight": "UA1457",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA611",
+          "listings": [
+            "PA611"
+          ],
+          "departs": "19:09",
+          "minutes": 95,
+          "fare_factor": 1.072,
+          "anchor_flight": "UA1799",
+          "anchor_date": "2027-01-22"
+        }
+      ]
+    },
+    {
+      "route": "PNR-RDF",
+      "anchor": "SFO-LAX",
+      "kind": "short route between two spokes",
+      "scaled": true,
+      "partner": false,
+      "return_times": "other departure times of SFO-LAX",
+      "own_block_minutes": 90,
+      "distance_factor": 0.989,
+      "base_fares_cents": {
+        "basic": 8600,
+        "standard": 12800,
+        "flex": 16000
+      },
+      "outbound": [
+        {
+          "number": "PA620",
+          "listings": [
+            "PA620"
+          ],
+          "departs": "12:20",
+          "minutes": 90,
+          "fare_factor": 1,
+          "anchor_flight": "UA1470",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA622",
+          "listings": [
+            "PA622"
+          ],
+          "departs": "21:25",
+          "minutes": 90,
+          "fare_factor": 1,
+          "anchor_flight": "UA1174",
+          "anchor_date": "2027-01-22"
+        }
+      ],
+      "inbound": [
+        {
+          "number": "PA623",
+          "listings": [
+            "PA623"
+          ],
+          "departs": "07:00",
+          "minutes": 95,
+          "fare_factor": 1,
+          "anchor_flight": "UA1260",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA621",
+          "listings": [
+            "PA621"
+          ],
+          "departs": "17:42",
+          "minutes": 95,
+          "fare_factor": 1,
+          "anchor_flight": "UA2282",
+          "anchor_date": "2027-01-22"
+        }
+      ]
+    },
+    {
+      "route": "PNR-SBY",
+      "anchor": "SFO-EWR",
+      "kind": "transcontinental route between two spokes",
+      "scaled": false,
+      "partner": false,
+      "return_times": "other departure times of SFO-EWR",
+      "own_block_minutes": null,
+      "distance_factor": 1,
+      "base_fares_cents": {
+        "basic": 23400,
+        "standard": 29400,
+        "flex": 34100
+      },
+      "outbound": [
+        {
+          "number": "PA630",
+          "listings": [
+            "PA630"
+          ],
+          "departs": "10:05",
+          "minutes": 324,
+          "fare_factor": 1.389,
+          "anchor_flight": "UA1909",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA632",
+          "listings": [
+            "PA632"
+          ],
+          "departs": "16:50",
+          "minutes": 332,
+          "fare_factor": 0.87,
+          "anchor_flight": "UA1149",
+          "anchor_date": "2027-01-22"
+        }
+      ],
+      "inbound": [
+        {
+          "number": "PA633",
+          "listings": [
+            "PA633"
+          ],
+          "departs": "12:00",
+          "minutes": 370,
+          "fare_factor": 1.129,
+          "anchor_flight": "UA2467",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA631",
+          "listings": [
+            "PA631"
+          ],
+          "departs": "21:40",
+          "minutes": 370,
+          "fare_factor": 1.061,
+          "anchor_flight": "UA2482",
+          "anchor_date": "2027-01-22"
+        }
+      ]
+    },
+    {
+      "route": "SBY-MRK",
+      "anchor": "EWR-BOS",
+      "kind": "short coastal route between two spokes",
+      "scaled": false,
+      "partner": false,
+      "return_times": "other departure times of EWR-BOS",
+      "own_block_minutes": null,
+      "distance_factor": 1,
+      "base_fares_cents": {
+        "basic": 9100,
+        "standard": 13300,
+        "flex": 16600
+      },
+      "outbound": [
+        {
+          "number": "PA710",
+          "listings": [
+            "PA710"
+          ],
+          "departs": "10:07",
+          "minutes": 77,
+          "fare_factor": 1,
+          "anchor_flight": "UA271",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA712",
+          "listings": [
+            "PA712"
+          ],
+          "departs": "17:15",
+          "minutes": 75,
+          "fare_factor": 1,
+          "anchor_flight": "UA2763",
+          "anchor_date": "2027-01-22"
+        }
+      ],
+      "inbound": [
+        {
+          "number": "PA711",
+          "listings": [
+            "PA711"
+          ],
+          "departs": "11:07",
+          "minutes": 75,
+          "fare_factor": 1,
+          "anchor_flight": "UA1669",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA713",
+          "listings": [
+            "PA713"
+          ],
+          "departs": "18:30",
+          "minutes": 75,
+          "fare_factor": 1,
+          "anchor_flight": "UA1214",
+          "anchor_date": "2027-01-22"
+        }
+      ]
+    },
+    {
+      "route": "CVL-LKS",
+      "anchor": "EWR-BOS",
+      "kind": "short route between two spokes",
+      "scaled": true,
+      "partner": false,
+      "return_times": "other departure times of EWR-BOS",
+      "own_block_minutes": 65,
+      "distance_factor": 0.941,
+      "base_fares_cents": {
+        "basic": 8600,
+        "standard": 12500,
+        "flex": 15600
+      },
+      "outbound": [
+        {
+          "number": "PA720",
+          "listings": [
+            "PA720"
+          ],
+          "departs": "07:55",
+          "minutes": 65,
+          "fare_factor": 1,
+          "anchor_flight": "UA593",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA722",
+          "listings": [
+            "PA722"
+          ],
+          "departs": "16:12",
+          "minutes": 65,
+          "fare_factor": 1,
+          "anchor_flight": "UA2433",
+          "anchor_date": "2027-01-22"
+        }
+      ],
+      "inbound": [
+        {
+          "number": "PA721",
+          "listings": [
+            "PA721"
+          ],
+          "departs": "12:25",
+          "minutes": 65,
+          "fare_factor": 1,
+          "anchor_flight": "UA343",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA723",
+          "listings": [
+            "PA723"
+          ],
+          "departs": "20:39",
+          "minutes": 65,
+          "fare_factor": 1,
+          "anchor_flight": "UA2691",
+          "anchor_date": "2027-01-22"
+        }
+      ]
+    },
+    {
+      "route": "CVL-GLN",
+      "anchor": "EWR-BOS",
+      "kind": "short route between two spokes",
+      "scaled": true,
+      "partner": false,
+      "return_times": "other departure times of EWR-BOS",
+      "own_block_minutes": 50,
+      "distance_factor": 0.857,
+      "base_fares_cents": {
+        "basic": 7800,
+        "standard": 11400,
+        "flex": 14200
+      },
+      "outbound": [
+        {
+          "number": "PA732",
+          "listings": [
+            "PA732"
+          ],
+          "departs": "06:30",
+          "minutes": 50,
+          "fare_factor": 1.302,
+          "anchor_flight": "UA1795",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA730",
+          "listings": [
+            "PA730"
+          ],
+          "departs": "14:45",
+          "minutes": 50,
+          "fare_factor": 1,
+          "anchor_flight": "UA1598",
+          "anchor_date": "2027-01-22"
+        }
+      ],
+      "inbound": [
+        {
+          "number": "PA733",
+          "listings": [
+            "PA733"
+          ],
+          "departs": "12:15",
+          "minutes": 50,
+          "fare_factor": 1,
+          "anchor_flight": "UA1016",
+          "anchor_date": "2026-12-29"
+        },
+        {
+          "number": "PA731",
+          "listings": [
+            "PA731"
+          ],
+          "departs": "14:35",
+          "minutes": 50,
+          "fare_factor": 1,
+          "anchor_flight": "UA1598",
+          "anchor_date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "route": "LKS-NBR",
+      "anchor": "DEN-STL",
+      "kind": "medium route between two spokes",
+      "scaled": true,
+      "partner": false,
+      "return_times": "other departure times of DEN-STL",
+      "own_block_minutes": 130,
+      "distance_factor": 0.994,
+      "base_fares_cents": {
+        "basic": 14900,
+        "standard": 19500,
+        "flex": 23000
+      },
+      "outbound": [
+        {
+          "number": "PA740",
+          "listings": [
+            "PA740"
+          ],
+          "departs": "09:49",
+          "minutes": 130,
+          "fare_factor": 1.138,
+          "anchor_flight": "UA5321",
+          "anchor_date": "2026-12-29"
+        },
+        {
+          "number": "PA742",
+          "listings": [
+            "PA742"
+          ],
+          "departs": "13:55",
+          "minutes": 130,
+          "fare_factor": 1,
+          "anchor_flight": "UA1639",
+          "anchor_date": "2026-12-29"
+        }
+      ],
+      "inbound": [
+        {
+          "number": "PA741",
+          "listings": [
+            "PA741"
+          ],
+          "departs": "10:57",
+          "minutes": 150,
+          "fare_factor": 1,
+          "anchor_flight": "UA1269",
+          "anchor_date": "2027-01-22"
+        },
+        {
+          "number": "PA743",
+          "listings": [
+            "PA743"
+          ],
+          "departs": "18:00",
+          "minutes": 150,
+          "fare_factor": 1,
+          "anchor_flight": "UA1422",
+          "anchor_date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "route": "HBC-ALV",
+      "anchor": "DEN-FRA",
+      "kind": "long-haul international, partner-operated",
+      "scaled": false,
+      "partner": true,
+      "return_times": "PaleAir's own return time (no return sampled)",
+      "own_block_minutes": null,
+      "distance_factor": 1,
+      "base_fares_cents": {
+        "basic": 102000,
+        "standard": 124300,
+        "flex": 273100
+      },
+      "outbound": [
+        {
+          "number": "LU402",
+          "listings": [
+            "LU402",
+            "PA7402"
+          ],
+          "departs": "15:55",
+          "minutes": 565,
+          "fare_factor": 1,
+          "anchor_flight": "UA182",
+          "anchor_date": "2027-01-22"
+        }
+      ],
+      "inbound": [
+        {
+          "number": "LU403",
+          "listings": [
+            "LU403",
+            "PA7403"
+          ],
+          "departs": "11:20",
+          "minutes": 635,
+          "fare_factor": 1,
+          "anchor_flight": null,
+          "anchor_date": null
+        }
+      ]
+    },
+    {
+      "route": "ALV-ICL",
+      "anchor": "SFO-LAX",
+      "kind": "partner island route; no Portuguese sample, closest short route",
+      "scaled": true,
+      "partner": true,
+      "return_times": "other departure times of SFO-LAX",
+      "own_block_minutes": 130,
+      "distance_factor": 1.133,
+      "base_fares_cents": {
+        "basic": 9900,
+        "standard": 14600,
+        "flex": 18300
+      },
+      "outbound": [
+        {
+          "number": "LU210",
+          "listings": [
+            "LU210"
+          ],
+          "departs": "16:25",
+          "minutes": 130,
+          "fare_factor": 1,
+          "anchor_flight": "UA1754",
+          "anchor_date": "2027-01-22"
+        }
+      ],
+      "inbound": [
+        {
+          "number": "LU211",
+          "listings": [
+            "LU211"
+          ],
+          "departs": "13:50",
+          "minutes": 120,
+          "fare_factor": 1.063,
+          "anchor_flight": "UA2610",
+          "anchor_date": "2027-01-22"
+        }
+      ]
+    }
+  ]
+}

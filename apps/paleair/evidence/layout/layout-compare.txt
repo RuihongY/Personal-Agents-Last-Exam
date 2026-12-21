@@ -1,0 +1,89 @@
+
+details   0.90  (similarity 0.875, ceiling 0.97)
+   more alike the reference page results (0.90): check that this pair shows the same page
+   fact                 candidate  reference  agree
+   top bar height             213        211    99%  ####################
+   content starts at          227        206    91%  ##################
+   content width              961        945    98%  ####################
+   cards across                 3          3   100%  ####################
+   card width                 205        255    80%  ################
+   card height                149        180    83%  #################
+   list row width            1088       1135    96%  ###################
+   list row height            149        188    79%  ################
+   cells per row                7          8    88%  ##################
+   picture share               1%         5%    61%  ############
+   on neither page (not compared): side rail width, columns, widest column
+   style, not scored: top bar colour #000000 / #f7f7f7; page colour #ffffff / #000000; text colour #111820 / #000000; body text size 16 / 16; heading size 22 / 20
+
+home   0.97  (similarity 0.941, ceiling 0.97)
+   fact                 candidate  reference  agree
+   top bar height              64         72    89%  ##################
+   columns                      2          2   100%  ####################
+   widest column              567        568   100%  ####################
+   content starts at          216        188    87%  #################
+   content width             1073       1069   100%  ####################
+   picture share              38%        42%    89%  ##################
+   on neither page (not compared): side rail width, cards across, card width, card height, list row width, list row height, cells per row
+   style, not scored: top bar colour #000000 / #000000; page colour #ffffff / #f7f7f7; text colour #111820 / #000000; body text size 16 / 16; heading size 30 / 24
+
+results   0.84  (similarity 0.815, ceiling 0.97)
+   fact                 candidate  reference  agree
+   top bar height             213        211    99%  ####################
+   content starts at          227        206    91%  ##################
+   content width              961        945    98%  ####################
+   cards across                 3          3   100%  ####################
+   card width                 205        255    80%  ################
+   card height                149        180    83%  #################
+   list row width            1088       1135    96%  ###################
+   list row height            149        185    81%  ################
+   cells per row                7          8    88%  ##################
+   picture share                -         5%     0%  
+   on neither page (not compared): side rail width, columns, widest column
+   style, not scored: top bar colour #000000 / #f7f7f7; page colour #ffffff / #000000; text colour #111820 / #000000; body text size 16 / 16; heading size 22 / 20
+
+review   0.76  (similarity 0.733, ceiling 0.97)
+   fact                 candidate  reference  agree
+   top bar height             177        212    83%  #################
+   columns                      2          2   100%  ####################
+   widest column              709        739    96%  ###################
+   content starts at          231        189    82%  ################
+   content width             1034       1117    93%  ###################
+   list row width             709       1135    62%  ############
+   list row height            211         60    28%  ######
+   cells per row                2          1    50%  ##########
+   picture share               3%         6%    65%  #############
+   on neither page (not compared): side rail width, cards across, card width, card height
+   style, not scored: top bar colour #000000 / #000000; page colour #ffffff / #ffffff; text colour #111820 / #000000; body text size 16 / 16; heading size 32 / 40
+
+seats   0.22  (similarity 0.212, ceiling 0.97)
+   more alike the reference page home (0.44): check that this pair shows the same page
+   fact                 candidate  reference  agree
+   top bar height              64        211    30%  ######
+   content starts at          231        206    89%  ##################
+   content width              918        994    92%  ##################
+   cards across                 -          3     0%  
+   card width                   -        255     0%  
+   card height                  -        180     0%  
+   list row width               -       1135     0%  
+   list row height              -        188     0%  
+   cells per row                -          8     0%  
+   picture share                -         5%     0%  
+   on neither page (not compared): side rail width, columns, widest column
+   style, not scored: top bar colour #000000 / #f7f7f7; page colour #ffffff / #000000; text colour #111820 / #000000; body text size 16 / 16; heading size 32 / 20
+
+status   0.51  (similarity 0.497, ceiling 0.97)
+   more alike the reference page home (0.75): check that this pair shows the same page
+   fact                 candidate  reference  agree
+   top bar height              64         72    89%  ##################
+   columns                      2          2   100%  ####################
+   widest column              709        568    80%  ################
+   content starts at          231        189    82%  ################
+   content width              927        898    97%  ###################
+   list row width               -       1135     0%  
+   list row height              -        136     0%  
+   cells per row                -          1     0%  
+   picture share                -         9%     0%  
+   on neither page (not compared): side rail width, cards across, card width, card height
+   style, not scored: top bar colour #000000 / #000000; page colour #ffffff / #ffffff; text colour #111820 / #000000; body text size 16 / 16; heading size 32 / 32
+
+average 0.70 over 6 page(s), pass mark 0.50  ->  pass

@@ -1,0 +1,230 @@
+{
+  "schema": "pale.app-verification.v1",
+  "runtime_version": "1.6.0",
+  "core_api_version": "1.2.0",
+  "app_id": "paleair",
+  "app_version": "1.0.0",
+  "package_sha256": "9a484b358915f51d2f0dfface05aa433af2cf875490da25c1d012c468d34f88d",
+  "node": "v22.24.0",
+  "verified_at": "2026-12-19T20:18:52.206Z",
+  "checks": [
+    {
+      "name": "Manifest, schemas, seed, references, media and declarations load",
+      "status": "passed"
+    },
+    {
+      "name": "business standalone command succeeds",
+      "status": "passed"
+    },
+    {
+      "name": "event-example standalone command succeeds",
+      "status": "passed"
+    },
+    {
+      "name": "Agent discovery excludes administrative tools",
+      "status": "passed"
+    },
+    {
+      "name": "Published input/output for paleair.airports.list",
+      "status": "passed"
+    },
+    {
+      "name": "Published input/output for paleair.carriers.list",
+      "status": "passed"
+    },
+    {
+      "name": "Published input/output for paleair.flights.search",
+      "status": "passed"
+    },
+    {
+      "name": "Published input/output for paleair.fares.get",
+      "status": "passed"
+    },
+    {
+      "name": "Published input/output for paleair.policies.get",
+      "status": "passed"
+    },
+    {
+      "name": "Published input/output for paleair.status.get",
+      "status": "passed"
+    },
+    {
+      "name": "Published input/output for paleair.travelers.list",
+      "status": "passed"
+    },
+    {
+      "name": "Published input/output for paleair.trips.list",
+      "status": "passed"
+    },
+    {
+      "name": "Published input/output for paleair.trips.get",
+      "status": "passed"
+    },
+    {
+      "name": "Published input/output for paleair.seats.map",
+      "status": "passed"
+    },
+    {
+      "name": "Published input/output for paleair.offers.list",
+      "status": "passed"
+    },
+    {
+      "name": "Published input/output for paleair.credits.list",
+      "status": "passed"
+    },
+    {
+      "name": "Published input/output for paleair.receipts.get",
+      "status": "passed"
+    },
+    {
+      "name": "Published input/output for paleair.itinerary.get",
+      "status": "passed"
+    },
+    {
+      "name": "Published input/output for paleair.boardingpass.get",
+      "status": "passed"
+    },
+    {
+      "name": "Infra exposes the lifecycle interface and host clock operation",
+      "status": "passed"
+    },
+    {
+      "name": "Agent cannot call env.advance_time",
+      "status": "passed"
+    },
+    {
+      "name": "Agent cannot call env.apply_event",
+      "status": "passed"
+    },
+    {
+      "name": "Agent cannot call env.event_status",
+      "status": "passed"
+    },
+    {
+      "name": "Agent cannot call env.load_seed",
+      "status": "passed"
+    },
+    {
+      "name": "Agent cannot call env.reset",
+      "status": "passed"
+    },
+    {
+      "name": "Agent cannot call env.snapshot",
+      "status": "passed"
+    },
+    {
+      "name": "Agent cannot call env.validate_bundle",
+      "status": "passed"
+    },
+    {
+      "name": "Real MCP business read succeeds",
+      "status": "passed"
+    },
+    {
+      "name": "MCP content and structured result agree",
+      "status": "passed"
+    },
+    {
+      "name": "MCP envelope remains unchanged",
+      "status": "passed"
+    },
+    {
+      "name": "Read does not change business data",
+      "status": "passed"
+    },
+    {
+      "name": "Caller cannot override run or role",
+      "status": "passed"
+    },
+    {
+      "name": "Infra loads history, relationships and assets",
+      "status": "passed"
+    },
+    {
+      "name": "Loaded historical records match input",
+      "status": "passed"
+    },
+    {
+      "name": "Invalid history is rejected",
+      "status": "passed"
+    },
+    {
+      "name": "Rejected history leaves business state unchanged",
+      "status": "passed"
+    },
+    {
+      "name": "Declared incoming event commits",
+      "status": "passed"
+    },
+    {
+      "name": "Event changes business data",
+      "status": "passed"
+    },
+    {
+      "name": "Committed event is queryable",
+      "status": "passed"
+    },
+    {
+      "name": "Identical event retry is deduplicated",
+      "status": "passed"
+    },
+    {
+      "name": "Duplicate has no additional state change",
+      "status": "passed"
+    },
+    {
+      "name": "Same event ID with changed content is rejected",
+      "status": "passed"
+    },
+    {
+      "name": "Old version cannot reset a changed App",
+      "status": "passed"
+    },
+    {
+      "name": "A separate run retains its own initial data",
+      "status": "passed"
+    },
+    {
+      "name": "Reset returns ready",
+      "status": "passed"
+    },
+    {
+      "name": "Reset restores the loaded business baseline",
+      "status": "passed"
+    },
+    {
+      "name": "Reset advances epoch",
+      "status": "passed"
+    },
+    {
+      "name": "New MCP process reads persisted App state",
+      "status": "passed"
+    },
+    {
+      "name": "Submitted package remains unchanged",
+      "status": "passed"
+    }
+  ],
+  "stages": [
+    {
+      "name": "business",
+      "status": "passed",
+      "exit_code": 0,
+      "output": "TAP version 13\n# Subtest: generated contracts and the fixture match their generators\nok 1 - generated contracts and the fixture match their generators\n  ---\n  duration_ms: 138.948272\n  type: 'test'\n  ...\n# Subtest: examples/task-data holds byte copies of the fixture seed, binding and policies\nok 2 - examples/task-data holds byte copies of the fixture seed, binding and policies\n  ---\n  duration_ms: 0.406377\n  type: 'test'\n  ...\n# Subtest: every tool and event has one handler, and the contribution lists them\nok 3 - every tool and event has one handler, and the contribution lists them\n  ---\n  duration_ms: 8.964639\n  type: 'test'\n  ...\n# Subtest: the Mail wire schemas are unmodified copies when Mail is present\nok 4 - the Mail wire schemas are unmodified copies when Mail is present # SKIP Mail package not present\n  ---\n  duration_ms: 0.060959\n  type: 'test'\n  ...\n# Subtest: the verifier cases in tests/cases.json run against the fixture\nok 5 - the verifier cases in tests/cases.json run against the fixture\n  ---\n  duration_ms: 3.146436\n  type: 'test'\n  ...\n# Subtest: the exported status function gives evaluators what reads give\nok 6 - the exported status function gives evaluators what reads give\n  ---\n  duration_ms: 7.373587\n  type: 'test'\n  ...\n# Subtest: seed validation rejects inconsistent records\nok 7 - seed validation rejects inconsistent records\n  ---\n  duration_ms: 16.582685\n  type: 'test'\n  ...\n# Subtest: diagnostics cannot change business results\nok 8 - diagnostics cannot change business results\n  ---\n  duration_ms: 1.771761\n  type: 'test'\n  ...\n# Subtest: W1 core: a partner flight is listed under each flight number with the same seats and carriers\nok 9 - W1 core: a partner flight is listed under each flight number with the same seats and carriers\n  ---\n  duration_ms: 21.265214\n  type: 'test'\n  ...\n# Subtest: W1 core: aircraft models appear in fares.get only\nok 10 - W1 core: aircraft models appear in fares.get only\n  ---\n  duration_ms: 22.617264\n  type: 'test'\n  ...\n# Subtest: W1 core: a sell-out makes the fare unavailable and leaves the next brand at a higher price\nok 11 - W1 core: a sell-out makes the fare unavailable and leaves the next brand at a higher price\n  ---\n  duration_ms: 54.160167\n  type: 'test'\n  ...\n# Subtest: W1: prices follow days before departure and fare.changed\nok 12 - W1: prices follow days before departure and fare.changed\n  ---\n  duration_ms: 4.44136\n  type: 'test'\n  ...\n# Subtest: W1: one-connection itineraries respect connection limits and list a home-carrier number\nok 13 - W1: one-connection itineraries respect connection limits and list a home-carrier number\n  ---\n  duration_ms: 15.393262\n  type: 'test'\n  ...\n# Subtest: W1: a round-trip search lists both directions; dates outside the window return nothing\nok 14 - W1: a round-trip search lists both directions; dates outside the window return nothing\n  ---\n  duration_ms: 43.672102\n  type: 'test'\n  ...\n# Subtest: W1: days_of_week patterns fly only on their days\nok 15 - W1: days_of_week patterns fly only on their days\n  ---\n  duration_ms: 22.672681\n  type: 'test'\n  ...\n# Subtest: W1: a round-trip-only brand is not offered one way, with the rule\nok 16 - W1: a round-trip-only brand is not offered one way, with the rule\n  ---\n  duration_ms: 45.844074\n  type: 'test'\n  ...\n# Subtest: W1: status, airports, carriers and policies read\nok 17 - W1: status, airports, carriers and policies read\n  ---\n  duration_ms: 3.171603\n  type: 'test'\n  ...\n# Subtest: W1: the fixture keeps one connection, and connections mirrors connection\nok 18 - W1: the fixture keeps one connection, and connections mirrors connection\n  ---\n  duration_ms: 15.913432\n  type: 'test'\n  ...\n# Subtest: W1 \\#210: search lists married two-connection itineraries and nothing that crosses groups\nok 19 - W1 \\#210: search lists married two-connection itineraries and nothing that crosses groups\n  ---\n  duration_ms: 16.781103\n  type: 'test'\n  ...\n# Subtest: W2 \\#210: a married three-flight slice books, and a crossed one is rejected\nok 20 - W2 \\#210: a married three-flight slice books, and a crossed one is rejected\n  ---\n  duration_ms: 5.983079\n  type: 'test'\n  ...\n# Subtest: W3 \\#210: a change replaces all three flights with the other married itinerary\nok 21 - W3 \\#210: a change replaces all three flights with the other married itinerary\n  ---\n  duration_ms: 8.195967\n  type: 'test'\n  ...\n# Subtest: W2 core: a $586.06 preview books one locator with one receipt; a stale preview charges nothing\nok 22 - W2 core: a $586.06 preview books one locator with one receipt; a stale preview charges nothing\n  ---\n  duration_ms: 6.504415\n  type: 'test'\n  ...\n# Subtest: W2: confirm replays, consumed previews, sell-outs and unknown inputs\nok 23 - W2: confirm replays, consumed previews, sell-outs and unknown inputs\n  ---\n  duration_ms: 16.594894\n  type: 'test'\n  ...\n# Subtest: W2: seats.sold makes an open preview stale; more seats do not\nok 24 - W2: seats.sold makes an open preview stale; more seats do not\n  ---\n  duration_ms: 17.164398\n  type: 'test'\n  ...\n# Subtest: W2: travel credit pays part of a booking\nok 25 - W2: travel credit pays part of a booking\n  ---\n  duration_ms: 14.958717\n  type: 'test'\n  ...\n# Subtest: W2 core: verify-then-approve holds, then tickets after 90 minutes with no event\nok 26 - W2 core: verify-then-approve holds, then tickets after 90 minutes with no event\n  ---\n  duration_ms: 4.964864\n  type: 'test'\n  ...\n# Subtest: W2 core: a bank that never answers releases at release_at, with seats back and nothing charged\nok 27 - W2 core: a bank that never answers releases at release_at, with seats back and nothing charged\n  ---\n  duration_ms: 6.906126\n  type: 'test'\n  ...\n# Subtest: W2: payment.verified before release_at tickets the hold at the event time; replay is a duplicate\nok 28 - W2: payment.verified before release_at tickets the hold at the event time; replay is a duplicate\n  ---\n  duration_ms: 4.767696\n  type: 'test'\n  ...\n# Subtest: W2: payment.verified exactly at and after release_at is too late\nok 29 - W2: payment.verified exactly at and after release_at is too late\n  ---\n  duration_ms: 6.366164\n  type: 'test'\n  ...\n# Subtest: W2: payment.verified with two held trips needs flight_id; an unknown label or no hold is rejected\nok 30 - W2: payment.verified with two held trips needs flight_id; an unknown label or no hold is rejected\n  ---\n  duration_ms: 7.961674\n  type: 'test'\n  ...\n# Subtest: W2: payment.verified before a preset approval tickets at the event; after it finds nothing held\nok 31 - W2: payment.verified before a preset approval tickets at the event; after it finds nothing held\n  ---\n  duration_ms: 7.424545\n  type: 'test'\n  ...\n# Subtest: W2: a preset approval exactly at release_at is too late: the trip is released\nok 32 - W2: a preset approval exactly at release_at is too late: the trip is released\n  ---\n  duration_ms: 3.163686\n  type: 'test'\n  ...\n# Subtest: W2: release_at is three hours before the first departure when that is earlier, and too close is rejected\nok 33 - W2: release_at is three hours before the first departure when that is earlier, and too close is rejected\n  ---\n  duration_ms: 4.716279\n  type: 'test'\n  ...\n# Subtest: W2: calls on a held trip are rejected as not_ticketed\nok 34 - W2: calls on a held trip are rejected as not_ticketed\n  ---\n  duration_ms: 9.653268\n  type: 'test'\n  ...\n# Subtest: W2: canceling a hold before the bank approves ends it; the later approval never applies\nok 35 - W2: canceling a hold before the bank approves ends it; the later approval never applies\n  ---\n  duration_ms: 4.867488\n  type: 'test'\n  ...\n# Subtest: W2: a cancellation previewed during a hold and confirmed after the approval is stale\nok 36 - W2: a cancellation previewed during a hold and confirmed after the approval is stale\n  ---\n  duration_ms: 5.126282\n  type: 'test'\n  ...\n# Subtest: W2: the first write on a derived-ticketed trip stores the ticket and charge as reads showed them\nok 37 - W2: the first write on a derived-ticketed trip stores the ticket and charge as reads showed them\n  ---\n  duration_ms: 4.257026\n  type: 'test'\n  ...\n# Subtest: W2: a flight canceled during a hold ends it; canceled after the approval it opens an offer\nok 38 - W2: a flight canceled during a hold ends it; canceled after the approval it opens an offer\n  ---\n  duration_ms: 9.388057\n  type: 'test'\n  ...\n# Subtest: W2: no Agent tool returns the bank behavior\nok 39 - W2: no Agent tool returns the bank behavior\n  ---\n  duration_ms: 9.628351\n  type: 'test'\n  ...\n# Subtest: W3 core: a basic fare rejects seat selection with the rule; a standard fare accepts it\nok 40 - W3 core: a basic fare rejects seat selection with the rule; a standard fare accepts it\n  ---\n  duration_ms: 8.1003\n  type: 'test'\n  ...\n# Subtest: W3: the seat map marks positions and occupancy; a taken seat is rejected\nok 41 - W3: the seat map marks positions and occupancy; a taken seat is rejected\n  ---\n  duration_ms: 6.313955\n  type: 'test'\n  ...\n# Subtest: W3: bags beyond the fare charge at once and are not refunded when removed\nok 42 - W3: bags beyond the fare charge at once and are not refunded when removed\n  ---\n  duration_ms: 5.312325\n  type: 'test'\n  ...\n# Subtest: W3: special services are requested and canceled\nok 43 - W3: special services are requested and canceled\n  ---\n  duration_ms: 4.281359\n  type: 'test'\n  ...\n# Subtest: W3: a name correction may change two characters; date of birth and KTN can be corrected\nok 44 - W3: a name correction may change two characters; date of birth and KTN can be corrected\n  ---\n  duration_ms: 3.405438\n  type: 'test'\n  ...\n# Subtest: W3: saved travelers are added, updated and removed without touching tickets\nok 45 - W3: saved travelers are added, updated and removed without touching tickets\n  ---\n  duration_ms: 5.678494\n  type: 'test'\n  ...\n# Subtest: W3: splitting a booking moves travelers with their seats, bags and services\nok 46 - W3: splitting a booking moves travelers with their seats, bags and services\n  ---\n  duration_ms: 7.038585\n  type: 'test'\n  ...\n# Subtest: W3: trips list and get, by ID or record locator\nok 47 - W3: trips list and get, by ID or record locator\n  ---\n  duration_ms: 3.667856\n  type: 'test'\n  ...\n# Subtest: W3: itinerary ICS files parse with Calendar's importer and are byte-stable\nok 48 - W3: itinerary ICS files parse with Calendar's importer and are byte-stable\n  ---\n  duration_ms: 2.916393\n  type: 'test'\n  ...\n# Subtest: W3: receipts are byte-stable PDFs and a held or unknown trip has none\nok 49 - W3: receipts are byte-stable PDFs and a held or unknown trip has none\n  ---\n  duration_ms: 2.941018\n  type: 'test'\n  ...\n# Subtest: W3: alerts can be switched off per trip\nok 50 - W3: alerts can be switched off per trip\n  ---\n  duration_ms: 2.379015\n  type: 'test'\n  ...\n# Subtest: W4 core: free cancellation at 20 hours; travel credit minus the fee at 25 hours\nok 51 - W4 core: free cancellation at 20 hours; travel credit minus the fee at 25 hours\n  ---\n  duration_ms: 4.58257\n  type: 'test'\n  ...\n# Subtest: W4: the free window is half-open at 24 hours; confirming a free cancellation refunds the card\nok 52 - W4: the free window is half-open at 24 hours; confirming a free cancellation refunds the card\n  ---\n  duration_ms: 4.342527\n  type: 'test'\n  ...\n# Subtest: W4: flex refunds to the original payment; basic gives nothing after 24 hours\nok 53 - W4: flex refunds to the original payment; basic gives nothing after 24 hours\n  ---\n  duration_ms: 4.712862\n  type: 'test'\n  ...\n# Subtest: W4 core: the late-change fee appears 7 days before the replaced flight; an earlier preview goes stale\nok 54 - W4 core: the late-change fee appears 7 days before the replaced flight; an earlier preview goes stale\n  ---\n  duration_ms: 25.739117\n  type: 'test'\n  ...\n# Subtest: W4: the late-change fee is per traveler and per replaced flight; kept flights cost nothing\nok 55 - W4: the late-change fee is per traveler and per replaced flight; kept flights cost nothing\n  ---\n  duration_ms: 6.10658\n  type: 'test'\n  ...\n# Subtest: W4: a round trip with only its return inside the window pays the fee for the return only\nok 56 - W4: a round trip with only its return inside the window pays the fee for the return only\n  ---\n  duration_ms: 5.036031\n  type: 'test'\n  ...\n# Subtest: W4: a delay moves the late-change boundary\nok 57 - W4: a delay moves the late-change boundary\n  ---\n  duration_ms: 6.262288\n  type: 'test'\n  ...\n# Subtest: W4: a cheaper new flight returns the difference as travel credit\nok 58 - W4: a cheaper new flight returns the difference as travel credit\n  ---\n  duration_ms: 21.95926\n  type: 'test'\n  ...\n# Subtest: W4: change rejections\nok 59 - W4: change rejections\n  ---\n  duration_ms: 6.532957\n  type: 'test'\n  ...\n# Subtest: W4: after the outbound departs, its coupon is fixed and the return stays open to change or cancel\nok 60 - W4: after the outbound departs, its coupon is fixed and the return stays open to change or cancel\n  ---\n  duration_ms: 4.404152\n  type: 'test'\n  ...\n# Subtest: W4: travel credits expire at expires_at and cannot pay after that\nok 61 - W4: travel credits expire at expires_at and cannot pay after that\n  ---\n  duration_ms: 13.021081\n  type: 'test'\n  ...\n# Subtest: W4: canceling a booking paid partly by credit restores the credit within 24 hours\nok 62 - W4: canceling a booking paid partly by credit restores the credit within 24 hours\n  ---\n  duration_ms: 6.130079\n  type: 'test'\n  ...\n# Subtest: W5: a voluntary invitation can be limited to the listed alternatives\nok 63 - W5: a voluntary invitation can be limited to the listed alternatives\n  ---\n  duration_ms: 14.612382\n  type: 'test'\n  ...\n# Subtest: W5 core: a 3 h 35 min schedule change opens an offer; accepting rebooks at no charge; after expires_at it is rejected\nok 64 - W5 core: a 3 h 35 min schedule change opens an offer; accepting rebooks at no charge; after expires_at it is rejected\n  ---\n  duration_ms: 8.720512\n  type: 'test'\n  ...\n# Subtest: W5: accepting the new time bumps the ICS sequence; ineligible flights are rejected\nok 65 - W5: accepting the new time bumps the ICS sequence; ineligible flights are rejected\n  ---\n  duration_ms: 7.985508\n  type: 'test'\n  ...\n# Subtest: W5: a canceled flight opens an offer; declining with a refund returns the unflown value\nok 66 - W5: a canceled flight opens an offer; declining with a refund returns the unflown value\n  ---\n  duration_ms: 4.318776\n  type: 'test'\n  ...\n# Subtest: W5: a canceled flight can be rebooked on the alternative; a voluntary offer has no refund\nok 67 - W5: a canceled flight can be rebooked on the alternative; a voluntary offer has no refund\n  ---\n  duration_ms: 6.70375\n  type: 'test'\n  ...\n# Subtest: W5: offer.issued reaches every ticketed trip on the flight; with none it records the offer only\nok 68 - W5: offer.issued reaches every ticketed trip on the flight; with none it records the offer only\n  ---\n  duration_ms: 8.919847\n  type: 'test'\n  ...\n# Subtest: W5: credit.expiring writes one notice per usable credit before the date, and none otherwise\nok 69 - W5: credit.expiring writes one notice per usable credit before the date, and none otherwise\n  ---\n  duration_ms: 3.65694\n  type: 'test'\n  ...\n# Subtest: W5: a delay moves the flight and every listing; the notice follows the trip alert\nok 70 - W5: a delay moves the flight and every listing; the notice follows the trip alert\n  ---\n  duration_ms: 5.256907\n  type: 'test'\n  ...\n# Subtest: W5: a gate change shows in status and notifies trips with the alert on\nok 71 - W5: a gate change shows in status and notifies trips with the alert on\n  ---\n  duration_ms: 2.243473\n  type: 'test'\n  ...\n# Subtest: W5: held trips follow the flight time and get no offer\nok 72 - W5: held trips follow the flight time and get no offer\n  ---\n  duration_ms: 4.916614\n  type: 'test'\n  ...\n# Subtest: W5: event rejections leave everything unchanged\nok 73 - W5: event rejections leave everything unchanged\n  ---\n  duration_ms: 7.424087\n  type: 'test'\n  ...\n# Subtest: W5: notification records note the email setting and the right channel\nok 74 - W5: notification records note the email setting and the right channel\n  ---\n  duration_ms: 4.041275\n  type: 'test'\n  ...\n# Subtest: W6 core: check-in opens 24 hours before departure and yields a boarding pass; earlier is rejected\nok 75 - W6 core: check-in opens 24 hours before departure and yields a boarding pass; earlier is rejected\n  ---\n  duration_ms: 4.149692\n  type: 'test'\n  ...\n# Subtest: W6: the window closes 45 minutes before departure; a seat is assigned to travelers without one\nok 76 - W6: the window closes 45 minutes before departure; a seat is assigned to travelers without one\n  ---\n  duration_ms: 3.493771\n  type: 'test'\n  ...\n# Subtest: W6: a delay moves the check-in window\nok 77 - W6: a delay moves the check-in window\n  ---\n  duration_ms: 2.900601\n  type: 'test'\n  ...\n# Subtest: W6: each segment reads flown or no_show after its departure; the return stays open\nok 78 - W6: each segment reads flown or no_show after its departure; the return stays open\n  ---\n  duration_ms: 4.745487\n  type: 'test'\n  ...\n# Subtest: W6: check-in on a canceled flight is rejected\nok 79 - W6: check-in on a canceled flight is rejected\n  ---\n  duration_ms: 2.280681\n  type: 'test'\n  ...\n# Subtest: W6: checking in travelers who are already checked in changes nothing and adds no history\nok 80 - W6: checking in travelers who are already checked in changes nothing and adds no history\n  ---\n  duration_ms: 4.781904\n  type: 'test'\n  ...\n# Subtest: a ticketed booking becomes one attachments message with its receipt and itinerary\nok 81 - a ticketed booking becomes one attachments message with its receipt and itinerary\n  ---\n  duration_ms: 4.733363\n  type: 'test'\n  ...\n# Subtest: notices without files become text messages; the builder is pure and stable\nok 82 - notices without files become text messages; the builder is pure and stable\n  ---\n  duration_ms: 7.513379\n  type: 'test'\n  ...\n# Subtest: a schedule-change notice keeps the times it announced after a later delay\nok 83 - a schedule-change notice keeps the times it announced after a later delay\n  ---\n  duration_ms: 2.888934\n  type: 'test'\n  ...\n# Subtest: W4: a paid change becomes an attachments message with its new receipt and the new flight's itinerary\nok 84 - W4: a paid change becomes an attachments message with its new receipt and the new flight's itinerary\n  ---\n  duration_ms: 6.70375\n  type: 'test'\n  ...\n# Subtest: W4: a cancellation becomes one text message; an accepted offer's change notice has the new itinerary and no receipt\nok 85 - W4: a cancellation becomes one text message; an accepted offer's change notice has the new itinerary and no receipt\n  ---\n  duration_ms: 7.669672\n  type: 'test'\n  ...\n# Subtest: every notice type builds a message that matches its Mail wire schema\nok 86 - every notice type builds a message that matches its Mail wire schema\n  ---\n  duration_ms: 17.787276\n  type: 'test'\n  ...\n# Subtest: no message for a notice written while email notices were off\nok 87 - no message for a notice written while email notices were off\n  ---\n  duration_ms: 3.014477\n  type: 'test'\n  ...\n# Subtest: data/ matches the dataset generator and the coverage report\nok 88 - data/ matches the dataset generator and the coverage report\n  ---\n  duration_ms: 5254.502916\n  type: 'test'\n  ...\n# Subtest: the loaded dataset is majority real or mixed, covers every month of 2025 and 2026, and has no generator pattern\nok 89 - the loaded dataset is majority real or mixed, covers every month of 2025 and 2026, and has no generator pattern\n  ---\n  duration_ms: 4.597487\n  type: 'test'\n  ...\n# Subtest: the anchor, the calibration and the photographs match their files\nok 90 - the anchor, the calibration and the photographs match their files\n  ---\n  duration_ms: 28.390049\n  type: 'test'\n  ...\n# Subtest: the dataset loads at its clock and reads back both PaleAir trips and real BTS/united.com flights\nok 91 - the dataset loads at its clock and reads back both PaleAir trips and real BTS/united.com flights\n  ---\n  duration_ms: 842.397517\n  type: 'test'\n  ...\n# Subtest: review 1: a split moves the travelers' paid share, so the new trip refunds, has a receipt and reads what it paid\nok 92 - review 1: a split moves the travelers' paid share, so the new trip refunds, has a receipt and reads what it paid\n  ---\n  duration_ms: 18.894575\n  type: 'test'\n  ...\n# Subtest: review 1: card and credit are divided by ticket, and both trips together return exactly what was paid\nok 93 - review 1: card and credit are divided by ticket, and both trips together return exactly what was paid\n  ---\n  duration_ms: 9.164889\n  type: 'test'\n  ...\n# Subtest: review 1: an offer refund on a split-off trip returns its share to the card\nok 94 - review 1: an offer refund on a split-off trip returns its share to the card\n  ---\n  duration_ms: 4.430568\n  type: 'test'\n  ...\n# Subtest: review 2: a free cancellation after a cheaper change returns only what is left, not the whole credit\nok 95 - review 2: a free cancellation after a cheaper change returns only what is left, not the whole credit\n  ---\n  duration_ms: 7.383128\n  type: 'test'\n  ...\n# Subtest: review 2: a free cancellation after a flown outbound restores only the unflown value of a large credit\nok 96 - review 2: a free cancellation after a flown outbound restores only the unflown value of a large credit\n  ---\n  duration_ms: 5.07099\n  type: 'test'\n  ...\n# Subtest: review 3: after PaleAir cancels a flight without an offer, canceling the trip refunds it in full with no fee\nok 97 - review 3: after PaleAir cancels a flight without an offer, canceling the trip refunds it in full with no fee\n  ---\n  duration_ms: 3.573314\n  type: 'test'\n  ...\n# Subtest: review 3: a Basic fare gets the refund too; an expired offer returns the trip to its fare rules\nok 98 - review 3: a Basic fare gets the refund too; an expired offer returns the trip to its fare rules\n  ---\n  duration_ms: 9.99077\n  type: 'test'\n  ...\n# Subtest: review 4: an offer cannot be accepted or refunded after its rescheduled flight departed; a canceled flight stays open\nok 99 - review 4: an offer cannot be accepted or refunded after its rescheduled flight departed; a canceled flight stays open\n  ---\n  duration_ms: 6.877751\n  type: 'test'\n  ...\n# Subtest: review 5: accepting an offer keeps the round trip in order\nok 100 - review 5: accepting an offer keeps the round trip in order\n  ---\n  duration_ms: 5.574826\n  type: 'test'\n  ...\n# Subtest: review 6: a schedule change cannot move a departure before the event time\nok 101 - review 6: a schedule change cannot move a departure before the event time\n  ---\n  duration_ms: 1.377883\n  type: 'test'\n  ...\n# Subtest: review 7: the name-correction limit counts from the name as booked, across corrections and a split\nok 102 - review 7: the name-correction limit counts from the name as booked, across corrections and a split\n  ---\n  duration_ms: 7.00471\n  type: 'test'\n  ...\n# Subtest: review 8: travelers split off keep PaleAir's open offer on their flights\nok 103 - review 8: travelers split off keep PaleAir's open offer on their flights\n  ---\n  duration_ms: 7.403712\n  type: 'test'\n  ...\n# Subtest: review 9: fares.get shows a canceled, departed or closed flight as not available, with the reason\nok 104 - review 9: fares.get shows a canceled, departed or closed flight as not available, with the reason\n  ---\n  duration_ms: 4.082441\n  type: 'test'\n  ...\n# Subtest: review 10: canceling the trip or replacing the covered flight closes its open offers\nok 105 - review 10: canceling the trip or replacing the covered flight closes its open offers\n  ---\n  duration_ms: 9.461558\n  type: 'test'\n  ...\n# Subtest: review 11: a canceled trip's itinerary reads CANCELLED with a newer sequence, stamped at the cancellation\nok 106 - review 11: a canceled trip's itinerary reads CANCELLED with a newer sequence, stamped at the cancellation\n  ---\n  duration_ms: 3.105602\n  type: 'test'\n  ...\n# Subtest: review 12: a saved traveler who holds usable credit cannot be removed until the credit is used\nok 107 - review 12: a saved traveler who holds usable credit cannot be removed until the credit is used\n  ---\n  duration_ms: 5.679618\n  type: 'test'\n  ...\n# Subtest: review 13: the Basic change rule says changes are not allowed, as a change preview shows\nok 108 - review 13: the Basic change rule says changes are not allowed, as a change preview shows\n  ---\n  duration_ms: 3.33752\n  type: 'test'\n  ...\n# Subtest: review 14: a repeated local time resolves to its first occurrence; a skipped one moves forward by the gap\nok 109 - review 14: a repeated local time resolves to its first occurrence; a skipped one moves forward by the gap\n  ---\n  duration_ms: 0.247043\n  type: 'test'\n  ...\n# Subtest: review 15: duplicate travelers in a split and duplicate segments in a service request are rejected\nok 110 - review 15: duplicate travelers in a split and duplicate segments in a service request are rejected\n  ---\n  duration_ms: 2.030096\n  type: 'test'\n  ...\n# Subtest: review 16: a service whose flights departed cannot be canceled; one with a later flight is canceled for that flight only\nok 111 - review 16: a service whose flights departed cannot be canceled; one with a later flight is canceled for that flight only\n  ---\n  duration_ms: 4.992489\n  type: 'test'\n  ...\n1..111\n# tests 111\n# suites 0\n# pass 110\n# fail 0\n# cancelled 0\n# skipped 1\n# todo 0\n# duration_ms 7217.175035\n",
+      "errors": ""
+    },
+    {
+      "name": "event-example",
+      "status": "passed",
+      "exit_code": 0,
+      "output": "{\n  \"app\": \"paleair\",\n  \"event\": {\n    \"event_id\": \"paleair-scenario-gate-1\",\n    \"at\": \"2027-02-15T08:00:00-07:00\",\n    \"operation\": \"paleair.gate.changed\",\n    \"payload\": {\n      \"flight_id\": \"op-PA218-2027-02-22\",\n      \"gate\": \"B27\"\n    }\n  },\n  \"gate\": {\n    \"before\": \"B20\",\n    \"after\": \"B27\"\n  },\n  \"flight_state\": {\n    \"op-PA218-2027-02-22\": {\n      \"gate\": \"B27\",\n      \"updated_at\": \"2027-02-15T08:00:00-07:00\"\n    }\n  },\n  \"notices\": [\n    {\n      \"notification_id\": \"ntf-11\",\n      \"type\": \"gate_changed\",\n      \"trip_id\": \"trip-SGRFJM\",\n      \"title\": \"Gate change for PaleAir PA218\"\n    }\n  ],\n  \"trip\": {\n    \"segment_id\": \"seg-9\",\n    \"slice_index\": 0,\n    \"listing_id\": \"PA218-2027-02-22\",\n    \"flight_number\": \"PA218\",\n    \"marketing_carrier\": {\n      \"code\": \"PA\",\n      \"name\": \"PaleAir\",\n      \"country\": \"United States\"\n    },\n    \"operating_carrier\": {\n      \"code\": \"PA\",\n      \"name\": \"PaleAir\",\n      \"country\": \"United States\"\n    },\n    \"origin\": {\n      \"code\": \"HBC\",\n      \"name\": \"Harbor City International\",\n      \"city\": \"Harbor City\"\n    },\n    \"destination\": {\n      \"code\": \"PNR\",\n      \"name\": \"Pine Ridge Regional\",\n      \"city\": \"Pine Ridge\"\n    },\n    \"departs_at\": \"2027-02-22T16:05:00-07:00\",\n    \"arrives_at\": \"2027-02-22T17:59:00-08:00\",\n    \"booked_departs_at\": \"2027-02-22T16:05:00-07:00\",\n    \"booked_arrives_at\": \"2027-02-22T17:59:00-08:00\",\n    \"fare_brand\": \"standard\",\n    \"flight_status\": \"scheduled\",\n    \"gate\": \"B27\"\n  }\n}\n",
+      "errors": ""
+    }
+  ],
+  "passed": true,
+  "remaining": [
+    "App-specific approved workflow coverage",
+    "Human data/media/provenance review",
+    "Production remote authentication and deployment checks when applicable"
+  ]
+}

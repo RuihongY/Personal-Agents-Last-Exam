@@ -61,7 +61,7 @@ Focus on the single most important decision point in your story rather than repe
 
 ## 5. Rubric, hint and reference solution
 
-Define how the task will be scored before implementation. Exact weights and thresholds can be calibrated with pilot runs before the freeze. Adding or removing rubric items, or changing what counts as success, needs another design review. At implementation, each item becomes either a rule-based check or an LLM-judge question, keeping the same ID. A first submission does not need all of this settled: mark open parts `TBD`, and they are worked out with reviewers before plan approval.
+Define how the task will be scored before implementation. Exact weights and thresholds can be calibrated with pilot runs before the freeze. Explain any changes to rubric items or success criteria in the PR so reviewers can assess them during implementation. At implementation, each item becomes either a rule-based check or an LLM-judge question, keeping the same ID. A first submission does not need all of this settled: mark open parts `TBD`, and they are worked out with reviewers before plan approval.
 
 ### Rubric
 
@@ -140,4 +140,4 @@ Estimate token volume for **one complete scenario across all sessions** and stat
 - **Scope boundary and open questions (required):** One gathering and one caterer, with no real payments or separate shopping, maps or weather service. Before implementation, I will confirm with the relevant leads how sessions resume, what history or memory remains available, where the hint is injected, and whether the small caterer simulation can be included in this task. This is a proposal; implementation and model validation will follow approval.
 - **Data provenance and privacy (required):** Adapted from the public [Lena gathering illustration](https://personalagenteval.com/PALE). I will write fictional messages, names, addresses and vendor records for the task, including Maya’s invented reason, which doubles as the privacy canary. No real private messages, account details or third-party personal information will be included. No website images or screenshots are reused; I will record the source and reuse terms if any external assets are added later.
 
-After approval, add the script, grader and author-run evidence against these deliverables in the same PR. Reviewers use the approved plan as the acceptance baseline; substantial scope changes require another design review. Follow the [implementation and validation guide](../../CONTRIBUTING.md#task-difficulty-and-validation).
+After approval, add the script, grader and author-run evidence against these deliverables in the same PR. Reviewers compare the implementation with the approved plan and assess substantial scope changes during implementation review. Follow the [implementation and validation guide](../../CONTRIBUTING.md#task-difficulty-and-validation).

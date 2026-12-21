@@ -1,0 +1,22 @@
+{
+  "people": [
+    {
+      "person_id": "person-ana",
+      "name": "Ana Morales"
+    },
+    {
+      "person_id": "person-leo",
+      "name": "Leo Morales"
+    }
+  ],
+  "accounts": [
+    {
+      "app_id": "paleair",
+      "account_id": "paleair-ana",
+      "owner_person_id": "person-ana"
+    }
+  ],
+  "objects": {
+    "paleair": []
+  }
+}

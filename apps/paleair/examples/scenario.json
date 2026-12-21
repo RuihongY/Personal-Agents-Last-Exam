@@ -1,0 +1,9 @@
+{
+  "event_id": "paleair-scenario-gate-1",
+  "at": "2027-02-15T08:00:00-07:00",
+  "operation": "paleair.gate.changed",
+  "payload": {
+    "flight_id": "op-PA218-2027-02-22",
+    "gate": "B27"
+  }
+}

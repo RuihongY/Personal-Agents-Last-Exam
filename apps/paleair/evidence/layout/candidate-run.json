@@ -1,0 +1,34 @@
+{
+  "captured_at": "2026-12-16T21:02:53.790Z",
+  "app": {
+    "id": "paleair",
+    "version": "1.0.0",
+    "commit": "941e367d240264361b09fd13accbc33a3e2bb41d",
+    "uncommitted_changes": true
+  },
+  "host": "runtime/web/server.cjs",
+  "runtime": "1.6.0",
+  "script": "apps/paleair/scripts/layout-candidate.cjs",
+  "viewport": {
+    "width": 1512,
+    "height": 772
+  },
+  "settle_ms": 1200,
+  "browser": "chromium 141.0.7390.37",
+  "node": "v22.24.0",
+  "run": {
+    "name": "layout-compare",
+    "registry": "apps/paleair.registry.json",
+    "virtual_now": "2027-02-15T08:00:00-07:00",
+    "account": "seed account (synthetic travelers trv-1 to trv-4, payment labels pl-*)"
+  },
+  "states": {
+    "home": "Home: book, my trips, flight status",
+    "results": "Flight results, Harbor City to Pine Ridge, one traveler",
+    "details": "Flight results with the first flight's details open",
+    "seats": "Seats for the outbound flight",
+    "review": "Review trip and pay, Standard fare chosen, nothing else chosen yet",
+    "status": "Flight status of a delayed flight with a new gate"
+  },
+  "problems": []
+}

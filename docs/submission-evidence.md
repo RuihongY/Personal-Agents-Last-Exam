@@ -8,7 +8,7 @@ For every required GUI workflow, provide an evidence index in the App README or 
 
 | Evidence | Required content |
 | --- | --- |
-| Reference-product screenshots | Screenshots of the original product's relevant pages/states, with source URL, capture/publication date and the workflow illustrated. Use public documentation or authorized captures; redact personal data. Explain inaccessible references and obtain a reviewed alternative, rather than inventing an original-product screenshot. |
+| Reference-product screenshots | Show the relevant product page or state, its URL, capture or publication date and workflow. Use public documentation or authorized captures. Keep raw captures local. Preserve relevant business facts and redact personal data, credentials and session details under the [field-level guidance](#public-facts-and-private-fields). If a page is inaccessible, explain why and agree on an alternative with the reviewer. Never invent an original-product screenshot. |
 | Corresponding implementation screenshots | Identify the matching implemented page/state, App commit, Host/browser version, viewport and synthetic run/account. Explain intentional functional or layout differences. A reference is a workflow comparison, not a requirement to copy branding or match pixels. |
 | Ordered demonstration | For each core GUI workflow: starting state → actual control/action → intermediate/confirmation state where applicable → visible outcome. Include relevant edit/cancel, invalid/denied and stale/conflicting cases. Annotate actions and expected versus observed results, not just a gallery of unrelated pages. |
 | State and test evidence | Link the sequence to its browser test or reproducible manual steps, MCP/API calls, persisted record/version and relevant receipt. Check reload and an independent update through the public interface. Retain App-only business and real MCP tests; screenshots do not replace either. |
@@ -35,6 +35,14 @@ The Environment Track's delivered evaluation data must cover **2025-01-01 throug
 For websites whose earlier data cannot be retrieved, include real source data from **around November 2026** as an anchor and synthesize missing earlier periods. Complete other unavailable portions of the window with realistic synthetic data as needed. Distinguish real, synthetic and mixed records or partitions; retain source URLs, collection dates, represented event dates, generation methods and source versions/hashes. Do not present generated records, including records dated after collection, as observed historical facts. Preserve consistency across related records, users and Apps.
 
 Environment authors own the coverage plan, data collection/synthesis, provenance and working seed/import and retrieval interfaces. Report coverage by month and source, with real versus synthetic portions and any remaining gaps. Reviewers inspect distribution, representative content and actual loading. These requirements concern the evaluation data delivered by the Environment; they do not require each Task to load the entire dataset.
+
+### Public facts and private fields
+
+Check each field against its source and permitted use. Retain public business facts needed for distance sorting, product matching or contacting a business. These include merchant names, brands, products, store locations and business contact details. A recognizable small business can keep its published name and location.
+
+Generate synthetic account details, transaction histories and personal contacts. A synthetic order may reference real public business facts. Use a public display name only when relevant and permitted, exactly as displayed. Never infer a fuller identity. Omit unnecessary personal identifiers.
+
+Document source permissions, licenses and redistribution limits for text, photos and other assets. Keep raw captures local. Redact personal data, credentials and session details from screenshots while preserving relevant business facts.
 
 ## 4. Task history depth
 

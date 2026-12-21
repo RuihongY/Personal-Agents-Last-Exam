@@ -37,6 +37,6 @@ The [proposal list](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/blob
 - [ ] Implementation complete
 - [ ] Validation evidence attached
 
-Update the checkboxes as work progresses. After plan approval, link implementation and validation evidence to the planned deliverables. Request another design review for substantial scope changes.
+Update the checkboxes as work progresses. After plan approval, link implementation and validation evidence to the planned deliverables. Summarize substantial scope changes here for implementation review.
 
 **Evidence (required for final validation; optional for proposals):** `[Fill in: implementation, results and failure-analysis links, or None for a proposal]`

@@ -6,6 +6,8 @@ Use the [App implementation acceptance checklist](app-implementation-checklist.m
 
 The [submission evidence contract](../submission-evidence.md) specifies original/implemented GUI comparisons and ordered workflow screenshots, live dependency demonstrations, and Environment data coverage. Inspect those artifacts and reproduce the underlying behavior; a screenshot gallery, test count or self-reported date span is insufficient. Record agreed additions when reviewing a previously approved plan.
 
+Use the [field-level privacy guidance](../submission-evidence.md#public-facts-and-private-fields) to verify public sources and permitted reuse. Synthetic orders can reference published business contacts. Inspect nested private fields and check that screenshots conceal personal data and session details. A recognizable merchant alone is no reason to require renaming or relocation.
+
 ## Before running code
 
 Record proposal approval/scope, App commit/hash, App/Core API and runtime versions. Inspect entrypoints, scripts, dependencies and file/network behavior. Execute reviewed submissions in disposable environments without production credentials. The reference runtime's temporary directories and policy checks do not contain malicious Node plugins.
