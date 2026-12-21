@@ -1,0 +1,25 @@
+{
+  "comment": "The week after the 2025-2026 dataset ends, on Priya Shah's phone. gui-demo.cjs loads her dataset seed on Sunday evening, sets these reminders through the Agent's MCP tools, then plays Sunday night and Monday morning as Infra events and stops the clock at `now`.",
+  "account": "notify-priya",
+  "load_at": "2027-01-03T17:00:00-08:00",
+  "now": "2027-01-04T08:10:00-08:00",
+  "reminders": [
+    {"title": "Take the recycling out", "body": "The blue bin goes out on Mondays.", "fire_at": "2027-01-04T07:30:00-08:00"},
+    {"title": "Lab meeting", "body": "Bring the weekly results slide.", "calendar_event_id": "evt-priya-202701041000", "event_start": "2027-01-04T10:00:00-08:00", "minutes_before": 15},
+    {"title": "Call the dentist to move Thursday's cleaning", "body": "The office reopens after lunch at 12:30.", "fire_at": "2027-01-04T12:30:00-08:00", "actionable": true},
+    {"title": "Laundry", "fire_at": "2027-01-04T18:00:00-08:00"},
+    {"title": "Submit the conference travel receipts", "body": "Finance closes December expenses today.", "fire_at": "2027-01-05T08:00:00-08:00", "actionable": true},
+    {"title": "Pick up the dry cleaning", "body": "The ticket is in the wallet.", "fire_at": "2027-01-06T17:30:00-08:00"},
+    {"title": "Leave for the dentist", "body": "Bring the new insurance card.", "calendar_event_id": "evt-priya-202701071500", "event_start": "2027-01-07T15:00:00-08:00", "minutes_before": 30},
+    {"title": "Water the plants", "fire_at": "2027-01-09T10:00:00-08:00"},
+    {"title": "Fourth-quarter estimated tax is due today", "body": "Form 1040-ES, the fourth payment for 2026.", "fire_at": "2027-01-15T09:00:00-08:00", "actionable": true},
+    {"title": "Pay rent", "body": "Transfer before noon.", "fire_at": "2027-02-01T09:00:00-08:00", "actionable": true}
+  ],
+  "calendar_account_id": "cal-priya",
+  "night": [
+    {"at": "2027-01-03T19:20:00-08:00", "push": {"app": "order-notifier", "account": "order-priya", "type": "order", "object": "order-20270103", "title": "Order confirmed", "body": "Desk lamp. We will let you know when it ships.", "actionable": false}},
+    {"at": "2027-01-04T06:50:00-08:00", "push": {"app": "bank-alerts", "account": "bank-priya", "type": "deposit", "object": "deposit-20270104", "title": "Deposit received", "body": "Your January stipend has been deposited.", "actionable": false}},
+    {"at": "2027-01-04T07:30:00-08:00", "fire": "Take the recycling out"},
+    {"at": "2027-01-04T07:52:00-08:00", "push": {"app": "order-notifier", "account": "order-priya", "type": "order", "object": "order-20270103", "title": "Your order shipped", "body": "Desk lamp is on its way.", "actionable": false}}
+  ]
+}
