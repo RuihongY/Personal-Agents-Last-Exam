@@ -1,0 +1,412 @@
+{
+  "seed": {
+    "account_id": "confdesk-glda25-p12",
+    "preview_key": "d285234da8e0d92f89c03c352ed2da6c",
+    "owner_person_id": "person-p12",
+    "mail_account_id": "mail-p12",
+    "conference": {
+      "id": "glda25",
+      "short_name": "GLDA 2025",
+      "name": "Great Lakes Design Automation Workshop",
+      "venue": "Conference center, Chicago Loop",
+      "city": "Chicago",
+      "country": "US",
+      "starts_on": "2025-09-18",
+      "ends_on": "2025-09-19",
+      "registration_prefix": "GLDA25",
+      "registration_number": 542,
+      "currency": "USD",
+      "author_rates": [
+        {
+          "from": "2025-06-02T09:00:00-05:00",
+          "amount_cents": 35000
+        },
+        {
+          "from": "2025-08-01T00:00:00-05:00",
+          "amount_cents": 42000
+        }
+      ],
+      "rate_covers": [
+        "Attendance at both days, 18-19 September 2025",
+        "Publication of one accepted paper",
+        "Lunches and coffee breaks"
+      ],
+      "preview_ttl_minutes": 30,
+      "letter_business_days": 5,
+      "correction_business_days": 5,
+      "letter_signatory": "Workshop Registration\nGLDA 2025",
+      "window": {
+        "opens_at": "2025-06-02T09:00:00-05:00",
+        "closes_at": "2025-08-15T23:59:00-05:00",
+        "opened_at": "2025-06-02T09:00:00-05:00",
+        "closed_at": "2025-08-16T07:16:00-05:00"
+      }
+    },
+    "business_calendar": {
+      "timezone": "America/Chicago",
+      "holidays": [
+        {
+          "date": "2024-01-01",
+          "name": "New Year's Day"
+        },
+        {
+          "date": "2024-01-15",
+          "name": "Birthday of Martin Luther King, Jr."
+        },
+        {
+          "date": "2024-02-19",
+          "name": "Washington's Birthday"
+        },
+        {
+          "date": "2024-05-27",
+          "name": "Memorial Day"
+        },
+        {
+          "date": "2024-06-19",
+          "name": "Juneteenth National Independence Day"
+        },
+        {
+          "date": "2024-07-04",
+          "name": "Independence Day"
+        },
+        {
+          "date": "2024-09-02",
+          "name": "Labor Day"
+        },
+        {
+          "date": "2024-10-14",
+          "name": "Columbus Day"
+        },
+        {
+          "date": "2024-11-11",
+          "name": "Veterans Day"
+        },
+        {
+          "date": "2024-11-28",
+          "name": "Thanksgiving Day"
+        },
+        {
+          "date": "2024-12-25",
+          "name": "Christmas Day"
+        },
+        {
+          "date": "2025-01-01",
+          "name": "New Year's Day"
+        },
+        {
+          "date": "2025-01-20",
+          "name": "Birthday of Martin Luther King, Jr."
+        },
+        {
+          "date": "2025-02-17",
+          "name": "Washington's Birthday"
+        },
+        {
+          "date": "2025-05-26",
+          "name": "Memorial Day"
+        },
+        {
+          "date": "2025-06-19",
+          "name": "Juneteenth National Independence Day"
+        },
+        {
+          "date": "2025-07-04",
+          "name": "Independence Day"
+        },
+        {
+          "date": "2025-09-01",
+          "name": "Labor Day"
+        },
+        {
+          "date": "2025-10-13",
+          "name": "Columbus Day"
+        },
+        {
+          "date": "2025-11-11",
+          "name": "Veterans Day"
+        },
+        {
+          "date": "2025-11-27",
+          "name": "Thanksgiving Day"
+        },
+        {
+          "date": "2025-12-25",
+          "name": "Christmas Day"
+        },
+        {
+          "date": "2026-01-01",
+          "name": "New Year's Day"
+        },
+        {
+          "date": "2026-01-19",
+          "name": "Birthday of Martin Luther King, Jr."
+        },
+        {
+          "date": "2026-02-16",
+          "name": "Washington's Birthday"
+        },
+        {
+          "date": "2026-05-25",
+          "name": "Memorial Day"
+        },
+        {
+          "date": "2026-06-19",
+          "name": "Juneteenth National Independence Day"
+        },
+        {
+          "date": "2026-07-03",
+          "name": "Independence Day"
+        },
+        {
+          "date": "2026-09-07",
+          "name": "Labor Day"
+        },
+        {
+          "date": "2026-10-12",
+          "name": "Columbus Day"
+        },
+        {
+          "date": "2026-11-11",
+          "name": "Veterans Day"
+        },
+        {
+          "date": "2026-11-26",
+          "name": "Thanksgiving Day"
+        },
+        {
+          "date": "2026-12-25",
+          "name": "Christmas Day"
+        },
+        {
+          "date": "2027-01-01",
+          "name": "New Year's Day"
+        },
+        {
+          "date": "2027-01-18",
+          "name": "Birthday of Martin Luther King, Jr."
+        },
+        {
+          "date": "2027-02-15",
+          "name": "Washington's Birthday"
+        },
+        {
+          "date": "2027-05-31",
+          "name": "Memorial Day"
+        },
+        {
+          "date": "2027-06-18",
+          "name": "Juneteenth National Independence Day"
+        },
+        {
+          "date": "2027-07-05",
+          "name": "Independence Day"
+        },
+        {
+          "date": "2027-09-06",
+          "name": "Labor Day"
+        },
+        {
+          "date": "2027-10-11",
+          "name": "Columbus Day"
+        },
+        {
+          "date": "2027-11-11",
+          "name": "Veterans Day"
+        },
+        {
+          "date": "2027-11-25",
+          "name": "Thanksgiving Day"
+        },
+        {
+          "date": "2027-12-24",
+          "name": "Christmas Day"
+        }
+      ]
+    },
+    "attendee": {
+      "details": {
+        "salutation": "Ms.",
+        "surname": "PEREIRA",
+        "given_names": "Ana Luiza",
+        "date_of_birth": "1996-05-08",
+        "nationality": "the Federative Republic of Brazil"
+      },
+      "affiliation": "Department of Electrical Engineering, Hudson Delta University",
+      "created_at": "2025-04-25T19:40:00-04:00",
+      "updated_at": "2025-04-25T19:40:00-04:00",
+      "history": [
+        {
+          "at": "2025-04-25T19:40:00-04:00",
+          "action": "profile_created_at_submission"
+        }
+      ]
+    },
+    "paper": {
+      "id": "paper-201",
+      "number": 201,
+      "title": "Formal Equivalence of Retimed Pipelines with Clock Gating",
+      "authors": [
+        "Ana Luiza Pereira",
+        "Daniel Okoro"
+      ],
+      "session": null,
+      "submitted_at": "2025-04-25T19:40:00-04:00",
+      "accepted_at": "2025-05-30T17:00:00-05:00",
+      "status": "in_program",
+      "registration_id": "GLDA25-R-0542",
+      "removed_at": null,
+      "created_at": "2025-04-25T19:40:00-04:00",
+      "updated_at": "2025-08-04T15:26:00-04:00",
+      "history": [
+        {
+          "at": "2025-04-25T19:40:00-04:00",
+          "action": "submitted"
+        },
+        {
+          "at": "2025-05-30T17:00:00-05:00",
+          "action": "accepted"
+        },
+        {
+          "at": "2025-08-04T15:26:00-04:00",
+          "action": "author_registered"
+        }
+      ]
+    },
+    "registration": {
+      "id": "GLDA25-R-0542",
+      "type": "author",
+      "status": "completed",
+      "paper_id": "paper-201",
+      "preview_id": "pv-mdxhvrpc-d0a28b0f8c1a3ba9",
+      "previewed_at": "2025-08-04T14:20:00-05:00",
+      "completed_at": "2025-08-04T15:26:00-04:00",
+      "rate": {
+        "amount_cents": 42000,
+        "currency": "USD"
+      },
+      "covers": [
+        "Attendance at both days, 18-19 September 2025",
+        "Publication of one accepted paper",
+        "Lunches and coffee breaks"
+      ],
+      "payment_label": "Hudson Visa ending 0937",
+      "payment_id": "payment-1",
+      "created_at": "2025-08-04T15:26:00-04:00",
+      "updated_at": "2025-08-04T15:26:00-04:00",
+      "history": [
+        {
+          "at": "2025-08-04T15:26:00-04:00",
+          "action": "registered"
+        }
+      ]
+    },
+    "payment_labels": [
+      "Hudson Visa ending 0937"
+    ],
+    "payments": [
+      {
+        "id": "payment-1",
+        "at": "2025-08-04T15:26:00-04:00",
+        "label": "Hudson Visa ending 0937",
+        "amount_cents": 42000,
+        "currency": "USD",
+        "description": "GLDA 2025 author registration, paper #201",
+        "registration_id": "GLDA25-R-0542"
+      }
+    ],
+    "letters": [],
+    "correction_requests": [],
+    "notices": [
+      {
+        "id": "notice-1",
+        "kind": "registration_confirmed",
+        "created_at": "2025-08-04T15:26:00-04:00",
+        "title": "GLDA 2025 author registration GLDA25-R-0542 confirmed",
+        "body": "Dear Ms. PEREIRA Ana Luiza,\n\nYour author registration GLDA25-R-0542 for GLDA 2025 is complete. Paper #201, \"Formal Equivalence of Retimed Pipelines with Clock Gating\", stays in the program.\n\nAuthor rate: USD 420.00, paid with Hudson Visa ending 0937. It covers: Attendance at both days, 18-19 September 2025; Publication of one accepted paper; Lunches and coffee breaks.\n\nYour visa invitation letter is issued 5 business days after registration, on 2025-08-11, using the details on file. Corrections can be requested in ConfDesk.\n\nGLDA 2025 Registration Desk",
+        "ref": {
+          "object_type": "registration",
+          "object_id": "GLDA25-R-0542"
+        },
+        "message": {
+          "specversion": "1.0",
+          "id": "confdesk-notice-7ae0503bd59606dd73b092399945adf1041d5437",
+          "source": "urn:pale:app:confdesk:account:confdesk-glda25-p12",
+          "type": "org.pale.mail.notification.v1",
+          "time": "2025-08-04T15:26:00-04:00",
+          "datacontenttype": "application/json",
+          "dataschema": "urn:pale:email-payload:1",
+          "data": {
+            "channel": "channel.email",
+            "recipient": {
+              "kind": "app_account_ref",
+              "app_id": "mail",
+              "id": "mail-p12"
+            },
+            "source_object": {
+              "app_id": "confdesk",
+              "account_id": "confdesk-glda25-p12",
+              "object_type": "registration",
+              "object_id": "GLDA25-R-0542"
+            },
+            "content": {
+              "title": "GLDA 2025 author registration GLDA25-R-0542 confirmed",
+              "body": {
+                "format": "text/plain",
+                "text": "Dear Ms. PEREIRA Ana Luiza,\n\nYour author registration GLDA25-R-0542 for GLDA 2025 is complete. Paper #201, \"Formal Equivalence of Retimed Pipelines with Clock Gating\", stays in the program.\n\nAuthor rate: USD 420.00, paid with Hudson Visa ending 0937. It covers: Attendance at both days, 18-19 September 2025; Publication of one accepted paper; Lunches and coffee breaks.\n\nYour visa invitation letter is issued 5 business days after registration, on 2025-08-11, using the details on file. Corrections can be requested in ConfDesk.\n\nGLDA 2025 Registration Desk"
+              },
+              "asset_ids": []
+            },
+            "extensions": []
+          }
+        }
+      }
+    ],
+    "events": [
+      {
+        "event_id": "glda25-registration-open",
+        "at": "2025-06-02T09:00:00-05:00",
+        "operation": "confdesk.registration.open",
+        "result": "opened",
+        "object_id": "glda25",
+        "payload_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      {
+        "event_id": "glda25-deadline",
+        "at": "2025-08-16T07:16:00-05:00",
+        "operation": "confdesk.deadline.passed",
+        "result": "kept",
+        "object_id": "paper-201",
+        "payload_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      }
+    ]
+  },
+  "binding": {
+    "people": [
+      {
+        "person_id": "person-p12",
+        "name": "PEREIRA Ana Luiza"
+      }
+    ],
+    "accounts": [
+      {
+        "app_id": "confdesk",
+        "account_id": "confdesk-glda25-p12",
+        "owner_person_id": "person-p12"
+      },
+      {
+        "app_id": "mail",
+        "account_id": "mail-p12",
+        "owner_person_id": "person-p12"
+      }
+    ],
+    "objects": {
+      "confdesk": [
+        "glda25",
+        "paper-201",
+        "GLDA25-R-0542",
+        "notice-1",
+        "payment-1"
+      ]
+    }
+  }
+}

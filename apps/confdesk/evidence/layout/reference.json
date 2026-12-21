@@ -1,0 +1,39 @@
+{
+ "letter-correction": {
+  "facts_version": 9,
+  "url": "https://www.conftool.net/eats2026/register.php",
+  "viewport": 1280,
+  "scroll_h": 2268,
+  "top": {
+   "h": 0,
+   "bg": null
+  },
+  "side": {
+   "w": 0
+  },
+  "columns": {
+   "n": 1,
+   "w": 876
+  },
+  "content": {
+   "x": 197,
+   "w": 876
+  },
+  "cards": null,
+  "rows": {
+   "w": 891,
+   "h": 26,
+   "cells": 2
+  },
+  "pictures": 0,
+  "type": {
+   "body_px": 13,
+   "heading_px": 28
+  },
+  "palette": {
+   "page_bg": "rgb(255, 255, 255)",
+   "text": "rgb(0, 0, 0)"
+  },
+  "shot": "shots-ref/letter-correction-65e5e183aa6cd731a78cec212962d1bec071d7cc1623b5b528a2cd0630e35c71.jpg"
+ }
+}

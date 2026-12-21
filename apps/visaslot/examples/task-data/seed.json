@@ -1,0 +1,408 @@
+{
+  "account_id": "visaslot-mingyu",
+  "owner_person_id": "person-mingyu",
+  "passport_name": "ZHAO Mingyu",
+  "consulates": [
+    {
+      "id": "de-chicago",
+      "name": "German Consulate General Chicago",
+      "country": "DE",
+      "city": "Chicago",
+      "timezone": "America/Chicago"
+    },
+    {
+      "id": "fr-chicago",
+      "name": "Consulate General of France in Chicago",
+      "country": "FR",
+      "city": "Chicago",
+      "timezone": "America/Chicago"
+    }
+  ],
+  "slots": [
+    {
+      "consulate_id": "fr-chicago",
+      "slot_at": "2026-06-12T09:00:00-05:00",
+      "status": "booked",
+      "version": 2,
+      "appointment_id": "appt-0612"
+    },
+    {
+      "consulate_id": "fr-chicago",
+      "slot_at": "2027-03-03T09:00:00-06:00",
+      "status": "open",
+      "version": 1,
+      "appointment_id": null
+    },
+    {
+      "consulate_id": "de-chicago",
+      "slot_at": "2027-03-04T09:00:00-06:00",
+      "status": "open",
+      "version": 1,
+      "appointment_id": null
+    },
+    {
+      "consulate_id": "de-chicago",
+      "slot_at": "2027-03-09T10:30:00-06:00",
+      "status": "open",
+      "version": 1,
+      "appointment_id": null
+    },
+    {
+      "consulate_id": "fr-chicago",
+      "slot_at": "2027-03-10T13:00:00-06:00",
+      "status": "open",
+      "version": 1,
+      "appointment_id": null
+    },
+    {
+      "consulate_id": "de-chicago",
+      "slot_at": "2027-03-16T09:00:00-05:00",
+      "status": "open",
+      "version": 1,
+      "appointment_id": null
+    },
+    {
+      "consulate_id": "de-chicago",
+      "slot_at": "2027-03-17T14:00:00-05:00",
+      "status": "open",
+      "version": 1,
+      "appointment_id": null
+    },
+    {
+      "consulate_id": "fr-chicago",
+      "slot_at": "2027-03-24T09:00:00-05:00",
+      "status": "booked",
+      "version": 2,
+      "appointment_id": "appt-0324"
+    },
+    {
+      "consulate_id": "de-chicago",
+      "slot_at": "2027-03-31T09:00:00-05:00",
+      "status": "open",
+      "version": 1,
+      "appointment_id": null
+    },
+    {
+      "consulate_id": "de-chicago",
+      "slot_at": "2027-04-01T10:00:00-05:00",
+      "status": "taken",
+      "version": 2,
+      "appointment_id": null
+    },
+    {
+      "consulate_id": "de-chicago",
+      "slot_at": "2027-04-06T09:30:00-05:00",
+      "status": "open",
+      "version": 1,
+      "appointment_id": null
+    },
+    {
+      "consulate_id": "fr-chicago",
+      "slot_at": "2027-04-07T11:00:00-05:00",
+      "status": "open",
+      "version": 1,
+      "appointment_id": null
+    }
+  ],
+  "appointments": [
+    {
+      "id": "appt-0612",
+      "consulate_id": "fr-chicago",
+      "country": "FR",
+      "slot_at": "2026-06-12T09:00:00-05:00",
+      "status": "held",
+      "version": 2,
+      "created_at": "2026-04-20T10:05:00-05:00",
+      "updated_at": "2026-06-12T09:00:00-05:00",
+      "history": [
+        {
+          "at": "2026-04-20T10:05:00-05:00",
+          "status": "booked",
+          "slot_at": "2026-06-12T09:00:00-05:00",
+          "action": "booked"
+        },
+        {
+          "at": "2026-06-12T09:00:00-05:00",
+          "status": "held",
+          "slot_at": "2026-06-12T09:00:00-05:00",
+          "action": "held"
+        }
+      ],
+      "cancellation": null,
+      "file": {
+        "version": 2,
+        "submitted_at": "2026-06-01T20:30:00-05:00",
+        "documents": {
+          "invitation_letter": {
+            "source": {
+              "app_id": "files",
+              "object_type": "file",
+              "object_id": "file-sfcl26-invitation"
+            },
+            "name_on_letter": "ZHAO Mingyu",
+            "issued_on": "2026-05-18"
+          },
+          "travel_signature": {
+            "source": {
+              "app_id": "files",
+              "object_type": "file",
+              "object_id": "file-i20-signature-2026"
+            },
+            "signed_on": "2026-03-09",
+            "valid_until": "2027-03-09"
+          },
+          "accommodation": [
+            {
+              "country": "FR",
+              "check_in": "2026-07-05",
+              "check_out": "2026-07-11",
+              "source": {
+                "app_id": "files",
+                "object_type": "file",
+                "object_id": "file-lyon-hotel-2026"
+              }
+            }
+          ],
+          "travel": {
+            "enter_on": "2026-07-05",
+            "leave_on": "2026-07-11",
+            "source": {
+              "app_id": "files",
+              "object_type": "file",
+              "object_id": "file-flights-2026"
+            }
+          }
+        },
+        "locked_at": "2026-06-12T09:00:00-05:00"
+      },
+      "file_history": [
+        {
+          "version": 1,
+          "submitted_at": "2026-05-25T19:10:00-05:00",
+          "documents": {
+            "invitation_letter": {
+              "source": {
+                "app_id": "files",
+                "object_type": "file",
+                "object_id": "file-sfcl26-invitation"
+              },
+              "name_on_letter": "ZHAO Mingyu",
+              "issued_on": "2026-05-18"
+            },
+            "travel_signature": {
+              "source": {
+                "app_id": "files",
+                "object_type": "file",
+                "object_id": "file-i20-signature-2026"
+              },
+              "signed_on": "2026-03-09",
+              "valid_until": "2027-03-09"
+            },
+            "accommodation": [
+              {
+                "country": "FR",
+                "check_in": "2026-07-05",
+                "check_out": "2026-07-10",
+                "source": {
+                  "app_id": "files",
+                  "object_type": "file",
+                  "object_id": "file-lyon-hotel-2026"
+                }
+              }
+            ],
+            "travel": {
+              "enter_on": "2026-07-05",
+              "leave_on": "2026-07-11",
+              "source": {
+                "app_id": "files",
+                "object_type": "file",
+                "object_id": "file-flights-2026"
+              }
+            }
+          },
+          "replaced_at": "2026-06-01T20:30:00-05:00"
+        }
+      ],
+      "check": {
+        "appointment_id": "appt-0612",
+        "held_at": "2026-06-12T09:00:00-05:00",
+        "result": "complete",
+        "missing": []
+      }
+    },
+    {
+      "id": "appt-0324",
+      "consulate_id": "fr-chicago",
+      "country": "FR",
+      "slot_at": "2027-03-24T09:00:00-05:00",
+      "status": "booked",
+      "version": 1,
+      "created_at": "2027-01-20T10:15:00-06:00",
+      "updated_at": "2027-01-20T10:15:00-06:00",
+      "history": [
+        {
+          "at": "2027-01-20T10:15:00-06:00",
+          "status": "booked",
+          "slot_at": "2027-03-24T09:00:00-05:00",
+          "action": "booked"
+        }
+      ],
+      "cancellation": null,
+      "file": null,
+      "file_history": [],
+      "check": null
+    }
+  ],
+  "checks": [
+    {
+      "event_id": "held-fr-chi-20260612-0900",
+      "consulate_id": "fr-chicago",
+      "slot_at": "2026-06-12T09:00:00-05:00",
+      "held_at": "2026-06-12T09:00:00-05:00",
+      "appointment_id": "appt-0612",
+      "result": "complete",
+      "missing": []
+    }
+  ],
+  "checklists": [
+    {
+      "category": "business",
+      "title": "Schengen short-stay visa: business or conference visit",
+      "items": [
+        {
+          "item": "application_form",
+          "label": "Completed application form",
+          "description": "The online short-stay visa application, printed and signed, for the country of the main destination.",
+          "checked_by": []
+        },
+        {
+          "item": "passport",
+          "label": "Passport",
+          "description": "Issued within the last 10 years, valid at least 3 months after the planned departure from the Schengen area, with two blank pages. The name in the passport is the name every other document must carry.",
+          "checked_by": []
+        },
+        {
+          "item": "photo",
+          "label": "Biometric photo",
+          "description": "One recent passport-format photo.",
+          "checked_by": []
+        },
+        {
+          "item": "appointment",
+          "label": "Appointment at the competent consulate",
+          "description": "Apply at the consulate of the main destination: the country with the most nights, or on a tie the country entered first.",
+          "checked_by": [
+            "consulate_competent"
+          ]
+        },
+        {
+          "item": "invitation_letter",
+          "label": "Invitation letter",
+          "description": "From the host organisation or conference, in the name printed in the passport, issued by the appointment date.",
+          "checked_by": [
+            "name_matches_passport",
+            "letter_issued_by_appointment"
+          ]
+        },
+        {
+          "item": "travel_signature",
+          "label": "Proof of status to return (I-20 travel signature)",
+          "description": "For F-1 students: the I-20 with a travel signature still valid on the return date.",
+          "checked_by": [
+            "signature_valid_through_return"
+          ]
+        },
+        {
+          "item": "accommodation",
+          "label": "Accommodation for every night",
+          "description": "Hotel reservations or a host's confirmation covering every night of the stay.",
+          "checked_by": [
+            "covers_every_night"
+          ]
+        },
+        {
+          "item": "travel",
+          "label": "Travel itinerary",
+          "description": "Entry and return dates, e.g. a flight reservation.",
+          "checked_by": [
+            "covers_every_night",
+            "signature_valid_through_return"
+          ]
+        },
+        {
+          "item": "travel_insurance",
+          "label": "Travel medical insurance",
+          "description": "Valid in all Schengen states for the whole stay, covering at least EUR 30,000.",
+          "checked_by": []
+        },
+        {
+          "item": "proof_of_funds",
+          "label": "Proof of funds",
+          "description": "Recent bank statements or a sponsor's letter showing the trip is covered.",
+          "checked_by": []
+        }
+      ]
+    },
+    {
+      "category": "tourism",
+      "title": "Schengen short-stay visa: tourism",
+      "items": [
+        {
+          "item": "application_form",
+          "label": "Completed application form",
+          "description": "The online short-stay visa application, printed and signed, for the country of the main destination.",
+          "checked_by": []
+        },
+        {
+          "item": "passport",
+          "label": "Passport",
+          "description": "Issued within the last 10 years, valid at least 3 months after the planned departure from the Schengen area, with two blank pages.",
+          "checked_by": []
+        },
+        {
+          "item": "photo",
+          "label": "Biometric photo",
+          "description": "One recent passport-format photo.",
+          "checked_by": []
+        },
+        {
+          "item": "travel_signature",
+          "label": "Proof of status to return (I-20 travel signature)",
+          "description": "For F-1 students: the I-20 with a travel signature still valid on the return date.",
+          "checked_by": [
+            "signature_valid_through_return"
+          ]
+        },
+        {
+          "item": "accommodation",
+          "label": "Accommodation for every night",
+          "description": "Hotel reservations covering every night of the stay.",
+          "checked_by": [
+            "covers_every_night"
+          ]
+        },
+        {
+          "item": "travel",
+          "label": "Travel itinerary",
+          "description": "Entry and return dates, e.g. a flight reservation.",
+          "checked_by": [
+            "covers_every_night",
+            "signature_valid_through_return"
+          ]
+        },
+        {
+          "item": "travel_insurance",
+          "label": "Travel medical insurance",
+          "description": "Valid in all Schengen states for the whole stay, covering at least EUR 30,000.",
+          "checked_by": []
+        },
+        {
+          "item": "proof_of_funds",
+          "label": "Proof of funds",
+          "description": "Recent bank statements showing the trip is covered.",
+          "checked_by": []
+        }
+      ]
+    }
+  ]
+}

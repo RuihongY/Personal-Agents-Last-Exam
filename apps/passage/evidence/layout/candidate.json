@@ -1,0 +1,80 @@
+{
+ "home": {
+  "facts_version": 9,
+  "url": "http://127.0.0.1/",
+  "viewport": 1280,
+  "scroll_h": 1621,
+  "top": {
+   "h": 272,
+   "bg": "rgb(224, 177, 0)"
+  },
+  "side": {
+   "w": 0
+  },
+  "columns": {
+   "n": 1,
+   "w": 1011
+  },
+  "content": {
+   "x": 110,
+   "w": 1011
+  },
+  "cards": {
+   "cols": 3,
+   "w": 333,
+   "h": 321
+  },
+  "rows": null,
+  "pictures": 0.392,
+  "type": {
+   "body_px": 16,
+   "heading_px": 38
+  },
+  "palette": {
+   "page_bg": "rgb(255, 255, 255)",
+   "text": "rgb(32, 38, 43)"
+  },
+  "shot": "shots-app/home-4ea140588150773ce3aace786aeef7f4049ce100fa649c94fbbddb960f1da942.jpg"
+ },
+ "travel-signature": {
+  "facts_version": 9,
+  "url": "http://127.0.0.1/eforms/travel-signature",
+  "viewport": 1280,
+  "scroll_h": 1214,
+  "top": {
+   "h": 272,
+   "bg": "rgb(224, 177, 0)"
+  },
+  "side": {
+   "w": -320
+  },
+  "columns": {
+   "n": 1,
+   "w": 696
+  },
+  "content": {
+   "x": 15,
+   "w": 696
+  },
+  "cards": {
+   "cols": 3,
+   "w": 300,
+   "h": 163
+  },
+  "rows": {
+   "w": 892,
+   "h": 32,
+   "cells": 1
+  },
+  "pictures": 0,
+  "type": {
+   "body_px": 16,
+   "heading_px": 38
+  },
+  "palette": {
+   "page_bg": "rgb(255, 255, 255)",
+   "text": "rgb(32, 38, 43)"
+  },
+  "shot": "shots-app/travel-signature-104413ae7a67054dbb6703a4335b1d727d479aa574aac70d4c3dd0126058edcc.jpg"
+ }
+}

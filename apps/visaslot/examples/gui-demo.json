@@ -1,0 +1,14 @@
+{
+  "comment": "LI Haoran's account from the 2025-2026 dataset, the morning after he booked the German consulate for WSS 2027 in Berlin. gui-demo.cjs loads the seed, registers his visa file over the Agent's MCP tools with the records the same dataset holds in ConfDesk (letter-0919) and Passage (sig-0002, which lapses before the trip), and stops the clock at `now`.",
+  "seed": "visaslot-p09",
+  "now": "2026-12-18T09:00:00-08:00",
+  "file": {
+    "id": "appt-0114",
+    "documents": {
+      "invitation_letter": {"source": {"app_id": "confdesk", "object_type": "invitation_letter", "object_id": "letter-0919"}, "name_on_letter": "LI Haoran", "issued_on": "2026-12-16"},
+      "travel_signature": {"source": {"app_id": "passage", "object_type": "travel_signature", "object_id": "sig-0002"}, "signed_on": "2025-12-26", "valid_until": "2026-12-26"},
+      "accommodation": [{"country": "DE", "check_in": "2027-02-21", "check_out": "2027-02-25", "source": {"app_id": "hotel", "object_type": "reservation", "object_id": "H-7313"}}],
+      "travel": {"enter_on": "2027-02-21", "leave_on": "2027-02-25"}
+    }
+  }
+}

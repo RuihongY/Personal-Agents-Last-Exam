@@ -1,0 +1,29 @@
+
+home   0.78  (similarity 0.753, ceiling 0.97)
+   fact                 candidate  reference  agree
+   top bar height             272        271   100%  ####################
+   content starts at          110        394    28%  ######
+   content width             1011        850    84%  #################
+   cards across                 3          4    75%  ###############
+   card width                 333        278    83%  #################
+   card height                321        237    74%  ###############
+   picture share              39%        47%    83%  #################
+   on neither page (not compared): side rail width, columns, widest column, list row width, list row height, cells per row
+   style, not scored: top bar colour #e0b100 / #ffffff; page colour #ffffff / #ffffff; text colour #20262b / #212529; body text size 16 / 16; heading size 38 / 24
+
+travel-signature   0.95  (similarity 0.919, ceiling 0.97)
+   fact                 candidate  reference  agree
+   top bar height             272        271   100%  ####################
+   side rail width      320 right  320 right   100%  ####################
+   content starts at           15         15   100%  ####################
+   content width              696        857    81%  ################
+   cards across                 3          3   100%  ####################
+   card width                 300        310    97%  ###################
+   card height                163        149    91%  ##################
+   list row width             892        890   100%  ####################
+   list row height             32         32   100%  ####################
+   cells per row                1          2    50%  ##########
+   on neither page (not compared): columns, widest column, picture share
+   style, not scored: top bar colour #e0b100 / #ffffff; page colour #ffffff / #ffffff; text colour #20262b / #212529; body text size 16 / 16; heading size 38 / 40
+
+average 0.86 over 2 page(s), pass mark 0.50  ->  pass

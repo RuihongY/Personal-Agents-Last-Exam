@@ -1,0 +1,105 @@
+{
+  "schema_version": "pale.dataset.v1",
+  "dataset_id": "visaslot-2025-2026",
+  "version": "1.0.0",
+  "description": "Schengen visa appointments of eleven fictional applicants at German, French and Italian consulates in six US cities, December 2024 to December 2026: slots of differing density (most taken by other applicants, some released by cancellations), bookings, moves, applicant and consulate cancellations on the visa centers' real closure days, visa files and held appointments, complete and refused.",
+  "record_source_ids": [
+    "german-missions-appointments",
+    "german-missions-business-visa",
+    "german-missions-schengen-checklist",
+    "bls-germany-usa-notices",
+    "cohort-generator"
+  ],
+  "sources": [
+    {
+      "source_id": "german-missions-appointments",
+      "kind": "collected",
+      "description": "Public page read with curl; only the facts in examples/workflows/trip-paperwork/dataset/sources.json are used (sha256 de03434dd114b2163c99851f4eb5aba0eb24b32f3dfcccac8f28d26083eff88b).",
+      "uri": "https://www.germany.info/us-en/appointment-899906",
+      "license": "Facts only; no text, images or code copied",
+      "usage": "review_required",
+      "collection": {
+        "method": "curl -L, one GET, 2026-11-30",
+        "collected_at": "2026-11-30T17:02:46-06:00"
+      },
+      "generation": null
+    },
+    {
+      "source_id": "german-missions-business-visa",
+      "kind": "collected",
+      "description": "Public page read with curl; only the facts in examples/workflows/trip-paperwork/dataset/sources.json are used (sha256 607e812459aea395c9b6d4bd3f787bd6486c594c40d4396ccf2f53cd0cc1cd13).",
+      "uri": "https://www.germany.info/us-en/service/visa/business-visa-963542",
+      "license": "Facts only; no text, images or code copied",
+      "usage": "review_required",
+      "collection": {
+        "method": "curl -L, one GET, 2026-11-30",
+        "collected_at": "2026-11-30T17:02:54-06:00"
+      },
+      "generation": null
+    },
+    {
+      "source_id": "german-missions-schengen-checklist",
+      "kind": "collected",
+      "description": "Public page read with curl; only the facts in examples/workflows/trip-paperwork/dataset/sources.json are used (sha256 781e27593bf88210f06d446353c321f3bd32efd628e032a006c3464601e4714b).",
+      "uri": "https://www.germany.info/resource/blob/2632242/723806b2c445c1d3623f5e6ed3ae7ece/2023-schengen-data.pdf",
+      "license": "Facts only; no text, images or code copied",
+      "usage": "review_required",
+      "collection": {
+        "method": "curl -L, one GET, 2026-11-30",
+        "collected_at": "2026-11-30T17:03:09-06:00"
+      },
+      "generation": null
+    },
+    {
+      "source_id": "bls-germany-usa-notices",
+      "kind": "collected",
+      "description": "Public page read with curl; only the facts in examples/workflows/trip-paperwork/dataset/sources.json are used (sha256 878efe7a73a8c0342177b6feddcae07e85ecbebfc844ce00c9f490485e212446).",
+      "uri": "https://www.blsinternational.com/germany/usa/",
+      "license": "Facts only; no text, images or code copied",
+      "usage": "review_required",
+      "collection": {
+        "method": "curl -L, one GET, 2026-11-30",
+        "collected_at": "2026-11-30T17:03:10-06:00"
+      },
+      "generation": null
+    },
+    {
+      "source_id": "cohort-generator",
+      "kind": "synthetic",
+      "description": "Fictional people, papers, bookings, requests and notices, played through the App's own tools and events.",
+      "uri": null,
+      "license": "MIT",
+      "usage": "permitted",
+      "collection": null,
+      "generation": {
+        "method": "scripted simulation through the App test harness (tools, events, validateSeed after every step)",
+        "tool": "examples/workflows/trip-paperwork/dataset/build.cjs",
+        "tool_version": "1.0.0",
+        "seed": "pale-trip-paperwork-2025-2026",
+        "parameters": {
+          "cohort": "examples/workflows/trip-paperwork/dataset/cohort.cjs",
+          "window": "2025-01-01..2026-12-31",
+          "timezone": "America/Chicago"
+        }
+      }
+    }
+  ],
+  "transformations": [
+    "Each account is a separate seed loaded with env.load_seed; records are the App's own state after the played history.",
+    "Times carry the local offset of the desk, consulate or office."
+  ],
+  "expected_counts": {
+    "records": 60,
+    "assets": 0
+  },
+  "quality_policy": {
+    "duplicate_records": "reject",
+    "duplicate_assets": "reject",
+    "missing_assets": "allow_declared"
+  },
+  "review": {
+    "status": "pending",
+    "reviewer": null,
+    "notes": "2025-2026 evaluation dataset for proposal #192; see data/README.md. Automated checks do not replace human review of realism and reuse permissions."
+  }
+}

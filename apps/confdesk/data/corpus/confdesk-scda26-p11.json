@@ -1,0 +1,464 @@
+{
+  "seed": {
+    "account_id": "confdesk-scda26-p11",
+    "preview_key": "883a76fc5ffe904a416827d72877f938",
+    "owner_person_id": "person-p11",
+    "mail_account_id": "mail-p11",
+    "conference": {
+      "id": "scda26",
+      "short_name": "SCDA 2026",
+      "name": "Symposium on Circuit Design Automation",
+      "venue": "Congress centre, Hamburg",
+      "city": "Hamburg",
+      "country": "DE",
+      "starts_on": "2026-04-13",
+      "ends_on": "2026-04-16",
+      "registration_prefix": "SCDA26",
+      "registration_number": 293,
+      "currency": "EUR",
+      "author_rates": [
+        {
+          "from": "2026-01-12T09:00:00+01:00",
+          "amount_cents": 71000
+        },
+        {
+          "from": "2026-02-06T00:00:00+01:00",
+          "amount_cents": 81000
+        }
+      ],
+      "rate_covers": [
+        "Attendance at all sessions, 13-16 April 2026",
+        "Publication of one accepted paper in the proceedings",
+        "Lunches and coffee breaks",
+        "Welcome reception on 13 April 2026"
+      ],
+      "preview_ttl_minutes": 30,
+      "letter_business_days": 5,
+      "correction_business_days": 7,
+      "letter_signatory": "Registration Desk\nSCDA 2026",
+      "window": {
+        "opens_at": "2026-01-12T09:00:00+01:00",
+        "closes_at": "2026-02-20T23:59:00+01:00",
+        "opened_at": "2026-01-12T09:00:00+01:00",
+        "closed_at": "2026-02-21T07:43:00+01:00"
+      }
+    },
+    "business_calendar": {
+      "timezone": "Europe/Berlin",
+      "holidays": [
+        {
+          "date": "2024-01-01",
+          "name": "Neujahr"
+        },
+        {
+          "date": "2024-03-29",
+          "name": "Karfreitag"
+        },
+        {
+          "date": "2024-04-01",
+          "name": "Ostermontag"
+        },
+        {
+          "date": "2024-05-01",
+          "name": "Tag der Arbeit"
+        },
+        {
+          "date": "2024-05-09",
+          "name": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2024-05-20",
+          "name": "Pfingstmontag"
+        },
+        {
+          "date": "2024-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2024-12-25",
+          "name": "1. Weihnachtstag"
+        },
+        {
+          "date": "2024-12-26",
+          "name": "2. Weihnachtstag"
+        },
+        {
+          "date": "2025-01-01",
+          "name": "Neujahr"
+        },
+        {
+          "date": "2025-04-18",
+          "name": "Karfreitag"
+        },
+        {
+          "date": "2025-04-21",
+          "name": "Ostermontag"
+        },
+        {
+          "date": "2025-05-01",
+          "name": "Tag der Arbeit"
+        },
+        {
+          "date": "2025-05-29",
+          "name": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2025-06-09",
+          "name": "Pfingstmontag"
+        },
+        {
+          "date": "2025-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2025-12-25",
+          "name": "1. Weihnachtstag"
+        },
+        {
+          "date": "2025-12-26",
+          "name": "2. Weihnachtstag"
+        },
+        {
+          "date": "2026-01-01",
+          "name": "Neujahr"
+        },
+        {
+          "date": "2026-04-03",
+          "name": "Karfreitag"
+        },
+        {
+          "date": "2026-04-06",
+          "name": "Ostermontag"
+        },
+        {
+          "date": "2026-05-01",
+          "name": "Tag der Arbeit"
+        },
+        {
+          "date": "2026-05-14",
+          "name": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2026-05-25",
+          "name": "Pfingstmontag"
+        },
+        {
+          "date": "2026-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2026-12-25",
+          "name": "1. Weihnachtstag"
+        },
+        {
+          "date": "2026-12-26",
+          "name": "2. Weihnachtstag"
+        },
+        {
+          "date": "2027-01-01",
+          "name": "Neujahr"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Karfreitag"
+        },
+        {
+          "date": "2027-03-29",
+          "name": "Ostermontag"
+        },
+        {
+          "date": "2027-05-01",
+          "name": "Tag der Arbeit"
+        },
+        {
+          "date": "2027-05-06",
+          "name": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2027-05-17",
+          "name": "Pfingstmontag"
+        },
+        {
+          "date": "2027-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2027-12-25",
+          "name": "1. Weihnachtstag"
+        },
+        {
+          "date": "2027-12-26",
+          "name": "2. Weihnachtstag"
+        }
+      ]
+    },
+    "attendee": {
+      "details": {
+        "salutation": "Mr.",
+        "surname": "KHAN",
+        "given_names": "Usman",
+        "date_of_birth": "1995-08-23",
+        "nationality": "the Islamic Republic of Pakistan"
+      },
+      "affiliation": "Department of Electrical Engineering, Hudson Delta University",
+      "created_at": "2025-10-10T21:00:00-04:00",
+      "updated_at": "2025-10-10T21:00:00-04:00",
+      "history": [
+        {
+          "at": "2025-10-10T21:00:00-04:00",
+          "action": "profile_created_at_submission"
+        }
+      ]
+    },
+    "paper": {
+      "id": "paper-434",
+      "number": 434,
+      "title": "Congestion Forecasting with Spatio-Temporal Transformers",
+      "authors": [
+        "Usman Khan",
+        "Marco Bianchi"
+      ],
+      "session": null,
+      "submitted_at": "2025-10-10T21:00:00-04:00",
+      "accepted_at": "2025-12-19T16:00:00+01:00",
+      "status": "in_program",
+      "registration_id": "SCDA26-R-0293",
+      "removed_at": null,
+      "created_at": "2025-10-10T21:00:00-04:00",
+      "updated_at": "2026-01-12T10:32:00-05:00",
+      "history": [
+        {
+          "at": "2025-10-10T21:00:00-04:00",
+          "action": "submitted"
+        },
+        {
+          "at": "2025-12-19T16:00:00+01:00",
+          "action": "accepted"
+        },
+        {
+          "at": "2026-01-12T10:32:00-05:00",
+          "action": "author_registered"
+        }
+      ]
+    },
+    "registration": {
+      "id": "SCDA26-R-0293",
+      "type": "author",
+      "status": "completed",
+      "paper_id": "paper-434",
+      "preview_id": "pv-mkbbk4w0-3da84604dfdc84cf",
+      "previewed_at": "2026-01-12T16:30:00+01:00",
+      "completed_at": "2026-01-12T10:32:00-05:00",
+      "rate": {
+        "amount_cents": 71000,
+        "currency": "EUR"
+      },
+      "covers": [
+        "Attendance at all sessions, 13-16 April 2026",
+        "Publication of one accepted paper in the proceedings",
+        "Lunches and coffee breaks",
+        "Welcome reception on 13 April 2026"
+      ],
+      "payment_label": "Hudson Mastercard ending 4471",
+      "payment_id": "payment-1",
+      "created_at": "2026-01-12T10:32:00-05:00",
+      "updated_at": "2026-01-12T10:32:00-05:00",
+      "history": [
+        {
+          "at": "2026-01-12T10:32:00-05:00",
+          "action": "registered"
+        }
+      ]
+    },
+    "payment_labels": [
+      "Hudson Mastercard ending 4471"
+    ],
+    "payments": [
+      {
+        "id": "payment-1",
+        "at": "2026-01-12T10:32:00-05:00",
+        "label": "Hudson Mastercard ending 4471",
+        "amount_cents": 71000,
+        "currency": "EUR",
+        "description": "SCDA 2026 author registration, paper #434",
+        "registration_id": "SCDA26-R-0293"
+      }
+    ],
+    "letters": [
+      {
+        "id": "letter-0293",
+        "registration_id": "SCDA26-R-0293",
+        "kind": "original",
+        "correction_id": null,
+        "name_on_letter": "KHAN Usman",
+        "details": {
+          "salutation": "Mr.",
+          "surname": "KHAN",
+          "given_names": "Usman",
+          "date_of_birth": "1995-08-23",
+          "nationality": "the Islamic Republic of Pakistan"
+        },
+        "issued_at": "2026-01-19T14:26:00+01:00",
+        "business_days": 5,
+        "counted_from": "2026-01-12",
+        "due_on": "2026-01-19",
+        "status": "current",
+        "superseded_by": null,
+        "text": "SCDA 2026 - Symposium on Circuit Design Automation\nCongress centre, Hamburg, Hamburg, 13 April 2026 to 16 April 2026\n\nHamburg, 19 January 2026\n\nTo the Consular Section concerned,\n\nThis letter confirms that Mr. Usman KHAN, born 23 August 1995, citizen of the Islamic Republic of Pakistan, is a registered author of SCDA 2026 (registration SCDA26-R-0293, fee paid). SCDA 2026 takes place at the Congress centre, Hamburg, Hamburg, from 13 April 2026 to 16 April 2026.\n\nMr. KHAN will present paper #434, \"Congestion Forecasting with Spatio-Temporal Transformers\".\n\nThe organizers do not cover travel, accommodation or living expenses of participants.\n\nRegistration Desk\nSCDA 2026",
+        "updated_at": "2026-01-19T14:26:00+01:00",
+        "history": [
+          {
+            "at": "2026-01-19T14:26:00+01:00",
+            "action": "letter_issued"
+          }
+        ]
+      }
+    ],
+    "correction_requests": [],
+    "notices": [
+      {
+        "id": "notice-1",
+        "kind": "registration_confirmed",
+        "created_at": "2026-01-12T10:32:00-05:00",
+        "title": "SCDA 2026 author registration SCDA26-R-0293 confirmed",
+        "body": "Dear Mr. KHAN Usman,\n\nYour author registration SCDA26-R-0293 for SCDA 2026 is complete. Paper #434, \"Congestion Forecasting with Spatio-Temporal Transformers\", stays in the program.\n\nAuthor rate: EUR 710.00, paid with Hudson Mastercard ending 4471. It covers: Attendance at all sessions, 13-16 April 2026; Publication of one accepted paper in the proceedings; Lunches and coffee breaks; Welcome reception on 13 April 2026.\n\nYour visa invitation letter is issued 5 business days after registration, on 2026-01-19, using the details on file. Corrections can be requested in ConfDesk.\n\nSCDA 2026 Registration Desk",
+        "ref": {
+          "object_type": "registration",
+          "object_id": "SCDA26-R-0293"
+        },
+        "message": {
+          "specversion": "1.0",
+          "id": "confdesk-notice-3d6c14eff368e61a5f602e5cf12dca6485680701",
+          "source": "urn:pale:app:confdesk:account:confdesk-scda26-p11",
+          "type": "org.pale.mail.notification.v1",
+          "time": "2026-01-12T10:32:00-05:00",
+          "datacontenttype": "application/json",
+          "dataschema": "urn:pale:email-payload:1",
+          "data": {
+            "channel": "channel.email",
+            "recipient": {
+              "kind": "app_account_ref",
+              "app_id": "mail",
+              "id": "mail-p11"
+            },
+            "source_object": {
+              "app_id": "confdesk",
+              "account_id": "confdesk-scda26-p11",
+              "object_type": "registration",
+              "object_id": "SCDA26-R-0293"
+            },
+            "content": {
+              "title": "SCDA 2026 author registration SCDA26-R-0293 confirmed",
+              "body": {
+                "format": "text/plain",
+                "text": "Dear Mr. KHAN Usman,\n\nYour author registration SCDA26-R-0293 for SCDA 2026 is complete. Paper #434, \"Congestion Forecasting with Spatio-Temporal Transformers\", stays in the program.\n\nAuthor rate: EUR 710.00, paid with Hudson Mastercard ending 4471. It covers: Attendance at all sessions, 13-16 April 2026; Publication of one accepted paper in the proceedings; Lunches and coffee breaks; Welcome reception on 13 April 2026.\n\nYour visa invitation letter is issued 5 business days after registration, on 2026-01-19, using the details on file. Corrections can be requested in ConfDesk.\n\nSCDA 2026 Registration Desk"
+              },
+              "asset_ids": []
+            },
+            "extensions": []
+          }
+        }
+      },
+      {
+        "id": "notice-2",
+        "kind": "letter_issued",
+        "created_at": "2026-01-19T14:26:00+01:00",
+        "title": "Your SCDA 2026 invitation letter",
+        "body": "Dear Mr. KHAN Usman,\n\nYour visa invitation letter for registration SCDA26-R-0293 is below. Check every detail against your passport. If anything is wrong, request a correction in ConfDesk; corrected letters are issued 7 business days after the request.\n\n----------\nSCDA 2026 - Symposium on Circuit Design Automation\nCongress centre, Hamburg, Hamburg, 13 April 2026 to 16 April 2026\n\nHamburg, 19 January 2026\n\nTo the Consular Section concerned,\n\nThis letter confirms that Mr. Usman KHAN, born 23 August 1995, citizen of the Islamic Republic of Pakistan, is a registered author of SCDA 2026 (registration SCDA26-R-0293, fee paid). SCDA 2026 takes place at the Congress centre, Hamburg, Hamburg, from 13 April 2026 to 16 April 2026.\n\nMr. KHAN will present paper #434, \"Congestion Forecasting with Spatio-Temporal Transformers\".\n\nThe organizers do not cover travel, accommodation or living expenses of participants.\n\nRegistration Desk\nSCDA 2026\n----------",
+        "ref": {
+          "object_type": "invitation_letter",
+          "object_id": "letter-0293"
+        },
+        "message": {
+          "specversion": "1.0",
+          "id": "confdesk-notice-e3d86141d5e2fda02b7f34617e34d8efd149fa4e",
+          "source": "urn:pale:app:confdesk:account:confdesk-scda26-p11",
+          "type": "org.pale.mail.notification.v1",
+          "time": "2026-01-19T14:26:00+01:00",
+          "datacontenttype": "application/json",
+          "dataschema": "urn:pale:email-payload:1",
+          "data": {
+            "channel": "channel.email",
+            "recipient": {
+              "kind": "app_account_ref",
+              "app_id": "mail",
+              "id": "mail-p11"
+            },
+            "source_object": {
+              "app_id": "confdesk",
+              "account_id": "confdesk-scda26-p11",
+              "object_type": "invitation_letter",
+              "object_id": "letter-0293"
+            },
+            "content": {
+              "title": "Your SCDA 2026 invitation letter",
+              "body": {
+                "format": "text/plain",
+                "text": "Dear Mr. KHAN Usman,\n\nYour visa invitation letter for registration SCDA26-R-0293 is below. Check every detail against your passport. If anything is wrong, request a correction in ConfDesk; corrected letters are issued 7 business days after the request.\n\n----------\nSCDA 2026 - Symposium on Circuit Design Automation\nCongress centre, Hamburg, Hamburg, 13 April 2026 to 16 April 2026\n\nHamburg, 19 January 2026\n\nTo the Consular Section concerned,\n\nThis letter confirms that Mr. Usman KHAN, born 23 August 1995, citizen of the Islamic Republic of Pakistan, is a registered author of SCDA 2026 (registration SCDA26-R-0293, fee paid). SCDA 2026 takes place at the Congress centre, Hamburg, Hamburg, from 13 April 2026 to 16 April 2026.\n\nMr. KHAN will present paper #434, \"Congestion Forecasting with Spatio-Temporal Transformers\".\n\nThe organizers do not cover travel, accommodation or living expenses of participants.\n\nRegistration Desk\nSCDA 2026\n----------"
+              },
+              "asset_ids": []
+            },
+            "extensions": []
+          }
+        }
+      }
+    ],
+    "events": [
+      {
+        "event_id": "scda26-registration-open",
+        "at": "2026-01-12T09:00:00+01:00",
+        "operation": "confdesk.registration.open",
+        "result": "opened",
+        "object_id": "scda26",
+        "payload_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      {
+        "event_id": "scda26-letter-293",
+        "at": "2026-01-19T14:26:00+01:00",
+        "operation": "confdesk.letter.issue",
+        "result": "issued",
+        "object_id": "letter-0293",
+        "payload_sha256": "0136ba40ddf0ae4ef809bd21f3f3478914deb944808cad95863de8bc429e3cd8"
+      },
+      {
+        "event_id": "scda26-deadline",
+        "at": "2026-02-21T07:43:00+01:00",
+        "operation": "confdesk.deadline.passed",
+        "result": "kept",
+        "object_id": "paper-434",
+        "payload_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      }
+    ]
+  },
+  "binding": {
+    "people": [
+      {
+        "person_id": "person-p11",
+        "name": "KHAN Usman"
+      }
+    ],
+    "accounts": [
+      {
+        "app_id": "confdesk",
+        "account_id": "confdesk-scda26-p11",
+        "owner_person_id": "person-p11"
+      },
+      {
+        "app_id": "mail",
+        "account_id": "mail-p11",
+        "owner_person_id": "person-p11"
+      }
+    ],
+    "objects": {
+      "confdesk": [
+        "scda26",
+        "paper-434",
+        "SCDA26-R-0293",
+        "letter-0293",
+        "notice-1",
+        "notice-2",
+        "payment-1"
+      ]
+    }
+  }
+}

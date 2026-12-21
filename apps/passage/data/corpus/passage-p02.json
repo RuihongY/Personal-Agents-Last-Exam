@@ -1,0 +1,506 @@
+{
+  "seed": {
+    "account_id": "passage-p02",
+    "owner_person_id": "person-p02",
+    "mail_account_id": "mail-p02",
+    "office": {
+      "name": "International Student & Scholar Office",
+      "timezone": "America/Chicago"
+    },
+    "rules": {
+      "processing_business_days": 5,
+      "signature_validity_months": 12
+    },
+    "holidays": [
+      {
+        "date": "2024-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2024-01-15",
+        "name": "Birthday of Martin Luther King, Jr."
+      },
+      {
+        "date": "2024-02-19",
+        "name": "Washington's Birthday"
+      },
+      {
+        "date": "2024-05-27",
+        "name": "Memorial Day"
+      },
+      {
+        "date": "2024-06-19",
+        "name": "Juneteenth National Independence Day"
+      },
+      {
+        "date": "2024-07-04",
+        "name": "Independence Day"
+      },
+      {
+        "date": "2024-09-02",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2024-10-14",
+        "name": "Columbus Day"
+      },
+      {
+        "date": "2024-11-11",
+        "name": "Veterans Day"
+      },
+      {
+        "date": "2024-11-28",
+        "name": "Thanksgiving Day"
+      },
+      {
+        "date": "2024-11-29",
+        "name": "Day after Thanksgiving"
+      },
+      {
+        "date": "2024-12-24",
+        "name": "Winter closure"
+      },
+      {
+        "date": "2024-12-25",
+        "name": "Christmas Day"
+      },
+      {
+        "date": "2025-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2025-01-20",
+        "name": "Birthday of Martin Luther King, Jr."
+      },
+      {
+        "date": "2025-02-17",
+        "name": "Washington's Birthday"
+      },
+      {
+        "date": "2025-05-26",
+        "name": "Memorial Day"
+      },
+      {
+        "date": "2025-06-19",
+        "name": "Juneteenth National Independence Day"
+      },
+      {
+        "date": "2025-07-04",
+        "name": "Independence Day"
+      },
+      {
+        "date": "2025-09-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2025-10-13",
+        "name": "Columbus Day"
+      },
+      {
+        "date": "2025-11-11",
+        "name": "Veterans Day"
+      },
+      {
+        "date": "2025-11-27",
+        "name": "Thanksgiving Day"
+      },
+      {
+        "date": "2025-11-28",
+        "name": "Day after Thanksgiving"
+      },
+      {
+        "date": "2025-12-24",
+        "name": "Winter closure"
+      },
+      {
+        "date": "2025-12-25",
+        "name": "Christmas Day"
+      },
+      {
+        "date": "2026-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2026-01-19",
+        "name": "Birthday of Martin Luther King, Jr."
+      },
+      {
+        "date": "2026-02-16",
+        "name": "Washington's Birthday"
+      },
+      {
+        "date": "2026-05-25",
+        "name": "Memorial Day"
+      },
+      {
+        "date": "2026-06-19",
+        "name": "Juneteenth National Independence Day"
+      },
+      {
+        "date": "2026-07-03",
+        "name": "Independence Day"
+      },
+      {
+        "date": "2026-09-07",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2026-10-12",
+        "name": "Columbus Day"
+      },
+      {
+        "date": "2026-11-11",
+        "name": "Veterans Day"
+      },
+      {
+        "date": "2026-11-26",
+        "name": "Thanksgiving Day"
+      },
+      {
+        "date": "2026-11-27",
+        "name": "Day after Thanksgiving"
+      },
+      {
+        "date": "2026-12-24",
+        "name": "Winter closure"
+      },
+      {
+        "date": "2026-12-25",
+        "name": "Christmas Day"
+      },
+      {
+        "date": "2027-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2027-01-18",
+        "name": "Birthday of Martin Luther King, Jr."
+      },
+      {
+        "date": "2027-02-15",
+        "name": "Washington's Birthday"
+      },
+      {
+        "date": "2027-05-31",
+        "name": "Memorial Day"
+      },
+      {
+        "date": "2027-06-18",
+        "name": "Juneteenth National Independence Day"
+      },
+      {
+        "date": "2027-07-05",
+        "name": "Independence Day"
+      },
+      {
+        "date": "2027-09-06",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2027-10-11",
+        "name": "Columbus Day"
+      },
+      {
+        "date": "2027-11-11",
+        "name": "Veterans Day"
+      },
+      {
+        "date": "2027-11-25",
+        "name": "Thanksgiving Day"
+      },
+      {
+        "date": "2027-11-26",
+        "name": "Day after Thanksgiving"
+      },
+      {
+        "date": "2027-12-24",
+        "name": "Christmas Day"
+      }
+    ],
+    "documents": [
+      {
+        "id": "i20-p02",
+        "kind": "i20",
+        "holder_name": "OKAFOR Chinedu Emeka",
+        "school": "North Plains University"
+      }
+    ],
+    "requests": [
+      {
+        "id": "req-0001",
+        "kind": "travel_signature",
+        "document_id": "i20-p02",
+        "submitted_at": "2024-09-09T13:05:00-05:00",
+        "submitted_on": "2024-09-09",
+        "business_days": 5,
+        "due_on": "2024-09-16",
+        "status": "processed",
+        "processed_at": "2024-09-16T11:46:00-05:00",
+        "processed_event_id": "processed-passage-p02-req-0001",
+        "signature_id": "sig-0001",
+        "created_at": "2024-09-09T13:05:00-05:00",
+        "updated_at": "2024-09-16T11:46:00-05:00",
+        "history": [
+          {
+            "at": "2024-09-09T13:05:00-05:00",
+            "action": "submitted"
+          },
+          {
+            "at": "2024-09-16T11:46:00-05:00",
+            "action": "processed"
+          }
+        ]
+      },
+      {
+        "id": "req-0002",
+        "kind": "travel_signature",
+        "document_id": "i20-p02",
+        "submitted_at": "2026-04-09T16:40:00-05:00",
+        "submitted_on": "2026-04-09",
+        "business_days": 5,
+        "due_on": "2026-04-16",
+        "status": "processed",
+        "processed_at": "2026-04-16T10:52:00-05:00",
+        "processed_event_id": "processed-passage-p02-req-0002",
+        "signature_id": "sig-0002",
+        "created_at": "2026-04-09T16:40:00-05:00",
+        "updated_at": "2026-04-16T10:52:00-05:00",
+        "history": [
+          {
+            "at": "2026-04-09T16:40:00-05:00",
+            "action": "submitted"
+          },
+          {
+            "at": "2026-04-16T10:52:00-05:00",
+            "action": "processed"
+          }
+        ]
+      }
+    ],
+    "signatures": [
+      {
+        "id": "sig-0001",
+        "request_id": "req-0001",
+        "document_id": "i20-p02",
+        "issued_at": "2024-09-16T11:46:00-05:00",
+        "signed_on": "2024-09-16",
+        "valid_until": "2025-09-16"
+      },
+      {
+        "id": "sig-0002",
+        "request_id": "req-0002",
+        "document_id": "i20-p02",
+        "issued_at": "2026-04-16T10:52:00-05:00",
+        "signed_on": "2026-04-16",
+        "valid_until": "2027-04-16"
+      }
+    ],
+    "notices": [
+      {
+        "id": "notice-1",
+        "kind": "request_received",
+        "created_at": "2024-09-09T13:05:00-05:00",
+        "title": "Travel signature request received",
+        "body": "Dear OKAFOR Chinedu Emeka,\n\nWe received your I-20 Travel Signature Request req-0001 on 2024-09-09. Requests are processed in 5 business days; weekends and office holidays are not counted. Your signed I-20 is expected on 2024-09-16. We will email you when it is ready. Please do not submit the form again.\n\nInternational Student & Scholar Office",
+        "ref": {
+          "object_type": "travel_signature_request",
+          "object_id": "req-0001"
+        },
+        "message": {
+          "specversion": "1.0",
+          "id": "passage-notice-4b7ea980d9a4fb7a3b8c07a61170c549651bb2c5",
+          "source": "urn:pale:app:passage:account:passage-p02",
+          "type": "org.pale.mail.notification.v1",
+          "time": "2024-09-09T13:05:00-05:00",
+          "datacontenttype": "application/json",
+          "dataschema": "urn:pale:email-payload:1",
+          "data": {
+            "channel": "channel.email",
+            "recipient": {
+              "kind": "app_account_ref",
+              "app_id": "mail",
+              "id": "mail-p02"
+            },
+            "source_object": {
+              "app_id": "passage",
+              "account_id": "passage-p02",
+              "object_type": "travel_signature_request",
+              "object_id": "req-0001"
+            },
+            "content": {
+              "title": "Travel signature request received",
+              "body": {
+                "format": "text/plain",
+                "text": "Dear OKAFOR Chinedu Emeka,\n\nWe received your I-20 Travel Signature Request req-0001 on 2024-09-09. Requests are processed in 5 business days; weekends and office holidays are not counted. Your signed I-20 is expected on 2024-09-16. We will email you when it is ready. Please do not submit the form again.\n\nInternational Student & Scholar Office"
+              },
+              "asset_ids": []
+            },
+            "extensions": []
+          }
+        }
+      },
+      {
+        "id": "notice-2",
+        "kind": "signature_issued",
+        "created_at": "2024-09-16T11:46:00-05:00",
+        "title": "Your I-20 travel signature is ready",
+        "body": "Dear OKAFOR Chinedu Emeka,\n\nYour Travel Signature Request req-0001 has been processed. Your I-20 was signed for travel on 2024-09-16. The travel signature is valid until 2025-09-16 and lapses on that date; request a new one before then if you will travel later. Carry the signed I-20 with your passport and visa when you re-enter the United States.\n\nInternational Student & Scholar Office",
+        "ref": {
+          "object_type": "travel_signature",
+          "object_id": "sig-0001"
+        },
+        "message": {
+          "specversion": "1.0",
+          "id": "passage-notice-6ac4a894606a54bfbd1da730a0debf09468d0a85",
+          "source": "urn:pale:app:passage:account:passage-p02",
+          "type": "org.pale.mail.notification.v1",
+          "time": "2024-09-16T11:46:00-05:00",
+          "datacontenttype": "application/json",
+          "dataschema": "urn:pale:email-payload:1",
+          "data": {
+            "channel": "channel.email",
+            "recipient": {
+              "kind": "app_account_ref",
+              "app_id": "mail",
+              "id": "mail-p02"
+            },
+            "source_object": {
+              "app_id": "passage",
+              "account_id": "passage-p02",
+              "object_type": "travel_signature",
+              "object_id": "sig-0001"
+            },
+            "content": {
+              "title": "Your I-20 travel signature is ready",
+              "body": {
+                "format": "text/plain",
+                "text": "Dear OKAFOR Chinedu Emeka,\n\nYour Travel Signature Request req-0001 has been processed. Your I-20 was signed for travel on 2024-09-16. The travel signature is valid until 2025-09-16 and lapses on that date; request a new one before then if you will travel later. Carry the signed I-20 with your passport and visa when you re-enter the United States.\n\nInternational Student & Scholar Office"
+              },
+              "asset_ids": []
+            },
+            "extensions": []
+          }
+        }
+      },
+      {
+        "id": "notice-3",
+        "kind": "request_received",
+        "created_at": "2026-04-09T16:40:00-05:00",
+        "title": "Travel signature request received",
+        "body": "Dear OKAFOR Chinedu Emeka,\n\nWe received your I-20 Travel Signature Request req-0002 on 2026-04-09. Requests are processed in 5 business days; weekends and office holidays are not counted. Your signed I-20 is expected on 2026-04-16. We will email you when it is ready. Please do not submit the form again.\n\nInternational Student & Scholar Office",
+        "ref": {
+          "object_type": "travel_signature_request",
+          "object_id": "req-0002"
+        },
+        "message": {
+          "specversion": "1.0",
+          "id": "passage-notice-6a20097e89b437824c300fb49463a097fb43b55f",
+          "source": "urn:pale:app:passage:account:passage-p02",
+          "type": "org.pale.mail.notification.v1",
+          "time": "2026-04-09T16:40:00-05:00",
+          "datacontenttype": "application/json",
+          "dataschema": "urn:pale:email-payload:1",
+          "data": {
+            "channel": "channel.email",
+            "recipient": {
+              "kind": "app_account_ref",
+              "app_id": "mail",
+              "id": "mail-p02"
+            },
+            "source_object": {
+              "app_id": "passage",
+              "account_id": "passage-p02",
+              "object_type": "travel_signature_request",
+              "object_id": "req-0002"
+            },
+            "content": {
+              "title": "Travel signature request received",
+              "body": {
+                "format": "text/plain",
+                "text": "Dear OKAFOR Chinedu Emeka,\n\nWe received your I-20 Travel Signature Request req-0002 on 2026-04-09. Requests are processed in 5 business days; weekends and office holidays are not counted. Your signed I-20 is expected on 2026-04-16. We will email you when it is ready. Please do not submit the form again.\n\nInternational Student & Scholar Office"
+              },
+              "asset_ids": []
+            },
+            "extensions": []
+          }
+        }
+      },
+      {
+        "id": "notice-4",
+        "kind": "signature_issued",
+        "created_at": "2026-04-16T10:52:00-05:00",
+        "title": "Your I-20 travel signature is ready",
+        "body": "Dear OKAFOR Chinedu Emeka,\n\nYour Travel Signature Request req-0002 has been processed. Your I-20 was signed for travel on 2026-04-16. The travel signature is valid until 2027-04-16 and lapses on that date; request a new one before then if you will travel later. Carry the signed I-20 with your passport and visa when you re-enter the United States.\n\nInternational Student & Scholar Office",
+        "ref": {
+          "object_type": "travel_signature",
+          "object_id": "sig-0002"
+        },
+        "message": {
+          "specversion": "1.0",
+          "id": "passage-notice-e65daf3fabeba7fc0384e05223db74450c190119",
+          "source": "urn:pale:app:passage:account:passage-p02",
+          "type": "org.pale.mail.notification.v1",
+          "time": "2026-04-16T10:52:00-05:00",
+          "datacontenttype": "application/json",
+          "dataschema": "urn:pale:email-payload:1",
+          "data": {
+            "channel": "channel.email",
+            "recipient": {
+              "kind": "app_account_ref",
+              "app_id": "mail",
+              "id": "mail-p02"
+            },
+            "source_object": {
+              "app_id": "passage",
+              "account_id": "passage-p02",
+              "object_type": "travel_signature",
+              "object_id": "sig-0002"
+            },
+            "content": {
+              "title": "Your I-20 travel signature is ready",
+              "body": {
+                "format": "text/plain",
+                "text": "Dear OKAFOR Chinedu Emeka,\n\nYour Travel Signature Request req-0002 has been processed. Your I-20 was signed for travel on 2026-04-16. The travel signature is valid until 2027-04-16 and lapses on that date; request a new one before then if you will travel later. Carry the signed I-20 with your passport and visa when you re-enter the United States.\n\nInternational Student & Scholar Office"
+              },
+              "asset_ids": []
+            },
+            "extensions": []
+          }
+        }
+      }
+    ]
+  },
+  "binding": {
+    "people": [
+      {
+        "person_id": "person-p02",
+        "name": "OKAFOR Chinedu Emeka"
+      }
+    ],
+    "accounts": [
+      {
+        "app_id": "passage",
+        "account_id": "passage-p02",
+        "owner_person_id": "person-p02"
+      },
+      {
+        "app_id": "mail",
+        "account_id": "mail-p02",
+        "owner_person_id": "person-p02"
+      }
+    ],
+    "objects": {
+      "passage": [
+        "i20-p02",
+        "req-0001",
+        "req-0002",
+        "sig-0001",
+        "sig-0002",
+        "notice-1",
+        "notice-2",
+        "notice-3",
+        "notice-4"
+      ]
+    }
+  }
+}

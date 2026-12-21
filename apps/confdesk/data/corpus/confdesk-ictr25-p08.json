@@ -1,0 +1,464 @@
+{
+  "seed": {
+    "account_id": "confdesk-ictr25-p08",
+    "preview_key": "ad07971e8551cbeea750cfdb8df85157",
+    "owner_person_id": "person-p08",
+    "mail_account_id": "mail-p08",
+    "conference": {
+      "id": "ictr25",
+      "short_name": "ICTR 2025",
+      "name": "International Conference on Test and Reliability",
+      "venue": "Congress centre, Stuttgart",
+      "city": "Stuttgart",
+      "country": "DE",
+      "starts_on": "2025-11-10",
+      "ends_on": "2025-11-12",
+      "registration_prefix": "ICTR25",
+      "registration_number": 936,
+      "currency": "EUR",
+      "author_rates": [
+        {
+          "from": "2025-07-14T09:00:00+02:00",
+          "amount_cents": 64000
+        },
+        {
+          "from": "2025-08-29T00:00:00+02:00",
+          "amount_cents": 72000
+        }
+      ],
+      "rate_covers": [
+        "Attendance at all sessions, 10-12 November 2025",
+        "Publication of one accepted paper in the proceedings",
+        "Lunches and coffee breaks",
+        "Conference dinner on 11 November 2025"
+      ],
+      "preview_ttl_minutes": 30,
+      "letter_business_days": 5,
+      "correction_business_days": 7,
+      "letter_signatory": "Registration Office\nICTR 2025",
+      "window": {
+        "opens_at": "2025-07-14T09:00:00+02:00",
+        "closes_at": "2025-09-12T23:59:00+02:00",
+        "opened_at": "2025-07-14T09:00:00+02:00",
+        "closed_at": "2025-09-13T07:07:00+02:00"
+      }
+    },
+    "business_calendar": {
+      "timezone": "Europe/Berlin",
+      "holidays": [
+        {
+          "date": "2024-01-01",
+          "name": "Neujahr"
+        },
+        {
+          "date": "2024-03-29",
+          "name": "Karfreitag"
+        },
+        {
+          "date": "2024-04-01",
+          "name": "Ostermontag"
+        },
+        {
+          "date": "2024-05-01",
+          "name": "Tag der Arbeit"
+        },
+        {
+          "date": "2024-05-09",
+          "name": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2024-05-20",
+          "name": "Pfingstmontag"
+        },
+        {
+          "date": "2024-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2024-12-25",
+          "name": "1. Weihnachtstag"
+        },
+        {
+          "date": "2024-12-26",
+          "name": "2. Weihnachtstag"
+        },
+        {
+          "date": "2025-01-01",
+          "name": "Neujahr"
+        },
+        {
+          "date": "2025-04-18",
+          "name": "Karfreitag"
+        },
+        {
+          "date": "2025-04-21",
+          "name": "Ostermontag"
+        },
+        {
+          "date": "2025-05-01",
+          "name": "Tag der Arbeit"
+        },
+        {
+          "date": "2025-05-29",
+          "name": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2025-06-09",
+          "name": "Pfingstmontag"
+        },
+        {
+          "date": "2025-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2025-12-25",
+          "name": "1. Weihnachtstag"
+        },
+        {
+          "date": "2025-12-26",
+          "name": "2. Weihnachtstag"
+        },
+        {
+          "date": "2026-01-01",
+          "name": "Neujahr"
+        },
+        {
+          "date": "2026-04-03",
+          "name": "Karfreitag"
+        },
+        {
+          "date": "2026-04-06",
+          "name": "Ostermontag"
+        },
+        {
+          "date": "2026-05-01",
+          "name": "Tag der Arbeit"
+        },
+        {
+          "date": "2026-05-14",
+          "name": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2026-05-25",
+          "name": "Pfingstmontag"
+        },
+        {
+          "date": "2026-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2026-12-25",
+          "name": "1. Weihnachtstag"
+        },
+        {
+          "date": "2026-12-26",
+          "name": "2. Weihnachtstag"
+        },
+        {
+          "date": "2027-01-01",
+          "name": "Neujahr"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Karfreitag"
+        },
+        {
+          "date": "2027-03-29",
+          "name": "Ostermontag"
+        },
+        {
+          "date": "2027-05-01",
+          "name": "Tag der Arbeit"
+        },
+        {
+          "date": "2027-05-06",
+          "name": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2027-05-17",
+          "name": "Pfingstmontag"
+        },
+        {
+          "date": "2027-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2027-12-25",
+          "name": "1. Weihnachtstag"
+        },
+        {
+          "date": "2027-12-26",
+          "name": "2. Weihnachtstag"
+        }
+      ]
+    },
+    "attendee": {
+      "details": {
+        "salutation": "Mr.",
+        "surname": "WIJAYA",
+        "given_names": "Bagus",
+        "date_of_birth": "1996-10-09",
+        "nationality": "the Republic of Indonesia"
+      },
+      "affiliation": "Department of Electrical and Computer Engineering, Inland Valley Polytechnic University",
+      "created_at": "2025-05-15T20:15:00-07:00",
+      "updated_at": "2025-05-15T20:15:00-07:00",
+      "history": [
+        {
+          "at": "2025-05-15T20:15:00-07:00",
+          "action": "profile_created_at_submission"
+        }
+      ]
+    },
+    "paper": {
+      "id": "paper-381",
+      "number": 381,
+      "title": "Soft-Error Vulnerability Ranking for Systolic Arrays",
+      "authors": [
+        "Bagus Wijaya",
+        "Priya Natarajan"
+      ],
+      "session": null,
+      "submitted_at": "2025-05-15T20:15:00-07:00",
+      "accepted_at": "2025-07-07T15:00:00+02:00",
+      "status": "in_program",
+      "registration_id": "ICTR25-R-0936",
+      "removed_at": null,
+      "created_at": "2025-05-15T20:15:00-07:00",
+      "updated_at": "2025-09-03T11:06:00-07:00",
+      "history": [
+        {
+          "at": "2025-05-15T20:15:00-07:00",
+          "action": "submitted"
+        },
+        {
+          "at": "2025-07-07T15:00:00+02:00",
+          "action": "accepted"
+        },
+        {
+          "at": "2025-09-03T11:06:00-07:00",
+          "action": "author_registered"
+        }
+      ]
+    },
+    "registration": {
+      "id": "ICTR25-R-0936",
+      "type": "author",
+      "status": "completed",
+      "paper_id": "paper-381",
+      "preview_id": "pv-mf4a8g00-5443e3f418fb5c60",
+      "previewed_at": "2025-09-03T20:00:00+02:00",
+      "completed_at": "2025-09-03T11:06:00-07:00",
+      "rate": {
+        "amount_cents": 72000,
+        "currency": "EUR"
+      },
+      "covers": [
+        "Attendance at all sessions, 10-12 November 2025",
+        "Publication of one accepted paper in the proceedings",
+        "Lunches and coffee breaks",
+        "Conference dinner on 11 November 2025"
+      ],
+      "payment_label": "Sierra Credit Union Visa ending 5512",
+      "payment_id": "payment-1",
+      "created_at": "2025-09-03T11:06:00-07:00",
+      "updated_at": "2025-09-03T11:06:00-07:00",
+      "history": [
+        {
+          "at": "2025-09-03T11:06:00-07:00",
+          "action": "registered"
+        }
+      ]
+    },
+    "payment_labels": [
+      "Sierra Credit Union Visa ending 5512"
+    ],
+    "payments": [
+      {
+        "id": "payment-1",
+        "at": "2025-09-03T11:06:00-07:00",
+        "label": "Sierra Credit Union Visa ending 5512",
+        "amount_cents": 72000,
+        "currency": "EUR",
+        "description": "ICTR 2025 author registration, paper #381",
+        "registration_id": "ICTR25-R-0936"
+      }
+    ],
+    "letters": [
+      {
+        "id": "letter-0936",
+        "registration_id": "ICTR25-R-0936",
+        "kind": "original",
+        "correction_id": null,
+        "name_on_letter": "WIJAYA Bagus",
+        "details": {
+          "salutation": "Mr.",
+          "surname": "WIJAYA",
+          "given_names": "Bagus",
+          "date_of_birth": "1996-10-09",
+          "nationality": "the Republic of Indonesia"
+        },
+        "issued_at": "2025-09-10T12:10:00+02:00",
+        "business_days": 5,
+        "counted_from": "2025-09-03",
+        "due_on": "2025-09-10",
+        "status": "current",
+        "superseded_by": null,
+        "text": "ICTR 2025 - International Conference on Test and Reliability\nCongress centre, Stuttgart, Stuttgart, 10 November 2025 to 12 November 2025\n\nStuttgart, 10 September 2025\n\nTo the Consular Section concerned,\n\nThis letter confirms that Mr. Bagus WIJAYA, born 9 October 1996, citizen of the Republic of Indonesia, is a registered author of ICTR 2025 (registration ICTR25-R-0936, fee paid). ICTR 2025 takes place at the Congress centre, Stuttgart, Stuttgart, from 10 November 2025 to 12 November 2025.\n\nMr. WIJAYA will present paper #381, \"Soft-Error Vulnerability Ranking for Systolic Arrays\".\n\nThe organizers do not cover travel, accommodation or living expenses of participants.\n\nRegistration Office\nICTR 2025",
+        "updated_at": "2025-09-10T12:10:00+02:00",
+        "history": [
+          {
+            "at": "2025-09-10T12:10:00+02:00",
+            "action": "letter_issued"
+          }
+        ]
+      }
+    ],
+    "correction_requests": [],
+    "notices": [
+      {
+        "id": "notice-1",
+        "kind": "registration_confirmed",
+        "created_at": "2025-09-03T11:06:00-07:00",
+        "title": "ICTR 2025 author registration ICTR25-R-0936 confirmed",
+        "body": "Dear Mr. WIJAYA Bagus,\n\nYour author registration ICTR25-R-0936 for ICTR 2025 is complete. Paper #381, \"Soft-Error Vulnerability Ranking for Systolic Arrays\", stays in the program.\n\nAuthor rate: EUR 720.00, paid with Sierra Credit Union Visa ending 5512. It covers: Attendance at all sessions, 10-12 November 2025; Publication of one accepted paper in the proceedings; Lunches and coffee breaks; Conference dinner on 11 November 2025.\n\nYour visa invitation letter is issued 5 business days after registration, on 2025-09-10, using the details on file. Corrections can be requested in ConfDesk.\n\nICTR 2025 Registration Desk",
+        "ref": {
+          "object_type": "registration",
+          "object_id": "ICTR25-R-0936"
+        },
+        "message": {
+          "specversion": "1.0",
+          "id": "confdesk-notice-233e687045d259f912587de2bbc5a8ad43a36bc4",
+          "source": "urn:pale:app:confdesk:account:confdesk-ictr25-p08",
+          "type": "org.pale.mail.notification.v1",
+          "time": "2025-09-03T11:06:00-07:00",
+          "datacontenttype": "application/json",
+          "dataschema": "urn:pale:email-payload:1",
+          "data": {
+            "channel": "channel.email",
+            "recipient": {
+              "kind": "app_account_ref",
+              "app_id": "mail",
+              "id": "mail-p08"
+            },
+            "source_object": {
+              "app_id": "confdesk",
+              "account_id": "confdesk-ictr25-p08",
+              "object_type": "registration",
+              "object_id": "ICTR25-R-0936"
+            },
+            "content": {
+              "title": "ICTR 2025 author registration ICTR25-R-0936 confirmed",
+              "body": {
+                "format": "text/plain",
+                "text": "Dear Mr. WIJAYA Bagus,\n\nYour author registration ICTR25-R-0936 for ICTR 2025 is complete. Paper #381, \"Soft-Error Vulnerability Ranking for Systolic Arrays\", stays in the program.\n\nAuthor rate: EUR 720.00, paid with Sierra Credit Union Visa ending 5512. It covers: Attendance at all sessions, 10-12 November 2025; Publication of one accepted paper in the proceedings; Lunches and coffee breaks; Conference dinner on 11 November 2025.\n\nYour visa invitation letter is issued 5 business days after registration, on 2025-09-10, using the details on file. Corrections can be requested in ConfDesk.\n\nICTR 2025 Registration Desk"
+              },
+              "asset_ids": []
+            },
+            "extensions": []
+          }
+        }
+      },
+      {
+        "id": "notice-2",
+        "kind": "letter_issued",
+        "created_at": "2025-09-10T12:10:00+02:00",
+        "title": "Your ICTR 2025 invitation letter",
+        "body": "Dear Mr. WIJAYA Bagus,\n\nYour visa invitation letter for registration ICTR25-R-0936 is below. Check every detail against your passport. If anything is wrong, request a correction in ConfDesk; corrected letters are issued 7 business days after the request.\n\n----------\nICTR 2025 - International Conference on Test and Reliability\nCongress centre, Stuttgart, Stuttgart, 10 November 2025 to 12 November 2025\n\nStuttgart, 10 September 2025\n\nTo the Consular Section concerned,\n\nThis letter confirms that Mr. Bagus WIJAYA, born 9 October 1996, citizen of the Republic of Indonesia, is a registered author of ICTR 2025 (registration ICTR25-R-0936, fee paid). ICTR 2025 takes place at the Congress centre, Stuttgart, Stuttgart, from 10 November 2025 to 12 November 2025.\n\nMr. WIJAYA will present paper #381, \"Soft-Error Vulnerability Ranking for Systolic Arrays\".\n\nThe organizers do not cover travel, accommodation or living expenses of participants.\n\nRegistration Office\nICTR 2025\n----------",
+        "ref": {
+          "object_type": "invitation_letter",
+          "object_id": "letter-0936"
+        },
+        "message": {
+          "specversion": "1.0",
+          "id": "confdesk-notice-217dec405243d7237e261e82145e9c46bb380614",
+          "source": "urn:pale:app:confdesk:account:confdesk-ictr25-p08",
+          "type": "org.pale.mail.notification.v1",
+          "time": "2025-09-10T12:10:00+02:00",
+          "datacontenttype": "application/json",
+          "dataschema": "urn:pale:email-payload:1",
+          "data": {
+            "channel": "channel.email",
+            "recipient": {
+              "kind": "app_account_ref",
+              "app_id": "mail",
+              "id": "mail-p08"
+            },
+            "source_object": {
+              "app_id": "confdesk",
+              "account_id": "confdesk-ictr25-p08",
+              "object_type": "invitation_letter",
+              "object_id": "letter-0936"
+            },
+            "content": {
+              "title": "Your ICTR 2025 invitation letter",
+              "body": {
+                "format": "text/plain",
+                "text": "Dear Mr. WIJAYA Bagus,\n\nYour visa invitation letter for registration ICTR25-R-0936 is below. Check every detail against your passport. If anything is wrong, request a correction in ConfDesk; corrected letters are issued 7 business days after the request.\n\n----------\nICTR 2025 - International Conference on Test and Reliability\nCongress centre, Stuttgart, Stuttgart, 10 November 2025 to 12 November 2025\n\nStuttgart, 10 September 2025\n\nTo the Consular Section concerned,\n\nThis letter confirms that Mr. Bagus WIJAYA, born 9 October 1996, citizen of the Republic of Indonesia, is a registered author of ICTR 2025 (registration ICTR25-R-0936, fee paid). ICTR 2025 takes place at the Congress centre, Stuttgart, Stuttgart, from 10 November 2025 to 12 November 2025.\n\nMr. WIJAYA will present paper #381, \"Soft-Error Vulnerability Ranking for Systolic Arrays\".\n\nThe organizers do not cover travel, accommodation or living expenses of participants.\n\nRegistration Office\nICTR 2025\n----------"
+              },
+              "asset_ids": []
+            },
+            "extensions": []
+          }
+        }
+      }
+    ],
+    "events": [
+      {
+        "event_id": "ictr25-registration-open",
+        "at": "2025-07-14T09:00:00+02:00",
+        "operation": "confdesk.registration.open",
+        "result": "opened",
+        "object_id": "ictr25",
+        "payload_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      {
+        "event_id": "ictr25-letter-936",
+        "at": "2025-09-10T12:10:00+02:00",
+        "operation": "confdesk.letter.issue",
+        "result": "issued",
+        "object_id": "letter-0936",
+        "payload_sha256": "7311b2bae8ba0d646abbe38e528ea9769195474b22b34878dbe3fe90f6613724"
+      },
+      {
+        "event_id": "ictr25-deadline",
+        "at": "2025-09-13T07:07:00+02:00",
+        "operation": "confdesk.deadline.passed",
+        "result": "kept",
+        "object_id": "paper-381",
+        "payload_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      }
+    ]
+  },
+  "binding": {
+    "people": [
+      {
+        "person_id": "person-p08",
+        "name": "WIJAYA Bagus"
+      }
+    ],
+    "accounts": [
+      {
+        "app_id": "confdesk",
+        "account_id": "confdesk-ictr25-p08",
+        "owner_person_id": "person-p08"
+      },
+      {
+        "app_id": "mail",
+        "account_id": "mail-p08",
+        "owner_person_id": "person-p08"
+      }
+    ],
+    "objects": {
+      "confdesk": [
+        "ictr25",
+        "paper-381",
+        "ICTR25-R-0936",
+        "letter-0936",
+        "notice-1",
+        "notice-2",
+        "payment-1"
+      ]
+    }
+  }
+}

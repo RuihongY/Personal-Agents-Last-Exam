@@ -1,0 +1,462 @@
+{
+  "seed": {
+    "account_id": "confdesk-wss26-p09",
+    "preview_key": "78804353128b269d4d9e254b6bc3565b",
+    "owner_person_id": "person-p09",
+    "mail_account_id": "mail-p09",
+    "conference": {
+      "id": "wss26",
+      "short_name": "WSS 2026",
+      "name": "Workshop on Secure Silicon",
+      "venue": "Conference centre, Berlin-Dahlem",
+      "city": "Berlin",
+      "country": "DE",
+      "starts_on": "2026-02-23",
+      "ends_on": "2026-02-25",
+      "registration_prefix": "WSS26",
+      "registration_number": 534,
+      "currency": "EUR",
+      "author_rates": [
+        {
+          "from": "2025-11-17T09:00:00+01:00",
+          "amount_cents": 54000
+        },
+        {
+          "from": "2026-01-09T00:00:00+01:00",
+          "amount_cents": 64000
+        }
+      ],
+      "rate_covers": [
+        "Attendance at all sessions, 23-25 February 2026",
+        "Publication of one accepted paper",
+        "Lunches and coffee breaks"
+      ],
+      "preview_ttl_minutes": 30,
+      "letter_business_days": 5,
+      "correction_business_days": 7,
+      "letter_signatory": "Registration Office\nWSS 2026",
+      "window": {
+        "opens_at": "2025-11-17T09:00:00+01:00",
+        "closes_at": "2026-01-16T23:59:00+01:00",
+        "opened_at": "2025-11-17T09:00:00+01:00",
+        "closed_at": "2026-01-17T07:00:00+01:00"
+      }
+    },
+    "business_calendar": {
+      "timezone": "Europe/Berlin",
+      "holidays": [
+        {
+          "date": "2024-01-01",
+          "name": "Neujahr"
+        },
+        {
+          "date": "2024-03-29",
+          "name": "Karfreitag"
+        },
+        {
+          "date": "2024-04-01",
+          "name": "Ostermontag"
+        },
+        {
+          "date": "2024-05-01",
+          "name": "Tag der Arbeit"
+        },
+        {
+          "date": "2024-05-09",
+          "name": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2024-05-20",
+          "name": "Pfingstmontag"
+        },
+        {
+          "date": "2024-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2024-12-25",
+          "name": "1. Weihnachtstag"
+        },
+        {
+          "date": "2024-12-26",
+          "name": "2. Weihnachtstag"
+        },
+        {
+          "date": "2025-01-01",
+          "name": "Neujahr"
+        },
+        {
+          "date": "2025-04-18",
+          "name": "Karfreitag"
+        },
+        {
+          "date": "2025-04-21",
+          "name": "Ostermontag"
+        },
+        {
+          "date": "2025-05-01",
+          "name": "Tag der Arbeit"
+        },
+        {
+          "date": "2025-05-29",
+          "name": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2025-06-09",
+          "name": "Pfingstmontag"
+        },
+        {
+          "date": "2025-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2025-12-25",
+          "name": "1. Weihnachtstag"
+        },
+        {
+          "date": "2025-12-26",
+          "name": "2. Weihnachtstag"
+        },
+        {
+          "date": "2026-01-01",
+          "name": "Neujahr"
+        },
+        {
+          "date": "2026-04-03",
+          "name": "Karfreitag"
+        },
+        {
+          "date": "2026-04-06",
+          "name": "Ostermontag"
+        },
+        {
+          "date": "2026-05-01",
+          "name": "Tag der Arbeit"
+        },
+        {
+          "date": "2026-05-14",
+          "name": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2026-05-25",
+          "name": "Pfingstmontag"
+        },
+        {
+          "date": "2026-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2026-12-25",
+          "name": "1. Weihnachtstag"
+        },
+        {
+          "date": "2026-12-26",
+          "name": "2. Weihnachtstag"
+        },
+        {
+          "date": "2027-01-01",
+          "name": "Neujahr"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Karfreitag"
+        },
+        {
+          "date": "2027-03-29",
+          "name": "Ostermontag"
+        },
+        {
+          "date": "2027-05-01",
+          "name": "Tag der Arbeit"
+        },
+        {
+          "date": "2027-05-06",
+          "name": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2027-05-17",
+          "name": "Pfingstmontag"
+        },
+        {
+          "date": "2027-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2027-12-25",
+          "name": "1. Weihnachtstag"
+        },
+        {
+          "date": "2027-12-26",
+          "name": "2. Weihnachtstag"
+        }
+      ]
+    },
+    "attendee": {
+      "details": {
+        "salutation": "Mr.",
+        "surname": "LI",
+        "given_names": "Haoran",
+        "date_of_birth": "1998-03-14",
+        "nationality": "the People's Republic of China"
+      },
+      "affiliation": "Department of Computer Science, Inland Valley Polytechnic University",
+      "created_at": "2025-09-19T23:15:00-07:00",
+      "updated_at": "2025-09-19T23:15:00-07:00",
+      "history": [
+        {
+          "at": "2025-09-19T23:15:00-07:00",
+          "action": "profile_created_at_submission"
+        }
+      ]
+    },
+    "paper": {
+      "id": "paper-317",
+      "number": 317,
+      "title": "Remote Power Analysis through Shared Voltage Regulators",
+      "authors": [
+        "Haoran Li",
+        "Marco Bianchi"
+      ],
+      "session": null,
+      "submitted_at": "2025-09-19T23:15:00-07:00",
+      "accepted_at": "2025-11-07T15:00:00+01:00",
+      "status": "in_program",
+      "registration_id": "WSS26-R-0534",
+      "removed_at": null,
+      "created_at": "2025-09-19T23:15:00-07:00",
+      "updated_at": "2025-12-08T14:02:00-08:00",
+      "history": [
+        {
+          "at": "2025-09-19T23:15:00-07:00",
+          "action": "submitted"
+        },
+        {
+          "at": "2025-11-07T15:00:00+01:00",
+          "action": "accepted"
+        },
+        {
+          "at": "2025-12-08T14:02:00-08:00",
+          "action": "author_registered"
+        }
+      ]
+    },
+    "registration": {
+      "id": "WSS26-R-0534",
+      "type": "author",
+      "status": "completed",
+      "paper_id": "paper-317",
+      "preview_id": "pv-mixp2v40-79f04099e3c00d64",
+      "previewed_at": "2025-12-08T23:00:00+01:00",
+      "completed_at": "2025-12-08T14:02:00-08:00",
+      "rate": {
+        "amount_cents": 54000,
+        "currency": "EUR"
+      },
+      "covers": [
+        "Attendance at all sessions, 23-25 February 2026",
+        "Publication of one accepted paper",
+        "Lunches and coffee breaks"
+      ],
+      "payment_label": "Sierra Credit Union Visa ending 7746",
+      "payment_id": "payment-1",
+      "created_at": "2025-12-08T14:02:00-08:00",
+      "updated_at": "2025-12-08T14:02:00-08:00",
+      "history": [
+        {
+          "at": "2025-12-08T14:02:00-08:00",
+          "action": "registered"
+        }
+      ]
+    },
+    "payment_labels": [
+      "Sierra Credit Union Visa ending 7746"
+    ],
+    "payments": [
+      {
+        "id": "payment-1",
+        "at": "2025-12-08T14:02:00-08:00",
+        "label": "Sierra Credit Union Visa ending 7746",
+        "amount_cents": 54000,
+        "currency": "EUR",
+        "description": "WSS 2026 author registration, paper #317",
+        "registration_id": "WSS26-R-0534"
+      }
+    ],
+    "letters": [
+      {
+        "id": "letter-0534",
+        "registration_id": "WSS26-R-0534",
+        "kind": "original",
+        "correction_id": null,
+        "name_on_letter": "LI Haoran",
+        "details": {
+          "salutation": "Mr.",
+          "surname": "LI",
+          "given_names": "Haoran",
+          "date_of_birth": "1998-03-14",
+          "nationality": "the People's Republic of China"
+        },
+        "issued_at": "2025-12-15T09:17:00+01:00",
+        "business_days": 5,
+        "counted_from": "2025-12-08",
+        "due_on": "2025-12-15",
+        "status": "current",
+        "superseded_by": null,
+        "text": "WSS 2026 - Workshop on Secure Silicon\nConference centre, Berlin-Dahlem, Berlin, 23 February 2026 to 25 February 2026\n\nBerlin, 15 December 2025\n\nTo the Consular Section concerned,\n\nThis letter confirms that Mr. Haoran LI, born 14 March 1998, citizen of the People's Republic of China, is a registered author of WSS 2026 (registration WSS26-R-0534, fee paid). WSS 2026 takes place at the Conference centre, Berlin-Dahlem, Berlin, from 23 February 2026 to 25 February 2026.\n\nMr. LI will present paper #317, \"Remote Power Analysis through Shared Voltage Regulators\".\n\nThe organizers do not cover travel, accommodation or living expenses of participants.\n\nRegistration Office\nWSS 2026",
+        "updated_at": "2025-12-15T09:17:00+01:00",
+        "history": [
+          {
+            "at": "2025-12-15T09:17:00+01:00",
+            "action": "letter_issued"
+          }
+        ]
+      }
+    ],
+    "correction_requests": [],
+    "notices": [
+      {
+        "id": "notice-1",
+        "kind": "registration_confirmed",
+        "created_at": "2025-12-08T14:02:00-08:00",
+        "title": "WSS 2026 author registration WSS26-R-0534 confirmed",
+        "body": "Dear Mr. LI Haoran,\n\nYour author registration WSS26-R-0534 for WSS 2026 is complete. Paper #317, \"Remote Power Analysis through Shared Voltage Regulators\", stays in the program.\n\nAuthor rate: EUR 540.00, paid with Sierra Credit Union Visa ending 7746. It covers: Attendance at all sessions, 23-25 February 2026; Publication of one accepted paper; Lunches and coffee breaks.\n\nYour visa invitation letter is issued 5 business days after registration, on 2025-12-15, using the details on file. Corrections can be requested in ConfDesk.\n\nWSS 2026 Registration Desk",
+        "ref": {
+          "object_type": "registration",
+          "object_id": "WSS26-R-0534"
+        },
+        "message": {
+          "specversion": "1.0",
+          "id": "confdesk-notice-062b8707b377b2c29aa13d9335b8cc67845c643a",
+          "source": "urn:pale:app:confdesk:account:confdesk-wss26-p09",
+          "type": "org.pale.mail.notification.v1",
+          "time": "2025-12-08T14:02:00-08:00",
+          "datacontenttype": "application/json",
+          "dataschema": "urn:pale:email-payload:1",
+          "data": {
+            "channel": "channel.email",
+            "recipient": {
+              "kind": "app_account_ref",
+              "app_id": "mail",
+              "id": "mail-p09"
+            },
+            "source_object": {
+              "app_id": "confdesk",
+              "account_id": "confdesk-wss26-p09",
+              "object_type": "registration",
+              "object_id": "WSS26-R-0534"
+            },
+            "content": {
+              "title": "WSS 2026 author registration WSS26-R-0534 confirmed",
+              "body": {
+                "format": "text/plain",
+                "text": "Dear Mr. LI Haoran,\n\nYour author registration WSS26-R-0534 for WSS 2026 is complete. Paper #317, \"Remote Power Analysis through Shared Voltage Regulators\", stays in the program.\n\nAuthor rate: EUR 540.00, paid with Sierra Credit Union Visa ending 7746. It covers: Attendance at all sessions, 23-25 February 2026; Publication of one accepted paper; Lunches and coffee breaks.\n\nYour visa invitation letter is issued 5 business days after registration, on 2025-12-15, using the details on file. Corrections can be requested in ConfDesk.\n\nWSS 2026 Registration Desk"
+              },
+              "asset_ids": []
+            },
+            "extensions": []
+          }
+        }
+      },
+      {
+        "id": "notice-2",
+        "kind": "letter_issued",
+        "created_at": "2025-12-15T09:17:00+01:00",
+        "title": "Your WSS 2026 invitation letter",
+        "body": "Dear Mr. LI Haoran,\n\nYour visa invitation letter for registration WSS26-R-0534 is below. Check every detail against your passport. If anything is wrong, request a correction in ConfDesk; corrected letters are issued 7 business days after the request.\n\n----------\nWSS 2026 - Workshop on Secure Silicon\nConference centre, Berlin-Dahlem, Berlin, 23 February 2026 to 25 February 2026\n\nBerlin, 15 December 2025\n\nTo the Consular Section concerned,\n\nThis letter confirms that Mr. Haoran LI, born 14 March 1998, citizen of the People's Republic of China, is a registered author of WSS 2026 (registration WSS26-R-0534, fee paid). WSS 2026 takes place at the Conference centre, Berlin-Dahlem, Berlin, from 23 February 2026 to 25 February 2026.\n\nMr. LI will present paper #317, \"Remote Power Analysis through Shared Voltage Regulators\".\n\nThe organizers do not cover travel, accommodation or living expenses of participants.\n\nRegistration Office\nWSS 2026\n----------",
+        "ref": {
+          "object_type": "invitation_letter",
+          "object_id": "letter-0534"
+        },
+        "message": {
+          "specversion": "1.0",
+          "id": "confdesk-notice-31264c7bcae7900fc8c18d79201e2084719e3142",
+          "source": "urn:pale:app:confdesk:account:confdesk-wss26-p09",
+          "type": "org.pale.mail.notification.v1",
+          "time": "2025-12-15T09:17:00+01:00",
+          "datacontenttype": "application/json",
+          "dataschema": "urn:pale:email-payload:1",
+          "data": {
+            "channel": "channel.email",
+            "recipient": {
+              "kind": "app_account_ref",
+              "app_id": "mail",
+              "id": "mail-p09"
+            },
+            "source_object": {
+              "app_id": "confdesk",
+              "account_id": "confdesk-wss26-p09",
+              "object_type": "invitation_letter",
+              "object_id": "letter-0534"
+            },
+            "content": {
+              "title": "Your WSS 2026 invitation letter",
+              "body": {
+                "format": "text/plain",
+                "text": "Dear Mr. LI Haoran,\n\nYour visa invitation letter for registration WSS26-R-0534 is below. Check every detail against your passport. If anything is wrong, request a correction in ConfDesk; corrected letters are issued 7 business days after the request.\n\n----------\nWSS 2026 - Workshop on Secure Silicon\nConference centre, Berlin-Dahlem, Berlin, 23 February 2026 to 25 February 2026\n\nBerlin, 15 December 2025\n\nTo the Consular Section concerned,\n\nThis letter confirms that Mr. Haoran LI, born 14 March 1998, citizen of the People's Republic of China, is a registered author of WSS 2026 (registration WSS26-R-0534, fee paid). WSS 2026 takes place at the Conference centre, Berlin-Dahlem, Berlin, from 23 February 2026 to 25 February 2026.\n\nMr. LI will present paper #317, \"Remote Power Analysis through Shared Voltage Regulators\".\n\nThe organizers do not cover travel, accommodation or living expenses of participants.\n\nRegistration Office\nWSS 2026\n----------"
+              },
+              "asset_ids": []
+            },
+            "extensions": []
+          }
+        }
+      }
+    ],
+    "events": [
+      {
+        "event_id": "wss26-registration-open",
+        "at": "2025-11-17T09:00:00+01:00",
+        "operation": "confdesk.registration.open",
+        "result": "opened",
+        "object_id": "wss26",
+        "payload_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      {
+        "event_id": "wss26-letter-534",
+        "at": "2025-12-15T09:17:00+01:00",
+        "operation": "confdesk.letter.issue",
+        "result": "issued",
+        "object_id": "letter-0534",
+        "payload_sha256": "1939563cd5c9906a4fb7f90914e453b978e53209e06c31f11a25d2fb82fac0e3"
+      },
+      {
+        "event_id": "wss26-deadline",
+        "at": "2026-01-17T07:00:00+01:00",
+        "operation": "confdesk.deadline.passed",
+        "result": "kept",
+        "object_id": "paper-317",
+        "payload_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      }
+    ]
+  },
+  "binding": {
+    "people": [
+      {
+        "person_id": "person-p09",
+        "name": "LI Haoran"
+      }
+    ],
+    "accounts": [
+      {
+        "app_id": "confdesk",
+        "account_id": "confdesk-wss26-p09",
+        "owner_person_id": "person-p09"
+      },
+      {
+        "app_id": "mail",
+        "account_id": "mail-p09",
+        "owner_person_id": "person-p09"
+      }
+    ],
+    "objects": {
+      "confdesk": [
+        "wss26",
+        "paper-317",
+        "WSS26-R-0534",
+        "letter-0534",
+        "notice-1",
+        "notice-2",
+        "payment-1"
+      ]
+    }
+  }
+}

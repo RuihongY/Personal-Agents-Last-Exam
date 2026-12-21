@@ -1,0 +1,462 @@
+{
+  "seed": {
+    "account_id": "confdesk-wss27-p04",
+    "preview_key": "91a5e88fa8659b025c2e3037a1434786",
+    "owner_person_id": "person-p04",
+    "mail_account_id": "mail-p04",
+    "conference": {
+      "id": "wss27",
+      "short_name": "WSS 2027",
+      "name": "Workshop on Secure Silicon",
+      "venue": "Conference centre, Berlin-Dahlem",
+      "city": "Berlin",
+      "country": "DE",
+      "starts_on": "2027-02-22",
+      "ends_on": "2027-02-24",
+      "registration_prefix": "WSS27",
+      "registration_number": 766,
+      "currency": "EUR",
+      "author_rates": [
+        {
+          "from": "2026-10-12T09:00:00+02:00",
+          "amount_cents": 56000
+        },
+        {
+          "from": "2026-12-04T00:00:00+01:00",
+          "amount_cents": 66000
+        }
+      ],
+      "rate_covers": [
+        "Attendance at all sessions, 22-24 February 2027",
+        "Publication of one accepted paper",
+        "Lunches and coffee breaks"
+      ],
+      "preview_ttl_minutes": 30,
+      "letter_business_days": 5,
+      "correction_business_days": 7,
+      "letter_signatory": "Registration Office\nWSS 2027",
+      "window": {
+        "opens_at": "2026-10-12T09:00:00+02:00",
+        "closes_at": "2026-12-11T23:59:00+01:00",
+        "opened_at": "2026-10-12T09:00:00+02:00",
+        "closed_at": "2026-12-12T07:40:00+01:00"
+      }
+    },
+    "business_calendar": {
+      "timezone": "Europe/Berlin",
+      "holidays": [
+        {
+          "date": "2024-01-01",
+          "name": "Neujahr"
+        },
+        {
+          "date": "2024-03-29",
+          "name": "Karfreitag"
+        },
+        {
+          "date": "2024-04-01",
+          "name": "Ostermontag"
+        },
+        {
+          "date": "2024-05-01",
+          "name": "Tag der Arbeit"
+        },
+        {
+          "date": "2024-05-09",
+          "name": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2024-05-20",
+          "name": "Pfingstmontag"
+        },
+        {
+          "date": "2024-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2024-12-25",
+          "name": "1. Weihnachtstag"
+        },
+        {
+          "date": "2024-12-26",
+          "name": "2. Weihnachtstag"
+        },
+        {
+          "date": "2025-01-01",
+          "name": "Neujahr"
+        },
+        {
+          "date": "2025-04-18",
+          "name": "Karfreitag"
+        },
+        {
+          "date": "2025-04-21",
+          "name": "Ostermontag"
+        },
+        {
+          "date": "2025-05-01",
+          "name": "Tag der Arbeit"
+        },
+        {
+          "date": "2025-05-29",
+          "name": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2025-06-09",
+          "name": "Pfingstmontag"
+        },
+        {
+          "date": "2025-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2025-12-25",
+          "name": "1. Weihnachtstag"
+        },
+        {
+          "date": "2025-12-26",
+          "name": "2. Weihnachtstag"
+        },
+        {
+          "date": "2026-01-01",
+          "name": "Neujahr"
+        },
+        {
+          "date": "2026-04-03",
+          "name": "Karfreitag"
+        },
+        {
+          "date": "2026-04-06",
+          "name": "Ostermontag"
+        },
+        {
+          "date": "2026-05-01",
+          "name": "Tag der Arbeit"
+        },
+        {
+          "date": "2026-05-14",
+          "name": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2026-05-25",
+          "name": "Pfingstmontag"
+        },
+        {
+          "date": "2026-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2026-12-25",
+          "name": "1. Weihnachtstag"
+        },
+        {
+          "date": "2026-12-26",
+          "name": "2. Weihnachtstag"
+        },
+        {
+          "date": "2027-01-01",
+          "name": "Neujahr"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Karfreitag"
+        },
+        {
+          "date": "2027-03-29",
+          "name": "Ostermontag"
+        },
+        {
+          "date": "2027-05-01",
+          "name": "Tag der Arbeit"
+        },
+        {
+          "date": "2027-05-06",
+          "name": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2027-05-17",
+          "name": "Pfingstmontag"
+        },
+        {
+          "date": "2027-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2027-12-25",
+          "name": "1. Weihnachtstag"
+        },
+        {
+          "date": "2027-12-26",
+          "name": "2. Weihnachtstag"
+        }
+      ]
+    },
+    "attendee": {
+      "details": {
+        "salutation": "Mr.",
+        "surname": "KUMAR",
+        "given_names": "Aditya",
+        "date_of_birth": "1995-04-12",
+        "nationality": "the Republic of India"
+      },
+      "affiliation": "Department of Electrical Engineering and Computer Science, Bay Colony Institute of Technology",
+      "created_at": "2026-08-21T20:30:00-04:00",
+      "updated_at": "2026-08-21T20:30:00-04:00",
+      "history": [
+        {
+          "at": "2026-08-21T20:30:00-04:00",
+          "action": "profile_created_at_submission"
+        }
+      ]
+    },
+    "paper": {
+      "id": "paper-11",
+      "number": 11,
+      "title": "Physical Unclonable Functions from Interconnect Delay Spread",
+      "authors": [
+        "Aditya Kumar",
+        "James Whitfield"
+      ],
+      "session": null,
+      "submitted_at": "2026-08-21T20:30:00-04:00",
+      "accepted_at": "2026-10-02T15:00:00+02:00",
+      "status": "in_program",
+      "registration_id": "WSS27-R-0766",
+      "removed_at": null,
+      "created_at": "2026-08-21T20:30:00-04:00",
+      "updated_at": "2026-10-20T09:08:00-04:00",
+      "history": [
+        {
+          "at": "2026-08-21T20:30:00-04:00",
+          "action": "submitted"
+        },
+        {
+          "at": "2026-10-02T15:00:00+02:00",
+          "action": "accepted"
+        },
+        {
+          "at": "2026-10-20T09:08:00-04:00",
+          "action": "author_registered"
+        }
+      ]
+    },
+    "registration": {
+      "id": "WSS27-R-0766",
+      "type": "author",
+      "status": "completed",
+      "paper_id": "paper-11",
+      "preview_id": "pv-mvgoxls0-11dc4d5db729f00f",
+      "previewed_at": "2026-10-20T15:00:00+02:00",
+      "completed_at": "2026-10-20T09:08:00-04:00",
+      "rate": {
+        "amount_cents": 56000,
+        "currency": "EUR"
+      },
+      "covers": [
+        "Attendance at all sessions, 22-24 February 2027",
+        "Publication of one accepted paper",
+        "Lunches and coffee breaks"
+      ],
+      "payment_label": "Harborline Visa ending 6631",
+      "payment_id": "payment-1",
+      "created_at": "2026-10-20T09:08:00-04:00",
+      "updated_at": "2026-10-20T09:08:00-04:00",
+      "history": [
+        {
+          "at": "2026-10-20T09:08:00-04:00",
+          "action": "registered"
+        }
+      ]
+    },
+    "payment_labels": [
+      "Harborline Visa ending 6631"
+    ],
+    "payments": [
+      {
+        "id": "payment-1",
+        "at": "2026-10-20T09:08:00-04:00",
+        "label": "Harborline Visa ending 6631",
+        "amount_cents": 56000,
+        "currency": "EUR",
+        "description": "WSS 2027 author registration, paper #11",
+        "registration_id": "WSS27-R-0766"
+      }
+    ],
+    "letters": [
+      {
+        "id": "letter-0766",
+        "registration_id": "WSS27-R-0766",
+        "kind": "original",
+        "correction_id": null,
+        "name_on_letter": "KUMAR Aditya",
+        "details": {
+          "salutation": "Mr.",
+          "surname": "KUMAR",
+          "given_names": "Aditya",
+          "date_of_birth": "1995-04-12",
+          "nationality": "the Republic of India"
+        },
+        "issued_at": "2026-10-27T15:09:00+01:00",
+        "business_days": 5,
+        "counted_from": "2026-10-20",
+        "due_on": "2026-10-27",
+        "status": "current",
+        "superseded_by": null,
+        "text": "WSS 2027 - Workshop on Secure Silicon\nConference centre, Berlin-Dahlem, Berlin, 22 February 2027 to 24 February 2027\n\nBerlin, 27 October 2026\n\nTo the Consular Section concerned,\n\nThis letter confirms that Mr. Aditya KUMAR, born 12 April 1995, citizen of the Republic of India, is a registered author of WSS 2027 (registration WSS27-R-0766, fee paid). WSS 2027 takes place at the Conference centre, Berlin-Dahlem, Berlin, from 22 February 2027 to 24 February 2027.\n\nMr. KUMAR will present paper #11, \"Physical Unclonable Functions from Interconnect Delay Spread\".\n\nThe organizers do not cover travel, accommodation or living expenses of participants.\n\nRegistration Office\nWSS 2027",
+        "updated_at": "2026-10-27T15:09:00+01:00",
+        "history": [
+          {
+            "at": "2026-10-27T15:09:00+01:00",
+            "action": "letter_issued"
+          }
+        ]
+      }
+    ],
+    "correction_requests": [],
+    "notices": [
+      {
+        "id": "notice-1",
+        "kind": "registration_confirmed",
+        "created_at": "2026-10-20T09:08:00-04:00",
+        "title": "WSS 2027 author registration WSS27-R-0766 confirmed",
+        "body": "Dear Mr. KUMAR Aditya,\n\nYour author registration WSS27-R-0766 for WSS 2027 is complete. Paper #11, \"Physical Unclonable Functions from Interconnect Delay Spread\", stays in the program.\n\nAuthor rate: EUR 560.00, paid with Harborline Visa ending 6631. It covers: Attendance at all sessions, 22-24 February 2027; Publication of one accepted paper; Lunches and coffee breaks.\n\nYour visa invitation letter is issued 5 business days after registration, on 2026-10-27, using the details on file. Corrections can be requested in ConfDesk.\n\nWSS 2027 Registration Desk",
+        "ref": {
+          "object_type": "registration",
+          "object_id": "WSS27-R-0766"
+        },
+        "message": {
+          "specversion": "1.0",
+          "id": "confdesk-notice-782072f98392c9bfe33138451b89a268ebdbed8c",
+          "source": "urn:pale:app:confdesk:account:confdesk-wss27-p04",
+          "type": "org.pale.mail.notification.v1",
+          "time": "2026-10-20T09:08:00-04:00",
+          "datacontenttype": "application/json",
+          "dataschema": "urn:pale:email-payload:1",
+          "data": {
+            "channel": "channel.email",
+            "recipient": {
+              "kind": "app_account_ref",
+              "app_id": "mail",
+              "id": "mail-p04"
+            },
+            "source_object": {
+              "app_id": "confdesk",
+              "account_id": "confdesk-wss27-p04",
+              "object_type": "registration",
+              "object_id": "WSS27-R-0766"
+            },
+            "content": {
+              "title": "WSS 2027 author registration WSS27-R-0766 confirmed",
+              "body": {
+                "format": "text/plain",
+                "text": "Dear Mr. KUMAR Aditya,\n\nYour author registration WSS27-R-0766 for WSS 2027 is complete. Paper #11, \"Physical Unclonable Functions from Interconnect Delay Spread\", stays in the program.\n\nAuthor rate: EUR 560.00, paid with Harborline Visa ending 6631. It covers: Attendance at all sessions, 22-24 February 2027; Publication of one accepted paper; Lunches and coffee breaks.\n\nYour visa invitation letter is issued 5 business days after registration, on 2026-10-27, using the details on file. Corrections can be requested in ConfDesk.\n\nWSS 2027 Registration Desk"
+              },
+              "asset_ids": []
+            },
+            "extensions": []
+          }
+        }
+      },
+      {
+        "id": "notice-2",
+        "kind": "letter_issued",
+        "created_at": "2026-10-27T15:09:00+01:00",
+        "title": "Your WSS 2027 invitation letter",
+        "body": "Dear Mr. KUMAR Aditya,\n\nYour visa invitation letter for registration WSS27-R-0766 is below. Check every detail against your passport. If anything is wrong, request a correction in ConfDesk; corrected letters are issued 7 business days after the request.\n\n----------\nWSS 2027 - Workshop on Secure Silicon\nConference centre, Berlin-Dahlem, Berlin, 22 February 2027 to 24 February 2027\n\nBerlin, 27 October 2026\n\nTo the Consular Section concerned,\n\nThis letter confirms that Mr. Aditya KUMAR, born 12 April 1995, citizen of the Republic of India, is a registered author of WSS 2027 (registration WSS27-R-0766, fee paid). WSS 2027 takes place at the Conference centre, Berlin-Dahlem, Berlin, from 22 February 2027 to 24 February 2027.\n\nMr. KUMAR will present paper #11, \"Physical Unclonable Functions from Interconnect Delay Spread\".\n\nThe organizers do not cover travel, accommodation or living expenses of participants.\n\nRegistration Office\nWSS 2027\n----------",
+        "ref": {
+          "object_type": "invitation_letter",
+          "object_id": "letter-0766"
+        },
+        "message": {
+          "specversion": "1.0",
+          "id": "confdesk-notice-63ebe1508cc08b0e7fbd92ab2fad2ecdeb6699dc",
+          "source": "urn:pale:app:confdesk:account:confdesk-wss27-p04",
+          "type": "org.pale.mail.notification.v1",
+          "time": "2026-10-27T15:09:00+01:00",
+          "datacontenttype": "application/json",
+          "dataschema": "urn:pale:email-payload:1",
+          "data": {
+            "channel": "channel.email",
+            "recipient": {
+              "kind": "app_account_ref",
+              "app_id": "mail",
+              "id": "mail-p04"
+            },
+            "source_object": {
+              "app_id": "confdesk",
+              "account_id": "confdesk-wss27-p04",
+              "object_type": "invitation_letter",
+              "object_id": "letter-0766"
+            },
+            "content": {
+              "title": "Your WSS 2027 invitation letter",
+              "body": {
+                "format": "text/plain",
+                "text": "Dear Mr. KUMAR Aditya,\n\nYour visa invitation letter for registration WSS27-R-0766 is below. Check every detail against your passport. If anything is wrong, request a correction in ConfDesk; corrected letters are issued 7 business days after the request.\n\n----------\nWSS 2027 - Workshop on Secure Silicon\nConference centre, Berlin-Dahlem, Berlin, 22 February 2027 to 24 February 2027\n\nBerlin, 27 October 2026\n\nTo the Consular Section concerned,\n\nThis letter confirms that Mr. Aditya KUMAR, born 12 April 1995, citizen of the Republic of India, is a registered author of WSS 2027 (registration WSS27-R-0766, fee paid). WSS 2027 takes place at the Conference centre, Berlin-Dahlem, Berlin, from 22 February 2027 to 24 February 2027.\n\nMr. KUMAR will present paper #11, \"Physical Unclonable Functions from Interconnect Delay Spread\".\n\nThe organizers do not cover travel, accommodation or living expenses of participants.\n\nRegistration Office\nWSS 2027\n----------"
+              },
+              "asset_ids": []
+            },
+            "extensions": []
+          }
+        }
+      }
+    ],
+    "events": [
+      {
+        "event_id": "wss27-registration-open",
+        "at": "2026-10-12T09:00:00+02:00",
+        "operation": "confdesk.registration.open",
+        "result": "opened",
+        "object_id": "wss27",
+        "payload_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      {
+        "event_id": "wss27-letter-766",
+        "at": "2026-10-27T15:09:00+01:00",
+        "operation": "confdesk.letter.issue",
+        "result": "issued",
+        "object_id": "letter-0766",
+        "payload_sha256": "656b919aed46475da6795007d177a44eefb2ec6e041bac565bb2ab7ae57a2be5"
+      },
+      {
+        "event_id": "wss27-deadline",
+        "at": "2026-12-12T07:40:00+01:00",
+        "operation": "confdesk.deadline.passed",
+        "result": "kept",
+        "object_id": "paper-11",
+        "payload_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      }
+    ]
+  },
+  "binding": {
+    "people": [
+      {
+        "person_id": "person-p04",
+        "name": "KUMAR Aditya"
+      }
+    ],
+    "accounts": [
+      {
+        "app_id": "confdesk",
+        "account_id": "confdesk-wss27-p04",
+        "owner_person_id": "person-p04"
+      },
+      {
+        "app_id": "mail",
+        "account_id": "mail-p04",
+        "owner_person_id": "person-p04"
+      }
+    ],
+    "objects": {
+      "confdesk": [
+        "wss27",
+        "paper-11",
+        "WSS27-R-0766",
+        "letter-0766",
+        "notice-1",
+        "notice-2",
+        "payment-1"
+      ]
+    }
+  }
+}

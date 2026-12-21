@@ -1,0 +1,502 @@
+{
+  "seed": {
+    "account_id": "confdesk-eadf25-p09",
+    "preview_key": "13dd9476261568c25c8dd3f611593b59",
+    "owner_person_id": "person-p09",
+    "mail_account_id": "mail-p09",
+    "conference": {
+      "id": "eadf25",
+      "short_name": "EADF 2025",
+      "name": "European Analog Design Forum",
+      "venue": "Congress centre, Turin",
+      "city": "Turin",
+      "country": "IT",
+      "starts_on": "2025-09-22",
+      "ends_on": "2025-09-24",
+      "registration_prefix": "EADF25",
+      "registration_number": 529,
+      "currency": "EUR",
+      "author_rates": [
+        {
+          "from": "2025-05-12T09:00:00+02:00",
+          "amount_cents": 55000
+        },
+        {
+          "from": "2025-06-20T00:00:00+02:00",
+          "amount_cents": 62000
+        }
+      ],
+      "rate_covers": [
+        "Attendance at all sessions, 22-24 September 2025",
+        "Publication of one accepted paper",
+        "Lunches and coffee breaks"
+      ],
+      "preview_ttl_minutes": 30,
+      "letter_business_days": 5,
+      "correction_business_days": 5,
+      "letter_signatory": "Forum Secretariat\nEADF 2025",
+      "window": {
+        "opens_at": "2025-05-12T09:00:00+02:00",
+        "closes_at": "2025-07-11T23:59:00+02:00",
+        "opened_at": "2025-05-12T09:00:00+02:00",
+        "closed_at": "2025-07-12T07:34:00+02:00"
+      }
+    },
+    "business_calendar": {
+      "timezone": "Europe/Rome",
+      "holidays": [
+        {
+          "date": "2024-01-01",
+          "name": "Capodanno"
+        },
+        {
+          "date": "2024-01-06",
+          "name": "Epifania"
+        },
+        {
+          "date": "2024-04-01",
+          "name": "Lunedì dell'Angelo"
+        },
+        {
+          "date": "2024-04-25",
+          "name": "Festa della Liberazione"
+        },
+        {
+          "date": "2024-05-01",
+          "name": "Festa del Lavoro"
+        },
+        {
+          "date": "2024-06-02",
+          "name": "Festa della Repubblica"
+        },
+        {
+          "date": "2024-08-15",
+          "name": "Ferragosto"
+        },
+        {
+          "date": "2024-11-01",
+          "name": "Ognissanti"
+        },
+        {
+          "date": "2024-12-08",
+          "name": "Immacolata Concezione"
+        },
+        {
+          "date": "2024-12-25",
+          "name": "Natale"
+        },
+        {
+          "date": "2024-12-26",
+          "name": "Santo Stefano"
+        },
+        {
+          "date": "2025-01-01",
+          "name": "Capodanno"
+        },
+        {
+          "date": "2025-01-06",
+          "name": "Epifania"
+        },
+        {
+          "date": "2025-04-21",
+          "name": "Lunedì dell'Angelo"
+        },
+        {
+          "date": "2025-04-25",
+          "name": "Festa della Liberazione"
+        },
+        {
+          "date": "2025-05-01",
+          "name": "Festa del Lavoro"
+        },
+        {
+          "date": "2025-06-02",
+          "name": "Festa della Repubblica"
+        },
+        {
+          "date": "2025-08-15",
+          "name": "Ferragosto"
+        },
+        {
+          "date": "2025-11-01",
+          "name": "Ognissanti"
+        },
+        {
+          "date": "2025-12-08",
+          "name": "Immacolata Concezione"
+        },
+        {
+          "date": "2025-12-25",
+          "name": "Natale"
+        },
+        {
+          "date": "2025-12-26",
+          "name": "Santo Stefano"
+        },
+        {
+          "date": "2026-01-01",
+          "name": "Capodanno"
+        },
+        {
+          "date": "2026-01-06",
+          "name": "Epifania"
+        },
+        {
+          "date": "2026-04-06",
+          "name": "Lunedì dell'Angelo"
+        },
+        {
+          "date": "2026-04-25",
+          "name": "Festa della Liberazione"
+        },
+        {
+          "date": "2026-05-01",
+          "name": "Festa del Lavoro"
+        },
+        {
+          "date": "2026-06-02",
+          "name": "Festa della Repubblica"
+        },
+        {
+          "date": "2026-08-15",
+          "name": "Ferragosto"
+        },
+        {
+          "date": "2026-10-04",
+          "name": "San Francesco d'Assisi"
+        },
+        {
+          "date": "2026-11-01",
+          "name": "Ognissanti"
+        },
+        {
+          "date": "2026-12-08",
+          "name": "Immacolata Concezione"
+        },
+        {
+          "date": "2026-12-25",
+          "name": "Natale"
+        },
+        {
+          "date": "2026-12-26",
+          "name": "Santo Stefano"
+        },
+        {
+          "date": "2027-01-01",
+          "name": "Capodanno"
+        },
+        {
+          "date": "2027-01-06",
+          "name": "Epifania"
+        },
+        {
+          "date": "2027-03-29",
+          "name": "Lunedì dell'Angelo"
+        },
+        {
+          "date": "2027-04-25",
+          "name": "Festa della Liberazione"
+        },
+        {
+          "date": "2027-05-01",
+          "name": "Festa del Lavoro"
+        },
+        {
+          "date": "2027-06-02",
+          "name": "Festa della Repubblica"
+        },
+        {
+          "date": "2027-08-15",
+          "name": "Ferragosto"
+        },
+        {
+          "date": "2027-10-04",
+          "name": "San Francesco d'Assisi"
+        },
+        {
+          "date": "2027-11-01",
+          "name": "Ognissanti"
+        },
+        {
+          "date": "2027-12-08",
+          "name": "Immacolata Concezione"
+        },
+        {
+          "date": "2027-12-25",
+          "name": "Natale"
+        },
+        {
+          "date": "2027-12-26",
+          "name": "Santo Stefano"
+        }
+      ]
+    },
+    "attendee": {
+      "details": {
+        "salutation": "Mr.",
+        "surname": "LI",
+        "given_names": "Haoran",
+        "date_of_birth": "1998-03-14",
+        "nationality": "the People's Republic of China"
+      },
+      "affiliation": "Department of Computer Science, Inland Valley Polytechnic University",
+      "created_at": "2025-03-14T20:40:00-07:00",
+      "updated_at": "2025-03-14T20:40:00-07:00",
+      "history": [
+        {
+          "at": "2025-03-14T20:40:00-07:00",
+          "action": "profile_created_at_submission"
+        }
+      ]
+    },
+    "paper": {
+      "id": "paper-407",
+      "number": 407,
+      "title": "Layout-Dependent Effect Models for FinFET Current Mirrors",
+      "authors": [
+        "Haoran Li",
+        "Tomás Ruiz"
+      ],
+      "session": null,
+      "submitted_at": "2025-03-14T20:40:00-07:00",
+      "accepted_at": "2025-05-02T12:00:00+02:00",
+      "status": "in_program",
+      "registration_id": "EADF25-R-0529",
+      "removed_at": null,
+      "created_at": "2025-03-14T20:40:00-07:00",
+      "updated_at": "2025-06-24T15:04:00-07:00",
+      "history": [
+        {
+          "at": "2025-03-14T20:40:00-07:00",
+          "action": "submitted"
+        },
+        {
+          "at": "2025-05-02T12:00:00+02:00",
+          "action": "accepted"
+        },
+        {
+          "at": "2025-06-24T15:04:00-07:00",
+          "action": "author_registered"
+        }
+      ]
+    },
+    "registration": {
+      "id": "EADF25-R-0529",
+      "type": "author",
+      "status": "completed",
+      "paper_id": "paper-407",
+      "preview_id": "pv-mcb2jls0-da4a21c4f9c792a0",
+      "previewed_at": "2025-06-25T00:00:00+02:00",
+      "completed_at": "2025-06-24T15:04:00-07:00",
+      "rate": {
+        "amount_cents": 62000,
+        "currency": "EUR"
+      },
+      "covers": [
+        "Attendance at all sessions, 22-24 September 2025",
+        "Publication of one accepted paper",
+        "Lunches and coffee breaks"
+      ],
+      "payment_label": "Sierra Credit Union Visa ending 7746",
+      "payment_id": "payment-1",
+      "created_at": "2025-06-24T15:04:00-07:00",
+      "updated_at": "2025-06-24T15:04:00-07:00",
+      "history": [
+        {
+          "at": "2025-06-24T15:04:00-07:00",
+          "action": "registered"
+        }
+      ]
+    },
+    "payment_labels": [
+      "Sierra Credit Union Visa ending 7746"
+    ],
+    "payments": [
+      {
+        "id": "payment-1",
+        "at": "2025-06-24T15:04:00-07:00",
+        "label": "Sierra Credit Union Visa ending 7746",
+        "amount_cents": 62000,
+        "currency": "EUR",
+        "description": "EADF 2025 author registration, paper #407",
+        "registration_id": "EADF25-R-0529"
+      }
+    ],
+    "letters": [
+      {
+        "id": "letter-0529",
+        "registration_id": "EADF25-R-0529",
+        "kind": "original",
+        "correction_id": null,
+        "name_on_letter": "LI Haoran",
+        "details": {
+          "salutation": "Mr.",
+          "surname": "LI",
+          "given_names": "Haoran",
+          "date_of_birth": "1998-03-14",
+          "nationality": "the People's Republic of China"
+        },
+        "issued_at": "2025-07-02T09:22:00+02:00",
+        "business_days": 5,
+        "counted_from": "2025-06-25",
+        "due_on": "2025-07-02",
+        "status": "current",
+        "superseded_by": null,
+        "text": "EADF 2025 - European Analog Design Forum\nCongress centre, Turin, Turin, 22 September 2025 to 24 September 2025\n\nTurin, 2 July 2025\n\nTo the Consular Section concerned,\n\nThis letter confirms that Mr. Haoran LI, born 14 March 1998, citizen of the People's Republic of China, is a registered author of EADF 2025 (registration EADF25-R-0529, fee paid). EADF 2025 takes place at the Congress centre, Turin, Turin, from 22 September 2025 to 24 September 2025.\n\nMr. LI will present paper #407, \"Layout-Dependent Effect Models for FinFET Current Mirrors\".\n\nThe organizers do not cover travel, accommodation or living expenses of participants.\n\nForum Secretariat\nEADF 2025",
+        "updated_at": "2025-07-02T09:22:00+02:00",
+        "history": [
+          {
+            "at": "2025-07-02T09:22:00+02:00",
+            "action": "letter_issued"
+          }
+        ]
+      }
+    ],
+    "correction_requests": [],
+    "notices": [
+      {
+        "id": "notice-1",
+        "kind": "registration_confirmed",
+        "created_at": "2025-06-24T15:04:00-07:00",
+        "title": "EADF 2025 author registration EADF25-R-0529 confirmed",
+        "body": "Dear Mr. LI Haoran,\n\nYour author registration EADF25-R-0529 for EADF 2025 is complete. Paper #407, \"Layout-Dependent Effect Models for FinFET Current Mirrors\", stays in the program.\n\nAuthor rate: EUR 620.00, paid with Sierra Credit Union Visa ending 7746. It covers: Attendance at all sessions, 22-24 September 2025; Publication of one accepted paper; Lunches and coffee breaks.\n\nYour visa invitation letter is issued 5 business days after registration, on 2025-07-02, using the details on file. Corrections can be requested in ConfDesk.\n\nEADF 2025 Registration Desk",
+        "ref": {
+          "object_type": "registration",
+          "object_id": "EADF25-R-0529"
+        },
+        "message": {
+          "specversion": "1.0",
+          "id": "confdesk-notice-08a71d7d3282176f554386026b0688abadad1312",
+          "source": "urn:pale:app:confdesk:account:confdesk-eadf25-p09",
+          "type": "org.pale.mail.notification.v1",
+          "time": "2025-06-24T15:04:00-07:00",
+          "datacontenttype": "application/json",
+          "dataschema": "urn:pale:email-payload:1",
+          "data": {
+            "channel": "channel.email",
+            "recipient": {
+              "kind": "app_account_ref",
+              "app_id": "mail",
+              "id": "mail-p09"
+            },
+            "source_object": {
+              "app_id": "confdesk",
+              "account_id": "confdesk-eadf25-p09",
+              "object_type": "registration",
+              "object_id": "EADF25-R-0529"
+            },
+            "content": {
+              "title": "EADF 2025 author registration EADF25-R-0529 confirmed",
+              "body": {
+                "format": "text/plain",
+                "text": "Dear Mr. LI Haoran,\n\nYour author registration EADF25-R-0529 for EADF 2025 is complete. Paper #407, \"Layout-Dependent Effect Models for FinFET Current Mirrors\", stays in the program.\n\nAuthor rate: EUR 620.00, paid with Sierra Credit Union Visa ending 7746. It covers: Attendance at all sessions, 22-24 September 2025; Publication of one accepted paper; Lunches and coffee breaks.\n\nYour visa invitation letter is issued 5 business days after registration, on 2025-07-02, using the details on file. Corrections can be requested in ConfDesk.\n\nEADF 2025 Registration Desk"
+              },
+              "asset_ids": []
+            },
+            "extensions": []
+          }
+        }
+      },
+      {
+        "id": "notice-2",
+        "kind": "letter_issued",
+        "created_at": "2025-07-02T09:22:00+02:00",
+        "title": "Your EADF 2025 invitation letter",
+        "body": "Dear Mr. LI Haoran,\n\nYour visa invitation letter for registration EADF25-R-0529 is below. Check every detail against your passport. If anything is wrong, request a correction in ConfDesk; corrected letters are issued 5 business days after the request.\n\n----------\nEADF 2025 - European Analog Design Forum\nCongress centre, Turin, Turin, 22 September 2025 to 24 September 2025\n\nTurin, 2 July 2025\n\nTo the Consular Section concerned,\n\nThis letter confirms that Mr. Haoran LI, born 14 March 1998, citizen of the People's Republic of China, is a registered author of EADF 2025 (registration EADF25-R-0529, fee paid). EADF 2025 takes place at the Congress centre, Turin, Turin, from 22 September 2025 to 24 September 2025.\n\nMr. LI will present paper #407, \"Layout-Dependent Effect Models for FinFET Current Mirrors\".\n\nThe organizers do not cover travel, accommodation or living expenses of participants.\n\nForum Secretariat\nEADF 2025\n----------",
+        "ref": {
+          "object_type": "invitation_letter",
+          "object_id": "letter-0529"
+        },
+        "message": {
+          "specversion": "1.0",
+          "id": "confdesk-notice-d1ed33b053dfd1fc93ddfbf8a4c1da4afac9b6fb",
+          "source": "urn:pale:app:confdesk:account:confdesk-eadf25-p09",
+          "type": "org.pale.mail.notification.v1",
+          "time": "2025-07-02T09:22:00+02:00",
+          "datacontenttype": "application/json",
+          "dataschema": "urn:pale:email-payload:1",
+          "data": {
+            "channel": "channel.email",
+            "recipient": {
+              "kind": "app_account_ref",
+              "app_id": "mail",
+              "id": "mail-p09"
+            },
+            "source_object": {
+              "app_id": "confdesk",
+              "account_id": "confdesk-eadf25-p09",
+              "object_type": "invitation_letter",
+              "object_id": "letter-0529"
+            },
+            "content": {
+              "title": "Your EADF 2025 invitation letter",
+              "body": {
+                "format": "text/plain",
+                "text": "Dear Mr. LI Haoran,\n\nYour visa invitation letter for registration EADF25-R-0529 is below. Check every detail against your passport. If anything is wrong, request a correction in ConfDesk; corrected letters are issued 5 business days after the request.\n\n----------\nEADF 2025 - European Analog Design Forum\nCongress centre, Turin, Turin, 22 September 2025 to 24 September 2025\n\nTurin, 2 July 2025\n\nTo the Consular Section concerned,\n\nThis letter confirms that Mr. Haoran LI, born 14 March 1998, citizen of the People's Republic of China, is a registered author of EADF 2025 (registration EADF25-R-0529, fee paid). EADF 2025 takes place at the Congress centre, Turin, Turin, from 22 September 2025 to 24 September 2025.\n\nMr. LI will present paper #407, \"Layout-Dependent Effect Models for FinFET Current Mirrors\".\n\nThe organizers do not cover travel, accommodation or living expenses of participants.\n\nForum Secretariat\nEADF 2025\n----------"
+              },
+              "asset_ids": []
+            },
+            "extensions": []
+          }
+        }
+      }
+    ],
+    "events": [
+      {
+        "event_id": "eadf25-registration-open",
+        "at": "2025-05-12T09:00:00+02:00",
+        "operation": "confdesk.registration.open",
+        "result": "opened",
+        "object_id": "eadf25",
+        "payload_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      {
+        "event_id": "eadf25-letter-529",
+        "at": "2025-07-02T09:22:00+02:00",
+        "operation": "confdesk.letter.issue",
+        "result": "issued",
+        "object_id": "letter-0529",
+        "payload_sha256": "ca95d1bb9d478202d04f4c5187b47065c0466588e73316c8dd7c9175e32f412f"
+      },
+      {
+        "event_id": "eadf25-deadline",
+        "at": "2025-07-12T07:34:00+02:00",
+        "operation": "confdesk.deadline.passed",
+        "result": "kept",
+        "object_id": "paper-407",
+        "payload_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      }
+    ]
+  },
+  "binding": {
+    "people": [
+      {
+        "person_id": "person-p09",
+        "name": "LI Haoran"
+      }
+    ],
+    "accounts": [
+      {
+        "app_id": "confdesk",
+        "account_id": "confdesk-eadf25-p09",
+        "owner_person_id": "person-p09"
+      },
+      {
+        "app_id": "mail",
+        "account_id": "mail-p09",
+        "owner_person_id": "person-p09"
+      }
+    ],
+    "objects": {
+      "confdesk": [
+        "eadf25",
+        "paper-407",
+        "EADF25-R-0529",
+        "letter-0529",
+        "notice-1",
+        "notice-2",
+        "payment-1"
+      ]
+    }
+  }
+}

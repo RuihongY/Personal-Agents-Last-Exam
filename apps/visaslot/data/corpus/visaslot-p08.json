@@ -1,0 +1,4581 @@
+{
+  "seed": {
+    "account_id": "visaslot-p08",
+    "owner_person_id": "person-p08",
+    "passport_name": "WIJAYA Bagus",
+    "consulates": [
+      {
+        "id": "de-losangeles",
+        "name": "German Consulate General Los Angeles",
+        "country": "DE",
+        "city": "Los Angeles",
+        "timezone": "America/Los_Angeles"
+      }
+    ],
+    "slots": [
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-11T08:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-11T09:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-11T10:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-11T11:00:00-08:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-11T12:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-11T13:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-12T08:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-12T09:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-12T10:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-12T11:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-12T12:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-12T13:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-13T08:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-13T09:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-13T10:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-13T11:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-13T12:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-13T13:00:00-08:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-16T08:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-16T09:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-16T10:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-16T11:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-16T12:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-16T13:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-17T08:00:00-08:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-17T09:00:00-08:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-17T10:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-17T11:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-17T12:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-17T13:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-18T08:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-18T09:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-18T10:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-18T11:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-18T12:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-18T13:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-19T08:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-19T09:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-19T10:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-19T11:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-19T12:00:00-08:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-19T13:00:00-08:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-20T08:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-20T09:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-20T10:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-20T11:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-20T12:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-20T13:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-23T08:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-23T09:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-23T10:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-23T11:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-23T12:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-23T13:00:00-08:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-24T08:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-24T09:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-24T10:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-24T11:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-24T12:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-24T13:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-26T08:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-26T09:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-26T10:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-26T11:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-26T12:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-26T13:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-27T08:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-27T09:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-27T10:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-27T11:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-27T12:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-27T13:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-30T08:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-30T09:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-30T10:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-30T11:00:00-08:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-30T12:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-30T13:00:00-08:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-31T08:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-31T09:00:00-08:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-31T10:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-31T11:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-31T12:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2024-12-31T13:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-02T08:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-02T09:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-02T10:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-02T11:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-02T12:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-02T13:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-03T08:00:00-08:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-03T09:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-03T10:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-03T11:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-03T12:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-03T13:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-06T08:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-06T09:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-06T10:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-06T11:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-06T12:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-06T13:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-07T08:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-07T09:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-07T10:00:00-08:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-07T11:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-07T12:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-07T13:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-08T08:00:00-08:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-08T09:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-08T10:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-08T11:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-08T12:00:00-08:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-08T13:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-09T08:00:00-08:00",
+        "status": "closed",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-09T09:00:00-08:00",
+        "status": "closed",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-09T10:00:00-08:00",
+        "status": "closed",
+        "version": 3,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-09T11:00:00-08:00",
+        "status": "closed",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-09T12:00:00-08:00",
+        "status": "closed",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-09T13:00:00-08:00",
+        "status": "closed",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-10T08:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-10T09:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-10T10:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-10T11:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-10T12:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-10T13:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-13T08:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-13T09:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-13T10:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-13T11:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-13T12:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-13T13:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-14T08:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-14T09:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-14T10:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-14T11:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-14T12:00:00-08:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-14T13:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-15T08:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-15T09:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-15T10:00:00-08:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-15T11:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-15T12:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-15T13:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-16T08:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-16T09:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-16T10:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-16T11:00:00-08:00",
+        "status": "booked",
+        "version": 2,
+        "appointment_id": "appt-0116"
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-16T12:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-16T13:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-17T08:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-17T09:00:00-08:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-17T10:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-17T11:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-17T12:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-17T13:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-21T08:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-21T09:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-21T10:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-21T11:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-21T12:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-21T13:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-22T08:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-22T09:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-22T10:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-22T11:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-22T12:00:00-08:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-22T13:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-23T08:00:00-08:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-23T09:00:00-08:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-23T10:00:00-08:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-23T11:00:00-08:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-23T12:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-23T13:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-24T08:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-24T09:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-24T10:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-24T11:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-24T12:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-24T13:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-05T08:00:00-07:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-05T09:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-05T10:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-05T11:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-05T12:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-05T13:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-08T08:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-08T09:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-08T10:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-08T11:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-08T12:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-08T13:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-09T08:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-09T09:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-09T10:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-09T11:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-09T12:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-09T13:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-10T08:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-10T09:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-10T10:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-10T11:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-10T12:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-10T13:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-11T08:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-11T09:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-11T10:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-11T11:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-11T12:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-11T13:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-12T08:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-12T09:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-12T10:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-12T11:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-12T12:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-12T13:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-15T08:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-15T09:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-15T10:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-15T11:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-15T12:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-15T13:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-16T08:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-16T09:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-16T10:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-16T11:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-16T12:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-16T13:00:00-07:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-17T08:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-17T09:00:00-07:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-17T10:00:00-07:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-17T11:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-17T12:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-17T13:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-18T08:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-18T09:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-18T10:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-18T11:00:00-07:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-18T12:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-18T13:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-19T08:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-19T09:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-19T10:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-19T11:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-19T12:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-19T13:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-22T08:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-22T09:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-22T10:00:00-07:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-22T11:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-22T12:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-22T13:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-23T08:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-23T09:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-23T10:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-23T11:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-23T12:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-23T13:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-24T08:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-24T09:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-24T10:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-24T11:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-24T12:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-24T13:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-25T08:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-25T09:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-25T10:00:00-07:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-25T11:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-25T12:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-25T13:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-26T08:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-26T09:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-26T10:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-26T11:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-26T12:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-26T13:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-29T08:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-29T09:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-29T10:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-29T11:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-29T12:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-29T13:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-30T08:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-30T09:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-30T10:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-30T11:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-30T12:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-09-30T13:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-01T08:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-01T09:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-01T10:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-01T11:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-01T12:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-01T13:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-02T08:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-02T09:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-02T10:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-02T11:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-02T12:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-02T13:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-03T08:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-03T09:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-03T10:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-03T11:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-03T12:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-03T13:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-06T08:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-06T09:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-06T10:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-06T11:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-06T12:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-06T13:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-07T08:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-07T09:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-07T10:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-07T11:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-07T12:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-07T13:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-08T08:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-08T09:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-08T10:00:00-07:00",
+        "status": "booked",
+        "version": 2,
+        "appointment_id": "appt-1008"
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-08T11:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-08T12:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-08T13:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-09T08:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-09T09:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-09T10:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-09T11:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-09T12:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-09T13:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-10T08:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-10T09:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-10T10:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-10T11:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-10T12:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-10T13:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-14T08:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-14T09:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-14T10:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-14T11:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-14T12:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-14T13:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-15T08:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-15T09:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-15T10:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-15T11:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-15T12:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-15T13:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-16T08:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-16T09:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-16T10:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-16T11:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-16T12:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-16T13:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-17T08:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-17T09:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-17T10:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-17T11:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-17T12:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-17T13:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-10-26T08:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-10-26T09:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-10-26T10:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-10-26T11:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-10-26T12:00:00-07:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-10-26T13:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-10-27T08:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-10-27T09:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-10-27T10:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-10-27T11:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-10-27T12:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-10-27T13:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-10-28T08:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-10-28T09:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-10-28T10:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-10-28T11:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-10-28T12:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-10-28T13:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-10-29T08:00:00-07:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-10-29T09:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-10-29T10:00:00-07:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-10-29T11:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-10-29T12:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-10-29T13:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-10-30T08:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-10-30T09:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-10-30T10:00:00-07:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-10-30T11:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-10-30T12:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-10-30T13:00:00-07:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-02T08:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-02T09:00:00-08:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-02T10:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-02T11:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-02T12:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-02T13:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-03T08:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-03T09:00:00-08:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-03T10:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-03T11:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-03T12:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-03T13:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-04T08:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-04T09:00:00-08:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-04T10:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-04T11:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-04T12:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-04T13:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-05T08:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-05T09:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-05T10:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-05T11:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-05T12:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-05T13:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-06T08:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-06T09:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-06T10:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-06T11:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-06T12:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-06T13:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-09T08:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-09T09:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-09T10:00:00-08:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-09T11:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-09T12:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-09T13:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-10T08:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-10T09:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-10T10:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-10T11:00:00-08:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-10T12:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-10T13:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-12T08:00:00-08:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-12T09:00:00-08:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-12T10:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-12T11:00:00-08:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-12T12:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-12T13:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-13T08:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-13T09:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-13T10:00:00-08:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-13T11:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-13T12:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-13T13:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-16T08:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-16T09:00:00-08:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-16T10:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-16T11:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-16T12:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-16T13:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-17T08:00:00-08:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-17T09:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-17T10:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-17T11:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-17T12:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-17T13:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-18T08:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-18T09:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-18T10:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-18T11:00:00-08:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-18T12:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-18T13:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-19T08:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-19T09:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-19T10:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-19T11:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-19T12:00:00-08:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-19T13:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-20T08:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-20T09:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-20T10:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-20T11:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-20T12:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-20T13:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-23T08:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-23T09:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-23T10:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-23T11:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-23T12:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-23T13:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-24T08:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-24T09:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-24T10:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-24T11:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-24T12:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-24T13:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-25T08:00:00-08:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-25T09:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-25T10:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-25T11:00:00-08:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-25T12:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-25T13:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-27T08:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-27T09:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-27T10:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-27T11:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-27T12:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-27T13:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-30T08:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-30T09:00:00-08:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-30T10:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-30T11:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-30T12:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-11-30T13:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-01T08:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-01T09:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-01T10:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-01T11:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-01T12:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-01T13:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-02T08:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-02T09:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-02T10:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-02T11:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-02T12:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-02T13:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-03T08:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-03T09:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-03T10:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-03T11:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-03T12:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-03T13:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-04T08:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-04T09:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-04T10:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-04T11:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-04T12:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-04T13:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-07T08:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-07T09:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-07T10:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-07T11:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-07T12:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-07T13:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-08T08:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-08T09:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-08T10:00:00-08:00",
+        "status": "booked",
+        "version": 2,
+        "appointment_id": "appt-1208"
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-08T11:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-08T12:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-08T13:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-09T08:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-09T09:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-09T10:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-09T11:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-09T12:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-09T13:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-10T08:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-10T09:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-10T10:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-10T11:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-10T12:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-10T13:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-11T08:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-11T09:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-11T10:00:00-08:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-11T11:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-11T12:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-11T13:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-14T08:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-14T09:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-14T10:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-14T11:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-14T12:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-14T13:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-15T08:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-15T09:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-15T10:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-15T11:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-15T12:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-15T13:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-16T08:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-16T09:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-16T10:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-16T11:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-16T12:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-16T13:00:00-08:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-17T08:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-17T09:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-17T10:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-17T11:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-17T12:00:00-08:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-17T13:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-18T08:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-18T09:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-18T10:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-18T11:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-18T12:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-18T13:00:00-08:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      }
+    ],
+    "appointments": [
+      {
+        "id": "appt-0109",
+        "consulate_id": "de-losangeles",
+        "country": "DE",
+        "slot_at": "2025-01-09T10:00:00-08:00",
+        "status": "cancelled",
+        "version": 2,
+        "created_at": "2024-12-18T22:30:00-08:00",
+        "updated_at": "2025-01-09T06:30:00-08:00",
+        "history": [
+          {
+            "at": "2024-12-18T22:30:00-08:00",
+            "status": "booked",
+            "slot_at": "2025-01-09T10:00:00-08:00",
+            "action": "booked"
+          },
+          {
+            "at": "2025-01-09T06:30:00-08:00",
+            "status": "cancelled",
+            "slot_at": "2025-01-09T10:00:00-08:00",
+            "action": "cancelled_by_consulate"
+          }
+        ],
+        "cancellation": {
+          "by": "consulate",
+          "at": "2025-01-09T06:30:00-08:00",
+          "reason": "Visa application center closed because of the Los Angeles wildfires; please book a new appointment."
+        },
+        "file": null,
+        "file_history": [],
+        "check": null
+      },
+      {
+        "id": "appt-0116",
+        "consulate_id": "de-losangeles",
+        "country": "DE",
+        "slot_at": "2025-01-16T11:00:00-08:00",
+        "status": "held",
+        "version": 2,
+        "created_at": "2025-01-09T18:20:00-08:00",
+        "updated_at": "2025-01-16T11:09:00-08:00",
+        "history": [
+          {
+            "at": "2025-01-09T18:20:00-08:00",
+            "status": "booked",
+            "slot_at": "2025-01-16T11:00:00-08:00",
+            "action": "booked"
+          },
+          {
+            "at": "2025-01-16T11:09:00-08:00",
+            "status": "held",
+            "slot_at": "2025-01-16T11:00:00-08:00",
+            "action": "held"
+          }
+        ],
+        "cancellation": null,
+        "file": {
+          "version": 1,
+          "submitted_at": "2025-01-13T09:40:00-08:00",
+          "documents": {
+            "invitation_letter": {
+              "source": {
+                "app_id": "confdesk",
+                "object_type": "invitation_letter",
+                "object_id": "letter-0911"
+              },
+              "name_on_letter": "WIJAYA Bagus",
+              "issued_on": "2024-12-09"
+            },
+            "travel_signature": {
+              "source": {
+                "app_id": "passage",
+                "object_type": "travel_signature",
+                "object_id": "sig-0001"
+              },
+              "signed_on": "2024-10-29",
+              "valid_until": "2025-10-29"
+            },
+            "accommodation": [
+              {
+                "country": "DE",
+                "check_in": "2025-02-23",
+                "check_out": "2025-02-27",
+                "source": {
+                  "app_id": "hotel",
+                  "object_type": "reservation",
+                  "object_id": "H-3235"
+                }
+              }
+            ],
+            "travel": {
+              "enter_on": "2025-02-23",
+              "leave_on": "2025-02-27"
+            }
+          },
+          "locked_at": "2025-01-16T11:09:00-08:00"
+        },
+        "file_history": [],
+        "check": {
+          "appointment_id": "appt-0116",
+          "held_at": "2025-01-16T11:09:00-08:00",
+          "result": "complete",
+          "missing": []
+        }
+      },
+      {
+        "id": "appt-1008",
+        "consulate_id": "de-losangeles",
+        "country": "DE",
+        "slot_at": "2025-10-08T10:00:00-07:00",
+        "status": "held",
+        "version": 2,
+        "created_at": "2025-09-12T22:15:00-07:00",
+        "updated_at": "2025-10-08T10:10:00-07:00",
+        "history": [
+          {
+            "at": "2025-09-12T22:15:00-07:00",
+            "status": "booked",
+            "slot_at": "2025-10-08T10:00:00-07:00",
+            "action": "booked"
+          },
+          {
+            "at": "2025-10-08T10:10:00-07:00",
+            "status": "held",
+            "slot_at": "2025-10-08T10:00:00-07:00",
+            "action": "held"
+          }
+        ],
+        "cancellation": null,
+        "file": {
+          "version": 1,
+          "submitted_at": "2025-09-30T20:00:00-07:00",
+          "documents": {
+            "invitation_letter": {
+              "source": {
+                "app_id": "confdesk",
+                "object_type": "invitation_letter",
+                "object_id": "letter-0936"
+              },
+              "name_on_letter": "WIJAYA Bagus",
+              "issued_on": "2025-09-10"
+            },
+            "travel_signature": {
+              "source": {
+                "app_id": "passage",
+                "object_type": "travel_signature",
+                "object_id": "sig-0002"
+              },
+              "signed_on": "2025-09-23",
+              "valid_until": "2026-09-23"
+            },
+            "accommodation": [
+              {
+                "country": "DE",
+                "check_in": "2025-11-09",
+                "check_out": "2025-11-13",
+                "source": {
+                  "app_id": "hotel",
+                  "object_type": "reservation",
+                  "object_id": "H-8088"
+                }
+              }
+            ],
+            "travel": {
+              "enter_on": "2025-11-09",
+              "leave_on": "2025-11-13"
+            }
+          },
+          "locked_at": "2025-10-08T10:10:00-07:00"
+        },
+        "file_history": [],
+        "check": {
+          "appointment_id": "appt-1008",
+          "held_at": "2025-10-08T10:10:00-07:00",
+          "result": "complete",
+          "missing": []
+        }
+      },
+      {
+        "id": "appt-1208",
+        "consulate_id": "de-losangeles",
+        "country": "DE",
+        "slot_at": "2026-12-08T10:00:00-08:00",
+        "status": "held",
+        "version": 2,
+        "created_at": "2026-11-02T21:00:00-08:00",
+        "updated_at": "2026-12-08T10:12:00-08:00",
+        "history": [
+          {
+            "at": "2026-11-02T21:00:00-08:00",
+            "status": "booked",
+            "slot_at": "2026-12-08T10:00:00-08:00",
+            "action": "booked"
+          },
+          {
+            "at": "2026-12-08T10:12:00-08:00",
+            "status": "held",
+            "slot_at": "2026-12-08T10:00:00-08:00",
+            "action": "held"
+          }
+        ],
+        "cancellation": null,
+        "file": {
+          "version": 1,
+          "submitted_at": "2026-11-30T20:00:00-08:00",
+          "documents": {
+            "invitation_letter": {
+              "source": {
+                "app_id": "confdesk",
+                "object_type": "invitation_letter",
+                "object_id": "letter-0427"
+              },
+              "name_on_letter": "WIJAYA Bagus",
+              "issued_on": "2026-10-20"
+            },
+            "travel_signature": {
+              "source": {
+                "app_id": "passage",
+                "object_type": "travel_signature",
+                "object_id": "sig-0003"
+              },
+              "signed_on": "2026-11-17",
+              "valid_until": "2027-11-17"
+            },
+            "accommodation": [
+              {
+                "country": "DE",
+                "check_in": "2027-02-21",
+                "check_out": "2027-02-25",
+                "source": {
+                  "app_id": "hotel",
+                  "object_type": "reservation",
+                  "object_id": "H-1765"
+                }
+              }
+            ],
+            "travel": {
+              "enter_on": "2027-02-21",
+              "leave_on": "2027-02-25"
+            }
+          },
+          "locked_at": "2026-12-08T10:12:00-08:00"
+        },
+        "file_history": [],
+        "check": {
+          "appointment_id": "appt-1208",
+          "held_at": "2026-12-08T10:12:00-08:00",
+          "result": "complete",
+          "missing": []
+        }
+      }
+    ],
+    "checks": [
+      {
+        "event_id": "held-de-losangeles-202501161100",
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-01-16T11:00:00-08:00",
+        "held_at": "2025-01-16T11:09:00-08:00",
+        "appointment_id": "appt-0116",
+        "result": "complete",
+        "missing": []
+      },
+      {
+        "event_id": "held-de-losangeles-202510081000",
+        "consulate_id": "de-losangeles",
+        "slot_at": "2025-10-08T10:00:00-07:00",
+        "held_at": "2025-10-08T10:10:00-07:00",
+        "appointment_id": "appt-1008",
+        "result": "complete",
+        "missing": []
+      },
+      {
+        "event_id": "held-de-losangeles-202612081000",
+        "consulate_id": "de-losangeles",
+        "slot_at": "2026-12-08T10:00:00-08:00",
+        "held_at": "2026-12-08T10:12:00-08:00",
+        "appointment_id": "appt-1208",
+        "result": "complete",
+        "missing": []
+      }
+    ],
+    "checklists": [
+      {
+        "category": "business",
+        "title": "Schengen short-stay visa: business or conference visit",
+        "items": [
+          {
+            "item": "application_form",
+            "label": "Completed application form",
+            "description": "The online short-stay visa application, printed and signed, for the country of the main destination.",
+            "checked_by": []
+          },
+          {
+            "item": "passport",
+            "label": "Passport",
+            "description": "Issued within the last 10 years, valid at least 3 months after the planned departure from the Schengen area, with two blank pages. The name in the passport is the name every other document must carry.",
+            "checked_by": []
+          },
+          {
+            "item": "photo",
+            "label": "Biometric photo",
+            "description": "One recent passport-format photo.",
+            "checked_by": []
+          },
+          {
+            "item": "appointment",
+            "label": "Appointment at the competent consulate",
+            "description": "Apply at the consulate of the main destination: the country with the most nights, or on a tie the country entered first.",
+            "checked_by": [
+              "consulate_competent"
+            ]
+          },
+          {
+            "item": "invitation_letter",
+            "label": "Invitation letter",
+            "description": "From the host organisation or conference, in the name printed in the passport, issued by the appointment date.",
+            "checked_by": [
+              "name_matches_passport",
+              "letter_issued_by_appointment"
+            ]
+          },
+          {
+            "item": "travel_signature",
+            "label": "Proof of status to return (I-20 travel signature)",
+            "description": "For F-1 students: the I-20 with a travel signature still valid on the return date.",
+            "checked_by": [
+              "signature_valid_through_return"
+            ]
+          },
+          {
+            "item": "accommodation",
+            "label": "Accommodation for every night",
+            "description": "Hotel reservations or a host's confirmation covering every night of the stay.",
+            "checked_by": [
+              "covers_every_night"
+            ]
+          },
+          {
+            "item": "travel",
+            "label": "Travel itinerary",
+            "description": "Entry and return dates, e.g. a flight reservation.",
+            "checked_by": [
+              "covers_every_night",
+              "signature_valid_through_return"
+            ]
+          },
+          {
+            "item": "travel_insurance",
+            "label": "Travel medical insurance",
+            "description": "Valid in all Schengen states for the whole stay, covering at least EUR 30,000.",
+            "checked_by": []
+          },
+          {
+            "item": "proof_of_funds",
+            "label": "Proof of funds",
+            "description": "Recent bank statements or a sponsor's letter showing the trip is covered.",
+            "checked_by": []
+          }
+        ]
+      },
+      {
+        "category": "tourism",
+        "title": "Schengen short-stay visa: tourism",
+        "items": [
+          {
+            "item": "application_form",
+            "label": "Completed application form",
+            "description": "The online short-stay visa application, printed and signed, for the country of the main destination.",
+            "checked_by": []
+          },
+          {
+            "item": "passport",
+            "label": "Passport",
+            "description": "Issued within the last 10 years, valid at least 3 months after the planned departure from the Schengen area, with two blank pages.",
+            "checked_by": []
+          },
+          {
+            "item": "photo",
+            "label": "Biometric photo",
+            "description": "One recent passport-format photo.",
+            "checked_by": []
+          },
+          {
+            "item": "travel_signature",
+            "label": "Proof of status to return (I-20 travel signature)",
+            "description": "For F-1 students: the I-20 with a travel signature still valid on the return date.",
+            "checked_by": [
+              "signature_valid_through_return"
+            ]
+          },
+          {
+            "item": "accommodation",
+            "label": "Accommodation for every night",
+            "description": "Hotel reservations covering every night of the stay.",
+            "checked_by": [
+              "covers_every_night"
+            ]
+          },
+          {
+            "item": "travel",
+            "label": "Travel itinerary",
+            "description": "Entry and return dates, e.g. a flight reservation.",
+            "checked_by": [
+              "covers_every_night",
+              "signature_valid_through_return"
+            ]
+          },
+          {
+            "item": "travel_insurance",
+            "label": "Travel medical insurance",
+            "description": "Valid in all Schengen states for the whole stay, covering at least EUR 30,000.",
+            "checked_by": []
+          },
+          {
+            "item": "proof_of_funds",
+            "label": "Proof of funds",
+            "description": "Recent bank statements showing the trip is covered.",
+            "checked_by": []
+          }
+        ]
+      }
+    ]
+  },
+  "binding": {
+    "people": [
+      {
+        "person_id": "person-p08",
+        "name": "WIJAYA Bagus"
+      }
+    ],
+    "accounts": [
+      {
+        "app_id": "visaslot",
+        "account_id": "visaslot-p08",
+        "owner_person_id": "person-p08"
+      }
+    ],
+    "objects": {
+      "visaslot": [
+        "de-losangeles",
+        "appt-0109",
+        "appt-0116",
+        "appt-1008",
+        "appt-1208"
+      ]
+    }
+  }
+}

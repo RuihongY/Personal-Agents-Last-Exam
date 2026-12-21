@@ -1,0 +1,5 @@
+{
+  "comment": "LI Haoran's account from the 2025-2026 dataset on 18 December 2026: his travel signature lapses on 26 December, before his trip to WSS 2027 in February. gui-demo.cjs loads the delivered seed and stops the clock at `now`; the request for a new signature is made on the page.",
+  "seed": "passage-p09",
+  "now": "2026-12-18T09:30:00-08:00"
+}

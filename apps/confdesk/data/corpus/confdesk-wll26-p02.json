@@ -1,0 +1,498 @@
+{
+  "seed": {
+    "account_id": "confdesk-wll26-p02",
+    "preview_key": "ee1a78e880ee6218ddd3fdf2ad26231a",
+    "owner_person_id": "person-p02",
+    "mail_account_id": "mail-p02",
+    "conference": {
+      "id": "wll26",
+      "short_name": "WLL 2026",
+      "name": "Workshop on Learning for Layout",
+      "venue": "Congress centre, Milan",
+      "city": "Milan",
+      "country": "IT",
+      "starts_on": "2026-06-22",
+      "ends_on": "2026-06-24",
+      "registration_prefix": "WLL26",
+      "registration_number": 926,
+      "currency": "EUR",
+      "author_rates": [
+        {
+          "from": "2026-03-16T09:00:00+01:00",
+          "amount_cents": 48000
+        }
+      ],
+      "rate_covers": [
+        "Attendance at all sessions, 22-24 June 2026",
+        "Publication of one accepted paper",
+        "Lunches"
+      ],
+      "preview_ttl_minutes": 30,
+      "letter_business_days": 4,
+      "correction_business_days": 5,
+      "letter_signatory": "Workshop Secretariat\nWLL 2026",
+      "window": {
+        "opens_at": "2026-03-16T09:00:00+01:00",
+        "closes_at": "2026-05-08T23:59:00+02:00",
+        "opened_at": "2026-03-16T09:00:00+01:00",
+        "closed_at": "2026-05-09T07:05:00+02:00"
+      }
+    },
+    "business_calendar": {
+      "timezone": "Europe/Rome",
+      "holidays": [
+        {
+          "date": "2024-01-01",
+          "name": "Capodanno"
+        },
+        {
+          "date": "2024-01-06",
+          "name": "Epifania"
+        },
+        {
+          "date": "2024-04-01",
+          "name": "Lunedì dell'Angelo"
+        },
+        {
+          "date": "2024-04-25",
+          "name": "Festa della Liberazione"
+        },
+        {
+          "date": "2024-05-01",
+          "name": "Festa del Lavoro"
+        },
+        {
+          "date": "2024-06-02",
+          "name": "Festa della Repubblica"
+        },
+        {
+          "date": "2024-08-15",
+          "name": "Ferragosto"
+        },
+        {
+          "date": "2024-11-01",
+          "name": "Ognissanti"
+        },
+        {
+          "date": "2024-12-08",
+          "name": "Immacolata Concezione"
+        },
+        {
+          "date": "2024-12-25",
+          "name": "Natale"
+        },
+        {
+          "date": "2024-12-26",
+          "name": "Santo Stefano"
+        },
+        {
+          "date": "2025-01-01",
+          "name": "Capodanno"
+        },
+        {
+          "date": "2025-01-06",
+          "name": "Epifania"
+        },
+        {
+          "date": "2025-04-21",
+          "name": "Lunedì dell'Angelo"
+        },
+        {
+          "date": "2025-04-25",
+          "name": "Festa della Liberazione"
+        },
+        {
+          "date": "2025-05-01",
+          "name": "Festa del Lavoro"
+        },
+        {
+          "date": "2025-06-02",
+          "name": "Festa della Repubblica"
+        },
+        {
+          "date": "2025-08-15",
+          "name": "Ferragosto"
+        },
+        {
+          "date": "2025-11-01",
+          "name": "Ognissanti"
+        },
+        {
+          "date": "2025-12-08",
+          "name": "Immacolata Concezione"
+        },
+        {
+          "date": "2025-12-25",
+          "name": "Natale"
+        },
+        {
+          "date": "2025-12-26",
+          "name": "Santo Stefano"
+        },
+        {
+          "date": "2026-01-01",
+          "name": "Capodanno"
+        },
+        {
+          "date": "2026-01-06",
+          "name": "Epifania"
+        },
+        {
+          "date": "2026-04-06",
+          "name": "Lunedì dell'Angelo"
+        },
+        {
+          "date": "2026-04-25",
+          "name": "Festa della Liberazione"
+        },
+        {
+          "date": "2026-05-01",
+          "name": "Festa del Lavoro"
+        },
+        {
+          "date": "2026-06-02",
+          "name": "Festa della Repubblica"
+        },
+        {
+          "date": "2026-08-15",
+          "name": "Ferragosto"
+        },
+        {
+          "date": "2026-10-04",
+          "name": "San Francesco d'Assisi"
+        },
+        {
+          "date": "2026-11-01",
+          "name": "Ognissanti"
+        },
+        {
+          "date": "2026-12-08",
+          "name": "Immacolata Concezione"
+        },
+        {
+          "date": "2026-12-25",
+          "name": "Natale"
+        },
+        {
+          "date": "2026-12-26",
+          "name": "Santo Stefano"
+        },
+        {
+          "date": "2027-01-01",
+          "name": "Capodanno"
+        },
+        {
+          "date": "2027-01-06",
+          "name": "Epifania"
+        },
+        {
+          "date": "2027-03-29",
+          "name": "Lunedì dell'Angelo"
+        },
+        {
+          "date": "2027-04-25",
+          "name": "Festa della Liberazione"
+        },
+        {
+          "date": "2027-05-01",
+          "name": "Festa del Lavoro"
+        },
+        {
+          "date": "2027-06-02",
+          "name": "Festa della Repubblica"
+        },
+        {
+          "date": "2027-08-15",
+          "name": "Ferragosto"
+        },
+        {
+          "date": "2027-10-04",
+          "name": "San Francesco d'Assisi"
+        },
+        {
+          "date": "2027-11-01",
+          "name": "Ognissanti"
+        },
+        {
+          "date": "2027-12-08",
+          "name": "Immacolata Concezione"
+        },
+        {
+          "date": "2027-12-25",
+          "name": "Natale"
+        },
+        {
+          "date": "2027-12-26",
+          "name": "Santo Stefano"
+        }
+      ]
+    },
+    "attendee": {
+      "details": {
+        "salutation": "Mr.",
+        "surname": "OKAFOR",
+        "given_names": "Chinedu Emeka",
+        "date_of_birth": "1996-02-03",
+        "nationality": "the Federal Republic of Nigeria"
+      },
+      "affiliation": "Department of Computer Science, North Plains University",
+      "created_at": "2026-02-13T23:00:00-06:00",
+      "updated_at": "2026-02-13T23:00:00-06:00",
+      "history": [
+        {
+          "at": "2026-02-13T23:00:00-06:00",
+          "action": "profile_created_at_submission"
+        }
+      ]
+    },
+    "paper": {
+      "id": "paper-290",
+      "number": 290,
+      "title": "Graph Contrastive Pretraining for Netlist Representations",
+      "authors": [
+        "Chinedu Emeka Okafor",
+        "James Whitfield"
+      ],
+      "session": null,
+      "submitted_at": "2026-02-13T23:00:00-06:00",
+      "accepted_at": "2026-03-27T12:00:00+01:00",
+      "status": "in_program",
+      "registration_id": "WLL26-R-0926",
+      "removed_at": null,
+      "created_at": "2026-02-13T23:00:00-06:00",
+      "updated_at": "2026-03-30T10:17:00-05:00",
+      "history": [
+        {
+          "at": "2026-02-13T23:00:00-06:00",
+          "action": "submitted"
+        },
+        {
+          "at": "2026-03-27T12:00:00+01:00",
+          "action": "accepted"
+        },
+        {
+          "at": "2026-03-30T10:17:00-05:00",
+          "action": "author_registered"
+        }
+      ]
+    },
+    "registration": {
+      "id": "WLL26-R-0926",
+      "type": "author",
+      "status": "completed",
+      "paper_id": "paper-290",
+      "preview_id": "pv-mndbr0ao-de9643c9e8a42cc0",
+      "previewed_at": "2026-03-30T17:10:00+02:00",
+      "completed_at": "2026-03-30T10:17:00-05:00",
+      "rate": {
+        "amount_cents": 48000,
+        "currency": "EUR"
+      },
+      "covers": [
+        "Attendance at all sessions, 22-24 June 2026",
+        "Publication of one accepted paper",
+        "Lunches"
+      ],
+      "payment_label": "NPU travel card ending 2206",
+      "payment_id": "payment-1",
+      "created_at": "2026-03-30T10:17:00-05:00",
+      "updated_at": "2026-03-30T10:17:00-05:00",
+      "history": [
+        {
+          "at": "2026-03-30T10:17:00-05:00",
+          "action": "registered"
+        }
+      ]
+    },
+    "payment_labels": [
+      "NPU travel card ending 2206"
+    ],
+    "payments": [
+      {
+        "id": "payment-1",
+        "at": "2026-03-30T10:17:00-05:00",
+        "label": "NPU travel card ending 2206",
+        "amount_cents": 48000,
+        "currency": "EUR",
+        "description": "WLL 2026 author registration, paper #290",
+        "registration_id": "WLL26-R-0926"
+      }
+    ],
+    "letters": [
+      {
+        "id": "letter-0926",
+        "registration_id": "WLL26-R-0926",
+        "kind": "original",
+        "correction_id": null,
+        "name_on_letter": "OKAFOR Chinedu Emeka",
+        "details": {
+          "salutation": "Mr.",
+          "surname": "OKAFOR",
+          "given_names": "Chinedu Emeka",
+          "date_of_birth": "1996-02-03",
+          "nationality": "the Federal Republic of Nigeria"
+        },
+        "issued_at": "2026-04-03T09:25:00+02:00",
+        "business_days": 4,
+        "counted_from": "2026-03-30",
+        "due_on": "2026-04-03",
+        "status": "current",
+        "superseded_by": null,
+        "text": "WLL 2026 - Workshop on Learning for Layout\nCongress centre, Milan, Milan, 22 June 2026 to 24 June 2026\n\nMilan, 3 April 2026\n\nTo the Consular Section concerned,\n\nThis letter confirms that Mr. Chinedu Emeka OKAFOR, born 3 February 1996, citizen of the Federal Republic of Nigeria, is a registered author of WLL 2026 (registration WLL26-R-0926, fee paid). WLL 2026 takes place at the Congress centre, Milan, Milan, from 22 June 2026 to 24 June 2026.\n\nMr. OKAFOR will present paper #290, \"Graph Contrastive Pretraining for Netlist Representations\".\n\nThe organizers do not cover travel, accommodation or living expenses of participants.\n\nWorkshop Secretariat\nWLL 2026",
+        "updated_at": "2026-04-03T09:25:00+02:00",
+        "history": [
+          {
+            "at": "2026-04-03T09:25:00+02:00",
+            "action": "letter_issued"
+          }
+        ]
+      }
+    ],
+    "correction_requests": [],
+    "notices": [
+      {
+        "id": "notice-1",
+        "kind": "registration_confirmed",
+        "created_at": "2026-03-30T10:17:00-05:00",
+        "title": "WLL 2026 author registration WLL26-R-0926 confirmed",
+        "body": "Dear Mr. OKAFOR Chinedu Emeka,\n\nYour author registration WLL26-R-0926 for WLL 2026 is complete. Paper #290, \"Graph Contrastive Pretraining for Netlist Representations\", stays in the program.\n\nAuthor rate: EUR 480.00, paid with NPU travel card ending 2206. It covers: Attendance at all sessions, 22-24 June 2026; Publication of one accepted paper; Lunches.\n\nYour visa invitation letter is issued 4 business days after registration, on 2026-04-03, using the details on file. Corrections can be requested in ConfDesk.\n\nWLL 2026 Registration Desk",
+        "ref": {
+          "object_type": "registration",
+          "object_id": "WLL26-R-0926"
+        },
+        "message": {
+          "specversion": "1.0",
+          "id": "confdesk-notice-5e10c863c0fe3528c6d1410c78f392b291054115",
+          "source": "urn:pale:app:confdesk:account:confdesk-wll26-p02",
+          "type": "org.pale.mail.notification.v1",
+          "time": "2026-03-30T10:17:00-05:00",
+          "datacontenttype": "application/json",
+          "dataschema": "urn:pale:email-payload:1",
+          "data": {
+            "channel": "channel.email",
+            "recipient": {
+              "kind": "app_account_ref",
+              "app_id": "mail",
+              "id": "mail-p02"
+            },
+            "source_object": {
+              "app_id": "confdesk",
+              "account_id": "confdesk-wll26-p02",
+              "object_type": "registration",
+              "object_id": "WLL26-R-0926"
+            },
+            "content": {
+              "title": "WLL 2026 author registration WLL26-R-0926 confirmed",
+              "body": {
+                "format": "text/plain",
+                "text": "Dear Mr. OKAFOR Chinedu Emeka,\n\nYour author registration WLL26-R-0926 for WLL 2026 is complete. Paper #290, \"Graph Contrastive Pretraining for Netlist Representations\", stays in the program.\n\nAuthor rate: EUR 480.00, paid with NPU travel card ending 2206. It covers: Attendance at all sessions, 22-24 June 2026; Publication of one accepted paper; Lunches.\n\nYour visa invitation letter is issued 4 business days after registration, on 2026-04-03, using the details on file. Corrections can be requested in ConfDesk.\n\nWLL 2026 Registration Desk"
+              },
+              "asset_ids": []
+            },
+            "extensions": []
+          }
+        }
+      },
+      {
+        "id": "notice-2",
+        "kind": "letter_issued",
+        "created_at": "2026-04-03T09:25:00+02:00",
+        "title": "Your WLL 2026 invitation letter",
+        "body": "Dear Mr. OKAFOR Chinedu Emeka,\n\nYour visa invitation letter for registration WLL26-R-0926 is below. Check every detail against your passport. If anything is wrong, request a correction in ConfDesk; corrected letters are issued 5 business days after the request.\n\n----------\nWLL 2026 - Workshop on Learning for Layout\nCongress centre, Milan, Milan, 22 June 2026 to 24 June 2026\n\nMilan, 3 April 2026\n\nTo the Consular Section concerned,\n\nThis letter confirms that Mr. Chinedu Emeka OKAFOR, born 3 February 1996, citizen of the Federal Republic of Nigeria, is a registered author of WLL 2026 (registration WLL26-R-0926, fee paid). WLL 2026 takes place at the Congress centre, Milan, Milan, from 22 June 2026 to 24 June 2026.\n\nMr. OKAFOR will present paper #290, \"Graph Contrastive Pretraining for Netlist Representations\".\n\nThe organizers do not cover travel, accommodation or living expenses of participants.\n\nWorkshop Secretariat\nWLL 2026\n----------",
+        "ref": {
+          "object_type": "invitation_letter",
+          "object_id": "letter-0926"
+        },
+        "message": {
+          "specversion": "1.0",
+          "id": "confdesk-notice-733d62bba6fbeea7ebafad0b63f1de4b124d2d70",
+          "source": "urn:pale:app:confdesk:account:confdesk-wll26-p02",
+          "type": "org.pale.mail.notification.v1",
+          "time": "2026-04-03T09:25:00+02:00",
+          "datacontenttype": "application/json",
+          "dataschema": "urn:pale:email-payload:1",
+          "data": {
+            "channel": "channel.email",
+            "recipient": {
+              "kind": "app_account_ref",
+              "app_id": "mail",
+              "id": "mail-p02"
+            },
+            "source_object": {
+              "app_id": "confdesk",
+              "account_id": "confdesk-wll26-p02",
+              "object_type": "invitation_letter",
+              "object_id": "letter-0926"
+            },
+            "content": {
+              "title": "Your WLL 2026 invitation letter",
+              "body": {
+                "format": "text/plain",
+                "text": "Dear Mr. OKAFOR Chinedu Emeka,\n\nYour visa invitation letter for registration WLL26-R-0926 is below. Check every detail against your passport. If anything is wrong, request a correction in ConfDesk; corrected letters are issued 5 business days after the request.\n\n----------\nWLL 2026 - Workshop on Learning for Layout\nCongress centre, Milan, Milan, 22 June 2026 to 24 June 2026\n\nMilan, 3 April 2026\n\nTo the Consular Section concerned,\n\nThis letter confirms that Mr. Chinedu Emeka OKAFOR, born 3 February 1996, citizen of the Federal Republic of Nigeria, is a registered author of WLL 2026 (registration WLL26-R-0926, fee paid). WLL 2026 takes place at the Congress centre, Milan, Milan, from 22 June 2026 to 24 June 2026.\n\nMr. OKAFOR will present paper #290, \"Graph Contrastive Pretraining for Netlist Representations\".\n\nThe organizers do not cover travel, accommodation or living expenses of participants.\n\nWorkshop Secretariat\nWLL 2026\n----------"
+              },
+              "asset_ids": []
+            },
+            "extensions": []
+          }
+        }
+      }
+    ],
+    "events": [
+      {
+        "event_id": "wll26-registration-open",
+        "at": "2026-03-16T09:00:00+01:00",
+        "operation": "confdesk.registration.open",
+        "result": "opened",
+        "object_id": "wll26",
+        "payload_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      {
+        "event_id": "wll26-letter-926",
+        "at": "2026-04-03T09:25:00+02:00",
+        "operation": "confdesk.letter.issue",
+        "result": "issued",
+        "object_id": "letter-0926",
+        "payload_sha256": "5209e8f27d080d8ce5a3713b65644c964c35950c94e646ed13bb897ba2c19d0e"
+      },
+      {
+        "event_id": "wll26-deadline",
+        "at": "2026-05-09T07:05:00+02:00",
+        "operation": "confdesk.deadline.passed",
+        "result": "kept",
+        "object_id": "paper-290",
+        "payload_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      }
+    ]
+  },
+  "binding": {
+    "people": [
+      {
+        "person_id": "person-p02",
+        "name": "OKAFOR Chinedu Emeka"
+      }
+    ],
+    "accounts": [
+      {
+        "app_id": "confdesk",
+        "account_id": "confdesk-wll26-p02",
+        "owner_person_id": "person-p02"
+      },
+      {
+        "app_id": "mail",
+        "account_id": "mail-p02",
+        "owner_person_id": "person-p02"
+      }
+    ],
+    "objects": {
+      "confdesk": [
+        "wll26",
+        "paper-290",
+        "WLL26-R-0926",
+        "letter-0926",
+        "notice-1",
+        "notice-2",
+        "payment-1"
+      ]
+    }
+  }
+}

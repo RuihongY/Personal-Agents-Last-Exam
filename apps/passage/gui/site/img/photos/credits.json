@@ -1,0 +1,66 @@
+[
+ {
+  "file": "img/photos/banner-campus.jpg",
+  "used_for": "Home banner",
+  "shows": "A student walking across a university campus in autumn",
+  "title": "Student Walking on the University of Oregon Campus (26811370679).jpg",
+  "author": "Rick Obst",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Student_Walking_on_the_University_of_Oregon_Campus_(26811370679).jpg",
+  "original_sha1": "c43e4e1fc85e53de322fbe171f2490ca123ec727",
+  "original_size": [
+   4752,
+   2660
+  ],
+  "changes": "Cropped and resized to 1920 x 760."
+ },
+ {
+  "file": "img/photos/card-travel.jpg",
+  "used_for": "Travel Signature Request card",
+  "shows": "An airport departure hall",
+  "title": "Heathrow Airport, Terminal 5, departure hall - geograph.org.uk - 2191951.jpg",
+  "author": "Christopher Hilton",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Heathrow_Airport,_Terminal_5,_departure_hall_-_geograph.org.uk_-_2191951.jpg",
+  "original_sha1": "768812493d4089b2c413571383d50c6109c39b14",
+  "original_size": [
+   1024,
+   681
+  ],
+  "changes": "Cropped and resized to 720 x 480."
+ },
+ {
+  "file": "img/photos/card-requests.jpg",
+  "used_for": "My Requests card",
+  "shows": "Desks in a university study area",
+  "title": "Study Areas on 3rd Floor at the HCC.jpg",
+  "author": "D00264450 (Wikimedia Commons user)",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Study_Areas_on_3rd_Floor_at_the_HCC.jpg",
+  "original_sha1": "43c16dc40bf6ad90d53d71f0a3cd18454ae80403",
+  "original_size": [
+   6016,
+   4016
+  ],
+  "changes": "Cropped and resized to 720 x 480."
+ },
+ {
+  "file": "img/photos/card-i20.jpg",
+  "used_for": "My I-20 card",
+  "shows": "A fountain pen on a handwritten page",
+  "title": "Stipula fountain pen.jpg",
+  "author": "Antonio Litterio; derivative work by InverseHypercube",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Stipula_fountain_pen.jpg",
+  "original_sha1": "1d52a40f88bb2c2ccd067abded9ca5879b51696c",
+  "original_size": [
+   3072,
+   2050
+  ],
+  "changes": "Cropped and resized to 720 x 480."
+ }
+]

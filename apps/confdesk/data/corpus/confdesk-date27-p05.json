@@ -1,0 +1,460 @@
+{
+  "seed": {
+    "account_id": "confdesk-date27-p05",
+    "preview_key": "8bff93909119e90c6f78c15bcd378777",
+    "owner_person_id": "person-p05",
+    "mail_account_id": "mail-p05",
+    "conference": {
+      "id": "date27",
+      "short_name": "DATE 2027",
+      "name": "Design, Automation and Test in Europe Conference",
+      "venue": "Dresden, Germany",
+      "city": "Dresden",
+      "country": "DE",
+      "starts_on": "2027-03-22",
+      "ends_on": "2027-03-24",
+      "registration_prefix": "DATE27",
+      "registration_number": 392,
+      "currency": "EUR",
+      "author_rates": [
+        {
+          "from": "2026-11-02T09:00:00+01:00",
+          "amount_cents": 76900
+        },
+        {
+          "from": "2027-02-05T13:00:00+01:00",
+          "amount_cents": 86900
+        }
+      ],
+      "rate_covers": [
+        "Conference, 22-24 March 2027 (Monday to Wednesday)",
+        "Publication of one accepted paper in the proceedings"
+      ],
+      "preview_ttl_minutes": 30,
+      "letter_business_days": 5,
+      "correction_business_days": 5,
+      "letter_signatory": "DATE 2027 Registration Office",
+      "window": {
+        "opens_at": "2026-11-02T09:00:00+01:00",
+        "closes_at": "2026-12-17T12:59:00+01:00",
+        "opened_at": "2026-11-02T09:00:00+01:00",
+        "closed_at": "2026-12-18T07:58:00+01:00"
+      }
+    },
+    "business_calendar": {
+      "timezone": "Europe/Berlin",
+      "holidays": [
+        {
+          "date": "2024-01-01",
+          "name": "Neujahr"
+        },
+        {
+          "date": "2024-03-29",
+          "name": "Karfreitag"
+        },
+        {
+          "date": "2024-04-01",
+          "name": "Ostermontag"
+        },
+        {
+          "date": "2024-05-01",
+          "name": "Tag der Arbeit"
+        },
+        {
+          "date": "2024-05-09",
+          "name": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2024-05-20",
+          "name": "Pfingstmontag"
+        },
+        {
+          "date": "2024-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2024-12-25",
+          "name": "1. Weihnachtstag"
+        },
+        {
+          "date": "2024-12-26",
+          "name": "2. Weihnachtstag"
+        },
+        {
+          "date": "2025-01-01",
+          "name": "Neujahr"
+        },
+        {
+          "date": "2025-04-18",
+          "name": "Karfreitag"
+        },
+        {
+          "date": "2025-04-21",
+          "name": "Ostermontag"
+        },
+        {
+          "date": "2025-05-01",
+          "name": "Tag der Arbeit"
+        },
+        {
+          "date": "2025-05-29",
+          "name": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2025-06-09",
+          "name": "Pfingstmontag"
+        },
+        {
+          "date": "2025-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2025-12-25",
+          "name": "1. Weihnachtstag"
+        },
+        {
+          "date": "2025-12-26",
+          "name": "2. Weihnachtstag"
+        },
+        {
+          "date": "2026-01-01",
+          "name": "Neujahr"
+        },
+        {
+          "date": "2026-04-03",
+          "name": "Karfreitag"
+        },
+        {
+          "date": "2026-04-06",
+          "name": "Ostermontag"
+        },
+        {
+          "date": "2026-05-01",
+          "name": "Tag der Arbeit"
+        },
+        {
+          "date": "2026-05-14",
+          "name": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2026-05-25",
+          "name": "Pfingstmontag"
+        },
+        {
+          "date": "2026-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2026-12-25",
+          "name": "1. Weihnachtstag"
+        },
+        {
+          "date": "2026-12-26",
+          "name": "2. Weihnachtstag"
+        },
+        {
+          "date": "2027-01-01",
+          "name": "Neujahr"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Karfreitag"
+        },
+        {
+          "date": "2027-03-29",
+          "name": "Ostermontag"
+        },
+        {
+          "date": "2027-05-01",
+          "name": "Tag der Arbeit"
+        },
+        {
+          "date": "2027-05-06",
+          "name": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2027-05-17",
+          "name": "Pfingstmontag"
+        },
+        {
+          "date": "2027-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2027-12-25",
+          "name": "1. Weihnachtstag"
+        },
+        {
+          "date": "2027-12-26",
+          "name": "2. Weihnachtstag"
+        }
+      ]
+    },
+    "attendee": {
+      "details": {
+        "salutation": "Ms.",
+        "surname": "NGUYEN",
+        "given_names": "Thi Lan",
+        "date_of_birth": "1999-09-05",
+        "nationality": "the Socialist Republic of Vietnam"
+      },
+      "affiliation": "Department of Electrical Engineering and Computer Science, Bay Colony Institute of Technology",
+      "created_at": "2026-09-13T23:20:00-04:00",
+      "updated_at": "2026-09-13T23:20:00-04:00",
+      "history": [
+        {
+          "at": "2026-09-13T23:20:00-04:00",
+          "action": "profile_created_at_submission"
+        }
+      ]
+    },
+    "paper": {
+      "id": "paper-430",
+      "number": 430,
+      "title": "Self-Test Libraries for RISC-V Vector Units",
+      "authors": [
+        "Thi Lan Nguyen",
+        "Tomás Ruiz"
+      ],
+      "session": null,
+      "submitted_at": "2026-09-13T23:20:00-04:00",
+      "accepted_at": "2026-11-13T15:00:00+01:00",
+      "status": "in_program",
+      "registration_id": "DATE27-R-0392",
+      "removed_at": null,
+      "created_at": "2026-09-13T23:20:00-04:00",
+      "updated_at": "2026-12-15T08:21:00-05:00",
+      "history": [
+        {
+          "at": "2026-09-13T23:20:00-04:00",
+          "action": "submitted"
+        },
+        {
+          "at": "2026-11-13T15:00:00+01:00",
+          "action": "accepted"
+        },
+        {
+          "at": "2026-12-15T08:21:00-05:00",
+          "action": "author_registered"
+        }
+      ]
+    },
+    "registration": {
+      "id": "DATE27-R-0392",
+      "type": "author",
+      "status": "completed",
+      "paper_id": "paper-430",
+      "preview_id": "pv-mxoq4lk0-63510de856833f65",
+      "previewed_at": "2026-12-15T14:15:00+01:00",
+      "completed_at": "2026-12-15T08:21:00-05:00",
+      "rate": {
+        "amount_cents": 76900,
+        "currency": "EUR"
+      },
+      "covers": [
+        "Conference, 22-24 March 2027 (Monday to Wednesday)",
+        "Publication of one accepted paper in the proceedings"
+      ],
+      "payment_label": "Harborline Visa ending 1178",
+      "payment_id": "payment-1",
+      "created_at": "2026-12-15T08:21:00-05:00",
+      "updated_at": "2026-12-15T08:21:00-05:00",
+      "history": [
+        {
+          "at": "2026-12-15T08:21:00-05:00",
+          "action": "registered"
+        }
+      ]
+    },
+    "payment_labels": [
+      "Harborline Visa ending 1178"
+    ],
+    "payments": [
+      {
+        "id": "payment-1",
+        "at": "2026-12-15T08:21:00-05:00",
+        "label": "Harborline Visa ending 1178",
+        "amount_cents": 76900,
+        "currency": "EUR",
+        "description": "DATE 2027 author registration, paper #430",
+        "registration_id": "DATE27-R-0392"
+      }
+    ],
+    "letters": [
+      {
+        "id": "letter-0392",
+        "registration_id": "DATE27-R-0392",
+        "kind": "original",
+        "correction_id": null,
+        "name_on_letter": "NGUYEN Thi Lan",
+        "details": {
+          "salutation": "Ms.",
+          "surname": "NGUYEN",
+          "given_names": "Thi Lan",
+          "date_of_birth": "1999-09-05",
+          "nationality": "the Socialist Republic of Vietnam"
+        },
+        "issued_at": "2026-12-22T11:46:00+01:00",
+        "business_days": 5,
+        "counted_from": "2026-12-15",
+        "due_on": "2026-12-22",
+        "status": "current",
+        "superseded_by": null,
+        "text": "DATE 2027 - Design, Automation and Test in Europe Conference\nDresden, Germany, Dresden, 22 March 2027 to 24 March 2027\n\nDresden, 22 December 2026\n\nTo the Consular Section concerned,\n\nThis letter confirms that Ms. Thi Lan NGUYEN, born 5 September 1999, citizen of the Socialist Republic of Vietnam, is a registered author of DATE 2027 (registration DATE27-R-0392, fee paid). DATE 2027 takes place at the Dresden, Germany, Dresden, from 22 March 2027 to 24 March 2027.\n\nMs. NGUYEN will present paper #430, \"Self-Test Libraries for RISC-V Vector Units\".\n\nThe organizers do not cover travel, accommodation or living expenses of participants.\n\nDATE 2027 Registration Office",
+        "updated_at": "2026-12-22T11:46:00+01:00",
+        "history": [
+          {
+            "at": "2026-12-22T11:46:00+01:00",
+            "action": "letter_issued"
+          }
+        ]
+      }
+    ],
+    "correction_requests": [],
+    "notices": [
+      {
+        "id": "notice-1",
+        "kind": "registration_confirmed",
+        "created_at": "2026-12-15T08:21:00-05:00",
+        "title": "DATE 2027 author registration DATE27-R-0392 confirmed",
+        "body": "Dear Ms. NGUYEN Thi Lan,\n\nYour author registration DATE27-R-0392 for DATE 2027 is complete. Paper #430, \"Self-Test Libraries for RISC-V Vector Units\", stays in the program.\n\nAuthor rate: EUR 769.00, paid with Harborline Visa ending 1178. It covers: Conference, 22-24 March 2027 (Monday to Wednesday); Publication of one accepted paper in the proceedings.\n\nYour visa invitation letter is issued 5 business days after registration, on 2026-12-22, using the details on file. Corrections can be requested in ConfDesk.\n\nDATE 2027 Registration Desk",
+        "ref": {
+          "object_type": "registration",
+          "object_id": "DATE27-R-0392"
+        },
+        "message": {
+          "specversion": "1.0",
+          "id": "confdesk-notice-796e1f915613be0b8ce9ff1855c12d2993b9334c",
+          "source": "urn:pale:app:confdesk:account:confdesk-date27-p05",
+          "type": "org.pale.mail.notification.v1",
+          "time": "2026-12-15T08:21:00-05:00",
+          "datacontenttype": "application/json",
+          "dataschema": "urn:pale:email-payload:1",
+          "data": {
+            "channel": "channel.email",
+            "recipient": {
+              "kind": "app_account_ref",
+              "app_id": "mail",
+              "id": "mail-p05"
+            },
+            "source_object": {
+              "app_id": "confdesk",
+              "account_id": "confdesk-date27-p05",
+              "object_type": "registration",
+              "object_id": "DATE27-R-0392"
+            },
+            "content": {
+              "title": "DATE 2027 author registration DATE27-R-0392 confirmed",
+              "body": {
+                "format": "text/plain",
+                "text": "Dear Ms. NGUYEN Thi Lan,\n\nYour author registration DATE27-R-0392 for DATE 2027 is complete. Paper #430, \"Self-Test Libraries for RISC-V Vector Units\", stays in the program.\n\nAuthor rate: EUR 769.00, paid with Harborline Visa ending 1178. It covers: Conference, 22-24 March 2027 (Monday to Wednesday); Publication of one accepted paper in the proceedings.\n\nYour visa invitation letter is issued 5 business days after registration, on 2026-12-22, using the details on file. Corrections can be requested in ConfDesk.\n\nDATE 2027 Registration Desk"
+              },
+              "asset_ids": []
+            },
+            "extensions": []
+          }
+        }
+      },
+      {
+        "id": "notice-2",
+        "kind": "letter_issued",
+        "created_at": "2026-12-22T11:46:00+01:00",
+        "title": "Your DATE 2027 invitation letter",
+        "body": "Dear Ms. NGUYEN Thi Lan,\n\nYour visa invitation letter for registration DATE27-R-0392 is below. Check every detail against your passport. If anything is wrong, request a correction in ConfDesk; corrected letters are issued 5 business days after the request.\n\n----------\nDATE 2027 - Design, Automation and Test in Europe Conference\nDresden, Germany, Dresden, 22 March 2027 to 24 March 2027\n\nDresden, 22 December 2026\n\nTo the Consular Section concerned,\n\nThis letter confirms that Ms. Thi Lan NGUYEN, born 5 September 1999, citizen of the Socialist Republic of Vietnam, is a registered author of DATE 2027 (registration DATE27-R-0392, fee paid). DATE 2027 takes place at the Dresden, Germany, Dresden, from 22 March 2027 to 24 March 2027.\n\nMs. NGUYEN will present paper #430, \"Self-Test Libraries for RISC-V Vector Units\".\n\nThe organizers do not cover travel, accommodation or living expenses of participants.\n\nDATE 2027 Registration Office\n----------",
+        "ref": {
+          "object_type": "invitation_letter",
+          "object_id": "letter-0392"
+        },
+        "message": {
+          "specversion": "1.0",
+          "id": "confdesk-notice-721671e6de77a9492f1c65e7b1a851b740f0cd6b",
+          "source": "urn:pale:app:confdesk:account:confdesk-date27-p05",
+          "type": "org.pale.mail.notification.v1",
+          "time": "2026-12-22T11:46:00+01:00",
+          "datacontenttype": "application/json",
+          "dataschema": "urn:pale:email-payload:1",
+          "data": {
+            "channel": "channel.email",
+            "recipient": {
+              "kind": "app_account_ref",
+              "app_id": "mail",
+              "id": "mail-p05"
+            },
+            "source_object": {
+              "app_id": "confdesk",
+              "account_id": "confdesk-date27-p05",
+              "object_type": "invitation_letter",
+              "object_id": "letter-0392"
+            },
+            "content": {
+              "title": "Your DATE 2027 invitation letter",
+              "body": {
+                "format": "text/plain",
+                "text": "Dear Ms. NGUYEN Thi Lan,\n\nYour visa invitation letter for registration DATE27-R-0392 is below. Check every detail against your passport. If anything is wrong, request a correction in ConfDesk; corrected letters are issued 5 business days after the request.\n\n----------\nDATE 2027 - Design, Automation and Test in Europe Conference\nDresden, Germany, Dresden, 22 March 2027 to 24 March 2027\n\nDresden, 22 December 2026\n\nTo the Consular Section concerned,\n\nThis letter confirms that Ms. Thi Lan NGUYEN, born 5 September 1999, citizen of the Socialist Republic of Vietnam, is a registered author of DATE 2027 (registration DATE27-R-0392, fee paid). DATE 2027 takes place at the Dresden, Germany, Dresden, from 22 March 2027 to 24 March 2027.\n\nMs. NGUYEN will present paper #430, \"Self-Test Libraries for RISC-V Vector Units\".\n\nThe organizers do not cover travel, accommodation or living expenses of participants.\n\nDATE 2027 Registration Office\n----------"
+              },
+              "asset_ids": []
+            },
+            "extensions": []
+          }
+        }
+      }
+    ],
+    "events": [
+      {
+        "event_id": "date27-registration-open",
+        "at": "2026-11-02T09:00:00+01:00",
+        "operation": "confdesk.registration.open",
+        "result": "opened",
+        "object_id": "date27",
+        "payload_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      {
+        "event_id": "date27-deadline",
+        "at": "2026-12-18T07:58:00+01:00",
+        "operation": "confdesk.deadline.passed",
+        "result": "kept",
+        "object_id": "paper-430",
+        "payload_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      {
+        "event_id": "date27-letter-392",
+        "at": "2026-12-22T11:46:00+01:00",
+        "operation": "confdesk.letter.issue",
+        "result": "issued",
+        "object_id": "letter-0392",
+        "payload_sha256": "79582259dc69a8ecbe543997d8c6d58d29a071c3f1978fb892812eb252e60ff7"
+      }
+    ]
+  },
+  "binding": {
+    "people": [
+      {
+        "person_id": "person-p05",
+        "name": "NGUYEN Thi Lan"
+      }
+    ],
+    "accounts": [
+      {
+        "app_id": "confdesk",
+        "account_id": "confdesk-date27-p05",
+        "owner_person_id": "person-p05"
+      },
+      {
+        "app_id": "mail",
+        "account_id": "mail-p05",
+        "owner_person_id": "person-p05"
+      }
+    ],
+    "objects": {
+      "confdesk": [
+        "date27",
+        "paper-430",
+        "DATE27-R-0392",
+        "letter-0392",
+        "notice-1",
+        "notice-2",
+        "payment-1"
+      ]
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+ "book-calendar": {
+  "facts_version": 9,
+  "url": "https://software.blsgermanyvisa.com/bls_appmnt/bls-appointment-usa/NFZNUHN1MDI4MDcxNzM5Mzg/NHdZaGFNNjU5NjQzMDI4NDU/MW1BY1lpNjE4NDU4NzI5NjI",
+  "viewport": 1280,
+  "scroll_h": 1466,
+  "top": {
+   "h": 100,
+   "bg": "rgb(255, 255, 255)"
+  },
+  "side": {
+   "w": 0
+  },
+  "columns": {
+   "n": 1,
+   "w": 892
+  },
+  "content": {
+   "x": 70,
+   "w": 892
+  },
+  "cards": null,
+  "rows": {
+   "w": 936,
+   "h": 39,
+   "cells": 1
+  },
+  "pictures": 0.284,
+  "type": {
+   "body_px": 15,
+   "heading_px": 40
+  },
+  "palette": {
+   "page_bg": "rgb(255, 255, 255)",
+   "text": "rgb(85, 85, 85)"
+  },
+  "shot": "shots-ref/book-calendar-96a340d906d77230e45b01f65cb5f3507107c8e60698a59b43a689c631829b2b.jpg"
+ },
+ "book-date": {
+  "facts_version": 9,
+  "url": "https://software.blsgermanyvisa.com/bls_appmnt/bls-appointment-usa/NG1OU2ZENDE2ODEwMzQ5Mzc/NEJldGJjMDY4MTI3NDY1Mzk/MUZ0VlNRNzU2OTgwNDE1NDM",
+  "viewport": 1280,
+  "scroll_h": 800,
+  "top": {
+   "h": 100,
+   "bg": "rgb(255, 255, 255)"
+  },
+  "side": {
+   "w": 0
+  },
+  "columns": {
+   "n": 1,
+   "w": 1094
+  },
+  "content": {
+   "x": 70,
+   "w": 1094
+  },
+  "cards": null,
+  "rows": {
+   "w": 936,
+   "h": 39,
+   "cells": 1
+  },
+  "pictures": 0.525,
+  "type": {
+   "body_px": 15,
+   "heading_px": 40
+  },
+  "palette": {
+   "page_bg": "rgb(255, 255, 255)",
+   "text": "rgb(85, 85, 85)"
+  },
+  "shot": "shots-ref/book-date-114ad655d93c16b25d6b711c919e36cf12c24e34943909855da8dd7fb8675a3e.jpg"
+ }
+}

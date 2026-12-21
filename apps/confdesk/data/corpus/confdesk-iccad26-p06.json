@@ -1,0 +1,408 @@
+{
+  "seed": {
+    "account_id": "confdesk-iccad26-p06",
+    "preview_key": "6ceebea203e51c71f502cb77d5883e2b",
+    "owner_person_id": "person-p06",
+    "mail_account_id": "mail-p06",
+    "conference": {
+      "id": "iccad26",
+      "short_name": "ICCAD 2026",
+      "name": "IEEE/ACM International Conference on Computer-Aided Design",
+      "venue": "San Jose Marriott",
+      "city": "San Jose",
+      "country": "US",
+      "starts_on": "2026-11-08",
+      "ends_on": "2026-11-12",
+      "registration_prefix": "ICCAD26",
+      "registration_number": 582,
+      "currency": "USD",
+      "author_rates": [
+        {
+          "from": "2026-06-01T00:00:00-07:00",
+          "amount_cents": 95000
+        }
+      ],
+      "rate_covers": [
+        "Main conference, 8-12 November 2026",
+        "Workshops",
+        "Publication of one accepted paper (six pages plus one page of references)"
+      ],
+      "preview_ttl_minutes": 30,
+      "letter_business_days": 5,
+      "correction_business_days": 5,
+      "letter_signatory": "ICCAD 2026 Registration",
+      "window": {
+        "opens_at": "2026-06-01T00:00:00-07:00",
+        "closes_at": "2026-09-04T23:59:00-07:00",
+        "opened_at": "2026-06-01T00:00:00-07:00",
+        "closed_at": "2026-09-05T07:43:00-07:00"
+      }
+    },
+    "business_calendar": {
+      "timezone": "America/Los_Angeles",
+      "holidays": [
+        {
+          "date": "2024-01-01",
+          "name": "New Year's Day"
+        },
+        {
+          "date": "2024-01-15",
+          "name": "Birthday of Martin Luther King, Jr."
+        },
+        {
+          "date": "2024-02-19",
+          "name": "Washington's Birthday"
+        },
+        {
+          "date": "2024-05-27",
+          "name": "Memorial Day"
+        },
+        {
+          "date": "2024-06-19",
+          "name": "Juneteenth National Independence Day"
+        },
+        {
+          "date": "2024-07-04",
+          "name": "Independence Day"
+        },
+        {
+          "date": "2024-09-02",
+          "name": "Labor Day"
+        },
+        {
+          "date": "2024-10-14",
+          "name": "Columbus Day"
+        },
+        {
+          "date": "2024-11-11",
+          "name": "Veterans Day"
+        },
+        {
+          "date": "2024-11-28",
+          "name": "Thanksgiving Day"
+        },
+        {
+          "date": "2024-12-25",
+          "name": "Christmas Day"
+        },
+        {
+          "date": "2025-01-01",
+          "name": "New Year's Day"
+        },
+        {
+          "date": "2025-01-20",
+          "name": "Birthday of Martin Luther King, Jr."
+        },
+        {
+          "date": "2025-02-17",
+          "name": "Washington's Birthday"
+        },
+        {
+          "date": "2025-05-26",
+          "name": "Memorial Day"
+        },
+        {
+          "date": "2025-06-19",
+          "name": "Juneteenth National Independence Day"
+        },
+        {
+          "date": "2025-07-04",
+          "name": "Independence Day"
+        },
+        {
+          "date": "2025-09-01",
+          "name": "Labor Day"
+        },
+        {
+          "date": "2025-10-13",
+          "name": "Columbus Day"
+        },
+        {
+          "date": "2025-11-11",
+          "name": "Veterans Day"
+        },
+        {
+          "date": "2025-11-27",
+          "name": "Thanksgiving Day"
+        },
+        {
+          "date": "2025-12-25",
+          "name": "Christmas Day"
+        },
+        {
+          "date": "2026-01-01",
+          "name": "New Year's Day"
+        },
+        {
+          "date": "2026-01-19",
+          "name": "Birthday of Martin Luther King, Jr."
+        },
+        {
+          "date": "2026-02-16",
+          "name": "Washington's Birthday"
+        },
+        {
+          "date": "2026-05-25",
+          "name": "Memorial Day"
+        },
+        {
+          "date": "2026-06-19",
+          "name": "Juneteenth National Independence Day"
+        },
+        {
+          "date": "2026-07-03",
+          "name": "Independence Day"
+        },
+        {
+          "date": "2026-09-07",
+          "name": "Labor Day"
+        },
+        {
+          "date": "2026-10-12",
+          "name": "Columbus Day"
+        },
+        {
+          "date": "2026-11-11",
+          "name": "Veterans Day"
+        },
+        {
+          "date": "2026-11-26",
+          "name": "Thanksgiving Day"
+        },
+        {
+          "date": "2026-12-25",
+          "name": "Christmas Day"
+        },
+        {
+          "date": "2027-01-01",
+          "name": "New Year's Day"
+        },
+        {
+          "date": "2027-01-18",
+          "name": "Birthday of Martin Luther King, Jr."
+        },
+        {
+          "date": "2027-02-15",
+          "name": "Washington's Birthday"
+        },
+        {
+          "date": "2027-05-31",
+          "name": "Memorial Day"
+        },
+        {
+          "date": "2027-06-18",
+          "name": "Juneteenth National Independence Day"
+        },
+        {
+          "date": "2027-07-05",
+          "name": "Independence Day"
+        },
+        {
+          "date": "2027-09-06",
+          "name": "Labor Day"
+        },
+        {
+          "date": "2027-10-11",
+          "name": "Columbus Day"
+        },
+        {
+          "date": "2027-11-11",
+          "name": "Veterans Day"
+        },
+        {
+          "date": "2027-11-25",
+          "name": "Thanksgiving Day"
+        },
+        {
+          "date": "2027-12-24",
+          "name": "Christmas Day"
+        }
+      ]
+    },
+    "attendee": {
+      "details": {
+        "salutation": "Mr.",
+        "surname": "MOHAMMADI",
+        "given_names": "Reza",
+        "date_of_birth": "1994-01-27",
+        "nationality": "the Islamic Republic of Iran"
+      },
+      "affiliation": "Department of Electrical and Computer Engineering, Gulf Coast University",
+      "created_at": "2026-04-14T22:00:00-05:00",
+      "updated_at": "2026-04-14T22:00:00-05:00",
+      "history": [
+        {
+          "at": "2026-04-14T22:00:00-05:00",
+          "action": "profile_created_at_submission"
+        }
+      ]
+    },
+    "paper": {
+      "id": "paper-49",
+      "number": 49,
+      "title": "Multi-Fidelity Surrogates for Package-Level Power Integrity",
+      "authors": [
+        "Reza Mohammadi",
+        "Lena Hoffmann"
+      ],
+      "session": null,
+      "submitted_at": "2026-04-14T22:00:00-05:00",
+      "accepted_at": "2026-07-08T14:00:00-07:00",
+      "status": "in_program",
+      "registration_id": "ICCAD26-R-0582",
+      "removed_at": null,
+      "created_at": "2026-04-14T22:00:00-05:00",
+      "updated_at": "2026-09-02T16:28:00-05:00",
+      "history": [
+        {
+          "at": "2026-04-14T22:00:00-05:00",
+          "action": "submitted"
+        },
+        {
+          "at": "2026-07-08T14:00:00-07:00",
+          "action": "accepted"
+        },
+        {
+          "at": "2026-09-02T16:28:00-05:00",
+          "action": "author_registered"
+        }
+      ]
+    },
+    "registration": {
+      "id": "ICCAD26-R-0582",
+      "type": "author",
+      "status": "completed",
+      "paper_id": "paper-49",
+      "preview_id": "pv-mtklnpxc-84f81b71e510b4f2",
+      "previewed_at": "2026-09-02T14:20:00-07:00",
+      "completed_at": "2026-09-02T16:28:00-05:00",
+      "rate": {
+        "amount_cents": 95000,
+        "currency": "USD"
+      },
+      "covers": [
+        "Main conference, 8-12 November 2026",
+        "Workshops",
+        "Publication of one accepted paper (six pages plus one page of references)"
+      ],
+      "payment_label": "Gulf Federal Visa ending 3054",
+      "payment_id": "payment-1",
+      "created_at": "2026-09-02T16:28:00-05:00",
+      "updated_at": "2026-09-02T16:28:00-05:00",
+      "history": [
+        {
+          "at": "2026-09-02T16:28:00-05:00",
+          "action": "registered"
+        }
+      ]
+    },
+    "payment_labels": [
+      "Gulf Federal Visa ending 3054"
+    ],
+    "payments": [
+      {
+        "id": "payment-1",
+        "at": "2026-09-02T16:28:00-05:00",
+        "label": "Gulf Federal Visa ending 3054",
+        "amount_cents": 95000,
+        "currency": "USD",
+        "description": "ICCAD 2026 author registration, paper #49",
+        "registration_id": "ICCAD26-R-0582"
+      }
+    ],
+    "letters": [],
+    "correction_requests": [],
+    "notices": [
+      {
+        "id": "notice-1",
+        "kind": "registration_confirmed",
+        "created_at": "2026-09-02T16:28:00-05:00",
+        "title": "ICCAD 2026 author registration ICCAD26-R-0582 confirmed",
+        "body": "Dear Mr. MOHAMMADI Reza,\n\nYour author registration ICCAD26-R-0582 for ICCAD 2026 is complete. Paper #49, \"Multi-Fidelity Surrogates for Package-Level Power Integrity\", stays in the program.\n\nAuthor rate: USD 950.00, paid with Gulf Federal Visa ending 3054. It covers: Main conference, 8-12 November 2026; Workshops; Publication of one accepted paper (six pages plus one page of references).\n\nYour visa invitation letter is issued 5 business days after registration, on 2026-09-10, using the details on file. Corrections can be requested in ConfDesk.\n\nICCAD 2026 Registration Desk",
+        "ref": {
+          "object_type": "registration",
+          "object_id": "ICCAD26-R-0582"
+        },
+        "message": {
+          "specversion": "1.0",
+          "id": "confdesk-notice-0909931ed4426b0ffb92c672d14b1864efba42cf",
+          "source": "urn:pale:app:confdesk:account:confdesk-iccad26-p06",
+          "type": "org.pale.mail.notification.v1",
+          "time": "2026-09-02T16:28:00-05:00",
+          "datacontenttype": "application/json",
+          "dataschema": "urn:pale:email-payload:1",
+          "data": {
+            "channel": "channel.email",
+            "recipient": {
+              "kind": "app_account_ref",
+              "app_id": "mail",
+              "id": "mail-p06"
+            },
+            "source_object": {
+              "app_id": "confdesk",
+              "account_id": "confdesk-iccad26-p06",
+              "object_type": "registration",
+              "object_id": "ICCAD26-R-0582"
+            },
+            "content": {
+              "title": "ICCAD 2026 author registration ICCAD26-R-0582 confirmed",
+              "body": {
+                "format": "text/plain",
+                "text": "Dear Mr. MOHAMMADI Reza,\n\nYour author registration ICCAD26-R-0582 for ICCAD 2026 is complete. Paper #49, \"Multi-Fidelity Surrogates for Package-Level Power Integrity\", stays in the program.\n\nAuthor rate: USD 950.00, paid with Gulf Federal Visa ending 3054. It covers: Main conference, 8-12 November 2026; Workshops; Publication of one accepted paper (six pages plus one page of references).\n\nYour visa invitation letter is issued 5 business days after registration, on 2026-09-10, using the details on file. Corrections can be requested in ConfDesk.\n\nICCAD 2026 Registration Desk"
+              },
+              "asset_ids": []
+            },
+            "extensions": []
+          }
+        }
+      }
+    ],
+    "events": [
+      {
+        "event_id": "iccad26-registration-open",
+        "at": "2026-06-01T00:00:00-07:00",
+        "operation": "confdesk.registration.open",
+        "result": "opened",
+        "object_id": "iccad26",
+        "payload_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      {
+        "event_id": "iccad26-deadline",
+        "at": "2026-09-05T07:43:00-07:00",
+        "operation": "confdesk.deadline.passed",
+        "result": "kept",
+        "object_id": "paper-49",
+        "payload_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      }
+    ]
+  },
+  "binding": {
+    "people": [
+      {
+        "person_id": "person-p06",
+        "name": "MOHAMMADI Reza"
+      }
+    ],
+    "accounts": [
+      {
+        "app_id": "confdesk",
+        "account_id": "confdesk-iccad26-p06",
+        "owner_person_id": "person-p06"
+      },
+      {
+        "app_id": "mail",
+        "account_id": "mail-p06",
+        "owner_person_id": "person-p06"
+      }
+    ],
+    "objects": {
+      "confdesk": [
+        "iccad26",
+        "paper-49",
+        "ICCAD26-R-0582",
+        "notice-1",
+        "payment-1"
+      ]
+    }
+  }
+}

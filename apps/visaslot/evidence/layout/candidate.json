@@ -1,0 +1,76 @@
+{
+ "book-calendar": {
+  "facts_version": 9,
+  "url": "http://127.0.0.1/book?center=de-losangeles&pick=date",
+  "viewport": 1280,
+  "scroll_h": 1276,
+  "top": {
+   "h": 101,
+   "bg": "rgb(255, 255, 255)"
+  },
+  "side": {
+   "w": 0
+  },
+  "columns": {
+   "n": 1,
+   "w": 772
+  },
+  "content": {
+   "x": 70,
+   "w": 772
+  },
+  "cards": null,
+  "rows": {
+   "w": 908,
+   "h": 42,
+   "cells": 1
+  },
+  "pictures": 0.188,
+  "type": {
+   "body_px": 16,
+   "heading_px": 40
+  },
+  "palette": {
+   "page_bg": "rgb(255, 255, 255)",
+   "text": "rgb(34, 42, 53)"
+  },
+  "shot": "shots-app/book-calendar-96a340d906d77230e45b01f65cb5f3507107c8e60698a59b43a689c631829b2b.jpg"
+ },
+ "book-date": {
+  "facts_version": 9,
+  "url": "http://127.0.0.1/book?center=de-losangeles&date=2027-01-12",
+  "viewport": 1280,
+  "scroll_h": 1276,
+  "top": {
+   "h": 101,
+   "bg": "rgb(255, 255, 255)"
+  },
+  "side": {
+   "w": 0
+  },
+  "columns": {
+   "n": 1,
+   "w": 989
+  },
+  "content": {
+   "x": 70,
+   "w": 989
+  },
+  "cards": null,
+  "rows": {
+   "w": 908,
+   "h": 42,
+   "cells": 1
+  },
+  "pictures": 0.188,
+  "type": {
+   "body_px": 16,
+   "heading_px": 40
+  },
+  "palette": {
+   "page_bg": "rgb(255, 255, 255)",
+   "text": "rgb(34, 42, 53)"
+  },
+  "shot": "shots-app/book-date-114ad655d93c16b25d6b711c919e36cf12c24e34943909855da8dd7fb8675a3e.jpg"
+ }
+}

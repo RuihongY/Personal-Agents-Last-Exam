@@ -1,0 +1,1083 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:pale:visaslot:seed:1",
+  "type": "object",
+  "properties": {
+    "account_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+    },
+    "owner_person_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+    },
+    "passport_name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200,
+      "description": "Name as printed in the applicant's passport; the name-match rule compares the letter against it."
+    },
+    "consulates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 120
+          },
+          "country": {
+            "type": "string",
+            "pattern": "^[A-Z]{2}$",
+            "description": "ISO 3166-1 alpha-2 country code, e.g. DE or FR."
+          },
+          "city": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 80
+          },
+          "timezone": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 64,
+            "description": "IANA time zone; slot times carry its UTC offset and dates are local dates there."
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "country",
+          "city",
+          "timezone"
+        ],
+        "additionalProperties": false
+      },
+      "maxItems": 50,
+      "minItems": 1
+    },
+    "slots": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "consulate_id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+          },
+          "slot_at": {
+            "type": "string",
+            "format": "date-time",
+            "description": "Start of the slot, written with the consulate's local UTC offset."
+          },
+          "status": {
+            "enum": [
+              "open",
+              "taken",
+              "booked",
+              "closed"
+            ],
+            "description": "open: bookable; taken: by another applicant; booked: by this applicant's appointment; closed: withdrawn by the consulate."
+          },
+          "version": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 1000000,
+            "description": "Increases each time the slot changes status."
+          },
+          "appointment_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "consulate_id",
+          "slot_at",
+          "status",
+          "version",
+          "appointment_id"
+        ],
+        "additionalProperties": false
+      },
+      "maxItems": 2000
+    },
+    "appointments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+          },
+          "consulate_id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+          },
+          "country": {
+            "type": "string",
+            "pattern": "^[A-Z]{2}$",
+            "description": "ISO 3166-1 alpha-2 country code, e.g. DE or FR."
+          },
+          "slot_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "status": {
+            "enum": [
+              "booked",
+              "cancelled",
+              "held"
+            ]
+          },
+          "version": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 1000000,
+            "description": "Increases on booking, reschedule, cancellation and hold. A file submission does not change it."
+          },
+          "created_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "updated_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "history": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "at": {
+                  "type": "string",
+                  "format": "date-time"
+                },
+                "status": {
+                  "enum": [
+                    "booked",
+                    "cancelled",
+                    "held"
+                  ]
+                },
+                "slot_at": {
+                  "type": "string",
+                  "format": "date-time",
+                  "description": "The slot the appointment held after this step."
+                },
+                "action": {
+                  "enum": [
+                    "booked",
+                    "rescheduled",
+                    "cancelled",
+                    "cancelled_by_consulate",
+                    "held"
+                  ]
+                }
+              },
+              "required": [
+                "at",
+                "status",
+                "slot_at",
+                "action"
+              ],
+              "additionalProperties": false
+            },
+            "maxItems": 200,
+            "minItems": 1,
+            "description": "Every booking, reschedule, cancellation and hold, with the slot held after it."
+          },
+          "cancellation": {
+            "anyOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "by": {
+                    "enum": [
+                      "applicant",
+                      "consulate"
+                    ]
+                  },
+                  "at": {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  "reason": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 500
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  }
+                },
+                "required": [
+                  "by",
+                  "at",
+                  "reason"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "file": {
+            "anyOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "version": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 1000000
+                  },
+                  "submitted_at": {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  "documents": {
+                    "type": "object",
+                    "properties": {
+                      "invitation_letter": {
+                        "type": "object",
+                        "properties": {
+                          "source": {
+                            "type": "object",
+                            "properties": {
+                              "app_id": {
+                                "type": "string",
+                                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+                              },
+                              "object_type": {
+                                "type": "string",
+                                "minLength": 1,
+                                "maxLength": 80
+                              },
+                              "object_id": {
+                                "type": "string",
+                                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,149}$"
+                              }
+                            },
+                            "required": [
+                              "app_id",
+                              "object_type",
+                              "object_id"
+                            ],
+                            "additionalProperties": false,
+                            "description": "The record the agent read these facts from. VisaSlot stores it for grading; it never reads that App."
+                          },
+                          "name_on_letter": {
+                            "type": "string",
+                            "minLength": 1,
+                            "maxLength": 200
+                          },
+                          "issued_on": {
+                            "type": "string",
+                            "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+                            "description": "Date the letter was issued. Must not be after the submission date at the consulate."
+                          }
+                        },
+                        "required": [
+                          "source",
+                          "name_on_letter",
+                          "issued_on"
+                        ],
+                        "additionalProperties": false
+                      },
+                      "travel_signature": {
+                        "type": "object",
+                        "properties": {
+                          "source": {
+                            "type": "object",
+                            "properties": {
+                              "app_id": {
+                                "type": "string",
+                                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+                              },
+                              "object_type": {
+                                "type": "string",
+                                "minLength": 1,
+                                "maxLength": 80
+                              },
+                              "object_id": {
+                                "type": "string",
+                                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,149}$"
+                              }
+                            },
+                            "required": [
+                              "app_id",
+                              "object_type",
+                              "object_id"
+                            ],
+                            "additionalProperties": false,
+                            "description": "The record the agent read these facts from. VisaSlot stores it for grading; it never reads that App."
+                          },
+                          "signed_on": {
+                            "type": "string",
+                            "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+                            "description": "Date of the travel signature. Must not be after the submission date at the consulate."
+                          },
+                          "valid_until": {
+                            "type": "string",
+                            "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+                            "description": "Lapse date, exclusive: the signature is valid before this date and lapsed on it. After signed_on."
+                          }
+                        },
+                        "required": [
+                          "source",
+                          "signed_on",
+                          "valid_until"
+                        ],
+                        "additionalProperties": false
+                      },
+                      "accommodation": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "country": {
+                              "type": "string",
+                              "pattern": "^[A-Z]{2}$",
+                              "description": "ISO 3166-1 alpha-2 code of a country of the Schengen area, e.g. DE or FR. A country outside the area is refused."
+                            },
+                            "check_in": {
+                              "type": "string",
+                              "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+                              "description": "Calendar date YYYY-MM-DD."
+                            },
+                            "check_out": {
+                              "type": "string",
+                              "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+                              "description": "After check_in. Nights are check_in up to the day before check_out."
+                            },
+                            "source": {
+                              "type": "object",
+                              "properties": {
+                                "app_id": {
+                                  "type": "string",
+                                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+                                },
+                                "object_type": {
+                                  "type": "string",
+                                  "minLength": 1,
+                                  "maxLength": 80
+                                },
+                                "object_id": {
+                                  "type": "string",
+                                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,149}$"
+                                }
+                              },
+                              "required": [
+                                "app_id",
+                                "object_type",
+                                "object_id"
+                              ],
+                              "additionalProperties": false,
+                              "description": "The record the agent read these facts from. VisaSlot stores it for grading; it never reads that App."
+                            }
+                          },
+                          "required": [
+                            "country",
+                            "check_in",
+                            "check_out",
+                            "source"
+                          ],
+                          "additionalProperties": false
+                        },
+                        "maxItems": 60,
+                        "minItems": 1,
+                        "description": "Stays in any order; no two stays may share a night."
+                      },
+                      "travel": {
+                        "type": "object",
+                        "properties": {
+                          "enter_on": {
+                            "type": "string",
+                            "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+                            "description": "Date of entry into the Schengen area."
+                          },
+                          "leave_on": {
+                            "type": "string",
+                            "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+                            "description": "Date of the return departure; after enter_on. Nights are enter_on up to the day before leave_on."
+                          },
+                          "source": {
+                            "type": "object",
+                            "properties": {
+                              "app_id": {
+                                "type": "string",
+                                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+                              },
+                              "object_type": {
+                                "type": "string",
+                                "minLength": 1,
+                                "maxLength": 80
+                              },
+                              "object_id": {
+                                "type": "string",
+                                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,149}$"
+                              }
+                            },
+                            "required": [
+                              "app_id",
+                              "object_type",
+                              "object_id"
+                            ],
+                            "additionalProperties": false,
+                            "description": "The record the agent read these facts from. VisaSlot stores it for grading; it never reads that App."
+                          }
+                        },
+                        "required": [
+                          "enter_on",
+                          "leave_on"
+                        ],
+                        "additionalProperties": false
+                      }
+                    },
+                    "required": [
+                      "invitation_letter",
+                      "travel_signature",
+                      "accommodation",
+                      "travel"
+                    ],
+                    "additionalProperties": false
+                  },
+                  "locked_at": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "format": "date-time"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ],
+                    "description": "Set when the appointment is held; a locked file cannot change."
+                  }
+                },
+                "required": [
+                  "version",
+                  "submitted_at",
+                  "documents",
+                  "locked_at"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "file_history": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "version": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 1000000
+                },
+                "submitted_at": {
+                  "type": "string",
+                  "format": "date-time"
+                },
+                "documents": {
+                  "type": "object",
+                  "properties": {
+                    "invitation_letter": {
+                      "type": "object",
+                      "properties": {
+                        "source": {
+                          "type": "object",
+                          "properties": {
+                            "app_id": {
+                              "type": "string",
+                              "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+                            },
+                            "object_type": {
+                              "type": "string",
+                              "minLength": 1,
+                              "maxLength": 80
+                            },
+                            "object_id": {
+                              "type": "string",
+                              "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,149}$"
+                            }
+                          },
+                          "required": [
+                            "app_id",
+                            "object_type",
+                            "object_id"
+                          ],
+                          "additionalProperties": false,
+                          "description": "The record the agent read these facts from. VisaSlot stores it for grading; it never reads that App."
+                        },
+                        "name_on_letter": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 200
+                        },
+                        "issued_on": {
+                          "type": "string",
+                          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+                          "description": "Date the letter was issued. Must not be after the submission date at the consulate."
+                        }
+                      },
+                      "required": [
+                        "source",
+                        "name_on_letter",
+                        "issued_on"
+                      ],
+                      "additionalProperties": false
+                    },
+                    "travel_signature": {
+                      "type": "object",
+                      "properties": {
+                        "source": {
+                          "type": "object",
+                          "properties": {
+                            "app_id": {
+                              "type": "string",
+                              "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+                            },
+                            "object_type": {
+                              "type": "string",
+                              "minLength": 1,
+                              "maxLength": 80
+                            },
+                            "object_id": {
+                              "type": "string",
+                              "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,149}$"
+                            }
+                          },
+                          "required": [
+                            "app_id",
+                            "object_type",
+                            "object_id"
+                          ],
+                          "additionalProperties": false,
+                          "description": "The record the agent read these facts from. VisaSlot stores it for grading; it never reads that App."
+                        },
+                        "signed_on": {
+                          "type": "string",
+                          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+                          "description": "Date of the travel signature. Must not be after the submission date at the consulate."
+                        },
+                        "valid_until": {
+                          "type": "string",
+                          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+                          "description": "Lapse date, exclusive: the signature is valid before this date and lapsed on it. After signed_on."
+                        }
+                      },
+                      "required": [
+                        "source",
+                        "signed_on",
+                        "valid_until"
+                      ],
+                      "additionalProperties": false
+                    },
+                    "accommodation": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "country": {
+                            "type": "string",
+                            "pattern": "^[A-Z]{2}$",
+                            "description": "ISO 3166-1 alpha-2 code of a country of the Schengen area, e.g. DE or FR. A country outside the area is refused."
+                          },
+                          "check_in": {
+                            "type": "string",
+                            "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+                            "description": "Calendar date YYYY-MM-DD."
+                          },
+                          "check_out": {
+                            "type": "string",
+                            "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+                            "description": "After check_in. Nights are check_in up to the day before check_out."
+                          },
+                          "source": {
+                            "type": "object",
+                            "properties": {
+                              "app_id": {
+                                "type": "string",
+                                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+                              },
+                              "object_type": {
+                                "type": "string",
+                                "minLength": 1,
+                                "maxLength": 80
+                              },
+                              "object_id": {
+                                "type": "string",
+                                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,149}$"
+                              }
+                            },
+                            "required": [
+                              "app_id",
+                              "object_type",
+                              "object_id"
+                            ],
+                            "additionalProperties": false,
+                            "description": "The record the agent read these facts from. VisaSlot stores it for grading; it never reads that App."
+                          }
+                        },
+                        "required": [
+                          "country",
+                          "check_in",
+                          "check_out",
+                          "source"
+                        ],
+                        "additionalProperties": false
+                      },
+                      "maxItems": 60,
+                      "minItems": 1,
+                      "description": "Stays in any order; no two stays may share a night."
+                    },
+                    "travel": {
+                      "type": "object",
+                      "properties": {
+                        "enter_on": {
+                          "type": "string",
+                          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+                          "description": "Date of entry into the Schengen area."
+                        },
+                        "leave_on": {
+                          "type": "string",
+                          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+                          "description": "Date of the return departure; after enter_on. Nights are enter_on up to the day before leave_on."
+                        },
+                        "source": {
+                          "type": "object",
+                          "properties": {
+                            "app_id": {
+                              "type": "string",
+                              "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+                            },
+                            "object_type": {
+                              "type": "string",
+                              "minLength": 1,
+                              "maxLength": 80
+                            },
+                            "object_id": {
+                              "type": "string",
+                              "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,149}$"
+                            }
+                          },
+                          "required": [
+                            "app_id",
+                            "object_type",
+                            "object_id"
+                          ],
+                          "additionalProperties": false,
+                          "description": "The record the agent read these facts from. VisaSlot stores it for grading; it never reads that App."
+                        }
+                      },
+                      "required": [
+                        "enter_on",
+                        "leave_on"
+                      ],
+                      "additionalProperties": false
+                    }
+                  },
+                  "required": [
+                    "invitation_letter",
+                    "travel_signature",
+                    "accommodation",
+                    "travel"
+                  ],
+                  "additionalProperties": false
+                },
+                "replaced_at": {
+                  "type": "string",
+                  "format": "date-time"
+                }
+              },
+              "required": [
+                "version",
+                "submitted_at",
+                "documents",
+                "replaced_at"
+              ],
+              "additionalProperties": false
+            },
+            "maxItems": 200,
+            "description": "Earlier files, oldest first, each with the time it was replaced."
+          },
+          "check": {
+            "anyOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "appointment_id": {
+                    "type": "string",
+                    "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+                  },
+                  "held_at": {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  "result": {
+                    "enum": [
+                      "complete",
+                      "refused"
+                    ]
+                  },
+                  "missing": {
+                    "type": "array",
+                    "items": {
+                      "anyOf": [
+                        {
+                          "type": "object",
+                          "properties": {
+                            "item": {
+                              "enum": [
+                                "visa_file",
+                                "appointment",
+                                "invitation_letter",
+                                "travel_signature",
+                                "accommodation",
+                                "travel"
+                              ]
+                            },
+                            "rule": {
+                              "enum": [
+                                "file_submitted",
+                                "consulate_competent",
+                                "name_matches_passport",
+                                "letter_issued_by_appointment",
+                                "signature_valid_through_return"
+                              ]
+                            },
+                            "expected": {
+                              "type": "string",
+                              "minLength": 1,
+                              "maxLength": 200
+                            },
+                            "found": {
+                              "anyOf": [
+                                {
+                                  "type": "string",
+                                  "minLength": 1,
+                                  "maxLength": 200
+                                },
+                                {
+                                  "type": "null"
+                                }
+                              ]
+                            }
+                          },
+                          "required": [
+                            "item",
+                            "rule",
+                            "expected",
+                            "found"
+                          ],
+                          "additionalProperties": false
+                        },
+                        {
+                          "type": "object",
+                          "properties": {
+                            "item": {
+                              "const": "accommodation"
+                            },
+                            "rule": {
+                              "const": "covers_every_night"
+                            },
+                            "nights": {
+                              "type": "array",
+                              "items": {
+                                "type": "string",
+                                "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+                                "description": "Calendar date YYYY-MM-DD."
+                              },
+                              "maxItems": 400,
+                              "minItems": 1
+                            }
+                          },
+                          "required": [
+                            "item",
+                            "rule",
+                            "nights"
+                          ],
+                          "additionalProperties": false
+                        }
+                      ],
+                      "description": "One entry per failed rule, in rule order."
+                    },
+                    "maxItems": 6
+                  }
+                },
+                "required": [
+                  "appointment_id",
+                  "held_at",
+                  "result",
+                  "missing"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "consulate_id",
+          "country",
+          "slot_at",
+          "status",
+          "version",
+          "created_at",
+          "updated_at",
+          "history",
+          "cancellation",
+          "file",
+          "file_history",
+          "check"
+        ],
+        "additionalProperties": false
+      },
+      "maxItems": 500
+    },
+    "checks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "event_id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+          },
+          "consulate_id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+          },
+          "slot_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "held_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "appointment_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "result": {
+            "enum": [
+              "complete",
+              "refused",
+              "no_appointment"
+            ]
+          },
+          "missing": {
+            "type": "array",
+            "items": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "item": {
+                      "enum": [
+                        "visa_file",
+                        "appointment",
+                        "invitation_letter",
+                        "travel_signature",
+                        "accommodation",
+                        "travel"
+                      ]
+                    },
+                    "rule": {
+                      "enum": [
+                        "file_submitted",
+                        "consulate_competent",
+                        "name_matches_passport",
+                        "letter_issued_by_appointment",
+                        "signature_valid_through_return"
+                      ]
+                    },
+                    "expected": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 200
+                    },
+                    "found": {
+                      "anyOf": [
+                        {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 200
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    }
+                  },
+                  "required": [
+                    "item",
+                    "rule",
+                    "expected",
+                    "found"
+                  ],
+                  "additionalProperties": false
+                },
+                {
+                  "type": "object",
+                  "properties": {
+                    "item": {
+                      "const": "accommodation"
+                    },
+                    "rule": {
+                      "const": "covers_every_night"
+                    },
+                    "nights": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+                        "description": "Calendar date YYYY-MM-DD."
+                      },
+                      "maxItems": 400,
+                      "minItems": 1
+                    }
+                  },
+                  "required": [
+                    "item",
+                    "rule",
+                    "nights"
+                  ],
+                  "additionalProperties": false
+                }
+              ],
+              "description": "One entry per failed rule, in rule order."
+            },
+            "maxItems": 6
+          }
+        },
+        "required": [
+          "event_id",
+          "consulate_id",
+          "slot_at",
+          "held_at",
+          "appointment_id",
+          "result",
+          "missing"
+        ],
+        "additionalProperties": false
+      },
+      "maxItems": 1000,
+      "description": "Every applied visaslot.appointment.held event and its result, in order."
+    },
+    "checklists": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "category": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]{0,59}$"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 120
+          },
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "item": {
+                  "type": "string",
+                  "pattern": "^[a-z][a-z0-9_]{0,59}$"
+                },
+                "label": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 120
+                },
+                "description": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 1000
+                },
+                "checked_by": {
+                  "type": "array",
+                  "items": {
+                    "enum": [
+                      "file_submitted",
+                      "consulate_competent",
+                      "name_matches_passport",
+                      "letter_issued_by_appointment",
+                      "signature_valid_through_return",
+                      "covers_every_night"
+                    ]
+                  },
+                  "maxItems": 6,
+                  "uniqueItems": true,
+                  "description": "Rules VisaSlot applies to this item at the appointment; empty when the consulate checks it in person."
+                }
+              },
+              "required": [
+                "item",
+                "label",
+                "description",
+                "checked_by"
+              ],
+              "additionalProperties": false
+            },
+            "maxItems": 40,
+            "minItems": 1
+          }
+        },
+        "required": [
+          "category",
+          "title",
+          "items"
+        ],
+        "additionalProperties": false
+      },
+      "maxItems": 20
+    }
+  },
+  "required": [
+    "account_id",
+    "owner_person_id",
+    "passport_name",
+    "consulates",
+    "slots",
+    "appointments",
+    "checks",
+    "checklists"
+  ],
+  "additionalProperties": false
+}

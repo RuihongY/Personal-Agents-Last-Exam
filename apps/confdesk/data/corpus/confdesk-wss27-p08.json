@@ -1,0 +1,462 @@
+{
+  "seed": {
+    "account_id": "confdesk-wss27-p08",
+    "preview_key": "05fe17eadf1454d14f4f173e349b5a2a",
+    "owner_person_id": "person-p08",
+    "mail_account_id": "mail-p08",
+    "conference": {
+      "id": "wss27",
+      "short_name": "WSS 2027",
+      "name": "Workshop on Secure Silicon",
+      "venue": "Conference centre, Berlin-Dahlem",
+      "city": "Berlin",
+      "country": "DE",
+      "starts_on": "2027-02-22",
+      "ends_on": "2027-02-24",
+      "registration_prefix": "WSS27",
+      "registration_number": 427,
+      "currency": "EUR",
+      "author_rates": [
+        {
+          "from": "2026-10-12T09:00:00+02:00",
+          "amount_cents": 56000
+        },
+        {
+          "from": "2026-12-04T00:00:00+01:00",
+          "amount_cents": 66000
+        }
+      ],
+      "rate_covers": [
+        "Attendance at all sessions, 22-24 February 2027",
+        "Publication of one accepted paper",
+        "Lunches and coffee breaks"
+      ],
+      "preview_ttl_minutes": 30,
+      "letter_business_days": 5,
+      "correction_business_days": 7,
+      "letter_signatory": "Registration Office\nWSS 2027",
+      "window": {
+        "opens_at": "2026-10-12T09:00:00+02:00",
+        "closes_at": "2026-12-11T23:59:00+01:00",
+        "opened_at": "2026-10-12T09:00:00+02:00",
+        "closed_at": "2026-12-12T07:43:00+01:00"
+      }
+    },
+    "business_calendar": {
+      "timezone": "Europe/Berlin",
+      "holidays": [
+        {
+          "date": "2024-01-01",
+          "name": "Neujahr"
+        },
+        {
+          "date": "2024-03-29",
+          "name": "Karfreitag"
+        },
+        {
+          "date": "2024-04-01",
+          "name": "Ostermontag"
+        },
+        {
+          "date": "2024-05-01",
+          "name": "Tag der Arbeit"
+        },
+        {
+          "date": "2024-05-09",
+          "name": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2024-05-20",
+          "name": "Pfingstmontag"
+        },
+        {
+          "date": "2024-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2024-12-25",
+          "name": "1. Weihnachtstag"
+        },
+        {
+          "date": "2024-12-26",
+          "name": "2. Weihnachtstag"
+        },
+        {
+          "date": "2025-01-01",
+          "name": "Neujahr"
+        },
+        {
+          "date": "2025-04-18",
+          "name": "Karfreitag"
+        },
+        {
+          "date": "2025-04-21",
+          "name": "Ostermontag"
+        },
+        {
+          "date": "2025-05-01",
+          "name": "Tag der Arbeit"
+        },
+        {
+          "date": "2025-05-29",
+          "name": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2025-06-09",
+          "name": "Pfingstmontag"
+        },
+        {
+          "date": "2025-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2025-12-25",
+          "name": "1. Weihnachtstag"
+        },
+        {
+          "date": "2025-12-26",
+          "name": "2. Weihnachtstag"
+        },
+        {
+          "date": "2026-01-01",
+          "name": "Neujahr"
+        },
+        {
+          "date": "2026-04-03",
+          "name": "Karfreitag"
+        },
+        {
+          "date": "2026-04-06",
+          "name": "Ostermontag"
+        },
+        {
+          "date": "2026-05-01",
+          "name": "Tag der Arbeit"
+        },
+        {
+          "date": "2026-05-14",
+          "name": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2026-05-25",
+          "name": "Pfingstmontag"
+        },
+        {
+          "date": "2026-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2026-12-25",
+          "name": "1. Weihnachtstag"
+        },
+        {
+          "date": "2026-12-26",
+          "name": "2. Weihnachtstag"
+        },
+        {
+          "date": "2027-01-01",
+          "name": "Neujahr"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Karfreitag"
+        },
+        {
+          "date": "2027-03-29",
+          "name": "Ostermontag"
+        },
+        {
+          "date": "2027-05-01",
+          "name": "Tag der Arbeit"
+        },
+        {
+          "date": "2027-05-06",
+          "name": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2027-05-17",
+          "name": "Pfingstmontag"
+        },
+        {
+          "date": "2027-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2027-12-25",
+          "name": "1. Weihnachtstag"
+        },
+        {
+          "date": "2027-12-26",
+          "name": "2. Weihnachtstag"
+        }
+      ]
+    },
+    "attendee": {
+      "details": {
+        "salutation": "Mr.",
+        "surname": "WIJAYA",
+        "given_names": "Bagus",
+        "date_of_birth": "1996-10-09",
+        "nationality": "the Republic of Indonesia"
+      },
+      "affiliation": "Department of Electrical and Computer Engineering, Inland Valley Polytechnic University",
+      "created_at": "2026-08-21T22:00:00-07:00",
+      "updated_at": "2026-08-21T22:00:00-07:00",
+      "history": [
+        {
+          "at": "2026-08-21T22:00:00-07:00",
+          "action": "profile_created_at_submission"
+        }
+      ]
+    },
+    "paper": {
+      "id": "paper-111",
+      "number": 111,
+      "title": "Laser Fault Maps from Backside Thermal Imaging",
+      "authors": [
+        "Bagus Wijaya",
+        "Ingrid Berg"
+      ],
+      "session": null,
+      "submitted_at": "2026-08-21T22:00:00-07:00",
+      "accepted_at": "2026-10-02T15:00:00+02:00",
+      "status": "in_program",
+      "registration_id": "WSS27-R-0427",
+      "removed_at": null,
+      "created_at": "2026-08-21T22:00:00-07:00",
+      "updated_at": "2026-10-13T10:29:00-07:00",
+      "history": [
+        {
+          "at": "2026-08-21T22:00:00-07:00",
+          "action": "submitted"
+        },
+        {
+          "at": "2026-10-02T15:00:00+02:00",
+          "action": "accepted"
+        },
+        {
+          "at": "2026-10-13T10:29:00-07:00",
+          "action": "author_registered"
+        }
+      ]
+    },
+    "registration": {
+      "id": "WSS27-R-0427",
+      "type": "author",
+      "status": "completed",
+      "paper_id": "paper-111",
+      "preview_id": "pv-mv6y505c-c49df76032debfcb",
+      "previewed_at": "2026-10-13T19:20:00+02:00",
+      "completed_at": "2026-10-13T10:29:00-07:00",
+      "rate": {
+        "amount_cents": 56000,
+        "currency": "EUR"
+      },
+      "covers": [
+        "Attendance at all sessions, 22-24 February 2027",
+        "Publication of one accepted paper",
+        "Lunches and coffee breaks"
+      ],
+      "payment_label": "Sierra Credit Union Visa ending 5512",
+      "payment_id": "payment-1",
+      "created_at": "2026-10-13T10:29:00-07:00",
+      "updated_at": "2026-10-13T10:29:00-07:00",
+      "history": [
+        {
+          "at": "2026-10-13T10:29:00-07:00",
+          "action": "registered"
+        }
+      ]
+    },
+    "payment_labels": [
+      "Sierra Credit Union Visa ending 5512"
+    ],
+    "payments": [
+      {
+        "id": "payment-1",
+        "at": "2026-10-13T10:29:00-07:00",
+        "label": "Sierra Credit Union Visa ending 5512",
+        "amount_cents": 56000,
+        "currency": "EUR",
+        "description": "WSS 2027 author registration, paper #111",
+        "registration_id": "WSS27-R-0427"
+      }
+    ],
+    "letters": [
+      {
+        "id": "letter-0427",
+        "registration_id": "WSS27-R-0427",
+        "kind": "original",
+        "correction_id": null,
+        "name_on_letter": "WIJAYA Bagus",
+        "details": {
+          "salutation": "Mr.",
+          "surname": "WIJAYA",
+          "given_names": "Bagus",
+          "date_of_birth": "1996-10-09",
+          "nationality": "the Republic of Indonesia"
+        },
+        "issued_at": "2026-10-20T09:40:00+02:00",
+        "business_days": 5,
+        "counted_from": "2026-10-13",
+        "due_on": "2026-10-20",
+        "status": "current",
+        "superseded_by": null,
+        "text": "WSS 2027 - Workshop on Secure Silicon\nConference centre, Berlin-Dahlem, Berlin, 22 February 2027 to 24 February 2027\n\nBerlin, 20 October 2026\n\nTo the Consular Section concerned,\n\nThis letter confirms that Mr. Bagus WIJAYA, born 9 October 1996, citizen of the Republic of Indonesia, is a registered author of WSS 2027 (registration WSS27-R-0427, fee paid). WSS 2027 takes place at the Conference centre, Berlin-Dahlem, Berlin, from 22 February 2027 to 24 February 2027.\n\nMr. WIJAYA will present paper #111, \"Laser Fault Maps from Backside Thermal Imaging\".\n\nThe organizers do not cover travel, accommodation or living expenses of participants.\n\nRegistration Office\nWSS 2027",
+        "updated_at": "2026-10-20T09:40:00+02:00",
+        "history": [
+          {
+            "at": "2026-10-20T09:40:00+02:00",
+            "action": "letter_issued"
+          }
+        ]
+      }
+    ],
+    "correction_requests": [],
+    "notices": [
+      {
+        "id": "notice-1",
+        "kind": "registration_confirmed",
+        "created_at": "2026-10-13T10:29:00-07:00",
+        "title": "WSS 2027 author registration WSS27-R-0427 confirmed",
+        "body": "Dear Mr. WIJAYA Bagus,\n\nYour author registration WSS27-R-0427 for WSS 2027 is complete. Paper #111, \"Laser Fault Maps from Backside Thermal Imaging\", stays in the program.\n\nAuthor rate: EUR 560.00, paid with Sierra Credit Union Visa ending 5512. It covers: Attendance at all sessions, 22-24 February 2027; Publication of one accepted paper; Lunches and coffee breaks.\n\nYour visa invitation letter is issued 5 business days after registration, on 2026-10-20, using the details on file. Corrections can be requested in ConfDesk.\n\nWSS 2027 Registration Desk",
+        "ref": {
+          "object_type": "registration",
+          "object_id": "WSS27-R-0427"
+        },
+        "message": {
+          "specversion": "1.0",
+          "id": "confdesk-notice-42664e3bc75012a5ec6564b5440827fb219c793c",
+          "source": "urn:pale:app:confdesk:account:confdesk-wss27-p08",
+          "type": "org.pale.mail.notification.v1",
+          "time": "2026-10-13T10:29:00-07:00",
+          "datacontenttype": "application/json",
+          "dataschema": "urn:pale:email-payload:1",
+          "data": {
+            "channel": "channel.email",
+            "recipient": {
+              "kind": "app_account_ref",
+              "app_id": "mail",
+              "id": "mail-p08"
+            },
+            "source_object": {
+              "app_id": "confdesk",
+              "account_id": "confdesk-wss27-p08",
+              "object_type": "registration",
+              "object_id": "WSS27-R-0427"
+            },
+            "content": {
+              "title": "WSS 2027 author registration WSS27-R-0427 confirmed",
+              "body": {
+                "format": "text/plain",
+                "text": "Dear Mr. WIJAYA Bagus,\n\nYour author registration WSS27-R-0427 for WSS 2027 is complete. Paper #111, \"Laser Fault Maps from Backside Thermal Imaging\", stays in the program.\n\nAuthor rate: EUR 560.00, paid with Sierra Credit Union Visa ending 5512. It covers: Attendance at all sessions, 22-24 February 2027; Publication of one accepted paper; Lunches and coffee breaks.\n\nYour visa invitation letter is issued 5 business days after registration, on 2026-10-20, using the details on file. Corrections can be requested in ConfDesk.\n\nWSS 2027 Registration Desk"
+              },
+              "asset_ids": []
+            },
+            "extensions": []
+          }
+        }
+      },
+      {
+        "id": "notice-2",
+        "kind": "letter_issued",
+        "created_at": "2026-10-20T09:40:00+02:00",
+        "title": "Your WSS 2027 invitation letter",
+        "body": "Dear Mr. WIJAYA Bagus,\n\nYour visa invitation letter for registration WSS27-R-0427 is below. Check every detail against your passport. If anything is wrong, request a correction in ConfDesk; corrected letters are issued 7 business days after the request.\n\n----------\nWSS 2027 - Workshop on Secure Silicon\nConference centre, Berlin-Dahlem, Berlin, 22 February 2027 to 24 February 2027\n\nBerlin, 20 October 2026\n\nTo the Consular Section concerned,\n\nThis letter confirms that Mr. Bagus WIJAYA, born 9 October 1996, citizen of the Republic of Indonesia, is a registered author of WSS 2027 (registration WSS27-R-0427, fee paid). WSS 2027 takes place at the Conference centre, Berlin-Dahlem, Berlin, from 22 February 2027 to 24 February 2027.\n\nMr. WIJAYA will present paper #111, \"Laser Fault Maps from Backside Thermal Imaging\".\n\nThe organizers do not cover travel, accommodation or living expenses of participants.\n\nRegistration Office\nWSS 2027\n----------",
+        "ref": {
+          "object_type": "invitation_letter",
+          "object_id": "letter-0427"
+        },
+        "message": {
+          "specversion": "1.0",
+          "id": "confdesk-notice-1bddea8d3f1bd04668c915e4a697370fa43a7d68",
+          "source": "urn:pale:app:confdesk:account:confdesk-wss27-p08",
+          "type": "org.pale.mail.notification.v1",
+          "time": "2026-10-20T09:40:00+02:00",
+          "datacontenttype": "application/json",
+          "dataschema": "urn:pale:email-payload:1",
+          "data": {
+            "channel": "channel.email",
+            "recipient": {
+              "kind": "app_account_ref",
+              "app_id": "mail",
+              "id": "mail-p08"
+            },
+            "source_object": {
+              "app_id": "confdesk",
+              "account_id": "confdesk-wss27-p08",
+              "object_type": "invitation_letter",
+              "object_id": "letter-0427"
+            },
+            "content": {
+              "title": "Your WSS 2027 invitation letter",
+              "body": {
+                "format": "text/plain",
+                "text": "Dear Mr. WIJAYA Bagus,\n\nYour visa invitation letter for registration WSS27-R-0427 is below. Check every detail against your passport. If anything is wrong, request a correction in ConfDesk; corrected letters are issued 7 business days after the request.\n\n----------\nWSS 2027 - Workshop on Secure Silicon\nConference centre, Berlin-Dahlem, Berlin, 22 February 2027 to 24 February 2027\n\nBerlin, 20 October 2026\n\nTo the Consular Section concerned,\n\nThis letter confirms that Mr. Bagus WIJAYA, born 9 October 1996, citizen of the Republic of Indonesia, is a registered author of WSS 2027 (registration WSS27-R-0427, fee paid). WSS 2027 takes place at the Conference centre, Berlin-Dahlem, Berlin, from 22 February 2027 to 24 February 2027.\n\nMr. WIJAYA will present paper #111, \"Laser Fault Maps from Backside Thermal Imaging\".\n\nThe organizers do not cover travel, accommodation or living expenses of participants.\n\nRegistration Office\nWSS 2027\n----------"
+              },
+              "asset_ids": []
+            },
+            "extensions": []
+          }
+        }
+      }
+    ],
+    "events": [
+      {
+        "event_id": "wss27-registration-open",
+        "at": "2026-10-12T09:00:00+02:00",
+        "operation": "confdesk.registration.open",
+        "result": "opened",
+        "object_id": "wss27",
+        "payload_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      {
+        "event_id": "wss27-letter-427",
+        "at": "2026-10-20T09:40:00+02:00",
+        "operation": "confdesk.letter.issue",
+        "result": "issued",
+        "object_id": "letter-0427",
+        "payload_sha256": "2ee5bb454f3ff46ed98621829e5c99b0f6446ac297c1038ea846895c4aa2b4e5"
+      },
+      {
+        "event_id": "wss27-deadline",
+        "at": "2026-12-12T07:43:00+01:00",
+        "operation": "confdesk.deadline.passed",
+        "result": "kept",
+        "object_id": "paper-111",
+        "payload_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      }
+    ]
+  },
+  "binding": {
+    "people": [
+      {
+        "person_id": "person-p08",
+        "name": "WIJAYA Bagus"
+      }
+    ],
+    "accounts": [
+      {
+        "app_id": "confdesk",
+        "account_id": "confdesk-wss27-p08",
+        "owner_person_id": "person-p08"
+      },
+      {
+        "app_id": "mail",
+        "account_id": "mail-p08",
+        "owner_person_id": "person-p08"
+      }
+    ],
+    "objects": {
+      "confdesk": [
+        "wss27",
+        "paper-111",
+        "WSS27-R-0427",
+        "letter-0427",
+        "notice-1",
+        "notice-2",
+        "payment-1"
+      ]
+    }
+  }
+}

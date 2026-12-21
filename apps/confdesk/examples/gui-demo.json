@@ -1,0 +1,6 @@
+{
+  "comment": "LI Haoran's WSS 2027 account from the 2025-2026 dataset. `before` loads it as it was a few minutes before he registered (the records made at or after `before.now` are left out, and the clock is set there), so the four registration steps can be walked. `after` loads the delivered seed as it is, with the registration and the letter of 16 December.",
+  "seed": "confdesk-wss27-p09",
+  "before": {"now": "2026-12-09T13:00:00-08:00"},
+  "after": {"now": "2026-12-18T09:00:00-08:00"}
+}

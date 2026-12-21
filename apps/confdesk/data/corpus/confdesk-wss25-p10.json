@@ -1,0 +1,462 @@
+{
+  "seed": {
+    "account_id": "confdesk-wss25-p10",
+    "preview_key": "2205b1017da16695a43fce4eb044475e",
+    "owner_person_id": "person-p10",
+    "mail_account_id": "mail-p10",
+    "conference": {
+      "id": "wss25",
+      "short_name": "WSS 2025",
+      "name": "Workshop on Secure Silicon",
+      "venue": "Conference centre, Berlin-Dahlem",
+      "city": "Berlin",
+      "country": "DE",
+      "starts_on": "2025-02-24",
+      "ends_on": "2025-02-26",
+      "registration_prefix": "WSS25",
+      "registration_number": 752,
+      "currency": "EUR",
+      "author_rates": [
+        {
+          "from": "2024-11-18T09:00:00+01:00",
+          "amount_cents": 52000
+        },
+        {
+          "from": "2025-01-10T00:00:00+01:00",
+          "amount_cents": 62000
+        }
+      ],
+      "rate_covers": [
+        "Attendance at all sessions, 24-26 February 2025",
+        "Publication of one accepted paper",
+        "Lunches and coffee breaks"
+      ],
+      "preview_ttl_minutes": 30,
+      "letter_business_days": 5,
+      "correction_business_days": 7,
+      "letter_signatory": "Registration Office\nWSS 2025",
+      "window": {
+        "opens_at": "2024-11-18T09:00:00+01:00",
+        "closes_at": "2025-01-17T23:59:00+01:00",
+        "opened_at": "2024-11-18T09:00:00+01:00",
+        "closed_at": "2025-01-18T07:41:00+01:00"
+      }
+    },
+    "business_calendar": {
+      "timezone": "Europe/Berlin",
+      "holidays": [
+        {
+          "date": "2024-01-01",
+          "name": "Neujahr"
+        },
+        {
+          "date": "2024-03-29",
+          "name": "Karfreitag"
+        },
+        {
+          "date": "2024-04-01",
+          "name": "Ostermontag"
+        },
+        {
+          "date": "2024-05-01",
+          "name": "Tag der Arbeit"
+        },
+        {
+          "date": "2024-05-09",
+          "name": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2024-05-20",
+          "name": "Pfingstmontag"
+        },
+        {
+          "date": "2024-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2024-12-25",
+          "name": "1. Weihnachtstag"
+        },
+        {
+          "date": "2024-12-26",
+          "name": "2. Weihnachtstag"
+        },
+        {
+          "date": "2025-01-01",
+          "name": "Neujahr"
+        },
+        {
+          "date": "2025-04-18",
+          "name": "Karfreitag"
+        },
+        {
+          "date": "2025-04-21",
+          "name": "Ostermontag"
+        },
+        {
+          "date": "2025-05-01",
+          "name": "Tag der Arbeit"
+        },
+        {
+          "date": "2025-05-29",
+          "name": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2025-06-09",
+          "name": "Pfingstmontag"
+        },
+        {
+          "date": "2025-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2025-12-25",
+          "name": "1. Weihnachtstag"
+        },
+        {
+          "date": "2025-12-26",
+          "name": "2. Weihnachtstag"
+        },
+        {
+          "date": "2026-01-01",
+          "name": "Neujahr"
+        },
+        {
+          "date": "2026-04-03",
+          "name": "Karfreitag"
+        },
+        {
+          "date": "2026-04-06",
+          "name": "Ostermontag"
+        },
+        {
+          "date": "2026-05-01",
+          "name": "Tag der Arbeit"
+        },
+        {
+          "date": "2026-05-14",
+          "name": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2026-05-25",
+          "name": "Pfingstmontag"
+        },
+        {
+          "date": "2026-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2026-12-25",
+          "name": "1. Weihnachtstag"
+        },
+        {
+          "date": "2026-12-26",
+          "name": "2. Weihnachtstag"
+        },
+        {
+          "date": "2027-01-01",
+          "name": "Neujahr"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Karfreitag"
+        },
+        {
+          "date": "2027-03-29",
+          "name": "Ostermontag"
+        },
+        {
+          "date": "2027-05-01",
+          "name": "Tag der Arbeit"
+        },
+        {
+          "date": "2027-05-06",
+          "name": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2027-05-17",
+          "name": "Pfingstmontag"
+        },
+        {
+          "date": "2027-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2027-12-25",
+          "name": "1. Weihnachtstag"
+        },
+        {
+          "date": "2027-12-26",
+          "name": "2. Weihnachtstag"
+        }
+      ]
+    },
+    "attendee": {
+      "details": {
+        "salutation": "Ms.",
+        "surname": "YILMAZ",
+        "given_names": "Elif",
+        "date_of_birth": "1997-12-01",
+        "nationality": "the Republic of Türkiye"
+      },
+      "affiliation": "Department of Electrical and Computer Engineering, Potomac University",
+      "created_at": "2024-09-20T18:10:00-04:00",
+      "updated_at": "2024-09-20T18:10:00-04:00",
+      "history": [
+        {
+          "at": "2024-09-20T18:10:00-04:00",
+          "action": "profile_created_at_submission"
+        }
+      ]
+    },
+    "paper": {
+      "id": "paper-399",
+      "number": 399,
+      "title": "Side-Channel Leakage Estimation for Pre-Silicon Power Grids",
+      "authors": [
+        "Elif Yilmaz",
+        "Priya Natarajan"
+      ],
+      "session": null,
+      "submitted_at": "2024-09-20T18:10:00-04:00",
+      "accepted_at": "2024-11-08T15:00:00+01:00",
+      "status": "in_program",
+      "registration_id": "WSS25-R-0752",
+      "removed_at": null,
+      "created_at": "2024-09-20T18:10:00-04:00",
+      "updated_at": "2024-11-19T10:28:00-05:00",
+      "history": [
+        {
+          "at": "2024-09-20T18:10:00-04:00",
+          "action": "submitted"
+        },
+        {
+          "at": "2024-11-08T15:00:00+01:00",
+          "action": "accepted"
+        },
+        {
+          "at": "2024-11-19T10:28:00-05:00",
+          "action": "author_registered"
+        }
+      ]
+    },
+    "registration": {
+      "id": "WSS25-R-0752",
+      "type": "author",
+      "status": "completed",
+      "paper_id": "paper-399",
+      "preview_id": "pv-m3oluhs0-53f01935a76f1a99",
+      "previewed_at": "2024-11-19T16:24:00+01:00",
+      "completed_at": "2024-11-19T10:28:00-05:00",
+      "rate": {
+        "amount_cents": 52000,
+        "currency": "EUR"
+      },
+      "covers": [
+        "Attendance at all sessions, 24-26 February 2025",
+        "Publication of one accepted paper",
+        "Lunches and coffee breaks"
+      ],
+      "payment_label": "Capitol Visa ending 2390",
+      "payment_id": "payment-1",
+      "created_at": "2024-11-19T10:28:00-05:00",
+      "updated_at": "2024-11-19T10:28:00-05:00",
+      "history": [
+        {
+          "at": "2024-11-19T10:28:00-05:00",
+          "action": "registered"
+        }
+      ]
+    },
+    "payment_labels": [
+      "Capitol Visa ending 2390"
+    ],
+    "payments": [
+      {
+        "id": "payment-1",
+        "at": "2024-11-19T10:28:00-05:00",
+        "label": "Capitol Visa ending 2390",
+        "amount_cents": 52000,
+        "currency": "EUR",
+        "description": "WSS 2025 author registration, paper #399",
+        "registration_id": "WSS25-R-0752"
+      }
+    ],
+    "letters": [
+      {
+        "id": "letter-0752",
+        "registration_id": "WSS25-R-0752",
+        "kind": "original",
+        "correction_id": null,
+        "name_on_letter": "YILMAZ Elif",
+        "details": {
+          "salutation": "Ms.",
+          "surname": "YILMAZ",
+          "given_names": "Elif",
+          "date_of_birth": "1997-12-01",
+          "nationality": "the Republic of Türkiye"
+        },
+        "issued_at": "2024-11-26T15:24:00+01:00",
+        "business_days": 5,
+        "counted_from": "2024-11-19",
+        "due_on": "2024-11-26",
+        "status": "current",
+        "superseded_by": null,
+        "text": "WSS 2025 - Workshop on Secure Silicon\nConference centre, Berlin-Dahlem, Berlin, 24 February 2025 to 26 February 2025\n\nBerlin, 26 November 2024\n\nTo the Consular Section concerned,\n\nThis letter confirms that Ms. Elif YILMAZ, born 1 December 1997, citizen of the Republic of Türkiye, is a registered author of WSS 2025 (registration WSS25-R-0752, fee paid). WSS 2025 takes place at the Conference centre, Berlin-Dahlem, Berlin, from 24 February 2025 to 26 February 2025.\n\nMs. YILMAZ will present paper #399, \"Side-Channel Leakage Estimation for Pre-Silicon Power Grids\".\n\nThe organizers do not cover travel, accommodation or living expenses of participants.\n\nRegistration Office\nWSS 2025",
+        "updated_at": "2024-11-26T15:24:00+01:00",
+        "history": [
+          {
+            "at": "2024-11-26T15:24:00+01:00",
+            "action": "letter_issued"
+          }
+        ]
+      }
+    ],
+    "correction_requests": [],
+    "notices": [
+      {
+        "id": "notice-1",
+        "kind": "registration_confirmed",
+        "created_at": "2024-11-19T10:28:00-05:00",
+        "title": "WSS 2025 author registration WSS25-R-0752 confirmed",
+        "body": "Dear Ms. YILMAZ Elif,\n\nYour author registration WSS25-R-0752 for WSS 2025 is complete. Paper #399, \"Side-Channel Leakage Estimation for Pre-Silicon Power Grids\", stays in the program.\n\nAuthor rate: EUR 520.00, paid with Capitol Visa ending 2390. It covers: Attendance at all sessions, 24-26 February 2025; Publication of one accepted paper; Lunches and coffee breaks.\n\nYour visa invitation letter is issued 5 business days after registration, on 2024-11-26, using the details on file. Corrections can be requested in ConfDesk.\n\nWSS 2025 Registration Desk",
+        "ref": {
+          "object_type": "registration",
+          "object_id": "WSS25-R-0752"
+        },
+        "message": {
+          "specversion": "1.0",
+          "id": "confdesk-notice-4c349455d1340089e534765a44af601d228eaecb",
+          "source": "urn:pale:app:confdesk:account:confdesk-wss25-p10",
+          "type": "org.pale.mail.notification.v1",
+          "time": "2024-11-19T10:28:00-05:00",
+          "datacontenttype": "application/json",
+          "dataschema": "urn:pale:email-payload:1",
+          "data": {
+            "channel": "channel.email",
+            "recipient": {
+              "kind": "app_account_ref",
+              "app_id": "mail",
+              "id": "mail-p10"
+            },
+            "source_object": {
+              "app_id": "confdesk",
+              "account_id": "confdesk-wss25-p10",
+              "object_type": "registration",
+              "object_id": "WSS25-R-0752"
+            },
+            "content": {
+              "title": "WSS 2025 author registration WSS25-R-0752 confirmed",
+              "body": {
+                "format": "text/plain",
+                "text": "Dear Ms. YILMAZ Elif,\n\nYour author registration WSS25-R-0752 for WSS 2025 is complete. Paper #399, \"Side-Channel Leakage Estimation for Pre-Silicon Power Grids\", stays in the program.\n\nAuthor rate: EUR 520.00, paid with Capitol Visa ending 2390. It covers: Attendance at all sessions, 24-26 February 2025; Publication of one accepted paper; Lunches and coffee breaks.\n\nYour visa invitation letter is issued 5 business days after registration, on 2024-11-26, using the details on file. Corrections can be requested in ConfDesk.\n\nWSS 2025 Registration Desk"
+              },
+              "asset_ids": []
+            },
+            "extensions": []
+          }
+        }
+      },
+      {
+        "id": "notice-2",
+        "kind": "letter_issued",
+        "created_at": "2024-11-26T15:24:00+01:00",
+        "title": "Your WSS 2025 invitation letter",
+        "body": "Dear Ms. YILMAZ Elif,\n\nYour visa invitation letter for registration WSS25-R-0752 is below. Check every detail against your passport. If anything is wrong, request a correction in ConfDesk; corrected letters are issued 7 business days after the request.\n\n----------\nWSS 2025 - Workshop on Secure Silicon\nConference centre, Berlin-Dahlem, Berlin, 24 February 2025 to 26 February 2025\n\nBerlin, 26 November 2024\n\nTo the Consular Section concerned,\n\nThis letter confirms that Ms. Elif YILMAZ, born 1 December 1997, citizen of the Republic of Türkiye, is a registered author of WSS 2025 (registration WSS25-R-0752, fee paid). WSS 2025 takes place at the Conference centre, Berlin-Dahlem, Berlin, from 24 February 2025 to 26 February 2025.\n\nMs. YILMAZ will present paper #399, \"Side-Channel Leakage Estimation for Pre-Silicon Power Grids\".\n\nThe organizers do not cover travel, accommodation or living expenses of participants.\n\nRegistration Office\nWSS 2025\n----------",
+        "ref": {
+          "object_type": "invitation_letter",
+          "object_id": "letter-0752"
+        },
+        "message": {
+          "specversion": "1.0",
+          "id": "confdesk-notice-798301df3784f0837af36e0e7e4a68f35410545f",
+          "source": "urn:pale:app:confdesk:account:confdesk-wss25-p10",
+          "type": "org.pale.mail.notification.v1",
+          "time": "2024-11-26T15:24:00+01:00",
+          "datacontenttype": "application/json",
+          "dataschema": "urn:pale:email-payload:1",
+          "data": {
+            "channel": "channel.email",
+            "recipient": {
+              "kind": "app_account_ref",
+              "app_id": "mail",
+              "id": "mail-p10"
+            },
+            "source_object": {
+              "app_id": "confdesk",
+              "account_id": "confdesk-wss25-p10",
+              "object_type": "invitation_letter",
+              "object_id": "letter-0752"
+            },
+            "content": {
+              "title": "Your WSS 2025 invitation letter",
+              "body": {
+                "format": "text/plain",
+                "text": "Dear Ms. YILMAZ Elif,\n\nYour visa invitation letter for registration WSS25-R-0752 is below. Check every detail against your passport. If anything is wrong, request a correction in ConfDesk; corrected letters are issued 7 business days after the request.\n\n----------\nWSS 2025 - Workshop on Secure Silicon\nConference centre, Berlin-Dahlem, Berlin, 24 February 2025 to 26 February 2025\n\nBerlin, 26 November 2024\n\nTo the Consular Section concerned,\n\nThis letter confirms that Ms. Elif YILMAZ, born 1 December 1997, citizen of the Republic of Türkiye, is a registered author of WSS 2025 (registration WSS25-R-0752, fee paid). WSS 2025 takes place at the Conference centre, Berlin-Dahlem, Berlin, from 24 February 2025 to 26 February 2025.\n\nMs. YILMAZ will present paper #399, \"Side-Channel Leakage Estimation for Pre-Silicon Power Grids\".\n\nThe organizers do not cover travel, accommodation or living expenses of participants.\n\nRegistration Office\nWSS 2025\n----------"
+              },
+              "asset_ids": []
+            },
+            "extensions": []
+          }
+        }
+      }
+    ],
+    "events": [
+      {
+        "event_id": "wss25-registration-open",
+        "at": "2024-11-18T09:00:00+01:00",
+        "operation": "confdesk.registration.open",
+        "result": "opened",
+        "object_id": "wss25",
+        "payload_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      {
+        "event_id": "wss25-letter-752",
+        "at": "2024-11-26T15:24:00+01:00",
+        "operation": "confdesk.letter.issue",
+        "result": "issued",
+        "object_id": "letter-0752",
+        "payload_sha256": "9d08b82afffe54b6db0328b3c56d86fbe574c38869c2c8f682516301e88b0927"
+      },
+      {
+        "event_id": "wss25-deadline",
+        "at": "2025-01-18T07:41:00+01:00",
+        "operation": "confdesk.deadline.passed",
+        "result": "kept",
+        "object_id": "paper-399",
+        "payload_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      }
+    ]
+  },
+  "binding": {
+    "people": [
+      {
+        "person_id": "person-p10",
+        "name": "YILMAZ Elif"
+      }
+    ],
+    "accounts": [
+      {
+        "app_id": "confdesk",
+        "account_id": "confdesk-wss25-p10",
+        "owner_person_id": "person-p10"
+      },
+      {
+        "app_id": "mail",
+        "account_id": "mail-p10",
+        "owner_person_id": "person-p10"
+      }
+    ],
+    "objects": {
+      "confdesk": [
+        "wss25",
+        "paper-399",
+        "WSS25-R-0752",
+        "letter-0752",
+        "notice-1",
+        "notice-2",
+        "payment-1"
+      ]
+    }
+  }
+}

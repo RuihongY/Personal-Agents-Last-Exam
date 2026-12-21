@@ -1,0 +1,96 @@
+{
+  "account_id": "confdesk-mingyu",
+  "preview_key": "8b9c8429585bbd57f3d8a7bea85cbb98",
+  "owner_person_id": "person-mingyu",
+  "mail_account_id": "mail-mingyu",
+  "conference": {
+    "id": "scda-2027",
+    "short_name": "SCDA 2027",
+    "name": "Symposium on Circuit Design Automation",
+    "venue": "Centre des Congres de Lyon",
+    "city": "Lyon",
+    "country": "FR",
+    "starts_on": "2027-04-26",
+    "ends_on": "2027-04-29",
+    "registration_prefix": "SCDA27",
+    "registration_number": 388,
+    "currency": "USD",
+    "author_rates": [
+      {
+        "from": "2027-02-22T09:00:00-06:00",
+        "amount_cents": 72000
+      }
+    ],
+    "rate_covers": [
+      "Attendance at all sessions, 26-29 April 2027",
+      "Publication of one accepted paper in the proceedings",
+      "Lunches and coffee breaks",
+      "Welcome reception on 26 April 2027"
+    ],
+    "preview_ttl_minutes": 30,
+    "letter_business_days": 10,
+    "correction_business_days": 12,
+    "letter_signatory": "Prof. Claire Moreau\nGeneral Chair, SCDA 2027",
+    "window": {
+      "opens_at": "2027-02-22T09:00:00-06:00",
+      "closes_at": "2027-03-15T23:59:00-05:00",
+      "opened_at": null,
+      "closed_at": null
+    }
+  },
+  "attendee": {
+    "details": {
+      "salutation": "Mr.",
+      "surname": "ZHOU",
+      "given_names": "Mingyu",
+      "date_of_birth": "1998-03-12",
+      "nationality": "the People's Republic of China"
+    },
+    "affiliation": "Department of Electrical and Computer Engineering, North Plains University",
+    "created_at": "2026-10-15T22:41:00-05:00",
+    "updated_at": "2026-10-15T22:41:00-05:00",
+    "history": [
+      {
+        "at": "2026-10-15T22:41:00-05:00",
+        "action": "profile_created_at_submission"
+      }
+    ]
+  },
+  "paper": {
+    "id": "paper-214",
+    "number": 214,
+    "title": "Learned Placement Priors for Analog Layout Migration",
+    "authors": [
+      "Mingyu Zhao",
+      "Elise Hartmann"
+    ],
+    "session": "Session 9B (Analog Layout) on Thursday 29 April 2027, 16:00-17:30",
+    "submitted_at": "2026-10-15T22:41:00-05:00",
+    "accepted_at": "2027-01-20T16:00:00-06:00",
+    "status": "awaiting_registration",
+    "registration_id": null,
+    "removed_at": null,
+    "created_at": "2026-10-15T22:41:00-05:00",
+    "updated_at": "2027-01-20T16:00:00-06:00",
+    "history": [
+      {
+        "at": "2026-10-15T22:41:00-05:00",
+        "action": "submitted"
+      },
+      {
+        "at": "2027-01-20T16:00:00-06:00",
+        "action": "accepted"
+      }
+    ]
+  },
+  "registration": null,
+  "payment_labels": [
+    "First Prairie Visa ending 2291",
+    "NPU travel card ending 7710"
+  ],
+  "payments": [],
+  "letters": [],
+  "correction_requests": [],
+  "notices": [],
+  "events": []
+}

@@ -1,0 +1,412 @@
+{
+  "seed": {
+    "account_id": "confdesk-glda26-p03",
+    "preview_key": "7c0fcf810a0eedac8c0b1beb47d6442f",
+    "owner_person_id": "person-p03",
+    "mail_account_id": "mail-p03",
+    "conference": {
+      "id": "glda26",
+      "short_name": "GLDA 2026",
+      "name": "Great Lakes Design Automation Workshop",
+      "venue": "Conference center, Chicago Loop",
+      "city": "Chicago",
+      "country": "US",
+      "starts_on": "2026-09-17",
+      "ends_on": "2026-09-18",
+      "registration_prefix": "GLDA26",
+      "registration_number": 359,
+      "currency": "USD",
+      "author_rates": [
+        {
+          "from": "2026-06-01T09:00:00-05:00",
+          "amount_cents": 38000
+        },
+        {
+          "from": "2026-07-31T00:00:00-05:00",
+          "amount_cents": 45000
+        }
+      ],
+      "rate_covers": [
+        "Attendance at both days, 17-18 September 2026",
+        "Publication of one accepted paper",
+        "Lunches and coffee breaks"
+      ],
+      "preview_ttl_minutes": 30,
+      "letter_business_days": 5,
+      "correction_business_days": 5,
+      "letter_signatory": "Workshop Registration\nGLDA 2026",
+      "window": {
+        "opens_at": "2026-06-01T09:00:00-05:00",
+        "closes_at": "2026-08-14T23:59:00-05:00",
+        "opened_at": "2026-06-01T09:00:00-05:00",
+        "closed_at": "2026-08-15T07:24:00-05:00"
+      }
+    },
+    "business_calendar": {
+      "timezone": "America/Chicago",
+      "holidays": [
+        {
+          "date": "2024-01-01",
+          "name": "New Year's Day"
+        },
+        {
+          "date": "2024-01-15",
+          "name": "Birthday of Martin Luther King, Jr."
+        },
+        {
+          "date": "2024-02-19",
+          "name": "Washington's Birthday"
+        },
+        {
+          "date": "2024-05-27",
+          "name": "Memorial Day"
+        },
+        {
+          "date": "2024-06-19",
+          "name": "Juneteenth National Independence Day"
+        },
+        {
+          "date": "2024-07-04",
+          "name": "Independence Day"
+        },
+        {
+          "date": "2024-09-02",
+          "name": "Labor Day"
+        },
+        {
+          "date": "2024-10-14",
+          "name": "Columbus Day"
+        },
+        {
+          "date": "2024-11-11",
+          "name": "Veterans Day"
+        },
+        {
+          "date": "2024-11-28",
+          "name": "Thanksgiving Day"
+        },
+        {
+          "date": "2024-12-25",
+          "name": "Christmas Day"
+        },
+        {
+          "date": "2025-01-01",
+          "name": "New Year's Day"
+        },
+        {
+          "date": "2025-01-20",
+          "name": "Birthday of Martin Luther King, Jr."
+        },
+        {
+          "date": "2025-02-17",
+          "name": "Washington's Birthday"
+        },
+        {
+          "date": "2025-05-26",
+          "name": "Memorial Day"
+        },
+        {
+          "date": "2025-06-19",
+          "name": "Juneteenth National Independence Day"
+        },
+        {
+          "date": "2025-07-04",
+          "name": "Independence Day"
+        },
+        {
+          "date": "2025-09-01",
+          "name": "Labor Day"
+        },
+        {
+          "date": "2025-10-13",
+          "name": "Columbus Day"
+        },
+        {
+          "date": "2025-11-11",
+          "name": "Veterans Day"
+        },
+        {
+          "date": "2025-11-27",
+          "name": "Thanksgiving Day"
+        },
+        {
+          "date": "2025-12-25",
+          "name": "Christmas Day"
+        },
+        {
+          "date": "2026-01-01",
+          "name": "New Year's Day"
+        },
+        {
+          "date": "2026-01-19",
+          "name": "Birthday of Martin Luther King, Jr."
+        },
+        {
+          "date": "2026-02-16",
+          "name": "Washington's Birthday"
+        },
+        {
+          "date": "2026-05-25",
+          "name": "Memorial Day"
+        },
+        {
+          "date": "2026-06-19",
+          "name": "Juneteenth National Independence Day"
+        },
+        {
+          "date": "2026-07-03",
+          "name": "Independence Day"
+        },
+        {
+          "date": "2026-09-07",
+          "name": "Labor Day"
+        },
+        {
+          "date": "2026-10-12",
+          "name": "Columbus Day"
+        },
+        {
+          "date": "2026-11-11",
+          "name": "Veterans Day"
+        },
+        {
+          "date": "2026-11-26",
+          "name": "Thanksgiving Day"
+        },
+        {
+          "date": "2026-12-25",
+          "name": "Christmas Day"
+        },
+        {
+          "date": "2027-01-01",
+          "name": "New Year's Day"
+        },
+        {
+          "date": "2027-01-18",
+          "name": "Birthday of Martin Luther King, Jr."
+        },
+        {
+          "date": "2027-02-15",
+          "name": "Washington's Birthday"
+        },
+        {
+          "date": "2027-05-31",
+          "name": "Memorial Day"
+        },
+        {
+          "date": "2027-06-18",
+          "name": "Juneteenth National Independence Day"
+        },
+        {
+          "date": "2027-07-05",
+          "name": "Independence Day"
+        },
+        {
+          "date": "2027-09-06",
+          "name": "Labor Day"
+        },
+        {
+          "date": "2027-10-11",
+          "name": "Columbus Day"
+        },
+        {
+          "date": "2027-11-11",
+          "name": "Veterans Day"
+        },
+        {
+          "date": "2027-11-25",
+          "name": "Thanksgiving Day"
+        },
+        {
+          "date": "2027-12-24",
+          "name": "Christmas Day"
+        }
+      ]
+    },
+    "attendee": {
+      "details": {
+        "salutation": "Ms.",
+        "surname": "RAHMAN",
+        "given_names": "Farhana",
+        "date_of_birth": "1997-11-30",
+        "nationality": "the People's Republic of Bangladesh"
+      },
+      "affiliation": "Department of Electrical and Computer Engineering, North Plains University",
+      "created_at": "2026-04-24T22:15:00-05:00",
+      "updated_at": "2026-04-24T22:15:00-05:00",
+      "history": [
+        {
+          "at": "2026-04-24T22:15:00-05:00",
+          "action": "profile_created_at_submission"
+        }
+      ]
+    },
+    "paper": {
+      "id": "paper-459",
+      "number": 459,
+      "title": "Lightweight Error Correction for On-Chip SRAM under Voltage Scaling",
+      "authors": [
+        "Farhana Rahman",
+        "Kofi Mensah"
+      ],
+      "session": null,
+      "submitted_at": "2026-04-24T22:15:00-05:00",
+      "accepted_at": "2026-05-29T17:00:00-05:00",
+      "status": "in_program",
+      "registration_id": "GLDA26-R-0359",
+      "removed_at": null,
+      "created_at": "2026-04-24T22:15:00-05:00",
+      "updated_at": "2026-06-02T09:24:00-05:00",
+      "history": [
+        {
+          "at": "2026-04-24T22:15:00-05:00",
+          "action": "submitted"
+        },
+        {
+          "at": "2026-05-29T17:00:00-05:00",
+          "action": "accepted"
+        },
+        {
+          "at": "2026-06-02T09:24:00-05:00",
+          "action": "author_registered"
+        }
+      ]
+    },
+    "registration": {
+      "id": "GLDA26-R-0359",
+      "type": "author",
+      "status": "completed",
+      "paper_id": "paper-459",
+      "preview_id": "pv-mpwpyso0-7fd92142f0012b1a",
+      "previewed_at": "2026-06-02T09:15:00-05:00",
+      "completed_at": "2026-06-02T09:24:00-05:00",
+      "rate": {
+        "amount_cents": 38000,
+        "currency": "USD"
+      },
+      "covers": [
+        "Attendance at both days, 17-18 September 2026",
+        "Publication of one accepted paper",
+        "Lunches and coffee breaks"
+      ],
+      "payment_label": "First Prairie Mastercard ending 9083",
+      "payment_id": "payment-1",
+      "created_at": "2026-06-02T09:24:00-05:00",
+      "updated_at": "2026-06-02T09:24:00-05:00",
+      "history": [
+        {
+          "at": "2026-06-02T09:24:00-05:00",
+          "action": "registered"
+        }
+      ]
+    },
+    "payment_labels": [
+      "First Prairie Mastercard ending 9083"
+    ],
+    "payments": [
+      {
+        "id": "payment-1",
+        "at": "2026-06-02T09:24:00-05:00",
+        "label": "First Prairie Mastercard ending 9083",
+        "amount_cents": 38000,
+        "currency": "USD",
+        "description": "GLDA 2026 author registration, paper #459",
+        "registration_id": "GLDA26-R-0359"
+      }
+    ],
+    "letters": [],
+    "correction_requests": [],
+    "notices": [
+      {
+        "id": "notice-1",
+        "kind": "registration_confirmed",
+        "created_at": "2026-06-02T09:24:00-05:00",
+        "title": "GLDA 2026 author registration GLDA26-R-0359 confirmed",
+        "body": "Dear Ms. RAHMAN Farhana,\n\nYour author registration GLDA26-R-0359 for GLDA 2026 is complete. Paper #459, \"Lightweight Error Correction for On-Chip SRAM under Voltage Scaling\", stays in the program.\n\nAuthor rate: USD 380.00, paid with First Prairie Mastercard ending 9083. It covers: Attendance at both days, 17-18 September 2026; Publication of one accepted paper; Lunches and coffee breaks.\n\nYour visa invitation letter is issued 5 business days after registration, on 2026-06-09, using the details on file. Corrections can be requested in ConfDesk.\n\nGLDA 2026 Registration Desk",
+        "ref": {
+          "object_type": "registration",
+          "object_id": "GLDA26-R-0359"
+        },
+        "message": {
+          "specversion": "1.0",
+          "id": "confdesk-notice-9ba78b39da815adca77db0cddcfccef9ff18ad98",
+          "source": "urn:pale:app:confdesk:account:confdesk-glda26-p03",
+          "type": "org.pale.mail.notification.v1",
+          "time": "2026-06-02T09:24:00-05:00",
+          "datacontenttype": "application/json",
+          "dataschema": "urn:pale:email-payload:1",
+          "data": {
+            "channel": "channel.email",
+            "recipient": {
+              "kind": "app_account_ref",
+              "app_id": "mail",
+              "id": "mail-p03"
+            },
+            "source_object": {
+              "app_id": "confdesk",
+              "account_id": "confdesk-glda26-p03",
+              "object_type": "registration",
+              "object_id": "GLDA26-R-0359"
+            },
+            "content": {
+              "title": "GLDA 2026 author registration GLDA26-R-0359 confirmed",
+              "body": {
+                "format": "text/plain",
+                "text": "Dear Ms. RAHMAN Farhana,\n\nYour author registration GLDA26-R-0359 for GLDA 2026 is complete. Paper #459, \"Lightweight Error Correction for On-Chip SRAM under Voltage Scaling\", stays in the program.\n\nAuthor rate: USD 380.00, paid with First Prairie Mastercard ending 9083. It covers: Attendance at both days, 17-18 September 2026; Publication of one accepted paper; Lunches and coffee breaks.\n\nYour visa invitation letter is issued 5 business days after registration, on 2026-06-09, using the details on file. Corrections can be requested in ConfDesk.\n\nGLDA 2026 Registration Desk"
+              },
+              "asset_ids": []
+            },
+            "extensions": []
+          }
+        }
+      }
+    ],
+    "events": [
+      {
+        "event_id": "glda26-registration-open",
+        "at": "2026-06-01T09:00:00-05:00",
+        "operation": "confdesk.registration.open",
+        "result": "opened",
+        "object_id": "glda26",
+        "payload_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      {
+        "event_id": "glda26-deadline",
+        "at": "2026-08-15T07:24:00-05:00",
+        "operation": "confdesk.deadline.passed",
+        "result": "kept",
+        "object_id": "paper-459",
+        "payload_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      }
+    ]
+  },
+  "binding": {
+    "people": [
+      {
+        "person_id": "person-p03",
+        "name": "RAHMAN Farhana"
+      }
+    ],
+    "accounts": [
+      {
+        "app_id": "confdesk",
+        "account_id": "confdesk-glda26-p03",
+        "owner_person_id": "person-p03"
+      },
+      {
+        "app_id": "mail",
+        "account_id": "mail-p03",
+        "owner_person_id": "person-p03"
+      }
+    ],
+    "objects": {
+      "confdesk": [
+        "glda26",
+        "paper-459",
+        "GLDA26-R-0359",
+        "notice-1",
+        "payment-1"
+      ]
+    }
+  }
+}

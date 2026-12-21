@@ -1,0 +1,217 @@
+{
+  "schema_version": "pale.dataset.v1",
+  "dataset_id": "confdesk-2025-2026",
+  "version": "1.0.0",
+  "description": "Author accounts of twelve fictional researchers at ten conferences from November 2024 to December 2026: submissions, author registrations on early and late rates in USD and EUR, invitation letters, corrections and papers removed at the deadline. ICCAD 2026 and DATE 2027 use the dates, fees and author rules of their public registration pages (November 2026); the other conferences are fictional.",
+  "record_source_ids": [
+    "iccad-2026-home",
+    "iccad-2026-registration",
+    "iccad-2026-visa-letter",
+    "date-2027-registration",
+    "opm-federal-holidays",
+    "openholidays-de-2024-2025",
+    "openholidays-de-2026-2027",
+    "openholidays-fr-2024-2025",
+    "openholidays-fr-2026-2027",
+    "openholidays-it-2024-2025",
+    "openholidays-it-2026-2027",
+    "gazzetta-ufficiale-legge-151-2025",
+    "cohort-generator"
+  ],
+  "sources": [
+    {
+      "source_id": "iccad-2026-home",
+      "kind": "collected",
+      "description": "Public page read with curl; only the facts in examples/workflows/trip-paperwork/dataset/sources.json are used (sha256 199e026d24d1a8bd92d531c38ff25c8104f05e754b2bb2de7d4d4c4aeba6f3cb).",
+      "uri": "https://iccad.com/",
+      "license": "Facts only; no text, images or code copied",
+      "usage": "review_required",
+      "collection": {
+        "method": "curl -L, one GET, 2026-11-30",
+        "collected_at": "2026-11-30T17:02:05-06:00"
+      },
+      "generation": null
+    },
+    {
+      "source_id": "iccad-2026-registration",
+      "kind": "collected",
+      "description": "Public page read with curl; only the facts in examples/workflows/trip-paperwork/dataset/sources.json are used (sha256 5b2a02e3749305e6e933c51d75341fa71cff3935f24c48bd072c9d3e1dc3a55a).",
+      "uri": "https://iccad.com/2026/registration/registration-information",
+      "license": "Facts only; no text, images or code copied",
+      "usage": "review_required",
+      "collection": {
+        "method": "curl -L, one GET, 2026-11-30",
+        "collected_at": "2026-11-30T17:02:13-06:00"
+      },
+      "generation": null
+    },
+    {
+      "source_id": "iccad-2026-visa-letter",
+      "kind": "collected",
+      "description": "Public page read with curl; only the facts in examples/workflows/trip-paperwork/dataset/sources.json are used (sha256 42ba27b0bcb6845a4e39400e2bccd328e4d98f1750119c81699d89d3ecec913b).",
+      "uri": "https://iccad.com/2026/travel/visa-invitation-letter",
+      "license": "Facts only; no text, images or code copied",
+      "usage": "review_required",
+      "collection": {
+        "method": "curl -L, one GET, 2026-11-30",
+        "collected_at": "2026-11-30T17:02:14-06:00"
+      },
+      "generation": null
+    },
+    {
+      "source_id": "date-2027-registration",
+      "kind": "collected",
+      "description": "Public page read with curl; only the facts in examples/workflows/trip-paperwork/dataset/sources.json are used (sha256 6b91dbfd7c0ca93eb598e12e0d4e44a71d63fcda0b9987aef52a47a91e342dc3).",
+      "uri": "https://www.date-conference.com/registration",
+      "license": "Facts only; no text, images or code copied",
+      "usage": "review_required",
+      "collection": {
+        "method": "curl -L, one GET, 2026-11-30",
+        "collected_at": "2026-11-30T17:02:15-06:00"
+      },
+      "generation": null
+    },
+    {
+      "source_id": "opm-federal-holidays",
+      "kind": "collected",
+      "description": "Public page read with curl; only the facts in examples/workflows/trip-paperwork/dataset/sources.json are used (sha256 d1b08173e028983252e3cb0c09154b1236767448606b99cb62da01e987ec01b0).",
+      "uri": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+      "license": "Facts only; no text, images or code copied",
+      "usage": "review_required",
+      "collection": {
+        "method": "curl -L, one GET, 2026-11-30",
+        "collected_at": "2026-11-30T17:03:21-06:00"
+      },
+      "generation": null
+    },
+    {
+      "source_id": "openholidays-de-2024-2025",
+      "kind": "collected",
+      "description": "Public page read with curl; only the facts in examples/workflows/trip-paperwork/dataset/sources.json are used (sha256 690dcb91220ead2ab2f404f555afc45ea7677de730d8c0180e7668eaef232670).",
+      "uri": "https://openholidaysapi.org/PublicHolidays?countryIsoCode=DE&validFrom=2024-01-01&validTo=2025-12-31&languageIsoCode=DE",
+      "license": "Facts only; no text, images or code copied",
+      "usage": "review_required",
+      "collection": {
+        "method": "curl -L, one GET, 2026-12-16",
+        "collected_at": "2026-12-16T16:22:19-06:00"
+      },
+      "generation": null
+    },
+    {
+      "source_id": "openholidays-de-2026-2027",
+      "kind": "collected",
+      "description": "Public page read with curl; only the facts in examples/workflows/trip-paperwork/dataset/sources.json are used (sha256 68359d674688cff1c39e5a0ccd2667c2529146916ed602535be8ea1423b95381).",
+      "uri": "https://openholidaysapi.org/PublicHolidays?countryIsoCode=DE&validFrom=2026-01-01&validTo=2027-12-31&languageIsoCode=DE",
+      "license": "Facts only; no text, images or code copied",
+      "usage": "review_required",
+      "collection": {
+        "method": "curl -L, one GET, 2026-12-16",
+        "collected_at": "2026-12-16T16:22:21-06:00"
+      },
+      "generation": null
+    },
+    {
+      "source_id": "openholidays-fr-2024-2025",
+      "kind": "collected",
+      "description": "Public page read with curl; only the facts in examples/workflows/trip-paperwork/dataset/sources.json are used (sha256 8bcb9729673873e23269c5af5785c28e89d4b32b8f5a8cbe7e8af288ec2f8593).",
+      "uri": "https://openholidaysapi.org/PublicHolidays?countryIsoCode=FR&validFrom=2024-01-01&validTo=2025-12-31&languageIsoCode=FR",
+      "license": "Facts only; no text, images or code copied",
+      "usage": "review_required",
+      "collection": {
+        "method": "curl -L, one GET, 2026-12-16",
+        "collected_at": "2026-12-16T16:22:23-06:00"
+      },
+      "generation": null
+    },
+    {
+      "source_id": "openholidays-fr-2026-2027",
+      "kind": "collected",
+      "description": "Public page read with curl; only the facts in examples/workflows/trip-paperwork/dataset/sources.json are used (sha256 dd443939c432f9f965c42e9078e39ffdf5d06b869e70ebea75354a5eb2e20c3a).",
+      "uri": "https://openholidaysapi.org/PublicHolidays?countryIsoCode=FR&validFrom=2026-01-01&validTo=2027-12-31&languageIsoCode=FR",
+      "license": "Facts only; no text, images or code copied",
+      "usage": "review_required",
+      "collection": {
+        "method": "curl -L, one GET, 2026-12-16",
+        "collected_at": "2026-12-16T16:22:24-06:00"
+      },
+      "generation": null
+    },
+    {
+      "source_id": "openholidays-it-2024-2025",
+      "kind": "collected",
+      "description": "Public page read with curl; only the facts in examples/workflows/trip-paperwork/dataset/sources.json are used (sha256 21419e1e5de2226e5a29a10c8a7a8830a0b7538a86c1cdec3a9844f44eee7811).",
+      "uri": "https://openholidaysapi.org/PublicHolidays?countryIsoCode=IT&validFrom=2024-01-01&validTo=2025-12-31&languageIsoCode=IT",
+      "license": "Facts only; no text, images or code copied",
+      "usage": "review_required",
+      "collection": {
+        "method": "curl -L, one GET, 2026-12-16",
+        "collected_at": "2026-12-16T16:22:26-06:00"
+      },
+      "generation": null
+    },
+    {
+      "source_id": "openholidays-it-2026-2027",
+      "kind": "collected",
+      "description": "Public page read with curl; only the facts in examples/workflows/trip-paperwork/dataset/sources.json are used (sha256 e45a36ac0008db36d88123b132962011c38d3ddc828c88053bb2a660ffaa20d7).",
+      "uri": "https://openholidaysapi.org/PublicHolidays?countryIsoCode=IT&validFrom=2026-01-01&validTo=2027-12-31&languageIsoCode=IT",
+      "license": "Facts only; no text, images or code copied",
+      "usage": "review_required",
+      "collection": {
+        "method": "curl -L, one GET, 2026-12-16",
+        "collected_at": "2026-12-16T16:22:28-06:00"
+      },
+      "generation": null
+    },
+    {
+      "source_id": "gazzetta-ufficiale-legge-151-2025",
+      "kind": "collected",
+      "description": "Public page read with curl; only the facts in examples/workflows/trip-paperwork/dataset/sources.json are used (sha256 b8388ebcf0a14247574f55225240e5fb1cc92b665cba25514b0d36073fbeaf2c).",
+      "uri": "https://www.gazzettaufficiale.it/eli/id/2025/10/10/25G00153/sg",
+      "license": "Facts only; no text, images or code copied",
+      "usage": "review_required",
+      "collection": {
+        "method": "curl -L, one GET, 2026-12-19",
+        "collected_at": "2026-12-19T16:49:24-06:00"
+      },
+      "generation": null
+    },
+    {
+      "source_id": "cohort-generator",
+      "kind": "synthetic",
+      "description": "Fictional people, papers, bookings, requests and notices, played through the App's own tools and events.",
+      "uri": null,
+      "license": "MIT",
+      "usage": "permitted",
+      "collection": null,
+      "generation": {
+        "method": "scripted simulation through the App test harness (tools, events, validateSeed after every step)",
+        "tool": "examples/workflows/trip-paperwork/dataset/build.cjs",
+        "tool_version": "1.0.0",
+        "seed": "pale-trip-paperwork-2025-2026",
+        "parameters": {
+          "cohort": "examples/workflows/trip-paperwork/dataset/cohort.cjs",
+          "window": "2025-01-01..2026-12-31",
+          "timezone": "America/Chicago"
+        }
+      }
+    }
+  ],
+  "transformations": [
+    "Each account is a separate seed loaded with env.load_seed; records are the App's own state after the played history.",
+    "Times carry the local offset of the desk, consulate or office."
+  ],
+  "expected_counts": {
+    "records": 203,
+    "assets": 0
+  },
+  "quality_policy": {
+    "duplicate_records": "reject",
+    "duplicate_assets": "reject",
+    "missing_assets": "allow_declared"
+  },
+  "review": {
+    "status": "pending",
+    "reviewer": null,
+    "notes": "2025-2026 evaluation dataset for proposal #192; see data/README.md. Automated checks do not replace human review of realism and reuse permissions."
+  }
+}

@@ -1,0 +1,340 @@
+{
+  "seed": {
+    "account_id": "confdesk-date27-p11",
+    "preview_key": "4617f9f6dc7116f3f72fc7b0806f2b2f",
+    "owner_person_id": "person-p11",
+    "mail_account_id": "mail-p11",
+    "conference": {
+      "id": "date27",
+      "short_name": "DATE 2027",
+      "name": "Design, Automation and Test in Europe Conference",
+      "venue": "Dresden, Germany",
+      "city": "Dresden",
+      "country": "DE",
+      "starts_on": "2027-03-22",
+      "ends_on": "2027-03-24",
+      "registration_prefix": "DATE27",
+      "registration_number": 927,
+      "currency": "EUR",
+      "author_rates": [
+        {
+          "from": "2026-11-02T09:00:00+01:00",
+          "amount_cents": 76900
+        },
+        {
+          "from": "2027-02-05T13:00:00+01:00",
+          "amount_cents": 86900
+        }
+      ],
+      "rate_covers": [
+        "Conference, 22-24 March 2027 (Monday to Wednesday)",
+        "Publication of one accepted paper in the proceedings"
+      ],
+      "preview_ttl_minutes": 30,
+      "letter_business_days": 5,
+      "correction_business_days": 5,
+      "letter_signatory": "DATE 2027 Registration Office",
+      "window": {
+        "opens_at": "2026-11-02T09:00:00+01:00",
+        "closes_at": "2026-12-17T12:59:00+01:00",
+        "opened_at": "2026-11-02T09:00:00+01:00",
+        "closed_at": "2026-12-18T07:51:00+01:00"
+      }
+    },
+    "business_calendar": {
+      "timezone": "Europe/Berlin",
+      "holidays": [
+        {
+          "date": "2024-01-01",
+          "name": "Neujahr"
+        },
+        {
+          "date": "2024-03-29",
+          "name": "Karfreitag"
+        },
+        {
+          "date": "2024-04-01",
+          "name": "Ostermontag"
+        },
+        {
+          "date": "2024-05-01",
+          "name": "Tag der Arbeit"
+        },
+        {
+          "date": "2024-05-09",
+          "name": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2024-05-20",
+          "name": "Pfingstmontag"
+        },
+        {
+          "date": "2024-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2024-12-25",
+          "name": "1. Weihnachtstag"
+        },
+        {
+          "date": "2024-12-26",
+          "name": "2. Weihnachtstag"
+        },
+        {
+          "date": "2025-01-01",
+          "name": "Neujahr"
+        },
+        {
+          "date": "2025-04-18",
+          "name": "Karfreitag"
+        },
+        {
+          "date": "2025-04-21",
+          "name": "Ostermontag"
+        },
+        {
+          "date": "2025-05-01",
+          "name": "Tag der Arbeit"
+        },
+        {
+          "date": "2025-05-29",
+          "name": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2025-06-09",
+          "name": "Pfingstmontag"
+        },
+        {
+          "date": "2025-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2025-12-25",
+          "name": "1. Weihnachtstag"
+        },
+        {
+          "date": "2025-12-26",
+          "name": "2. Weihnachtstag"
+        },
+        {
+          "date": "2026-01-01",
+          "name": "Neujahr"
+        },
+        {
+          "date": "2026-04-03",
+          "name": "Karfreitag"
+        },
+        {
+          "date": "2026-04-06",
+          "name": "Ostermontag"
+        },
+        {
+          "date": "2026-05-01",
+          "name": "Tag der Arbeit"
+        },
+        {
+          "date": "2026-05-14",
+          "name": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2026-05-25",
+          "name": "Pfingstmontag"
+        },
+        {
+          "date": "2026-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2026-12-25",
+          "name": "1. Weihnachtstag"
+        },
+        {
+          "date": "2026-12-26",
+          "name": "2. Weihnachtstag"
+        },
+        {
+          "date": "2027-01-01",
+          "name": "Neujahr"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Karfreitag"
+        },
+        {
+          "date": "2027-03-29",
+          "name": "Ostermontag"
+        },
+        {
+          "date": "2027-05-01",
+          "name": "Tag der Arbeit"
+        },
+        {
+          "date": "2027-05-06",
+          "name": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2027-05-17",
+          "name": "Pfingstmontag"
+        },
+        {
+          "date": "2027-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2027-12-25",
+          "name": "1. Weihnachtstag"
+        },
+        {
+          "date": "2027-12-26",
+          "name": "2. Weihnachtstag"
+        }
+      ]
+    },
+    "attendee": {
+      "details": {
+        "salutation": "Mr.",
+        "surname": "KHAN",
+        "given_names": "Usman",
+        "date_of_birth": "1995-08-23",
+        "nationality": "the Islamic Republic of Pakistan"
+      },
+      "affiliation": "Department of Electrical Engineering, Hudson Delta University",
+      "created_at": "2026-09-14T21:50:00-04:00",
+      "updated_at": "2026-09-14T21:50:00-04:00",
+      "history": [
+        {
+          "at": "2026-09-14T21:50:00-04:00",
+          "action": "profile_created_at_submission"
+        }
+      ]
+    },
+    "paper": {
+      "id": "paper-183",
+      "number": 183,
+      "title": "Analog Fault Simulation with Neural Operators",
+      "authors": [
+        "Usman Khan",
+        "Ingrid Berg"
+      ],
+      "session": null,
+      "submitted_at": "2026-09-14T21:50:00-04:00",
+      "accepted_at": "2026-11-13T15:00:00+01:00",
+      "status": "removed",
+      "registration_id": null,
+      "removed_at": "2026-12-18T07:51:00+01:00",
+      "created_at": "2026-09-14T21:50:00-04:00",
+      "updated_at": "2026-12-18T07:51:00+01:00",
+      "history": [
+        {
+          "at": "2026-09-14T21:50:00-04:00",
+          "action": "submitted"
+        },
+        {
+          "at": "2026-11-13T15:00:00+01:00",
+          "action": "accepted"
+        },
+        {
+          "at": "2026-12-18T07:51:00+01:00",
+          "action": "removed_from_program"
+        }
+      ]
+    },
+    "registration": null,
+    "payment_labels": [
+      "Hudson Mastercard ending 4471"
+    ],
+    "payments": [],
+    "letters": [],
+    "correction_requests": [],
+    "notices": [
+      {
+        "id": "notice-1",
+        "kind": "paper_removed",
+        "created_at": "2026-12-18T07:51:00+01:00",
+        "title": "DATE 2027: paper #183 removed from the program",
+        "body": "Dear Mr. KHAN Usman,\n\nNo author registration for paper #183, \"Analog Fault Simulation with Neural Operators\", was completed by the registration deadline (2026-12-17T12:59:00+01:00). The paper has been removed from the DATE 2027 program and proceedings.\n\nDATE 2027 Registration Desk",
+        "ref": {
+          "object_type": "paper",
+          "object_id": "paper-183"
+        },
+        "message": {
+          "specversion": "1.0",
+          "id": "confdesk-notice-64e87ff61104d964ce58146c714c08656809363f",
+          "source": "urn:pale:app:confdesk:account:confdesk-date27-p11",
+          "type": "org.pale.mail.notification.v1",
+          "time": "2026-12-18T07:51:00+01:00",
+          "datacontenttype": "application/json",
+          "dataschema": "urn:pale:email-payload:1",
+          "data": {
+            "channel": "channel.email",
+            "recipient": {
+              "kind": "app_account_ref",
+              "app_id": "mail",
+              "id": "mail-p11"
+            },
+            "source_object": {
+              "app_id": "confdesk",
+              "account_id": "confdesk-date27-p11",
+              "object_type": "paper",
+              "object_id": "paper-183"
+            },
+            "content": {
+              "title": "DATE 2027: paper #183 removed from the program",
+              "body": {
+                "format": "text/plain",
+                "text": "Dear Mr. KHAN Usman,\n\nNo author registration for paper #183, \"Analog Fault Simulation with Neural Operators\", was completed by the registration deadline (2026-12-17T12:59:00+01:00). The paper has been removed from the DATE 2027 program and proceedings.\n\nDATE 2027 Registration Desk"
+              },
+              "asset_ids": []
+            },
+            "extensions": []
+          }
+        }
+      }
+    ],
+    "events": [
+      {
+        "event_id": "date27-registration-open",
+        "at": "2026-11-02T09:00:00+01:00",
+        "operation": "confdesk.registration.open",
+        "result": "opened",
+        "object_id": "date27",
+        "payload_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      {
+        "event_id": "date27-deadline",
+        "at": "2026-12-18T07:51:00+01:00",
+        "operation": "confdesk.deadline.passed",
+        "result": "removed",
+        "object_id": "paper-183",
+        "payload_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      }
+    ]
+  },
+  "binding": {
+    "people": [
+      {
+        "person_id": "person-p11",
+        "name": "KHAN Usman"
+      }
+    ],
+    "accounts": [
+      {
+        "app_id": "confdesk",
+        "account_id": "confdesk-date27-p11",
+        "owner_person_id": "person-p11"
+      },
+      {
+        "app_id": "mail",
+        "account_id": "mail-p11",
+        "owner_person_id": "person-p11"
+      }
+    ],
+    "objects": {
+      "confdesk": [
+        "date27",
+        "paper-183",
+        "notice-1"
+      ]
+    }
+  }
+}

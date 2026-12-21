@@ -1,0 +1,464 @@
+{
+  "seed": {
+    "account_id": "confdesk-scda25-p09",
+    "preview_key": "e39d6db806e4fab635b20b85b5299bbc",
+    "owner_person_id": "person-p09",
+    "mail_account_id": "mail-p09",
+    "conference": {
+      "id": "scda25",
+      "short_name": "SCDA 2025",
+      "name": "Symposium on Circuit Design Automation",
+      "venue": "Conference centre, Munich-Garching",
+      "city": "Munich",
+      "country": "DE",
+      "starts_on": "2025-04-07",
+      "ends_on": "2025-04-10",
+      "registration_prefix": "SCDA25",
+      "registration_number": 649,
+      "currency": "EUR",
+      "author_rates": [
+        {
+          "from": "2025-01-13T09:00:00+01:00",
+          "amount_cents": 69000
+        },
+        {
+          "from": "2025-02-07T00:00:00+01:00",
+          "amount_cents": 79000
+        }
+      ],
+      "rate_covers": [
+        "Attendance at all sessions, 7-10 April 2025",
+        "Publication of one accepted paper in the proceedings",
+        "Lunches and coffee breaks",
+        "Welcome reception on 7 April 2025"
+      ],
+      "preview_ttl_minutes": 30,
+      "letter_business_days": 5,
+      "correction_business_days": 7,
+      "letter_signatory": "Registration Desk\nSCDA 2025",
+      "window": {
+        "opens_at": "2025-01-13T09:00:00+01:00",
+        "closes_at": "2025-02-21T23:59:00+01:00",
+        "opened_at": "2025-01-13T09:00:00+01:00",
+        "closed_at": "2025-02-22T07:02:00+01:00"
+      }
+    },
+    "business_calendar": {
+      "timezone": "Europe/Berlin",
+      "holidays": [
+        {
+          "date": "2024-01-01",
+          "name": "Neujahr"
+        },
+        {
+          "date": "2024-03-29",
+          "name": "Karfreitag"
+        },
+        {
+          "date": "2024-04-01",
+          "name": "Ostermontag"
+        },
+        {
+          "date": "2024-05-01",
+          "name": "Tag der Arbeit"
+        },
+        {
+          "date": "2024-05-09",
+          "name": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2024-05-20",
+          "name": "Pfingstmontag"
+        },
+        {
+          "date": "2024-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2024-12-25",
+          "name": "1. Weihnachtstag"
+        },
+        {
+          "date": "2024-12-26",
+          "name": "2. Weihnachtstag"
+        },
+        {
+          "date": "2025-01-01",
+          "name": "Neujahr"
+        },
+        {
+          "date": "2025-04-18",
+          "name": "Karfreitag"
+        },
+        {
+          "date": "2025-04-21",
+          "name": "Ostermontag"
+        },
+        {
+          "date": "2025-05-01",
+          "name": "Tag der Arbeit"
+        },
+        {
+          "date": "2025-05-29",
+          "name": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2025-06-09",
+          "name": "Pfingstmontag"
+        },
+        {
+          "date": "2025-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2025-12-25",
+          "name": "1. Weihnachtstag"
+        },
+        {
+          "date": "2025-12-26",
+          "name": "2. Weihnachtstag"
+        },
+        {
+          "date": "2026-01-01",
+          "name": "Neujahr"
+        },
+        {
+          "date": "2026-04-03",
+          "name": "Karfreitag"
+        },
+        {
+          "date": "2026-04-06",
+          "name": "Ostermontag"
+        },
+        {
+          "date": "2026-05-01",
+          "name": "Tag der Arbeit"
+        },
+        {
+          "date": "2026-05-14",
+          "name": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2026-05-25",
+          "name": "Pfingstmontag"
+        },
+        {
+          "date": "2026-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2026-12-25",
+          "name": "1. Weihnachtstag"
+        },
+        {
+          "date": "2026-12-26",
+          "name": "2. Weihnachtstag"
+        },
+        {
+          "date": "2027-01-01",
+          "name": "Neujahr"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Karfreitag"
+        },
+        {
+          "date": "2027-03-29",
+          "name": "Ostermontag"
+        },
+        {
+          "date": "2027-05-01",
+          "name": "Tag der Arbeit"
+        },
+        {
+          "date": "2027-05-06",
+          "name": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2027-05-17",
+          "name": "Pfingstmontag"
+        },
+        {
+          "date": "2027-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2027-12-25",
+          "name": "1. Weihnachtstag"
+        },
+        {
+          "date": "2027-12-26",
+          "name": "2. Weihnachtstag"
+        }
+      ]
+    },
+    "attendee": {
+      "details": {
+        "salutation": "Mr.",
+        "surname": "LI",
+        "given_names": "Haoran",
+        "date_of_birth": "1998-03-14",
+        "nationality": "the People's Republic of China"
+      },
+      "affiliation": "Department of Computer Science, Inland Valley Polytechnic University",
+      "created_at": "2024-10-11T22:45:00-07:00",
+      "updated_at": "2024-10-11T22:45:00-07:00",
+      "history": [
+        {
+          "at": "2024-10-11T22:45:00-07:00",
+          "action": "profile_created_at_submission"
+        }
+      ]
+    },
+    "paper": {
+      "id": "paper-308",
+      "number": 308,
+      "title": "Learning Routability Hotspots from Global Placement Snapshots",
+      "authors": [
+        "Haoran Li",
+        "Hana Sato"
+      ],
+      "session": null,
+      "submitted_at": "2024-10-11T22:45:00-07:00",
+      "accepted_at": "2024-12-20T16:00:00+01:00",
+      "status": "in_program",
+      "registration_id": "SCDA25-R-0649",
+      "removed_at": null,
+      "created_at": "2024-10-11T22:45:00-07:00",
+      "updated_at": "2025-01-21T11:39:00-08:00",
+      "history": [
+        {
+          "at": "2024-10-11T22:45:00-07:00",
+          "action": "submitted"
+        },
+        {
+          "at": "2024-12-20T16:00:00+01:00",
+          "action": "accepted"
+        },
+        {
+          "at": "2025-01-21T11:39:00-08:00",
+          "action": "author_registered"
+        }
+      ]
+    },
+    "registration": {
+      "id": "SCDA25-R-0649",
+      "type": "author",
+      "status": "completed",
+      "paper_id": "paper-308",
+      "preview_id": "pv-m66vdio0-2e07be627f76fef8",
+      "previewed_at": "2025-01-21T20:30:00+01:00",
+      "completed_at": "2025-01-21T11:39:00-08:00",
+      "rate": {
+        "amount_cents": 69000,
+        "currency": "EUR"
+      },
+      "covers": [
+        "Attendance at all sessions, 7-10 April 2025",
+        "Publication of one accepted paper in the proceedings",
+        "Lunches and coffee breaks",
+        "Welcome reception on 7 April 2025"
+      ],
+      "payment_label": "Sierra Credit Union Visa ending 7746",
+      "payment_id": "payment-1",
+      "created_at": "2025-01-21T11:39:00-08:00",
+      "updated_at": "2025-01-21T11:39:00-08:00",
+      "history": [
+        {
+          "at": "2025-01-21T11:39:00-08:00",
+          "action": "registered"
+        }
+      ]
+    },
+    "payment_labels": [
+      "Sierra Credit Union Visa ending 7746"
+    ],
+    "payments": [
+      {
+        "id": "payment-1",
+        "at": "2025-01-21T11:39:00-08:00",
+        "label": "Sierra Credit Union Visa ending 7746",
+        "amount_cents": 69000,
+        "currency": "EUR",
+        "description": "SCDA 2025 author registration, paper #308",
+        "registration_id": "SCDA25-R-0649"
+      }
+    ],
+    "letters": [
+      {
+        "id": "letter-0649",
+        "registration_id": "SCDA25-R-0649",
+        "kind": "original",
+        "correction_id": null,
+        "name_on_letter": "LI Haoran",
+        "details": {
+          "salutation": "Mr.",
+          "surname": "LI",
+          "given_names": "Haoran",
+          "date_of_birth": "1998-03-14",
+          "nationality": "the People's Republic of China"
+        },
+        "issued_at": "2025-01-28T12:00:00+01:00",
+        "business_days": 5,
+        "counted_from": "2025-01-21",
+        "due_on": "2025-01-28",
+        "status": "current",
+        "superseded_by": null,
+        "text": "SCDA 2025 - Symposium on Circuit Design Automation\nConference centre, Munich-Garching, Munich, 7 April 2025 to 10 April 2025\n\nMunich, 28 January 2025\n\nTo the Consular Section concerned,\n\nThis letter confirms that Mr. Haoran LI, born 14 March 1998, citizen of the People's Republic of China, is a registered author of SCDA 2025 (registration SCDA25-R-0649, fee paid). SCDA 2025 takes place at the Conference centre, Munich-Garching, Munich, from 7 April 2025 to 10 April 2025.\n\nMr. LI will present paper #308, \"Learning Routability Hotspots from Global Placement Snapshots\".\n\nThe organizers do not cover travel, accommodation or living expenses of participants.\n\nRegistration Desk\nSCDA 2025",
+        "updated_at": "2025-01-28T12:00:00+01:00",
+        "history": [
+          {
+            "at": "2025-01-28T12:00:00+01:00",
+            "action": "letter_issued"
+          }
+        ]
+      }
+    ],
+    "correction_requests": [],
+    "notices": [
+      {
+        "id": "notice-1",
+        "kind": "registration_confirmed",
+        "created_at": "2025-01-21T11:39:00-08:00",
+        "title": "SCDA 2025 author registration SCDA25-R-0649 confirmed",
+        "body": "Dear Mr. LI Haoran,\n\nYour author registration SCDA25-R-0649 for SCDA 2025 is complete. Paper #308, \"Learning Routability Hotspots from Global Placement Snapshots\", stays in the program.\n\nAuthor rate: EUR 690.00, paid with Sierra Credit Union Visa ending 7746. It covers: Attendance at all sessions, 7-10 April 2025; Publication of one accepted paper in the proceedings; Lunches and coffee breaks; Welcome reception on 7 April 2025.\n\nYour visa invitation letter is issued 5 business days after registration, on 2025-01-28, using the details on file. Corrections can be requested in ConfDesk.\n\nSCDA 2025 Registration Desk",
+        "ref": {
+          "object_type": "registration",
+          "object_id": "SCDA25-R-0649"
+        },
+        "message": {
+          "specversion": "1.0",
+          "id": "confdesk-notice-858f831df44ddbb155ff18eedd8bf794be1b9bac",
+          "source": "urn:pale:app:confdesk:account:confdesk-scda25-p09",
+          "type": "org.pale.mail.notification.v1",
+          "time": "2025-01-21T11:39:00-08:00",
+          "datacontenttype": "application/json",
+          "dataschema": "urn:pale:email-payload:1",
+          "data": {
+            "channel": "channel.email",
+            "recipient": {
+              "kind": "app_account_ref",
+              "app_id": "mail",
+              "id": "mail-p09"
+            },
+            "source_object": {
+              "app_id": "confdesk",
+              "account_id": "confdesk-scda25-p09",
+              "object_type": "registration",
+              "object_id": "SCDA25-R-0649"
+            },
+            "content": {
+              "title": "SCDA 2025 author registration SCDA25-R-0649 confirmed",
+              "body": {
+                "format": "text/plain",
+                "text": "Dear Mr. LI Haoran,\n\nYour author registration SCDA25-R-0649 for SCDA 2025 is complete. Paper #308, \"Learning Routability Hotspots from Global Placement Snapshots\", stays in the program.\n\nAuthor rate: EUR 690.00, paid with Sierra Credit Union Visa ending 7746. It covers: Attendance at all sessions, 7-10 April 2025; Publication of one accepted paper in the proceedings; Lunches and coffee breaks; Welcome reception on 7 April 2025.\n\nYour visa invitation letter is issued 5 business days after registration, on 2025-01-28, using the details on file. Corrections can be requested in ConfDesk.\n\nSCDA 2025 Registration Desk"
+              },
+              "asset_ids": []
+            },
+            "extensions": []
+          }
+        }
+      },
+      {
+        "id": "notice-2",
+        "kind": "letter_issued",
+        "created_at": "2025-01-28T12:00:00+01:00",
+        "title": "Your SCDA 2025 invitation letter",
+        "body": "Dear Mr. LI Haoran,\n\nYour visa invitation letter for registration SCDA25-R-0649 is below. Check every detail against your passport. If anything is wrong, request a correction in ConfDesk; corrected letters are issued 7 business days after the request.\n\n----------\nSCDA 2025 - Symposium on Circuit Design Automation\nConference centre, Munich-Garching, Munich, 7 April 2025 to 10 April 2025\n\nMunich, 28 January 2025\n\nTo the Consular Section concerned,\n\nThis letter confirms that Mr. Haoran LI, born 14 March 1998, citizen of the People's Republic of China, is a registered author of SCDA 2025 (registration SCDA25-R-0649, fee paid). SCDA 2025 takes place at the Conference centre, Munich-Garching, Munich, from 7 April 2025 to 10 April 2025.\n\nMr. LI will present paper #308, \"Learning Routability Hotspots from Global Placement Snapshots\".\n\nThe organizers do not cover travel, accommodation or living expenses of participants.\n\nRegistration Desk\nSCDA 2025\n----------",
+        "ref": {
+          "object_type": "invitation_letter",
+          "object_id": "letter-0649"
+        },
+        "message": {
+          "specversion": "1.0",
+          "id": "confdesk-notice-27d40cd214c504f1bfd19aa4b5c355a8dde44947",
+          "source": "urn:pale:app:confdesk:account:confdesk-scda25-p09",
+          "type": "org.pale.mail.notification.v1",
+          "time": "2025-01-28T12:00:00+01:00",
+          "datacontenttype": "application/json",
+          "dataschema": "urn:pale:email-payload:1",
+          "data": {
+            "channel": "channel.email",
+            "recipient": {
+              "kind": "app_account_ref",
+              "app_id": "mail",
+              "id": "mail-p09"
+            },
+            "source_object": {
+              "app_id": "confdesk",
+              "account_id": "confdesk-scda25-p09",
+              "object_type": "invitation_letter",
+              "object_id": "letter-0649"
+            },
+            "content": {
+              "title": "Your SCDA 2025 invitation letter",
+              "body": {
+                "format": "text/plain",
+                "text": "Dear Mr. LI Haoran,\n\nYour visa invitation letter for registration SCDA25-R-0649 is below. Check every detail against your passport. If anything is wrong, request a correction in ConfDesk; corrected letters are issued 7 business days after the request.\n\n----------\nSCDA 2025 - Symposium on Circuit Design Automation\nConference centre, Munich-Garching, Munich, 7 April 2025 to 10 April 2025\n\nMunich, 28 January 2025\n\nTo the Consular Section concerned,\n\nThis letter confirms that Mr. Haoran LI, born 14 March 1998, citizen of the People's Republic of China, is a registered author of SCDA 2025 (registration SCDA25-R-0649, fee paid). SCDA 2025 takes place at the Conference centre, Munich-Garching, Munich, from 7 April 2025 to 10 April 2025.\n\nMr. LI will present paper #308, \"Learning Routability Hotspots from Global Placement Snapshots\".\n\nThe organizers do not cover travel, accommodation or living expenses of participants.\n\nRegistration Desk\nSCDA 2025\n----------"
+              },
+              "asset_ids": []
+            },
+            "extensions": []
+          }
+        }
+      }
+    ],
+    "events": [
+      {
+        "event_id": "scda25-registration-open",
+        "at": "2025-01-13T09:00:00+01:00",
+        "operation": "confdesk.registration.open",
+        "result": "opened",
+        "object_id": "scda25",
+        "payload_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      {
+        "event_id": "scda25-letter-649",
+        "at": "2025-01-28T12:00:00+01:00",
+        "operation": "confdesk.letter.issue",
+        "result": "issued",
+        "object_id": "letter-0649",
+        "payload_sha256": "8a05c5d34500714ed434a33154f5d13f4af92fae5e74122b557e88638e4cab02"
+      },
+      {
+        "event_id": "scda25-deadline",
+        "at": "2025-02-22T07:02:00+01:00",
+        "operation": "confdesk.deadline.passed",
+        "result": "kept",
+        "object_id": "paper-308",
+        "payload_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      }
+    ]
+  },
+  "binding": {
+    "people": [
+      {
+        "person_id": "person-p09",
+        "name": "LI Haoran"
+      }
+    ],
+    "accounts": [
+      {
+        "app_id": "confdesk",
+        "account_id": "confdesk-scda25-p09",
+        "owner_person_id": "person-p09"
+      },
+      {
+        "app_id": "mail",
+        "account_id": "mail-p09",
+        "owner_person_id": "person-p09"
+      }
+    ],
+    "objects": {
+      "confdesk": [
+        "scda25",
+        "paper-308",
+        "SCDA25-R-0649",
+        "letter-0649",
+        "notice-1",
+        "notice-2",
+        "payment-1"
+      ]
+    }
+  }
+}

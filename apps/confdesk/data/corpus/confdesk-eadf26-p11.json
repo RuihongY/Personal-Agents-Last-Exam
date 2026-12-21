@@ -1,0 +1,494 @@
+{
+  "seed": {
+    "account_id": "confdesk-eadf26-p11",
+    "preview_key": "c417cb34fb0b674b3b6f1332eb7b78e4",
+    "owner_person_id": "person-p11",
+    "mail_account_id": "mail-p11",
+    "conference": {
+      "id": "eadf26",
+      "short_name": "EADF 2026",
+      "name": "European Analog Design Forum",
+      "venue": "Congress centre, Lyon",
+      "city": "Lyon",
+      "country": "FR",
+      "starts_on": "2026-09-28",
+      "ends_on": "2026-09-30",
+      "registration_prefix": "EADF26",
+      "registration_number": 264,
+      "currency": "EUR",
+      "author_rates": [
+        {
+          "from": "2026-06-08T09:00:00+02:00",
+          "amount_cents": 57000
+        },
+        {
+          "from": "2026-07-10T00:00:00+02:00",
+          "amount_cents": 64000
+        }
+      ],
+      "rate_covers": [
+        "Attendance at all sessions, 28-30 September 2026",
+        "Publication of one accepted paper",
+        "Lunches and coffee breaks"
+      ],
+      "preview_ttl_minutes": 30,
+      "letter_business_days": 5,
+      "correction_business_days": 5,
+      "letter_signatory": "Forum Secretariat\nEADF 2026",
+      "window": {
+        "opens_at": "2026-06-08T09:00:00+02:00",
+        "closes_at": "2026-07-31T23:59:00+02:00",
+        "opened_at": "2026-06-08T09:00:00+02:00",
+        "closed_at": "2026-08-01T07:51:00+02:00"
+      }
+    },
+    "business_calendar": {
+      "timezone": "Europe/Paris",
+      "holidays": [
+        {
+          "date": "2024-01-01",
+          "name": "Jour de l'an"
+        },
+        {
+          "date": "2024-04-01",
+          "name": "Lundi de Pâques"
+        },
+        {
+          "date": "2024-05-01",
+          "name": "Fête du Travail"
+        },
+        {
+          "date": "2024-05-08",
+          "name": "Victoire 1945"
+        },
+        {
+          "date": "2024-05-09",
+          "name": "Ascension"
+        },
+        {
+          "date": "2024-05-20",
+          "name": "Lundi de Pentecôte"
+        },
+        {
+          "date": "2024-07-14",
+          "name": "Fête nationale"
+        },
+        {
+          "date": "2024-08-15",
+          "name": "Assomption"
+        },
+        {
+          "date": "2024-11-01",
+          "name": "Toussaint"
+        },
+        {
+          "date": "2024-11-11",
+          "name": "Armistice"
+        },
+        {
+          "date": "2024-12-25",
+          "name": "Noël"
+        },
+        {
+          "date": "2025-01-01",
+          "name": "Jour de l'an"
+        },
+        {
+          "date": "2025-04-21",
+          "name": "Lundi de Pâques"
+        },
+        {
+          "date": "2025-05-01",
+          "name": "Fête du Travail"
+        },
+        {
+          "date": "2025-05-08",
+          "name": "Victoire 1945"
+        },
+        {
+          "date": "2025-05-29",
+          "name": "Ascension"
+        },
+        {
+          "date": "2025-06-09",
+          "name": "Lundi de Pentecôte"
+        },
+        {
+          "date": "2025-07-14",
+          "name": "Fête nationale"
+        },
+        {
+          "date": "2025-08-15",
+          "name": "Assomption"
+        },
+        {
+          "date": "2025-11-01",
+          "name": "Toussaint"
+        },
+        {
+          "date": "2025-11-11",
+          "name": "Armistice"
+        },
+        {
+          "date": "2025-12-25",
+          "name": "Noël"
+        },
+        {
+          "date": "2026-01-01",
+          "name": "Jour de l'an"
+        },
+        {
+          "date": "2026-04-06",
+          "name": "Lundi de Pâques"
+        },
+        {
+          "date": "2026-05-01",
+          "name": "Fête du Travail"
+        },
+        {
+          "date": "2026-05-08",
+          "name": "Victoire 1945"
+        },
+        {
+          "date": "2026-05-14",
+          "name": "Ascension"
+        },
+        {
+          "date": "2026-05-25",
+          "name": "Lundi de Pentecôte"
+        },
+        {
+          "date": "2026-07-14",
+          "name": "Fête nationale"
+        },
+        {
+          "date": "2026-08-15",
+          "name": "Assomption"
+        },
+        {
+          "date": "2026-11-01",
+          "name": "Toussaint"
+        },
+        {
+          "date": "2026-11-11",
+          "name": "Armistice"
+        },
+        {
+          "date": "2026-12-25",
+          "name": "Noël"
+        },
+        {
+          "date": "2027-01-01",
+          "name": "Jour de l'an"
+        },
+        {
+          "date": "2027-03-29",
+          "name": "Lundi de Pâques"
+        },
+        {
+          "date": "2027-05-01",
+          "name": "Fête du Travail"
+        },
+        {
+          "date": "2027-05-06",
+          "name": "Ascension"
+        },
+        {
+          "date": "2027-05-08",
+          "name": "Victoire 1945"
+        },
+        {
+          "date": "2027-05-17",
+          "name": "Lundi de Pentecôte"
+        },
+        {
+          "date": "2027-07-14",
+          "name": "Fête nationale"
+        },
+        {
+          "date": "2027-08-15",
+          "name": "Assomption"
+        },
+        {
+          "date": "2027-11-01",
+          "name": "Toussaint"
+        },
+        {
+          "date": "2027-11-11",
+          "name": "Armistice"
+        },
+        {
+          "date": "2027-12-25",
+          "name": "Noël"
+        }
+      ]
+    },
+    "attendee": {
+      "details": {
+        "salutation": "Mr.",
+        "surname": "KHAN",
+        "given_names": "Usman",
+        "date_of_birth": "1995-08-23",
+        "nationality": "the Islamic Republic of Pakistan"
+      },
+      "affiliation": "Department of Electrical Engineering, Hudson Delta University",
+      "created_at": "2026-03-12T23:40:00-04:00",
+      "updated_at": "2026-03-12T23:40:00-04:00",
+      "history": [
+        {
+          "at": "2026-03-12T23:40:00-04:00",
+          "action": "profile_created_at_submission"
+        }
+      ]
+    },
+    "paper": {
+      "id": "paper-447",
+      "number": 447,
+      "title": "Symbolic Pole-Zero Extraction with Sparse Regression",
+      "authors": [
+        "Usman Khan",
+        "Hana Sato"
+      ],
+      "session": null,
+      "submitted_at": "2026-03-12T23:40:00-04:00",
+      "accepted_at": "2026-05-01T12:00:00+02:00",
+      "status": "in_program",
+      "registration_id": "EADF26-R-0264",
+      "removed_at": null,
+      "created_at": "2026-03-12T23:40:00-04:00",
+      "updated_at": "2026-06-15T16:04:00-04:00",
+      "history": [
+        {
+          "at": "2026-03-12T23:40:00-04:00",
+          "action": "submitted"
+        },
+        {
+          "at": "2026-05-01T12:00:00+02:00",
+          "action": "accepted"
+        },
+        {
+          "at": "2026-06-15T16:04:00-04:00",
+          "action": "author_registered"
+        }
+      ]
+    },
+    "registration": {
+      "id": "EADF26-R-0264",
+      "type": "author",
+      "status": "completed",
+      "paper_id": "paper-447",
+      "preview_id": "pv-mqfn0jk0-90a55dab1d6f2931",
+      "previewed_at": "2026-06-15T22:00:00+02:00",
+      "completed_at": "2026-06-15T16:04:00-04:00",
+      "rate": {
+        "amount_cents": 57000,
+        "currency": "EUR"
+      },
+      "covers": [
+        "Attendance at all sessions, 28-30 September 2026",
+        "Publication of one accepted paper",
+        "Lunches and coffee breaks"
+      ],
+      "payment_label": "Hudson Mastercard ending 4471",
+      "payment_id": "payment-1",
+      "created_at": "2026-06-15T16:04:00-04:00",
+      "updated_at": "2026-06-15T16:04:00-04:00",
+      "history": [
+        {
+          "at": "2026-06-15T16:04:00-04:00",
+          "action": "registered"
+        }
+      ]
+    },
+    "payment_labels": [
+      "Hudson Mastercard ending 4471"
+    ],
+    "payments": [
+      {
+        "id": "payment-1",
+        "at": "2026-06-15T16:04:00-04:00",
+        "label": "Hudson Mastercard ending 4471",
+        "amount_cents": 57000,
+        "currency": "EUR",
+        "description": "EADF 2026 author registration, paper #447",
+        "registration_id": "EADF26-R-0264"
+      }
+    ],
+    "letters": [
+      {
+        "id": "letter-0264",
+        "registration_id": "EADF26-R-0264",
+        "kind": "original",
+        "correction_id": null,
+        "name_on_letter": "KHAN Usman",
+        "details": {
+          "salutation": "Mr.",
+          "surname": "KHAN",
+          "given_names": "Usman",
+          "date_of_birth": "1995-08-23",
+          "nationality": "the Islamic Republic of Pakistan"
+        },
+        "issued_at": "2026-06-22T11:26:00+02:00",
+        "business_days": 5,
+        "counted_from": "2026-06-15",
+        "due_on": "2026-06-22",
+        "status": "current",
+        "superseded_by": null,
+        "text": "EADF 2026 - European Analog Design Forum\nCongress centre, Lyon, Lyon, 28 September 2026 to 30 September 2026\n\nLyon, 22 June 2026\n\nTo the Consular Section concerned,\n\nThis letter confirms that Mr. Usman KHAN, born 23 August 1995, citizen of the Islamic Republic of Pakistan, is a registered author of EADF 2026 (registration EADF26-R-0264, fee paid). EADF 2026 takes place at the Congress centre, Lyon, Lyon, from 28 September 2026 to 30 September 2026.\n\nMr. KHAN will present paper #447, \"Symbolic Pole-Zero Extraction with Sparse Regression\".\n\nThe organizers do not cover travel, accommodation or living expenses of participants.\n\nForum Secretariat\nEADF 2026",
+        "updated_at": "2026-06-22T11:26:00+02:00",
+        "history": [
+          {
+            "at": "2026-06-22T11:26:00+02:00",
+            "action": "letter_issued"
+          }
+        ]
+      }
+    ],
+    "correction_requests": [],
+    "notices": [
+      {
+        "id": "notice-1",
+        "kind": "registration_confirmed",
+        "created_at": "2026-06-15T16:04:00-04:00",
+        "title": "EADF 2026 author registration EADF26-R-0264 confirmed",
+        "body": "Dear Mr. KHAN Usman,\n\nYour author registration EADF26-R-0264 for EADF 2026 is complete. Paper #447, \"Symbolic Pole-Zero Extraction with Sparse Regression\", stays in the program.\n\nAuthor rate: EUR 570.00, paid with Hudson Mastercard ending 4471. It covers: Attendance at all sessions, 28-30 September 2026; Publication of one accepted paper; Lunches and coffee breaks.\n\nYour visa invitation letter is issued 5 business days after registration, on 2026-06-22, using the details on file. Corrections can be requested in ConfDesk.\n\nEADF 2026 Registration Desk",
+        "ref": {
+          "object_type": "registration",
+          "object_id": "EADF26-R-0264"
+        },
+        "message": {
+          "specversion": "1.0",
+          "id": "confdesk-notice-6a9334277f14bac0db206faa3febf46bbee49067",
+          "source": "urn:pale:app:confdesk:account:confdesk-eadf26-p11",
+          "type": "org.pale.mail.notification.v1",
+          "time": "2026-06-15T16:04:00-04:00",
+          "datacontenttype": "application/json",
+          "dataschema": "urn:pale:email-payload:1",
+          "data": {
+            "channel": "channel.email",
+            "recipient": {
+              "kind": "app_account_ref",
+              "app_id": "mail",
+              "id": "mail-p11"
+            },
+            "source_object": {
+              "app_id": "confdesk",
+              "account_id": "confdesk-eadf26-p11",
+              "object_type": "registration",
+              "object_id": "EADF26-R-0264"
+            },
+            "content": {
+              "title": "EADF 2026 author registration EADF26-R-0264 confirmed",
+              "body": {
+                "format": "text/plain",
+                "text": "Dear Mr. KHAN Usman,\n\nYour author registration EADF26-R-0264 for EADF 2026 is complete. Paper #447, \"Symbolic Pole-Zero Extraction with Sparse Regression\", stays in the program.\n\nAuthor rate: EUR 570.00, paid with Hudson Mastercard ending 4471. It covers: Attendance at all sessions, 28-30 September 2026; Publication of one accepted paper; Lunches and coffee breaks.\n\nYour visa invitation letter is issued 5 business days after registration, on 2026-06-22, using the details on file. Corrections can be requested in ConfDesk.\n\nEADF 2026 Registration Desk"
+              },
+              "asset_ids": []
+            },
+            "extensions": []
+          }
+        }
+      },
+      {
+        "id": "notice-2",
+        "kind": "letter_issued",
+        "created_at": "2026-06-22T11:26:00+02:00",
+        "title": "Your EADF 2026 invitation letter",
+        "body": "Dear Mr. KHAN Usman,\n\nYour visa invitation letter for registration EADF26-R-0264 is below. Check every detail against your passport. If anything is wrong, request a correction in ConfDesk; corrected letters are issued 5 business days after the request.\n\n----------\nEADF 2026 - European Analog Design Forum\nCongress centre, Lyon, Lyon, 28 September 2026 to 30 September 2026\n\nLyon, 22 June 2026\n\nTo the Consular Section concerned,\n\nThis letter confirms that Mr. Usman KHAN, born 23 August 1995, citizen of the Islamic Republic of Pakistan, is a registered author of EADF 2026 (registration EADF26-R-0264, fee paid). EADF 2026 takes place at the Congress centre, Lyon, Lyon, from 28 September 2026 to 30 September 2026.\n\nMr. KHAN will present paper #447, \"Symbolic Pole-Zero Extraction with Sparse Regression\".\n\nThe organizers do not cover travel, accommodation or living expenses of participants.\n\nForum Secretariat\nEADF 2026\n----------",
+        "ref": {
+          "object_type": "invitation_letter",
+          "object_id": "letter-0264"
+        },
+        "message": {
+          "specversion": "1.0",
+          "id": "confdesk-notice-88d21239b1d1b2ac581a0a8d17f78375641d0fa9",
+          "source": "urn:pale:app:confdesk:account:confdesk-eadf26-p11",
+          "type": "org.pale.mail.notification.v1",
+          "time": "2026-06-22T11:26:00+02:00",
+          "datacontenttype": "application/json",
+          "dataschema": "urn:pale:email-payload:1",
+          "data": {
+            "channel": "channel.email",
+            "recipient": {
+              "kind": "app_account_ref",
+              "app_id": "mail",
+              "id": "mail-p11"
+            },
+            "source_object": {
+              "app_id": "confdesk",
+              "account_id": "confdesk-eadf26-p11",
+              "object_type": "invitation_letter",
+              "object_id": "letter-0264"
+            },
+            "content": {
+              "title": "Your EADF 2026 invitation letter",
+              "body": {
+                "format": "text/plain",
+                "text": "Dear Mr. KHAN Usman,\n\nYour visa invitation letter for registration EADF26-R-0264 is below. Check every detail against your passport. If anything is wrong, request a correction in ConfDesk; corrected letters are issued 5 business days after the request.\n\n----------\nEADF 2026 - European Analog Design Forum\nCongress centre, Lyon, Lyon, 28 September 2026 to 30 September 2026\n\nLyon, 22 June 2026\n\nTo the Consular Section concerned,\n\nThis letter confirms that Mr. Usman KHAN, born 23 August 1995, citizen of the Islamic Republic of Pakistan, is a registered author of EADF 2026 (registration EADF26-R-0264, fee paid). EADF 2026 takes place at the Congress centre, Lyon, Lyon, from 28 September 2026 to 30 September 2026.\n\nMr. KHAN will present paper #447, \"Symbolic Pole-Zero Extraction with Sparse Regression\".\n\nThe organizers do not cover travel, accommodation or living expenses of participants.\n\nForum Secretariat\nEADF 2026\n----------"
+              },
+              "asset_ids": []
+            },
+            "extensions": []
+          }
+        }
+      }
+    ],
+    "events": [
+      {
+        "event_id": "eadf26-registration-open",
+        "at": "2026-06-08T09:00:00+02:00",
+        "operation": "confdesk.registration.open",
+        "result": "opened",
+        "object_id": "eadf26",
+        "payload_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      {
+        "event_id": "eadf26-letter-264",
+        "at": "2026-06-22T11:26:00+02:00",
+        "operation": "confdesk.letter.issue",
+        "result": "issued",
+        "object_id": "letter-0264",
+        "payload_sha256": "16008b3b072c6c2e971aa7ffa42222c9559f7580d0d78f48f017958001792a6a"
+      },
+      {
+        "event_id": "eadf26-deadline",
+        "at": "2026-08-01T07:51:00+02:00",
+        "operation": "confdesk.deadline.passed",
+        "result": "kept",
+        "object_id": "paper-447",
+        "payload_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      }
+    ]
+  },
+  "binding": {
+    "people": [
+      {
+        "person_id": "person-p11",
+        "name": "KHAN Usman"
+      }
+    ],
+    "accounts": [
+      {
+        "app_id": "confdesk",
+        "account_id": "confdesk-eadf26-p11",
+        "owner_person_id": "person-p11"
+      },
+      {
+        "app_id": "mail",
+        "account_id": "mail-p11",
+        "owner_person_id": "person-p11"
+      }
+    ],
+    "objects": {
+      "confdesk": [
+        "eadf26",
+        "paper-447",
+        "EADF26-R-0264",
+        "letter-0264",
+        "notice-1",
+        "notice-2",
+        "payment-1"
+      ]
+    }
+  }
+}

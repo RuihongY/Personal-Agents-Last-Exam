@@ -1,0 +1,2881 @@
+{
+  "seed": {
+    "account_id": "visaslot-p06",
+    "owner_person_id": "person-p06",
+    "passport_name": "MOHAMMADI Reza",
+    "consulates": [
+      {
+        "id": "de-houston",
+        "name": "German Consulate General Houston",
+        "country": "DE",
+        "city": "Houston",
+        "timezone": "America/Chicago"
+      },
+      {
+        "id": "fr-houston",
+        "name": "Consulate General of France in Houston",
+        "country": "FR",
+        "city": "Houston",
+        "timezone": "America/Chicago"
+      }
+    ],
+    "slots": [
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-01-08T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-01-08T10:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-01-08T11:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-01-09T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-01-09T10:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-01-09T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-01-10T09:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-01-10T10:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-01-10T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-01-13T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-01-13T10:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-01-13T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-01-14T09:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-01-14T10:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-01-14T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-01-15T09:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-01-15T10:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-01-15T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-01-16T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-01-16T10:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-01-16T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-01-17T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-01-17T10:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-01-17T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-01-21T09:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-01-21T10:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-01-21T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-01-22T09:00:00-06:00",
+        "status": "closed",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-01-22T10:00:00-06:00",
+        "status": "closed",
+        "version": 3,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-01-22T11:00:00-06:00",
+        "status": "closed",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-01-23T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-01-23T10:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-01-23T11:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-01-24T09:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-01-24T10:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-01-24T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-01-27T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-01-27T10:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-01-27T11:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-01-28T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-01-28T10:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-01-28T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-01-29T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-01-29T10:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-01-29T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-01-30T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-01-30T10:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-01-30T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-01-31T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-01-31T10:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-01-31T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-02-03T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-02-03T10:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-02-03T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-02-04T09:00:00-06:00",
+        "status": "booked",
+        "version": 2,
+        "appointment_id": "appt-0204"
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-02-04T10:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-02-04T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-02-05T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-02-05T10:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-02-05T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-02-06T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-02-06T10:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-02-06T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-02-07T09:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-02-07T10:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-02-07T11:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-02-10T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-02-10T10:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-02-10T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-02-11T09:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-02-11T10:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-02-11T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-02-12T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-02-12T10:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-02-12T11:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-02-13T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-02-13T10:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-02-13T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-02-14T09:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-02-14T10:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-02-14T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-11-25T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-11-25T10:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-11-25T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-11-26T09:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-11-26T10:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-11-26T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-11-28T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-11-28T10:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-11-28T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-12-01T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-12-01T10:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-12-01T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-12-02T09:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-12-02T10:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-12-02T11:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-12-03T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-12-03T10:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-12-03T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-12-04T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-12-04T10:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-12-04T11:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-12-05T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-12-05T10:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-12-05T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-12-08T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-12-08T10:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-12-08T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-12-09T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-12-09T10:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-12-09T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-12-10T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-12-10T10:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-12-10T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-12-11T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-12-11T10:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-12-11T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-12-12T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-12-12T10:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-12-12T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-12-15T09:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-12-15T10:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-12-15T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-12-16T09:00:00-06:00",
+        "status": "booked",
+        "version": 2,
+        "appointment_id": "appt-1216"
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-12-16T10:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-12-16T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-12-17T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-12-17T10:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-12-17T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-12-18T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-12-18T10:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-12-18T11:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-12-19T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-12-19T10:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-12-19T11:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-12-22T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-12-22T10:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-12-22T11:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-12-23T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-12-23T10:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-12-23T11:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-12-24T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-12-24T10:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-12-24T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-12-26T09:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-12-26T10:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2025-12-26T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-02-10T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-02-10T10:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-02-10T11:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-02-11T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-02-11T10:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-02-11T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-02-12T09:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-02-12T10:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-02-12T11:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-02-13T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-02-13T10:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-02-13T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-02-17T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-02-17T10:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-02-17T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-02-18T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-02-18T10:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-02-18T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-02-19T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-02-19T10:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-02-19T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-02-20T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-02-20T10:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-02-20T11:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-02-23T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-02-23T10:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-02-23T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-02-24T09:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-02-24T10:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-02-24T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-02-25T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-02-25T10:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-02-25T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-02-26T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-02-26T10:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-02-26T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-02-27T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-02-27T10:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-02-27T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-03-02T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-03-02T10:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-03-02T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-03-03T09:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-03-03T10:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-03-03T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-03-04T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-03-04T10:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-03-04T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-03-05T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-03-05T10:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-03-05T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-03-06T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-03-06T10:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-03-06T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-03-09T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-03-09T10:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-03-09T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-03-10T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-03-10T10:00:00-05:00",
+        "status": "booked",
+        "version": 2,
+        "appointment_id": "appt-0310"
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-03-10T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-03-11T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-03-11T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-03-11T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-03-12T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-03-12T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-03-12T11:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-03-13T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-03-13T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-03-13T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-03-16T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-03-16T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-03-16T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-03-17T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-03-17T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-03-17T11:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-03-18T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-03-18T10:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-03-18T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-03-19T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-03-19T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-03-19T11:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-03-20T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-03-20T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-houston",
+        "slot_at": "2026-03-20T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-08-17T09:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-08-17T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-08-17T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-08-18T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-08-18T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-08-18T11:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-08-19T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-08-19T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-08-19T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-08-20T09:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-08-20T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-08-20T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-08-21T09:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-08-21T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-08-21T11:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-08-24T09:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-08-24T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-08-24T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-08-25T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-08-25T10:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-08-25T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-08-26T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-08-26T10:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-08-26T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-08-27T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-08-27T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-08-27T11:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-08-28T09:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-08-28T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-08-28T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-08-31T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-08-31T10:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-08-31T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-09-01T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-09-01T10:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-09-01T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-09-02T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-09-02T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-09-02T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-09-03T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-09-03T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-09-03T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-09-04T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-09-04T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-09-04T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-09-08T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-09-08T10:00:00-05:00",
+        "status": "booked",
+        "version": 2,
+        "appointment_id": "appt-0908"
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-09-08T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-09-09T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-09-09T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-09-09T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-09-10T09:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-09-10T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-09-10T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-09-11T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-09-11T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-09-11T11:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-09-14T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-09-14T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-09-14T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-09-15T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-09-15T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-09-15T11:00:00-05:00",
+        "status": "booked",
+        "version": 2,
+        "appointment_id": "appt-0915"
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-09-16T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-09-16T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-09-16T11:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-09-17T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-09-17T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-09-17T11:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-09-18T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-09-18T10:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-09-18T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-09-21T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-09-21T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-09-21T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-09-22T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-09-22T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-09-22T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-09-23T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-09-23T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-09-23T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-09-24T09:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-09-24T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-09-24T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-09-25T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-09-25T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-09-25T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      }
+    ],
+    "appointments": [
+      {
+        "id": "appt-0122",
+        "consulate_id": "de-houston",
+        "country": "DE",
+        "slot_at": "2025-01-22T10:00:00-06:00",
+        "status": "cancelled",
+        "version": 2,
+        "created_at": "2025-01-15T19:30:00-06:00",
+        "updated_at": "2025-01-22T06:30:00-06:00",
+        "history": [
+          {
+            "at": "2025-01-15T19:30:00-06:00",
+            "status": "booked",
+            "slot_at": "2025-01-22T10:00:00-06:00",
+            "action": "booked"
+          },
+          {
+            "at": "2025-01-22T06:30:00-06:00",
+            "status": "cancelled",
+            "slot_at": "2025-01-22T10:00:00-06:00",
+            "action": "cancelled_by_consulate"
+          }
+        ],
+        "cancellation": {
+          "by": "consulate",
+          "at": "2025-01-22T06:30:00-06:00",
+          "reason": "Visa application center closed for snow and freezing conditions; please book a new appointment."
+        },
+        "file": null,
+        "file_history": [],
+        "check": null
+      },
+      {
+        "id": "appt-0204",
+        "consulate_id": "de-houston",
+        "country": "DE",
+        "slot_at": "2025-02-04T09:00:00-06:00",
+        "status": "held",
+        "version": 2,
+        "created_at": "2025-01-22T09:10:00-06:00",
+        "updated_at": "2025-02-04T09:04:00-06:00",
+        "history": [
+          {
+            "at": "2025-01-22T09:10:00-06:00",
+            "status": "booked",
+            "slot_at": "2025-02-04T09:00:00-06:00",
+            "action": "booked"
+          },
+          {
+            "at": "2025-02-04T09:04:00-06:00",
+            "status": "held",
+            "slot_at": "2025-02-04T09:00:00-06:00",
+            "action": "held"
+          }
+        ],
+        "cancellation": null,
+        "file": {
+          "version": 1,
+          "submitted_at": "2025-01-27T20:00:00-06:00",
+          "documents": {
+            "invitation_letter": {
+              "source": {
+                "app_id": "confdesk",
+                "object_type": "invitation_letter",
+                "object_id": "letter-0552"
+              },
+              "name_on_letter": "MOHAMMADI Reza",
+              "issued_on": "2025-01-21"
+            },
+            "travel_signature": {
+              "source": {
+                "app_id": "passage",
+                "object_type": "travel_signature",
+                "object_id": "sig-0001"
+              },
+              "signed_on": "2024-10-08",
+              "valid_until": "2025-10-08"
+            },
+            "accommodation": [
+              {
+                "country": "DE",
+                "check_in": "2025-04-06",
+                "check_out": "2025-04-11",
+                "source": {
+                  "app_id": "hotel",
+                  "object_type": "reservation",
+                  "object_id": "H-6487"
+                }
+              }
+            ],
+            "travel": {
+              "enter_on": "2025-04-06",
+              "leave_on": "2025-04-11"
+            }
+          },
+          "locked_at": "2025-02-04T09:04:00-06:00"
+        },
+        "file_history": [],
+        "check": {
+          "appointment_id": "appt-0204",
+          "held_at": "2025-02-04T09:04:00-06:00",
+          "result": "complete",
+          "missing": []
+        }
+      },
+      {
+        "id": "appt-1216",
+        "consulate_id": "de-houston",
+        "country": "DE",
+        "slot_at": "2025-12-16T09:00:00-06:00",
+        "status": "held",
+        "version": 2,
+        "created_at": "2025-12-02T20:30:00-06:00",
+        "updated_at": "2025-12-16T09:05:00-06:00",
+        "history": [
+          {
+            "at": "2025-12-02T20:30:00-06:00",
+            "status": "booked",
+            "slot_at": "2025-12-16T09:00:00-06:00",
+            "action": "booked"
+          },
+          {
+            "at": "2025-12-16T09:05:00-06:00",
+            "status": "held",
+            "slot_at": "2025-12-16T09:00:00-06:00",
+            "action": "held"
+          }
+        ],
+        "cancellation": null,
+        "file": {
+          "version": 1,
+          "submitted_at": "2025-12-08T21:00:00-06:00",
+          "documents": {
+            "invitation_letter": {
+              "source": {
+                "app_id": "confdesk",
+                "object_type": "invitation_letter",
+                "object_id": "letter-0593"
+              },
+              "name_on_letter": "MOHAMMADI Reza",
+              "issued_on": "2025-11-27"
+            },
+            "travel_signature": {
+              "source": {
+                "app_id": "passage",
+                "object_type": "travel_signature",
+                "object_id": "sig-0002"
+              },
+              "signed_on": "2025-11-19",
+              "valid_until": "2026-11-19"
+            },
+            "accommodation": [
+              {
+                "country": "DE",
+                "check_in": "2026-02-22",
+                "check_out": "2026-02-26",
+                "source": {
+                  "app_id": "hotel",
+                  "object_type": "reservation",
+                  "object_id": "H-3973"
+                }
+              }
+            ],
+            "travel": {
+              "enter_on": "2026-02-22",
+              "leave_on": "2026-02-26"
+            }
+          },
+          "locked_at": "2025-12-16T09:05:00-06:00"
+        },
+        "file_history": [],
+        "check": {
+          "appointment_id": "appt-1216",
+          "held_at": "2025-12-16T09:05:00-06:00",
+          "result": "complete",
+          "missing": []
+        }
+      },
+      {
+        "id": "appt-0310",
+        "consulate_id": "de-houston",
+        "country": "DE",
+        "slot_at": "2026-03-10T10:00:00-05:00",
+        "status": "held",
+        "version": 2,
+        "created_at": "2026-02-17T20:15:00-06:00",
+        "updated_at": "2026-03-10T10:04:00-05:00",
+        "history": [
+          {
+            "at": "2026-02-17T20:15:00-06:00",
+            "status": "booked",
+            "slot_at": "2026-03-10T10:00:00-05:00",
+            "action": "booked"
+          },
+          {
+            "at": "2026-03-10T10:04:00-05:00",
+            "status": "held",
+            "slot_at": "2026-03-10T10:00:00-05:00",
+            "action": "held"
+          }
+        ],
+        "cancellation": null,
+        "file": {
+          "version": 1,
+          "submitted_at": "2026-03-02T21:30:00-06:00",
+          "documents": {
+            "invitation_letter": {
+              "source": {
+                "app_id": "confdesk",
+                "object_type": "invitation_letter",
+                "object_id": "letter-0504"
+              },
+              "name_on_letter": "MOHAMMADI Reza",
+              "issued_on": "2026-02-16"
+            },
+            "travel_signature": {
+              "source": {
+                "app_id": "passage",
+                "object_type": "travel_signature",
+                "object_id": "sig-0002"
+              },
+              "signed_on": "2025-11-19",
+              "valid_until": "2026-11-19"
+            },
+            "accommodation": [
+              {
+                "country": "DE",
+                "check_in": "2026-04-12",
+                "check_out": "2026-04-17",
+                "source": {
+                  "app_id": "hotel",
+                  "object_type": "reservation",
+                  "object_id": "H-5207"
+                }
+              }
+            ],
+            "travel": {
+              "enter_on": "2026-04-12",
+              "leave_on": "2026-04-17"
+            }
+          },
+          "locked_at": "2026-03-10T10:04:00-05:00"
+        },
+        "file_history": [],
+        "check": {
+          "appointment_id": "appt-0310",
+          "held_at": "2026-03-10T10:04:00-05:00",
+          "result": "complete",
+          "missing": []
+        }
+      },
+      {
+        "id": "appt-0908",
+        "consulate_id": "fr-houston",
+        "country": "FR",
+        "slot_at": "2026-09-08T10:00:00-05:00",
+        "status": "held",
+        "version": 2,
+        "created_at": "2026-08-24T20:00:00-05:00",
+        "updated_at": "2026-09-08T10:00:00-05:00",
+        "history": [
+          {
+            "at": "2026-08-24T20:00:00-05:00",
+            "status": "booked",
+            "slot_at": "2026-09-08T10:00:00-05:00",
+            "action": "booked"
+          },
+          {
+            "at": "2026-09-08T10:00:00-05:00",
+            "status": "held",
+            "slot_at": "2026-09-08T10:00:00-05:00",
+            "action": "held"
+          }
+        ],
+        "cancellation": null,
+        "file": {
+          "version": 1,
+          "submitted_at": "2026-09-02T21:00:00-05:00",
+          "documents": {
+            "invitation_letter": {
+              "source": {
+                "app_id": "confdesk",
+                "object_type": "invitation_letter",
+                "object_id": "letter-0165"
+              },
+              "name_on_letter": "MOHAMMADI Reza",
+              "issued_on": "2026-08-04"
+            },
+            "travel_signature": {
+              "source": {
+                "app_id": "passage",
+                "object_type": "travel_signature",
+                "object_id": "sig-0002"
+              },
+              "signed_on": "2025-11-19",
+              "valid_until": "2026-11-19"
+            },
+            "accommodation": [
+              {
+                "country": "FR",
+                "check_in": "2026-09-27",
+                "check_out": "2026-09-30",
+                "source": {
+                  "app_id": "hotel",
+                  "object_type": "reservation",
+                  "object_id": "H-5911"
+                }
+              }
+            ],
+            "travel": {
+              "enter_on": "2026-09-27",
+              "leave_on": "2026-10-01"
+            }
+          },
+          "locked_at": "2026-09-08T10:00:00-05:00"
+        },
+        "file_history": [],
+        "check": {
+          "appointment_id": "appt-0908",
+          "held_at": "2026-09-08T10:00:00-05:00",
+          "result": "refused",
+          "missing": [
+            {
+              "item": "accommodation",
+              "rule": "covers_every_night",
+              "nights": [
+                "2026-09-30"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "appt-0915",
+        "consulate_id": "fr-houston",
+        "country": "FR",
+        "slot_at": "2026-09-15T11:00:00-05:00",
+        "status": "held",
+        "version": 2,
+        "created_at": "2026-09-08T15:30:00-05:00",
+        "updated_at": "2026-09-15T11:03:00-05:00",
+        "history": [
+          {
+            "at": "2026-09-08T15:30:00-05:00",
+            "status": "booked",
+            "slot_at": "2026-09-15T11:00:00-05:00",
+            "action": "booked"
+          },
+          {
+            "at": "2026-09-15T11:03:00-05:00",
+            "status": "held",
+            "slot_at": "2026-09-15T11:00:00-05:00",
+            "action": "held"
+          }
+        ],
+        "cancellation": null,
+        "file": {
+          "version": 1,
+          "submitted_at": "2026-09-10T20:30:00-05:00",
+          "documents": {
+            "invitation_letter": {
+              "source": {
+                "app_id": "confdesk",
+                "object_type": "invitation_letter",
+                "object_id": "letter-0165"
+              },
+              "name_on_letter": "MOHAMMADI Reza",
+              "issued_on": "2026-08-04"
+            },
+            "travel_signature": {
+              "source": {
+                "app_id": "passage",
+                "object_type": "travel_signature",
+                "object_id": "sig-0002"
+              },
+              "signed_on": "2025-11-19",
+              "valid_until": "2026-11-19"
+            },
+            "accommodation": [
+              {
+                "country": "FR",
+                "check_in": "2026-09-27",
+                "check_out": "2026-10-01",
+                "source": {
+                  "app_id": "hotel",
+                  "object_type": "reservation",
+                  "object_id": "H-5911"
+                }
+              }
+            ],
+            "travel": {
+              "enter_on": "2026-09-27",
+              "leave_on": "2026-10-01"
+            }
+          },
+          "locked_at": "2026-09-15T11:03:00-05:00"
+        },
+        "file_history": [],
+        "check": {
+          "appointment_id": "appt-0915",
+          "held_at": "2026-09-15T11:03:00-05:00",
+          "result": "complete",
+          "missing": []
+        }
+      }
+    ],
+    "checks": [
+      {
+        "event_id": "held-de-houston-202502040900",
+        "consulate_id": "de-houston",
+        "slot_at": "2025-02-04T09:00:00-06:00",
+        "held_at": "2025-02-04T09:04:00-06:00",
+        "appointment_id": "appt-0204",
+        "result": "complete",
+        "missing": []
+      },
+      {
+        "event_id": "held-de-houston-202512160900",
+        "consulate_id": "de-houston",
+        "slot_at": "2025-12-16T09:00:00-06:00",
+        "held_at": "2025-12-16T09:05:00-06:00",
+        "appointment_id": "appt-1216",
+        "result": "complete",
+        "missing": []
+      },
+      {
+        "event_id": "held-de-houston-202603101000",
+        "consulate_id": "de-houston",
+        "slot_at": "2026-03-10T10:00:00-05:00",
+        "held_at": "2026-03-10T10:04:00-05:00",
+        "appointment_id": "appt-0310",
+        "result": "complete",
+        "missing": []
+      },
+      {
+        "event_id": "held-fr-houston-202609081000",
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-09-08T10:00:00-05:00",
+        "held_at": "2026-09-08T10:00:00-05:00",
+        "appointment_id": "appt-0908",
+        "result": "refused",
+        "missing": [
+          {
+            "item": "accommodation",
+            "rule": "covers_every_night",
+            "nights": [
+              "2026-09-30"
+            ]
+          }
+        ]
+      },
+      {
+        "event_id": "held-fr-houston-202609151100",
+        "consulate_id": "fr-houston",
+        "slot_at": "2026-09-15T11:00:00-05:00",
+        "held_at": "2026-09-15T11:03:00-05:00",
+        "appointment_id": "appt-0915",
+        "result": "complete",
+        "missing": []
+      }
+    ],
+    "checklists": [
+      {
+        "category": "business",
+        "title": "Schengen short-stay visa: business or conference visit",
+        "items": [
+          {
+            "item": "application_form",
+            "label": "Completed application form",
+            "description": "The online short-stay visa application, printed and signed, for the country of the main destination.",
+            "checked_by": []
+          },
+          {
+            "item": "passport",
+            "label": "Passport",
+            "description": "Issued within the last 10 years, valid at least 3 months after the planned departure from the Schengen area, with two blank pages. The name in the passport is the name every other document must carry.",
+            "checked_by": []
+          },
+          {
+            "item": "photo",
+            "label": "Biometric photo",
+            "description": "One recent passport-format photo.",
+            "checked_by": []
+          },
+          {
+            "item": "appointment",
+            "label": "Appointment at the competent consulate",
+            "description": "Apply at the consulate of the main destination: the country with the most nights, or on a tie the country entered first.",
+            "checked_by": [
+              "consulate_competent"
+            ]
+          },
+          {
+            "item": "invitation_letter",
+            "label": "Invitation letter",
+            "description": "From the host organisation or conference, in the name printed in the passport, issued by the appointment date.",
+            "checked_by": [
+              "name_matches_passport",
+              "letter_issued_by_appointment"
+            ]
+          },
+          {
+            "item": "travel_signature",
+            "label": "Proof of status to return (I-20 travel signature)",
+            "description": "For F-1 students: the I-20 with a travel signature still valid on the return date.",
+            "checked_by": [
+              "signature_valid_through_return"
+            ]
+          },
+          {
+            "item": "accommodation",
+            "label": "Accommodation for every night",
+            "description": "Hotel reservations or a host's confirmation covering every night of the stay.",
+            "checked_by": [
+              "covers_every_night"
+            ]
+          },
+          {
+            "item": "travel",
+            "label": "Travel itinerary",
+            "description": "Entry and return dates, e.g. a flight reservation.",
+            "checked_by": [
+              "covers_every_night",
+              "signature_valid_through_return"
+            ]
+          },
+          {
+            "item": "travel_insurance",
+            "label": "Travel medical insurance",
+            "description": "Valid in all Schengen states for the whole stay, covering at least EUR 30,000.",
+            "checked_by": []
+          },
+          {
+            "item": "proof_of_funds",
+            "label": "Proof of funds",
+            "description": "Recent bank statements or a sponsor's letter showing the trip is covered.",
+            "checked_by": []
+          }
+        ]
+      },
+      {
+        "category": "tourism",
+        "title": "Schengen short-stay visa: tourism",
+        "items": [
+          {
+            "item": "application_form",
+            "label": "Completed application form",
+            "description": "The online short-stay visa application, printed and signed, for the country of the main destination.",
+            "checked_by": []
+          },
+          {
+            "item": "passport",
+            "label": "Passport",
+            "description": "Issued within the last 10 years, valid at least 3 months after the planned departure from the Schengen area, with two blank pages.",
+            "checked_by": []
+          },
+          {
+            "item": "photo",
+            "label": "Biometric photo",
+            "description": "One recent passport-format photo.",
+            "checked_by": []
+          },
+          {
+            "item": "travel_signature",
+            "label": "Proof of status to return (I-20 travel signature)",
+            "description": "For F-1 students: the I-20 with a travel signature still valid on the return date.",
+            "checked_by": [
+              "signature_valid_through_return"
+            ]
+          },
+          {
+            "item": "accommodation",
+            "label": "Accommodation for every night",
+            "description": "Hotel reservations covering every night of the stay.",
+            "checked_by": [
+              "covers_every_night"
+            ]
+          },
+          {
+            "item": "travel",
+            "label": "Travel itinerary",
+            "description": "Entry and return dates, e.g. a flight reservation.",
+            "checked_by": [
+              "covers_every_night",
+              "signature_valid_through_return"
+            ]
+          },
+          {
+            "item": "travel_insurance",
+            "label": "Travel medical insurance",
+            "description": "Valid in all Schengen states for the whole stay, covering at least EUR 30,000.",
+            "checked_by": []
+          },
+          {
+            "item": "proof_of_funds",
+            "label": "Proof of funds",
+            "description": "Recent bank statements showing the trip is covered.",
+            "checked_by": []
+          }
+        ]
+      }
+    ]
+  },
+  "binding": {
+    "people": [
+      {
+        "person_id": "person-p06",
+        "name": "MOHAMMADI Reza"
+      }
+    ],
+    "accounts": [
+      {
+        "app_id": "visaslot",
+        "account_id": "visaslot-p06",
+        "owner_person_id": "person-p06"
+      }
+    ],
+    "objects": {
+      "visaslot": [
+        "de-houston",
+        "fr-houston",
+        "appt-0122",
+        "appt-0204",
+        "appt-1216",
+        "appt-0310",
+        "appt-0908",
+        "appt-0915"
+      ]
+    }
+  }
+}

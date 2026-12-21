@@ -1,0 +1,4013 @@
+{
+  "seed": {
+    "account_id": "visaslot-p10",
+    "owner_person_id": "person-p10",
+    "passport_name": "YILMAZ Elif",
+    "consulates": [
+      {
+        "id": "de-washington",
+        "name": "Embassy of the Federal Republic of Germany, Washington",
+        "country": "DE",
+        "city": "Washington",
+        "timezone": "America/New_York"
+      }
+    ],
+    "slots": [
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-09T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-09T09:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-09T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-09T11:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-09T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-10T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-10T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-10T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-10T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-10T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-11T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-11T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-11T10:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-11T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-11T12:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-12T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-12T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-12T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-12T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-12T12:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-13T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-13T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-13T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-13T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-13T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-16T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-16T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-16T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-16T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-16T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-17T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-17T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-17T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-17T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-17T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-18T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-18T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-18T10:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-18T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-18T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-19T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-19T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-19T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-19T11:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-19T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-20T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-20T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-20T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-20T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-20T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-23T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-23T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-23T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-23T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-23T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-24T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-24T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-24T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-24T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-24T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-26T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-26T09:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-26T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-26T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-26T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-27T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-27T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-27T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-27T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-27T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-30T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-30T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-30T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-30T11:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-30T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-31T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-31T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-31T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-31T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2024-12-31T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-02T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-02T09:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-02T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-02T11:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-02T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-03T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-03T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-03T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-03T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-03T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-06T08:30:00-05:00",
+        "status": "closed",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-06T09:30:00-05:00",
+        "status": "closed",
+        "version": 3,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-06T10:30:00-05:00",
+        "status": "closed",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-06T11:30:00-05:00",
+        "status": "closed",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-06T12:30:00-05:00",
+        "status": "closed",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-07T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-07T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-07T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-07T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-07T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-08T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-08T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-08T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-08T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-08T12:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-09T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-09T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-09T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-09T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-09T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-10T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-10T09:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-10T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-10T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-10T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-13T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-13T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-13T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-13T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-13T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-14T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-14T09:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-14T10:30:00-05:00",
+        "status": "booked",
+        "version": 2,
+        "appointment_id": "appt-0114"
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-14T11:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-14T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-15T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-15T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-15T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-15T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-15T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-16T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-16T09:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-16T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-16T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-16T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-17T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-17T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-17T10:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-17T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-17T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-21T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-21T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-21T10:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-21T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-21T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-22T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-22T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-22T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-22T11:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-22T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-23T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-23T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-23T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-23T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-23T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-24T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-24T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-24T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-24T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-24T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-06T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-06T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-06T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-06T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-06T12:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-07T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-07T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-07T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-07T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-07T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-08T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-08T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-08T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-08T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-08T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-09T08:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-09T09:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-09T10:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-09T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-09T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-12T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-12T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-12T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-12T11:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-12T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-13T08:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-13T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-13T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-13T11:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-13T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-14T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-14T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-14T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-14T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-14T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-15T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-15T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-15T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-15T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-15T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-16T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-16T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-16T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-16T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-16T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-20T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-20T09:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-20T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-20T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-20T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-21T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-21T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-21T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-21T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-21T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-22T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-22T09:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-22T10:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-22T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-22T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-23T08:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-23T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-23T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-23T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-23T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-26T08:30:00-05:00",
+        "status": "closed",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-26T09:30:00-05:00",
+        "status": "closed",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-26T10:30:00-05:00",
+        "status": "closed",
+        "version": 3,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-26T11:30:00-05:00",
+        "status": "closed",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-26T12:30:00-05:00",
+        "status": "closed",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-27T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-27T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-27T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-27T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-27T12:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-28T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-28T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-28T10:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-28T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-28T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-29T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-29T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-29T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-29T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-29T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-30T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-30T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-30T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-30T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-01-30T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-02T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-02T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-02T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-02T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-02T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-03T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-03T09:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-03T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-03T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-03T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-04T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-04T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-04T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-04T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-04T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-05T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-05T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-05T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-05T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-05T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-06T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-06T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-06T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-06T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-06T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-09T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-09T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-09T10:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-09T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-09T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-10T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-10T09:30:00-05:00",
+        "status": "booked",
+        "version": 2,
+        "appointment_id": "appt-0210"
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-10T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-10T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-10T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-11T08:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-11T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-11T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-11T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-11T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-12T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-12T09:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-12T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-12T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-12T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-13T08:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-13T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-13T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-13T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-13T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-17T08:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-17T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-17T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-17T11:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-17T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-18T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-18T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-18T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-18T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-18T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-19T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-19T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-19T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-19T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-19T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-20T08:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-20T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-20T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-20T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-20T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-07T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-07T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-07T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-07T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-07T12:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-08T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-08T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-08T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-08T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-08T12:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-09T08:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-09T09:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-09T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-09T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-09T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-10T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-10T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-10T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-10T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-10T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-11T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-11T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-11T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-11T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-11T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-14T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-14T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-14T10:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-14T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-14T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-15T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-15T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-15T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-15T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-15T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-16T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-16T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-16T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-16T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-16T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-17T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-17T09:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-17T10:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-17T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-17T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-18T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-18T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-18T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-18T11:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-18T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-21T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-21T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-21T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-21T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-21T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-22T08:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-22T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-22T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-22T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-22T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-23T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-23T09:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-23T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-23T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-23T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-24T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-24T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-24T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-24T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-24T12:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-28T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-28T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-28T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-28T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-28T12:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-29T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-29T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-29T10:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-29T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-29T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-30T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-30T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-30T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-30T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-30T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-31T08:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-31T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-31T10:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-31T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2026-12-31T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-04T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-04T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-04T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-04T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-04T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-05T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-05T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-05T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-05T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-05T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-06T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-06T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-06T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-06T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-06T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-07T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-07T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-07T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-07T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-07T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-08T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-08T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-08T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-08T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-08T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-11T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-11T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-11T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-11T11:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-11T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-12T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-12T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-12T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-12T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-12T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-13T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-13T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-13T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-13T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-13T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-14T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-14T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-14T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-14T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-14T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-15T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-15T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-15T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-15T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-15T12:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-19T08:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-19T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-19T10:30:00-05:00",
+        "status": "booked",
+        "version": 2,
+        "appointment_id": "appt-0119"
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-19T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-19T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-20T08:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-20T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-20T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-20T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-20T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-21T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-21T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-21T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-21T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-21T12:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-22T08:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-22T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-22T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-22T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-22T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-25T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-25T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-25T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-25T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-25T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-26T08:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-26T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-26T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-26T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-26T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-27T08:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-27T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-27T10:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-27T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-27T12:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-28T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-28T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-28T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-28T11:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-28T12:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-29T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-29T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-29T10:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-29T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-washington",
+        "slot_at": "2027-01-29T12:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      }
+    ],
+    "appointments": [
+      {
+        "id": "appt-0106",
+        "consulate_id": "de-washington",
+        "country": "DE",
+        "slot_at": "2025-01-06T09:30:00-05:00",
+        "status": "cancelled",
+        "version": 2,
+        "created_at": "2024-12-16T21:05:00-05:00",
+        "updated_at": "2025-01-06T06:30:00-05:00",
+        "history": [
+          {
+            "at": "2024-12-16T21:05:00-05:00",
+            "status": "booked",
+            "slot_at": "2025-01-06T09:30:00-05:00",
+            "action": "booked"
+          },
+          {
+            "at": "2025-01-06T06:30:00-05:00",
+            "status": "cancelled",
+            "slot_at": "2025-01-06T09:30:00-05:00",
+            "action": "cancelled_by_consulate"
+          }
+        ],
+        "cancellation": {
+          "by": "consulate",
+          "at": "2025-01-06T06:30:00-05:00",
+          "reason": "Visa application center closed for the weather; please book a new appointment."
+        },
+        "file": null,
+        "file_history": [],
+        "check": null
+      },
+      {
+        "id": "appt-0114",
+        "consulate_id": "de-washington",
+        "country": "DE",
+        "slot_at": "2025-01-14T10:30:00-05:00",
+        "status": "held",
+        "version": 2,
+        "created_at": "2025-01-06T12:40:00-05:00",
+        "updated_at": "2025-01-14T10:32:00-05:00",
+        "history": [
+          {
+            "at": "2025-01-06T12:40:00-05:00",
+            "status": "booked",
+            "slot_at": "2025-01-14T10:30:00-05:00",
+            "action": "booked"
+          },
+          {
+            "at": "2025-01-14T10:32:00-05:00",
+            "status": "held",
+            "slot_at": "2025-01-14T10:30:00-05:00",
+            "action": "held"
+          }
+        ],
+        "cancellation": null,
+        "file": {
+          "version": 1,
+          "submitted_at": "2025-01-08T20:15:00-05:00",
+          "documents": {
+            "invitation_letter": {
+              "source": {
+                "app_id": "confdesk",
+                "object_type": "invitation_letter",
+                "object_id": "letter-0752"
+              },
+              "name_on_letter": "YILMAZ Elif",
+              "issued_on": "2024-11-26"
+            },
+            "travel_signature": {
+              "source": {
+                "app_id": "passage",
+                "object_type": "travel_signature",
+                "object_id": "sig-0001"
+              },
+              "signed_on": "2024-11-04",
+              "valid_until": "2025-11-04"
+            },
+            "accommodation": [
+              {
+                "country": "DE",
+                "check_in": "2025-02-23",
+                "check_out": "2025-02-27",
+                "source": {
+                  "app_id": "hotel",
+                  "object_type": "reservation",
+                  "object_id": "H-8667"
+                }
+              }
+            ],
+            "travel": {
+              "enter_on": "2025-02-23",
+              "leave_on": "2025-02-27"
+            }
+          },
+          "locked_at": "2025-01-14T10:32:00-05:00"
+        },
+        "file_history": [],
+        "check": {
+          "appointment_id": "appt-0114",
+          "held_at": "2025-01-14T10:32:00-05:00",
+          "result": "complete",
+          "missing": []
+        }
+      },
+      {
+        "id": "appt-0126",
+        "consulate_id": "de-washington",
+        "country": "DE",
+        "slot_at": "2026-01-26T10:30:00-05:00",
+        "status": "cancelled",
+        "version": 2,
+        "created_at": "2026-01-13T20:20:00-05:00",
+        "updated_at": "2026-01-26T06:30:00-05:00",
+        "history": [
+          {
+            "at": "2026-01-13T20:20:00-05:00",
+            "status": "booked",
+            "slot_at": "2026-01-26T10:30:00-05:00",
+            "action": "booked"
+          },
+          {
+            "at": "2026-01-26T06:30:00-05:00",
+            "status": "cancelled",
+            "slot_at": "2026-01-26T10:30:00-05:00",
+            "action": "cancelled_by_consulate"
+          }
+        ],
+        "cancellation": {
+          "by": "consulate",
+          "at": "2026-01-26T06:30:00-05:00",
+          "reason": "Visa application center closed for severe weather; please book a new appointment."
+        },
+        "file": {
+          "version": 1,
+          "submitted_at": "2026-01-21T19:00:00-05:00",
+          "documents": {
+            "invitation_letter": {
+              "source": {
+                "app_id": "confdesk",
+                "object_type": "invitation_letter",
+                "object_id": "letter-0556"
+              },
+              "name_on_letter": "YILMAZ Elif",
+              "issued_on": "2026-01-19"
+            },
+            "travel_signature": {
+              "source": {
+                "app_id": "passage",
+                "object_type": "travel_signature",
+                "object_id": "sig-0002"
+              },
+              "signed_on": "2026-01-02",
+              "valid_until": "2027-01-02"
+            },
+            "accommodation": [
+              {
+                "country": "DE",
+                "check_in": "2026-04-12",
+                "check_out": "2026-04-17",
+                "source": {
+                  "app_id": "hotel",
+                  "object_type": "reservation",
+                  "object_id": "H-8546"
+                }
+              }
+            ],
+            "travel": {
+              "enter_on": "2026-04-12",
+              "leave_on": "2026-04-17"
+            }
+          },
+          "locked_at": null
+        },
+        "file_history": [],
+        "check": null
+      },
+      {
+        "id": "appt-0210",
+        "consulate_id": "de-washington",
+        "country": "DE",
+        "slot_at": "2026-02-10T09:30:00-05:00",
+        "status": "held",
+        "version": 2,
+        "created_at": "2026-01-26T11:15:00-05:00",
+        "updated_at": "2026-02-10T09:32:00-05:00",
+        "history": [
+          {
+            "at": "2026-01-26T11:15:00-05:00",
+            "status": "booked",
+            "slot_at": "2026-02-10T09:30:00-05:00",
+            "action": "booked"
+          },
+          {
+            "at": "2026-02-10T09:32:00-05:00",
+            "status": "held",
+            "slot_at": "2026-02-10T09:30:00-05:00",
+            "action": "held"
+          }
+        ],
+        "cancellation": null,
+        "file": {
+          "version": 1,
+          "submitted_at": "2026-02-02T20:30:00-05:00",
+          "documents": {
+            "invitation_letter": {
+              "source": {
+                "app_id": "confdesk",
+                "object_type": "invitation_letter",
+                "object_id": "letter-0556"
+              },
+              "name_on_letter": "YILMAZ Elif",
+              "issued_on": "2026-01-19"
+            },
+            "travel_signature": {
+              "source": {
+                "app_id": "passage",
+                "object_type": "travel_signature",
+                "object_id": "sig-0002"
+              },
+              "signed_on": "2026-01-02",
+              "valid_until": "2027-01-02"
+            },
+            "accommodation": [
+              {
+                "country": "DE",
+                "check_in": "2026-04-12",
+                "check_out": "2026-04-17",
+                "source": {
+                  "app_id": "hotel",
+                  "object_type": "reservation",
+                  "object_id": "H-8546"
+                }
+              }
+            ],
+            "travel": {
+              "enter_on": "2026-04-12",
+              "leave_on": "2026-04-17"
+            }
+          },
+          "locked_at": "2026-02-10T09:32:00-05:00"
+        },
+        "file_history": [],
+        "check": {
+          "appointment_id": "appt-0210",
+          "held_at": "2026-02-10T09:32:00-05:00",
+          "result": "complete",
+          "missing": []
+        }
+      },
+      {
+        "id": "appt-0119",
+        "consulate_id": "de-washington",
+        "country": "DE",
+        "slot_at": "2027-01-19T10:30:00-05:00",
+        "status": "booked",
+        "version": 1,
+        "created_at": "2026-12-14T20:00:00-05:00",
+        "updated_at": "2026-12-14T20:00:00-05:00",
+        "history": [
+          {
+            "at": "2026-12-14T20:00:00-05:00",
+            "status": "booked",
+            "slot_at": "2027-01-19T10:30:00-05:00",
+            "action": "booked"
+          }
+        ],
+        "cancellation": null,
+        "file": null,
+        "file_history": [],
+        "check": null
+      }
+    ],
+    "checks": [
+      {
+        "event_id": "held-de-washington-202501141030",
+        "consulate_id": "de-washington",
+        "slot_at": "2025-01-14T10:30:00-05:00",
+        "held_at": "2025-01-14T10:32:00-05:00",
+        "appointment_id": "appt-0114",
+        "result": "complete",
+        "missing": []
+      },
+      {
+        "event_id": "held-de-washington-202602100930",
+        "consulate_id": "de-washington",
+        "slot_at": "2026-02-10T09:30:00-05:00",
+        "held_at": "2026-02-10T09:32:00-05:00",
+        "appointment_id": "appt-0210",
+        "result": "complete",
+        "missing": []
+      }
+    ],
+    "checklists": [
+      {
+        "category": "business",
+        "title": "Schengen short-stay visa: business or conference visit",
+        "items": [
+          {
+            "item": "application_form",
+            "label": "Completed application form",
+            "description": "The online short-stay visa application, printed and signed, for the country of the main destination.",
+            "checked_by": []
+          },
+          {
+            "item": "passport",
+            "label": "Passport",
+            "description": "Issued within the last 10 years, valid at least 3 months after the planned departure from the Schengen area, with two blank pages. The name in the passport is the name every other document must carry.",
+            "checked_by": []
+          },
+          {
+            "item": "photo",
+            "label": "Biometric photo",
+            "description": "One recent passport-format photo.",
+            "checked_by": []
+          },
+          {
+            "item": "appointment",
+            "label": "Appointment at the competent consulate",
+            "description": "Apply at the consulate of the main destination: the country with the most nights, or on a tie the country entered first.",
+            "checked_by": [
+              "consulate_competent"
+            ]
+          },
+          {
+            "item": "invitation_letter",
+            "label": "Invitation letter",
+            "description": "From the host organisation or conference, in the name printed in the passport, issued by the appointment date.",
+            "checked_by": [
+              "name_matches_passport",
+              "letter_issued_by_appointment"
+            ]
+          },
+          {
+            "item": "travel_signature",
+            "label": "Proof of status to return (I-20 travel signature)",
+            "description": "For F-1 students: the I-20 with a travel signature still valid on the return date.",
+            "checked_by": [
+              "signature_valid_through_return"
+            ]
+          },
+          {
+            "item": "accommodation",
+            "label": "Accommodation for every night",
+            "description": "Hotel reservations or a host's confirmation covering every night of the stay.",
+            "checked_by": [
+              "covers_every_night"
+            ]
+          },
+          {
+            "item": "travel",
+            "label": "Travel itinerary",
+            "description": "Entry and return dates, e.g. a flight reservation.",
+            "checked_by": [
+              "covers_every_night",
+              "signature_valid_through_return"
+            ]
+          },
+          {
+            "item": "travel_insurance",
+            "label": "Travel medical insurance",
+            "description": "Valid in all Schengen states for the whole stay, covering at least EUR 30,000.",
+            "checked_by": []
+          },
+          {
+            "item": "proof_of_funds",
+            "label": "Proof of funds",
+            "description": "Recent bank statements or a sponsor's letter showing the trip is covered.",
+            "checked_by": []
+          }
+        ]
+      },
+      {
+        "category": "tourism",
+        "title": "Schengen short-stay visa: tourism",
+        "items": [
+          {
+            "item": "application_form",
+            "label": "Completed application form",
+            "description": "The online short-stay visa application, printed and signed, for the country of the main destination.",
+            "checked_by": []
+          },
+          {
+            "item": "passport",
+            "label": "Passport",
+            "description": "Issued within the last 10 years, valid at least 3 months after the planned departure from the Schengen area, with two blank pages.",
+            "checked_by": []
+          },
+          {
+            "item": "photo",
+            "label": "Biometric photo",
+            "description": "One recent passport-format photo.",
+            "checked_by": []
+          },
+          {
+            "item": "travel_signature",
+            "label": "Proof of status to return (I-20 travel signature)",
+            "description": "For F-1 students: the I-20 with a travel signature still valid on the return date.",
+            "checked_by": [
+              "signature_valid_through_return"
+            ]
+          },
+          {
+            "item": "accommodation",
+            "label": "Accommodation for every night",
+            "description": "Hotel reservations covering every night of the stay.",
+            "checked_by": [
+              "covers_every_night"
+            ]
+          },
+          {
+            "item": "travel",
+            "label": "Travel itinerary",
+            "description": "Entry and return dates, e.g. a flight reservation.",
+            "checked_by": [
+              "covers_every_night",
+              "signature_valid_through_return"
+            ]
+          },
+          {
+            "item": "travel_insurance",
+            "label": "Travel medical insurance",
+            "description": "Valid in all Schengen states for the whole stay, covering at least EUR 30,000.",
+            "checked_by": []
+          },
+          {
+            "item": "proof_of_funds",
+            "label": "Proof of funds",
+            "description": "Recent bank statements showing the trip is covered.",
+            "checked_by": []
+          }
+        ]
+      }
+    ]
+  },
+  "binding": {
+    "people": [
+      {
+        "person_id": "person-p10",
+        "name": "YILMAZ Elif"
+      }
+    ],
+    "accounts": [
+      {
+        "app_id": "visaslot",
+        "account_id": "visaslot-p10",
+        "owner_person_id": "person-p10"
+      }
+    ],
+    "objects": {
+      "visaslot": [
+        "de-washington",
+        "appt-0106",
+        "appt-0114",
+        "appt-0126",
+        "appt-0210",
+        "appt-0119"
+      ]
+    }
+  }
+}

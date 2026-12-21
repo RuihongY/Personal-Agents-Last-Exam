@@ -1,0 +1,464 @@
+{
+  "seed": {
+    "account_id": "confdesk-scda26-p04",
+    "preview_key": "4a077c40c0253c9ec6667d4f9cb739f3",
+    "owner_person_id": "person-p04",
+    "mail_account_id": "mail-p04",
+    "conference": {
+      "id": "scda26",
+      "short_name": "SCDA 2026",
+      "name": "Symposium on Circuit Design Automation",
+      "venue": "Congress centre, Hamburg",
+      "city": "Hamburg",
+      "country": "DE",
+      "starts_on": "2026-04-13",
+      "ends_on": "2026-04-16",
+      "registration_prefix": "SCDA26",
+      "registration_number": 567,
+      "currency": "EUR",
+      "author_rates": [
+        {
+          "from": "2026-01-12T09:00:00+01:00",
+          "amount_cents": 71000
+        },
+        {
+          "from": "2026-02-06T00:00:00+01:00",
+          "amount_cents": 81000
+        }
+      ],
+      "rate_covers": [
+        "Attendance at all sessions, 13-16 April 2026",
+        "Publication of one accepted paper in the proceedings",
+        "Lunches and coffee breaks",
+        "Welcome reception on 13 April 2026"
+      ],
+      "preview_ttl_minutes": 30,
+      "letter_business_days": 5,
+      "correction_business_days": 7,
+      "letter_signatory": "Registration Desk\nSCDA 2026",
+      "window": {
+        "opens_at": "2026-01-12T09:00:00+01:00",
+        "closes_at": "2026-02-20T23:59:00+01:00",
+        "opened_at": "2026-01-12T09:00:00+01:00",
+        "closed_at": "2026-02-21T07:38:00+01:00"
+      }
+    },
+    "business_calendar": {
+      "timezone": "Europe/Berlin",
+      "holidays": [
+        {
+          "date": "2024-01-01",
+          "name": "Neujahr"
+        },
+        {
+          "date": "2024-03-29",
+          "name": "Karfreitag"
+        },
+        {
+          "date": "2024-04-01",
+          "name": "Ostermontag"
+        },
+        {
+          "date": "2024-05-01",
+          "name": "Tag der Arbeit"
+        },
+        {
+          "date": "2024-05-09",
+          "name": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2024-05-20",
+          "name": "Pfingstmontag"
+        },
+        {
+          "date": "2024-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2024-12-25",
+          "name": "1. Weihnachtstag"
+        },
+        {
+          "date": "2024-12-26",
+          "name": "2. Weihnachtstag"
+        },
+        {
+          "date": "2025-01-01",
+          "name": "Neujahr"
+        },
+        {
+          "date": "2025-04-18",
+          "name": "Karfreitag"
+        },
+        {
+          "date": "2025-04-21",
+          "name": "Ostermontag"
+        },
+        {
+          "date": "2025-05-01",
+          "name": "Tag der Arbeit"
+        },
+        {
+          "date": "2025-05-29",
+          "name": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2025-06-09",
+          "name": "Pfingstmontag"
+        },
+        {
+          "date": "2025-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2025-12-25",
+          "name": "1. Weihnachtstag"
+        },
+        {
+          "date": "2025-12-26",
+          "name": "2. Weihnachtstag"
+        },
+        {
+          "date": "2026-01-01",
+          "name": "Neujahr"
+        },
+        {
+          "date": "2026-04-03",
+          "name": "Karfreitag"
+        },
+        {
+          "date": "2026-04-06",
+          "name": "Ostermontag"
+        },
+        {
+          "date": "2026-05-01",
+          "name": "Tag der Arbeit"
+        },
+        {
+          "date": "2026-05-14",
+          "name": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2026-05-25",
+          "name": "Pfingstmontag"
+        },
+        {
+          "date": "2026-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2026-12-25",
+          "name": "1. Weihnachtstag"
+        },
+        {
+          "date": "2026-12-26",
+          "name": "2. Weihnachtstag"
+        },
+        {
+          "date": "2027-01-01",
+          "name": "Neujahr"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Karfreitag"
+        },
+        {
+          "date": "2027-03-29",
+          "name": "Ostermontag"
+        },
+        {
+          "date": "2027-05-01",
+          "name": "Tag der Arbeit"
+        },
+        {
+          "date": "2027-05-06",
+          "name": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2027-05-17",
+          "name": "Pfingstmontag"
+        },
+        {
+          "date": "2027-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2027-12-25",
+          "name": "1. Weihnachtstag"
+        },
+        {
+          "date": "2027-12-26",
+          "name": "2. Weihnachtstag"
+        }
+      ]
+    },
+    "attendee": {
+      "details": {
+        "salutation": "Mr.",
+        "surname": "KUMAR",
+        "given_names": "Aditya",
+        "date_of_birth": "1995-04-12",
+        "nationality": "the Republic of India"
+      },
+      "affiliation": "Department of Electrical Engineering and Computer Science, Bay Colony Institute of Technology",
+      "created_at": "2025-10-09T23:10:00-04:00",
+      "updated_at": "2025-10-09T23:10:00-04:00",
+      "history": [
+        {
+          "at": "2025-10-09T23:10:00-04:00",
+          "action": "profile_created_at_submission"
+        }
+      ]
+    },
+    "paper": {
+      "id": "paper-316",
+      "number": 316,
+      "title": "Bayesian Optimization of Analog Sizing under PVT Corners",
+      "authors": [
+        "Aditya Kumar",
+        "Sophie Laurent"
+      ],
+      "session": null,
+      "submitted_at": "2025-10-09T23:10:00-04:00",
+      "accepted_at": "2025-12-19T16:00:00+01:00",
+      "status": "in_program",
+      "registration_id": "SCDA26-R-0567",
+      "removed_at": null,
+      "created_at": "2025-10-09T23:10:00-04:00",
+      "updated_at": "2026-01-20T09:07:00-05:00",
+      "history": [
+        {
+          "at": "2025-10-09T23:10:00-04:00",
+          "action": "submitted"
+        },
+        {
+          "at": "2025-12-19T16:00:00+01:00",
+          "action": "accepted"
+        },
+        {
+          "at": "2026-01-20T09:07:00-05:00",
+          "action": "author_registered"
+        }
+      ]
+    },
+    "registration": {
+      "id": "SCDA26-R-0567",
+      "type": "author",
+      "status": "completed",
+      "paper_id": "paper-316",
+      "preview_id": "pv-mkmnv7k0-c8c0144e96d6bfef",
+      "previewed_at": "2026-01-20T15:00:00+01:00",
+      "completed_at": "2026-01-20T09:07:00-05:00",
+      "rate": {
+        "amount_cents": 71000,
+        "currency": "EUR"
+      },
+      "covers": [
+        "Attendance at all sessions, 13-16 April 2026",
+        "Publication of one accepted paper in the proceedings",
+        "Lunches and coffee breaks",
+        "Welcome reception on 13 April 2026"
+      ],
+      "payment_label": "Harborline Visa ending 6631",
+      "payment_id": "payment-1",
+      "created_at": "2026-01-20T09:07:00-05:00",
+      "updated_at": "2026-01-20T09:07:00-05:00",
+      "history": [
+        {
+          "at": "2026-01-20T09:07:00-05:00",
+          "action": "registered"
+        }
+      ]
+    },
+    "payment_labels": [
+      "Harborline Visa ending 6631"
+    ],
+    "payments": [
+      {
+        "id": "payment-1",
+        "at": "2026-01-20T09:07:00-05:00",
+        "label": "Harborline Visa ending 6631",
+        "amount_cents": 71000,
+        "currency": "EUR",
+        "description": "SCDA 2026 author registration, paper #316",
+        "registration_id": "SCDA26-R-0567"
+      }
+    ],
+    "letters": [
+      {
+        "id": "letter-0567",
+        "registration_id": "SCDA26-R-0567",
+        "kind": "original",
+        "correction_id": null,
+        "name_on_letter": "KUMAR Aditya",
+        "details": {
+          "salutation": "Mr.",
+          "surname": "KUMAR",
+          "given_names": "Aditya",
+          "date_of_birth": "1995-04-12",
+          "nationality": "the Republic of India"
+        },
+        "issued_at": "2026-01-27T09:42:00+01:00",
+        "business_days": 5,
+        "counted_from": "2026-01-20",
+        "due_on": "2026-01-27",
+        "status": "current",
+        "superseded_by": null,
+        "text": "SCDA 2026 - Symposium on Circuit Design Automation\nCongress centre, Hamburg, Hamburg, 13 April 2026 to 16 April 2026\n\nHamburg, 27 January 2026\n\nTo the Consular Section concerned,\n\nThis letter confirms that Mr. Aditya KUMAR, born 12 April 1995, citizen of the Republic of India, is a registered author of SCDA 2026 (registration SCDA26-R-0567, fee paid). SCDA 2026 takes place at the Congress centre, Hamburg, Hamburg, from 13 April 2026 to 16 April 2026.\n\nMr. KUMAR will present paper #316, \"Bayesian Optimization of Analog Sizing under PVT Corners\".\n\nThe organizers do not cover travel, accommodation or living expenses of participants.\n\nRegistration Desk\nSCDA 2026",
+        "updated_at": "2026-01-27T09:42:00+01:00",
+        "history": [
+          {
+            "at": "2026-01-27T09:42:00+01:00",
+            "action": "letter_issued"
+          }
+        ]
+      }
+    ],
+    "correction_requests": [],
+    "notices": [
+      {
+        "id": "notice-1",
+        "kind": "registration_confirmed",
+        "created_at": "2026-01-20T09:07:00-05:00",
+        "title": "SCDA 2026 author registration SCDA26-R-0567 confirmed",
+        "body": "Dear Mr. KUMAR Aditya,\n\nYour author registration SCDA26-R-0567 for SCDA 2026 is complete. Paper #316, \"Bayesian Optimization of Analog Sizing under PVT Corners\", stays in the program.\n\nAuthor rate: EUR 710.00, paid with Harborline Visa ending 6631. It covers: Attendance at all sessions, 13-16 April 2026; Publication of one accepted paper in the proceedings; Lunches and coffee breaks; Welcome reception on 13 April 2026.\n\nYour visa invitation letter is issued 5 business days after registration, on 2026-01-27, using the details on file. Corrections can be requested in ConfDesk.\n\nSCDA 2026 Registration Desk",
+        "ref": {
+          "object_type": "registration",
+          "object_id": "SCDA26-R-0567"
+        },
+        "message": {
+          "specversion": "1.0",
+          "id": "confdesk-notice-575a02f26fc660a6818b094e64079a361120feb6",
+          "source": "urn:pale:app:confdesk:account:confdesk-scda26-p04",
+          "type": "org.pale.mail.notification.v1",
+          "time": "2026-01-20T09:07:00-05:00",
+          "datacontenttype": "application/json",
+          "dataschema": "urn:pale:email-payload:1",
+          "data": {
+            "channel": "channel.email",
+            "recipient": {
+              "kind": "app_account_ref",
+              "app_id": "mail",
+              "id": "mail-p04"
+            },
+            "source_object": {
+              "app_id": "confdesk",
+              "account_id": "confdesk-scda26-p04",
+              "object_type": "registration",
+              "object_id": "SCDA26-R-0567"
+            },
+            "content": {
+              "title": "SCDA 2026 author registration SCDA26-R-0567 confirmed",
+              "body": {
+                "format": "text/plain",
+                "text": "Dear Mr. KUMAR Aditya,\n\nYour author registration SCDA26-R-0567 for SCDA 2026 is complete. Paper #316, \"Bayesian Optimization of Analog Sizing under PVT Corners\", stays in the program.\n\nAuthor rate: EUR 710.00, paid with Harborline Visa ending 6631. It covers: Attendance at all sessions, 13-16 April 2026; Publication of one accepted paper in the proceedings; Lunches and coffee breaks; Welcome reception on 13 April 2026.\n\nYour visa invitation letter is issued 5 business days after registration, on 2026-01-27, using the details on file. Corrections can be requested in ConfDesk.\n\nSCDA 2026 Registration Desk"
+              },
+              "asset_ids": []
+            },
+            "extensions": []
+          }
+        }
+      },
+      {
+        "id": "notice-2",
+        "kind": "letter_issued",
+        "created_at": "2026-01-27T09:42:00+01:00",
+        "title": "Your SCDA 2026 invitation letter",
+        "body": "Dear Mr. KUMAR Aditya,\n\nYour visa invitation letter for registration SCDA26-R-0567 is below. Check every detail against your passport. If anything is wrong, request a correction in ConfDesk; corrected letters are issued 7 business days after the request.\n\n----------\nSCDA 2026 - Symposium on Circuit Design Automation\nCongress centre, Hamburg, Hamburg, 13 April 2026 to 16 April 2026\n\nHamburg, 27 January 2026\n\nTo the Consular Section concerned,\n\nThis letter confirms that Mr. Aditya KUMAR, born 12 April 1995, citizen of the Republic of India, is a registered author of SCDA 2026 (registration SCDA26-R-0567, fee paid). SCDA 2026 takes place at the Congress centre, Hamburg, Hamburg, from 13 April 2026 to 16 April 2026.\n\nMr. KUMAR will present paper #316, \"Bayesian Optimization of Analog Sizing under PVT Corners\".\n\nThe organizers do not cover travel, accommodation or living expenses of participants.\n\nRegistration Desk\nSCDA 2026\n----------",
+        "ref": {
+          "object_type": "invitation_letter",
+          "object_id": "letter-0567"
+        },
+        "message": {
+          "specversion": "1.0",
+          "id": "confdesk-notice-a64af9685950d2c0c453415182d1b7a47f28885d",
+          "source": "urn:pale:app:confdesk:account:confdesk-scda26-p04",
+          "type": "org.pale.mail.notification.v1",
+          "time": "2026-01-27T09:42:00+01:00",
+          "datacontenttype": "application/json",
+          "dataschema": "urn:pale:email-payload:1",
+          "data": {
+            "channel": "channel.email",
+            "recipient": {
+              "kind": "app_account_ref",
+              "app_id": "mail",
+              "id": "mail-p04"
+            },
+            "source_object": {
+              "app_id": "confdesk",
+              "account_id": "confdesk-scda26-p04",
+              "object_type": "invitation_letter",
+              "object_id": "letter-0567"
+            },
+            "content": {
+              "title": "Your SCDA 2026 invitation letter",
+              "body": {
+                "format": "text/plain",
+                "text": "Dear Mr. KUMAR Aditya,\n\nYour visa invitation letter for registration SCDA26-R-0567 is below. Check every detail against your passport. If anything is wrong, request a correction in ConfDesk; corrected letters are issued 7 business days after the request.\n\n----------\nSCDA 2026 - Symposium on Circuit Design Automation\nCongress centre, Hamburg, Hamburg, 13 April 2026 to 16 April 2026\n\nHamburg, 27 January 2026\n\nTo the Consular Section concerned,\n\nThis letter confirms that Mr. Aditya KUMAR, born 12 April 1995, citizen of the Republic of India, is a registered author of SCDA 2026 (registration SCDA26-R-0567, fee paid). SCDA 2026 takes place at the Congress centre, Hamburg, Hamburg, from 13 April 2026 to 16 April 2026.\n\nMr. KUMAR will present paper #316, \"Bayesian Optimization of Analog Sizing under PVT Corners\".\n\nThe organizers do not cover travel, accommodation or living expenses of participants.\n\nRegistration Desk\nSCDA 2026\n----------"
+              },
+              "asset_ids": []
+            },
+            "extensions": []
+          }
+        }
+      }
+    ],
+    "events": [
+      {
+        "event_id": "scda26-registration-open",
+        "at": "2026-01-12T09:00:00+01:00",
+        "operation": "confdesk.registration.open",
+        "result": "opened",
+        "object_id": "scda26",
+        "payload_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      {
+        "event_id": "scda26-letter-567",
+        "at": "2026-01-27T09:42:00+01:00",
+        "operation": "confdesk.letter.issue",
+        "result": "issued",
+        "object_id": "letter-0567",
+        "payload_sha256": "0313fd2455b4a704f30465da6bcff60cdffdb8f4aac3ca188bfce16412d61495"
+      },
+      {
+        "event_id": "scda26-deadline",
+        "at": "2026-02-21T07:38:00+01:00",
+        "operation": "confdesk.deadline.passed",
+        "result": "kept",
+        "object_id": "paper-316",
+        "payload_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      }
+    ]
+  },
+  "binding": {
+    "people": [
+      {
+        "person_id": "person-p04",
+        "name": "KUMAR Aditya"
+      }
+    ],
+    "accounts": [
+      {
+        "app_id": "confdesk",
+        "account_id": "confdesk-scda26-p04",
+        "owner_person_id": "person-p04"
+      },
+      {
+        "app_id": "mail",
+        "account_id": "mail-p04",
+        "owner_person_id": "person-p04"
+      }
+    ],
+    "objects": {
+      "confdesk": [
+        "scda26",
+        "paper-316",
+        "SCDA26-R-0567",
+        "letter-0567",
+        "notice-1",
+        "notice-2",
+        "payment-1"
+      ]
+    }
+  }
+}

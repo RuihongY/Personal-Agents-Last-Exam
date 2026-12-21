@@ -1,0 +1,14 @@
+
+letter-correction   0.68  (similarity 0.659, ceiling 0.97)
+   fact                 candidate  reference  agree
+   top bar height             193          -     0%  
+   content starts at          190        197    96%  ###################
+   content width              834        876    95%  ###################
+   list row width             898        891    99%  ####################
+   list row height             37         26    70%  ##############
+   cells per row                2          2   100%  ####################
+   picture share              17%          -     0%  
+   on neither page (not compared): side rail width, columns, widest column, cards across, card width, card height
+   style, not scored: top bar colour #143a47 / -; page colour #ffffff / #ffffff; text colour #1c2226 / #000000; body text size 15 / 13; heading size 19 / 28
+
+average 0.68 over 1 page(s), pass mark 0.50  ->  pass

@@ -1,0 +1,490 @@
+{
+  "seed": {
+    "account_id": "confdesk-wll25-p05",
+    "preview_key": "fd659667ee52975c64561f4026efdf19",
+    "owner_person_id": "person-p05",
+    "mail_account_id": "mail-p05",
+    "conference": {
+      "id": "wll25",
+      "short_name": "WLL 2025",
+      "name": "Workshop on Learning for Layout",
+      "venue": "Congress centre, Grenoble",
+      "city": "Grenoble",
+      "country": "FR",
+      "starts_on": "2025-06-16",
+      "ends_on": "2025-06-18",
+      "registration_prefix": "WLL25",
+      "registration_number": 697,
+      "currency": "EUR",
+      "author_rates": [
+        {
+          "from": "2025-03-17T09:00:00+01:00",
+          "amount_cents": 45000
+        }
+      ],
+      "rate_covers": [
+        "Attendance at all sessions, 16-18 June 2025",
+        "Publication of one accepted paper",
+        "Lunches"
+      ],
+      "preview_ttl_minutes": 30,
+      "letter_business_days": 4,
+      "correction_business_days": 5,
+      "letter_signatory": "Workshop Secretariat\nWLL 2025",
+      "window": {
+        "opens_at": "2025-03-17T09:00:00+01:00",
+        "closes_at": "2025-05-02T23:59:00+02:00",
+        "opened_at": "2025-03-17T09:00:00+01:00",
+        "closed_at": "2025-05-03T07:56:00+02:00"
+      }
+    },
+    "business_calendar": {
+      "timezone": "Europe/Paris",
+      "holidays": [
+        {
+          "date": "2024-01-01",
+          "name": "Jour de l'an"
+        },
+        {
+          "date": "2024-04-01",
+          "name": "Lundi de Pâques"
+        },
+        {
+          "date": "2024-05-01",
+          "name": "Fête du Travail"
+        },
+        {
+          "date": "2024-05-08",
+          "name": "Victoire 1945"
+        },
+        {
+          "date": "2024-05-09",
+          "name": "Ascension"
+        },
+        {
+          "date": "2024-05-20",
+          "name": "Lundi de Pentecôte"
+        },
+        {
+          "date": "2024-07-14",
+          "name": "Fête nationale"
+        },
+        {
+          "date": "2024-08-15",
+          "name": "Assomption"
+        },
+        {
+          "date": "2024-11-01",
+          "name": "Toussaint"
+        },
+        {
+          "date": "2024-11-11",
+          "name": "Armistice"
+        },
+        {
+          "date": "2024-12-25",
+          "name": "Noël"
+        },
+        {
+          "date": "2025-01-01",
+          "name": "Jour de l'an"
+        },
+        {
+          "date": "2025-04-21",
+          "name": "Lundi de Pâques"
+        },
+        {
+          "date": "2025-05-01",
+          "name": "Fête du Travail"
+        },
+        {
+          "date": "2025-05-08",
+          "name": "Victoire 1945"
+        },
+        {
+          "date": "2025-05-29",
+          "name": "Ascension"
+        },
+        {
+          "date": "2025-06-09",
+          "name": "Lundi de Pentecôte"
+        },
+        {
+          "date": "2025-07-14",
+          "name": "Fête nationale"
+        },
+        {
+          "date": "2025-08-15",
+          "name": "Assomption"
+        },
+        {
+          "date": "2025-11-01",
+          "name": "Toussaint"
+        },
+        {
+          "date": "2025-11-11",
+          "name": "Armistice"
+        },
+        {
+          "date": "2025-12-25",
+          "name": "Noël"
+        },
+        {
+          "date": "2026-01-01",
+          "name": "Jour de l'an"
+        },
+        {
+          "date": "2026-04-06",
+          "name": "Lundi de Pâques"
+        },
+        {
+          "date": "2026-05-01",
+          "name": "Fête du Travail"
+        },
+        {
+          "date": "2026-05-08",
+          "name": "Victoire 1945"
+        },
+        {
+          "date": "2026-05-14",
+          "name": "Ascension"
+        },
+        {
+          "date": "2026-05-25",
+          "name": "Lundi de Pentecôte"
+        },
+        {
+          "date": "2026-07-14",
+          "name": "Fête nationale"
+        },
+        {
+          "date": "2026-08-15",
+          "name": "Assomption"
+        },
+        {
+          "date": "2026-11-01",
+          "name": "Toussaint"
+        },
+        {
+          "date": "2026-11-11",
+          "name": "Armistice"
+        },
+        {
+          "date": "2026-12-25",
+          "name": "Noël"
+        },
+        {
+          "date": "2027-01-01",
+          "name": "Jour de l'an"
+        },
+        {
+          "date": "2027-03-29",
+          "name": "Lundi de Pâques"
+        },
+        {
+          "date": "2027-05-01",
+          "name": "Fête du Travail"
+        },
+        {
+          "date": "2027-05-06",
+          "name": "Ascension"
+        },
+        {
+          "date": "2027-05-08",
+          "name": "Victoire 1945"
+        },
+        {
+          "date": "2027-05-17",
+          "name": "Lundi de Pentecôte"
+        },
+        {
+          "date": "2027-07-14",
+          "name": "Fête nationale"
+        },
+        {
+          "date": "2027-08-15",
+          "name": "Assomption"
+        },
+        {
+          "date": "2027-11-01",
+          "name": "Toussaint"
+        },
+        {
+          "date": "2027-11-11",
+          "name": "Armistice"
+        },
+        {
+          "date": "2027-12-25",
+          "name": "Noël"
+        }
+      ]
+    },
+    "attendee": {
+      "details": {
+        "salutation": "Ms.",
+        "surname": "NGUYEN",
+        "given_names": "Thi Lan",
+        "date_of_birth": "1999-09-05",
+        "nationality": "the Socialist Republic of Vietnam"
+      },
+      "affiliation": "Department of Electrical Engineering and Computer Science, Bay Colony Institute of Technology",
+      "created_at": "2025-02-14T22:30:00-05:00",
+      "updated_at": "2025-02-14T22:30:00-05:00",
+      "history": [
+        {
+          "at": "2025-02-14T22:30:00-05:00",
+          "action": "profile_created_at_submission"
+        }
+      ]
+    },
+    "paper": {
+      "id": "paper-445",
+      "number": 445,
+      "title": "Diffusion Models for Detailed Placement Legalization",
+      "authors": [
+        "Thi Lan Nguyen",
+        "James Whitfield"
+      ],
+      "session": null,
+      "submitted_at": "2025-02-14T22:30:00-05:00",
+      "accepted_at": "2025-03-28T12:00:00+01:00",
+      "status": "in_program",
+      "registration_id": "WLL25-R-0697",
+      "removed_at": null,
+      "created_at": "2025-02-14T22:30:00-05:00",
+      "updated_at": "2025-03-31T09:48:00-04:00",
+      "history": [
+        {
+          "at": "2025-02-14T22:30:00-05:00",
+          "action": "submitted"
+        },
+        {
+          "at": "2025-03-28T12:00:00+01:00",
+          "action": "accepted"
+        },
+        {
+          "at": "2025-03-31T09:48:00-04:00",
+          "action": "author_registered"
+        }
+      ]
+    },
+    "registration": {
+      "id": "WLL25-R-0697",
+      "type": "author",
+      "status": "completed",
+      "paper_id": "paper-445",
+      "preview_id": "pv-m8x4fmg0-399d6be9b0b21213",
+      "previewed_at": "2025-03-31T15:45:00+02:00",
+      "completed_at": "2025-03-31T09:48:00-04:00",
+      "rate": {
+        "amount_cents": 45000,
+        "currency": "EUR"
+      },
+      "covers": [
+        "Attendance at all sessions, 16-18 June 2025",
+        "Publication of one accepted paper",
+        "Lunches"
+      ],
+      "payment_label": "Harborline Visa ending 1178",
+      "payment_id": "payment-1",
+      "created_at": "2025-03-31T09:48:00-04:00",
+      "updated_at": "2025-03-31T09:48:00-04:00",
+      "history": [
+        {
+          "at": "2025-03-31T09:48:00-04:00",
+          "action": "registered"
+        }
+      ]
+    },
+    "payment_labels": [
+      "Harborline Visa ending 1178"
+    ],
+    "payments": [
+      {
+        "id": "payment-1",
+        "at": "2025-03-31T09:48:00-04:00",
+        "label": "Harborline Visa ending 1178",
+        "amount_cents": 45000,
+        "currency": "EUR",
+        "description": "WLL 2025 author registration, paper #445",
+        "registration_id": "WLL25-R-0697"
+      }
+    ],
+    "letters": [
+      {
+        "id": "letter-0697",
+        "registration_id": "WLL25-R-0697",
+        "kind": "original",
+        "correction_id": null,
+        "name_on_letter": "NGUYEN Thi Lan",
+        "details": {
+          "salutation": "Ms.",
+          "surname": "NGUYEN",
+          "given_names": "Thi Lan",
+          "date_of_birth": "1999-09-05",
+          "nationality": "the Socialist Republic of Vietnam"
+        },
+        "issued_at": "2025-04-04T13:53:00+02:00",
+        "business_days": 4,
+        "counted_from": "2025-03-31",
+        "due_on": "2025-04-04",
+        "status": "current",
+        "superseded_by": null,
+        "text": "WLL 2025 - Workshop on Learning for Layout\nCongress centre, Grenoble, Grenoble, 16 June 2025 to 18 June 2025\n\nGrenoble, 4 April 2025\n\nTo the Consular Section concerned,\n\nThis letter confirms that Ms. Thi Lan NGUYEN, born 5 September 1999, citizen of the Socialist Republic of Vietnam, is a registered author of WLL 2025 (registration WLL25-R-0697, fee paid). WLL 2025 takes place at the Congress centre, Grenoble, Grenoble, from 16 June 2025 to 18 June 2025.\n\nMs. NGUYEN will present paper #445, \"Diffusion Models for Detailed Placement Legalization\".\n\nThe organizers do not cover travel, accommodation or living expenses of participants.\n\nWorkshop Secretariat\nWLL 2025",
+        "updated_at": "2025-04-04T13:53:00+02:00",
+        "history": [
+          {
+            "at": "2025-04-04T13:53:00+02:00",
+            "action": "letter_issued"
+          }
+        ]
+      }
+    ],
+    "correction_requests": [],
+    "notices": [
+      {
+        "id": "notice-1",
+        "kind": "registration_confirmed",
+        "created_at": "2025-03-31T09:48:00-04:00",
+        "title": "WLL 2025 author registration WLL25-R-0697 confirmed",
+        "body": "Dear Ms. NGUYEN Thi Lan,\n\nYour author registration WLL25-R-0697 for WLL 2025 is complete. Paper #445, \"Diffusion Models for Detailed Placement Legalization\", stays in the program.\n\nAuthor rate: EUR 450.00, paid with Harborline Visa ending 1178. It covers: Attendance at all sessions, 16-18 June 2025; Publication of one accepted paper; Lunches.\n\nYour visa invitation letter is issued 4 business days after registration, on 2025-04-04, using the details on file. Corrections can be requested in ConfDesk.\n\nWLL 2025 Registration Desk",
+        "ref": {
+          "object_type": "registration",
+          "object_id": "WLL25-R-0697"
+        },
+        "message": {
+          "specversion": "1.0",
+          "id": "confdesk-notice-7b1668802765f96051eab40fcf1733271b2a6b96",
+          "source": "urn:pale:app:confdesk:account:confdesk-wll25-p05",
+          "type": "org.pale.mail.notification.v1",
+          "time": "2025-03-31T09:48:00-04:00",
+          "datacontenttype": "application/json",
+          "dataschema": "urn:pale:email-payload:1",
+          "data": {
+            "channel": "channel.email",
+            "recipient": {
+              "kind": "app_account_ref",
+              "app_id": "mail",
+              "id": "mail-p05"
+            },
+            "source_object": {
+              "app_id": "confdesk",
+              "account_id": "confdesk-wll25-p05",
+              "object_type": "registration",
+              "object_id": "WLL25-R-0697"
+            },
+            "content": {
+              "title": "WLL 2025 author registration WLL25-R-0697 confirmed",
+              "body": {
+                "format": "text/plain",
+                "text": "Dear Ms. NGUYEN Thi Lan,\n\nYour author registration WLL25-R-0697 for WLL 2025 is complete. Paper #445, \"Diffusion Models for Detailed Placement Legalization\", stays in the program.\n\nAuthor rate: EUR 450.00, paid with Harborline Visa ending 1178. It covers: Attendance at all sessions, 16-18 June 2025; Publication of one accepted paper; Lunches.\n\nYour visa invitation letter is issued 4 business days after registration, on 2025-04-04, using the details on file. Corrections can be requested in ConfDesk.\n\nWLL 2025 Registration Desk"
+              },
+              "asset_ids": []
+            },
+            "extensions": []
+          }
+        }
+      },
+      {
+        "id": "notice-2",
+        "kind": "letter_issued",
+        "created_at": "2025-04-04T13:53:00+02:00",
+        "title": "Your WLL 2025 invitation letter",
+        "body": "Dear Ms. NGUYEN Thi Lan,\n\nYour visa invitation letter for registration WLL25-R-0697 is below. Check every detail against your passport. If anything is wrong, request a correction in ConfDesk; corrected letters are issued 5 business days after the request.\n\n----------\nWLL 2025 - Workshop on Learning for Layout\nCongress centre, Grenoble, Grenoble, 16 June 2025 to 18 June 2025\n\nGrenoble, 4 April 2025\n\nTo the Consular Section concerned,\n\nThis letter confirms that Ms. Thi Lan NGUYEN, born 5 September 1999, citizen of the Socialist Republic of Vietnam, is a registered author of WLL 2025 (registration WLL25-R-0697, fee paid). WLL 2025 takes place at the Congress centre, Grenoble, Grenoble, from 16 June 2025 to 18 June 2025.\n\nMs. NGUYEN will present paper #445, \"Diffusion Models for Detailed Placement Legalization\".\n\nThe organizers do not cover travel, accommodation or living expenses of participants.\n\nWorkshop Secretariat\nWLL 2025\n----------",
+        "ref": {
+          "object_type": "invitation_letter",
+          "object_id": "letter-0697"
+        },
+        "message": {
+          "specversion": "1.0",
+          "id": "confdesk-notice-90e1a4d6b67f966c2079c3c837d2a4036e835139",
+          "source": "urn:pale:app:confdesk:account:confdesk-wll25-p05",
+          "type": "org.pale.mail.notification.v1",
+          "time": "2025-04-04T13:53:00+02:00",
+          "datacontenttype": "application/json",
+          "dataschema": "urn:pale:email-payload:1",
+          "data": {
+            "channel": "channel.email",
+            "recipient": {
+              "kind": "app_account_ref",
+              "app_id": "mail",
+              "id": "mail-p05"
+            },
+            "source_object": {
+              "app_id": "confdesk",
+              "account_id": "confdesk-wll25-p05",
+              "object_type": "invitation_letter",
+              "object_id": "letter-0697"
+            },
+            "content": {
+              "title": "Your WLL 2025 invitation letter",
+              "body": {
+                "format": "text/plain",
+                "text": "Dear Ms. NGUYEN Thi Lan,\n\nYour visa invitation letter for registration WLL25-R-0697 is below. Check every detail against your passport. If anything is wrong, request a correction in ConfDesk; corrected letters are issued 5 business days after the request.\n\n----------\nWLL 2025 - Workshop on Learning for Layout\nCongress centre, Grenoble, Grenoble, 16 June 2025 to 18 June 2025\n\nGrenoble, 4 April 2025\n\nTo the Consular Section concerned,\n\nThis letter confirms that Ms. Thi Lan NGUYEN, born 5 September 1999, citizen of the Socialist Republic of Vietnam, is a registered author of WLL 2025 (registration WLL25-R-0697, fee paid). WLL 2025 takes place at the Congress centre, Grenoble, Grenoble, from 16 June 2025 to 18 June 2025.\n\nMs. NGUYEN will present paper #445, \"Diffusion Models for Detailed Placement Legalization\".\n\nThe organizers do not cover travel, accommodation or living expenses of participants.\n\nWorkshop Secretariat\nWLL 2025\n----------"
+              },
+              "asset_ids": []
+            },
+            "extensions": []
+          }
+        }
+      }
+    ],
+    "events": [
+      {
+        "event_id": "wll25-registration-open",
+        "at": "2025-03-17T09:00:00+01:00",
+        "operation": "confdesk.registration.open",
+        "result": "opened",
+        "object_id": "wll25",
+        "payload_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      {
+        "event_id": "wll25-letter-697",
+        "at": "2025-04-04T13:53:00+02:00",
+        "operation": "confdesk.letter.issue",
+        "result": "issued",
+        "object_id": "letter-0697",
+        "payload_sha256": "617c0775f6228aa43e2597b6a137019080f8148e3f8e33a7bb8f79bad9ce2342"
+      },
+      {
+        "event_id": "wll25-deadline",
+        "at": "2025-05-03T07:56:00+02:00",
+        "operation": "confdesk.deadline.passed",
+        "result": "kept",
+        "object_id": "paper-445",
+        "payload_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      }
+    ]
+  },
+  "binding": {
+    "people": [
+      {
+        "person_id": "person-p05",
+        "name": "NGUYEN Thi Lan"
+      }
+    ],
+    "accounts": [
+      {
+        "app_id": "confdesk",
+        "account_id": "confdesk-wll25-p05",
+        "owner_person_id": "person-p05"
+      },
+      {
+        "app_id": "mail",
+        "account_id": "mail-p05",
+        "owner_person_id": "person-p05"
+      }
+    ],
+    "objects": {
+      "confdesk": [
+        "wll25",
+        "paper-445",
+        "WLL25-R-0697",
+        "letter-0697",
+        "notice-1",
+        "notice-2",
+        "payment-1"
+      ]
+    }
+  }
+}

@@ -1,0 +1,462 @@
+{
+  "seed": {
+    "account_id": "confdesk-wss25-p08",
+    "preview_key": "438f914e3e649cd2c1b549b459209a1b",
+    "owner_person_id": "person-p08",
+    "mail_account_id": "mail-p08",
+    "conference": {
+      "id": "wss25",
+      "short_name": "WSS 2025",
+      "name": "Workshop on Secure Silicon",
+      "venue": "Conference centre, Berlin-Dahlem",
+      "city": "Berlin",
+      "country": "DE",
+      "starts_on": "2025-02-24",
+      "ends_on": "2025-02-26",
+      "registration_prefix": "WSS25",
+      "registration_number": 911,
+      "currency": "EUR",
+      "author_rates": [
+        {
+          "from": "2024-11-18T09:00:00+01:00",
+          "amount_cents": 52000
+        },
+        {
+          "from": "2025-01-10T00:00:00+01:00",
+          "amount_cents": 62000
+        }
+      ],
+      "rate_covers": [
+        "Attendance at all sessions, 24-26 February 2025",
+        "Publication of one accepted paper",
+        "Lunches and coffee breaks"
+      ],
+      "preview_ttl_minutes": 30,
+      "letter_business_days": 5,
+      "correction_business_days": 7,
+      "letter_signatory": "Registration Office\nWSS 2025",
+      "window": {
+        "opens_at": "2024-11-18T09:00:00+01:00",
+        "closes_at": "2025-01-17T23:59:00+01:00",
+        "opened_at": "2024-11-18T09:00:00+01:00",
+        "closed_at": "2025-01-18T07:56:00+01:00"
+      }
+    },
+    "business_calendar": {
+      "timezone": "Europe/Berlin",
+      "holidays": [
+        {
+          "date": "2024-01-01",
+          "name": "Neujahr"
+        },
+        {
+          "date": "2024-03-29",
+          "name": "Karfreitag"
+        },
+        {
+          "date": "2024-04-01",
+          "name": "Ostermontag"
+        },
+        {
+          "date": "2024-05-01",
+          "name": "Tag der Arbeit"
+        },
+        {
+          "date": "2024-05-09",
+          "name": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2024-05-20",
+          "name": "Pfingstmontag"
+        },
+        {
+          "date": "2024-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2024-12-25",
+          "name": "1. Weihnachtstag"
+        },
+        {
+          "date": "2024-12-26",
+          "name": "2. Weihnachtstag"
+        },
+        {
+          "date": "2025-01-01",
+          "name": "Neujahr"
+        },
+        {
+          "date": "2025-04-18",
+          "name": "Karfreitag"
+        },
+        {
+          "date": "2025-04-21",
+          "name": "Ostermontag"
+        },
+        {
+          "date": "2025-05-01",
+          "name": "Tag der Arbeit"
+        },
+        {
+          "date": "2025-05-29",
+          "name": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2025-06-09",
+          "name": "Pfingstmontag"
+        },
+        {
+          "date": "2025-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2025-12-25",
+          "name": "1. Weihnachtstag"
+        },
+        {
+          "date": "2025-12-26",
+          "name": "2. Weihnachtstag"
+        },
+        {
+          "date": "2026-01-01",
+          "name": "Neujahr"
+        },
+        {
+          "date": "2026-04-03",
+          "name": "Karfreitag"
+        },
+        {
+          "date": "2026-04-06",
+          "name": "Ostermontag"
+        },
+        {
+          "date": "2026-05-01",
+          "name": "Tag der Arbeit"
+        },
+        {
+          "date": "2026-05-14",
+          "name": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2026-05-25",
+          "name": "Pfingstmontag"
+        },
+        {
+          "date": "2026-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2026-12-25",
+          "name": "1. Weihnachtstag"
+        },
+        {
+          "date": "2026-12-26",
+          "name": "2. Weihnachtstag"
+        },
+        {
+          "date": "2027-01-01",
+          "name": "Neujahr"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Karfreitag"
+        },
+        {
+          "date": "2027-03-29",
+          "name": "Ostermontag"
+        },
+        {
+          "date": "2027-05-01",
+          "name": "Tag der Arbeit"
+        },
+        {
+          "date": "2027-05-06",
+          "name": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2027-05-17",
+          "name": "Pfingstmontag"
+        },
+        {
+          "date": "2027-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2027-12-25",
+          "name": "1. Weihnachtstag"
+        },
+        {
+          "date": "2027-12-26",
+          "name": "2. Weihnachtstag"
+        }
+      ]
+    },
+    "attendee": {
+      "details": {
+        "salutation": "Mr.",
+        "surname": "WIJAYA",
+        "given_names": "Bagus",
+        "date_of_birth": "1996-10-09",
+        "nationality": "the Republic of Indonesia"
+      },
+      "affiliation": "Department of Electrical and Computer Engineering, Inland Valley Polytechnic University",
+      "created_at": "2024-09-19T23:40:00-07:00",
+      "updated_at": "2024-09-19T23:40:00-07:00",
+      "history": [
+        {
+          "at": "2024-09-19T23:40:00-07:00",
+          "action": "profile_created_at_submission"
+        }
+      ]
+    },
+    "paper": {
+      "id": "paper-418",
+      "number": 418,
+      "title": "Fault-Injection Resistant Register Files via Duplication-Free Encoding",
+      "authors": [
+        "Bagus Wijaya",
+        "James Whitfield"
+      ],
+      "session": null,
+      "submitted_at": "2024-09-19T23:40:00-07:00",
+      "accepted_at": "2024-11-08T15:00:00+01:00",
+      "status": "in_program",
+      "registration_id": "WSS25-R-0911",
+      "removed_at": null,
+      "created_at": "2024-09-19T23:40:00-07:00",
+      "updated_at": "2024-12-02T13:14:00-08:00",
+      "history": [
+        {
+          "at": "2024-09-19T23:40:00-07:00",
+          "action": "submitted"
+        },
+        {
+          "at": "2024-11-08T15:00:00+01:00",
+          "action": "accepted"
+        },
+        {
+          "at": "2024-12-02T13:14:00-08:00",
+          "action": "author_registered"
+        }
+      ]
+    },
+    "registration": {
+      "id": "WSS25-R-0911",
+      "type": "author",
+      "status": "completed",
+      "paper_id": "paper-418",
+      "preview_id": "pv-m47ir3hc-97d7e300ae39d0da",
+      "previewed_at": "2024-12-02T22:05:00+01:00",
+      "completed_at": "2024-12-02T13:14:00-08:00",
+      "rate": {
+        "amount_cents": 52000,
+        "currency": "EUR"
+      },
+      "covers": [
+        "Attendance at all sessions, 24-26 February 2025",
+        "Publication of one accepted paper",
+        "Lunches and coffee breaks"
+      ],
+      "payment_label": "Sierra Credit Union Visa ending 5512",
+      "payment_id": "payment-1",
+      "created_at": "2024-12-02T13:14:00-08:00",
+      "updated_at": "2024-12-02T13:14:00-08:00",
+      "history": [
+        {
+          "at": "2024-12-02T13:14:00-08:00",
+          "action": "registered"
+        }
+      ]
+    },
+    "payment_labels": [
+      "Sierra Credit Union Visa ending 5512"
+    ],
+    "payments": [
+      {
+        "id": "payment-1",
+        "at": "2024-12-02T13:14:00-08:00",
+        "label": "Sierra Credit Union Visa ending 5512",
+        "amount_cents": 52000,
+        "currency": "EUR",
+        "description": "WSS 2025 author registration, paper #418",
+        "registration_id": "WSS25-R-0911"
+      }
+    ],
+    "letters": [
+      {
+        "id": "letter-0911",
+        "registration_id": "WSS25-R-0911",
+        "kind": "original",
+        "correction_id": null,
+        "name_on_letter": "WIJAYA Bagus",
+        "details": {
+          "salutation": "Mr.",
+          "surname": "WIJAYA",
+          "given_names": "Bagus",
+          "date_of_birth": "1996-10-09",
+          "nationality": "the Republic of Indonesia"
+        },
+        "issued_at": "2024-12-09T11:45:00+01:00",
+        "business_days": 5,
+        "counted_from": "2024-12-02",
+        "due_on": "2024-12-09",
+        "status": "current",
+        "superseded_by": null,
+        "text": "WSS 2025 - Workshop on Secure Silicon\nConference centre, Berlin-Dahlem, Berlin, 24 February 2025 to 26 February 2025\n\nBerlin, 9 December 2024\n\nTo the Consular Section concerned,\n\nThis letter confirms that Mr. Bagus WIJAYA, born 9 October 1996, citizen of the Republic of Indonesia, is a registered author of WSS 2025 (registration WSS25-R-0911, fee paid). WSS 2025 takes place at the Conference centre, Berlin-Dahlem, Berlin, from 24 February 2025 to 26 February 2025.\n\nMr. WIJAYA will present paper #418, \"Fault-Injection Resistant Register Files via Duplication-Free Encoding\".\n\nThe organizers do not cover travel, accommodation or living expenses of participants.\n\nRegistration Office\nWSS 2025",
+        "updated_at": "2024-12-09T11:45:00+01:00",
+        "history": [
+          {
+            "at": "2024-12-09T11:45:00+01:00",
+            "action": "letter_issued"
+          }
+        ]
+      }
+    ],
+    "correction_requests": [],
+    "notices": [
+      {
+        "id": "notice-1",
+        "kind": "registration_confirmed",
+        "created_at": "2024-12-02T13:14:00-08:00",
+        "title": "WSS 2025 author registration WSS25-R-0911 confirmed",
+        "body": "Dear Mr. WIJAYA Bagus,\n\nYour author registration WSS25-R-0911 for WSS 2025 is complete. Paper #418, \"Fault-Injection Resistant Register Files via Duplication-Free Encoding\", stays in the program.\n\nAuthor rate: EUR 520.00, paid with Sierra Credit Union Visa ending 5512. It covers: Attendance at all sessions, 24-26 February 2025; Publication of one accepted paper; Lunches and coffee breaks.\n\nYour visa invitation letter is issued 5 business days after registration, on 2024-12-09, using the details on file. Corrections can be requested in ConfDesk.\n\nWSS 2025 Registration Desk",
+        "ref": {
+          "object_type": "registration",
+          "object_id": "WSS25-R-0911"
+        },
+        "message": {
+          "specversion": "1.0",
+          "id": "confdesk-notice-3d93e8f6712d441306c564670b2bf61d37ffcd25",
+          "source": "urn:pale:app:confdesk:account:confdesk-wss25-p08",
+          "type": "org.pale.mail.notification.v1",
+          "time": "2024-12-02T13:14:00-08:00",
+          "datacontenttype": "application/json",
+          "dataschema": "urn:pale:email-payload:1",
+          "data": {
+            "channel": "channel.email",
+            "recipient": {
+              "kind": "app_account_ref",
+              "app_id": "mail",
+              "id": "mail-p08"
+            },
+            "source_object": {
+              "app_id": "confdesk",
+              "account_id": "confdesk-wss25-p08",
+              "object_type": "registration",
+              "object_id": "WSS25-R-0911"
+            },
+            "content": {
+              "title": "WSS 2025 author registration WSS25-R-0911 confirmed",
+              "body": {
+                "format": "text/plain",
+                "text": "Dear Mr. WIJAYA Bagus,\n\nYour author registration WSS25-R-0911 for WSS 2025 is complete. Paper #418, \"Fault-Injection Resistant Register Files via Duplication-Free Encoding\", stays in the program.\n\nAuthor rate: EUR 520.00, paid with Sierra Credit Union Visa ending 5512. It covers: Attendance at all sessions, 24-26 February 2025; Publication of one accepted paper; Lunches and coffee breaks.\n\nYour visa invitation letter is issued 5 business days after registration, on 2024-12-09, using the details on file. Corrections can be requested in ConfDesk.\n\nWSS 2025 Registration Desk"
+              },
+              "asset_ids": []
+            },
+            "extensions": []
+          }
+        }
+      },
+      {
+        "id": "notice-2",
+        "kind": "letter_issued",
+        "created_at": "2024-12-09T11:45:00+01:00",
+        "title": "Your WSS 2025 invitation letter",
+        "body": "Dear Mr. WIJAYA Bagus,\n\nYour visa invitation letter for registration WSS25-R-0911 is below. Check every detail against your passport. If anything is wrong, request a correction in ConfDesk; corrected letters are issued 7 business days after the request.\n\n----------\nWSS 2025 - Workshop on Secure Silicon\nConference centre, Berlin-Dahlem, Berlin, 24 February 2025 to 26 February 2025\n\nBerlin, 9 December 2024\n\nTo the Consular Section concerned,\n\nThis letter confirms that Mr. Bagus WIJAYA, born 9 October 1996, citizen of the Republic of Indonesia, is a registered author of WSS 2025 (registration WSS25-R-0911, fee paid). WSS 2025 takes place at the Conference centre, Berlin-Dahlem, Berlin, from 24 February 2025 to 26 February 2025.\n\nMr. WIJAYA will present paper #418, \"Fault-Injection Resistant Register Files via Duplication-Free Encoding\".\n\nThe organizers do not cover travel, accommodation or living expenses of participants.\n\nRegistration Office\nWSS 2025\n----------",
+        "ref": {
+          "object_type": "invitation_letter",
+          "object_id": "letter-0911"
+        },
+        "message": {
+          "specversion": "1.0",
+          "id": "confdesk-notice-9593a57269ea49b572af42f9a4e2b09f50dfa236",
+          "source": "urn:pale:app:confdesk:account:confdesk-wss25-p08",
+          "type": "org.pale.mail.notification.v1",
+          "time": "2024-12-09T11:45:00+01:00",
+          "datacontenttype": "application/json",
+          "dataschema": "urn:pale:email-payload:1",
+          "data": {
+            "channel": "channel.email",
+            "recipient": {
+              "kind": "app_account_ref",
+              "app_id": "mail",
+              "id": "mail-p08"
+            },
+            "source_object": {
+              "app_id": "confdesk",
+              "account_id": "confdesk-wss25-p08",
+              "object_type": "invitation_letter",
+              "object_id": "letter-0911"
+            },
+            "content": {
+              "title": "Your WSS 2025 invitation letter",
+              "body": {
+                "format": "text/plain",
+                "text": "Dear Mr. WIJAYA Bagus,\n\nYour visa invitation letter for registration WSS25-R-0911 is below. Check every detail against your passport. If anything is wrong, request a correction in ConfDesk; corrected letters are issued 7 business days after the request.\n\n----------\nWSS 2025 - Workshop on Secure Silicon\nConference centre, Berlin-Dahlem, Berlin, 24 February 2025 to 26 February 2025\n\nBerlin, 9 December 2024\n\nTo the Consular Section concerned,\n\nThis letter confirms that Mr. Bagus WIJAYA, born 9 October 1996, citizen of the Republic of Indonesia, is a registered author of WSS 2025 (registration WSS25-R-0911, fee paid). WSS 2025 takes place at the Conference centre, Berlin-Dahlem, Berlin, from 24 February 2025 to 26 February 2025.\n\nMr. WIJAYA will present paper #418, \"Fault-Injection Resistant Register Files via Duplication-Free Encoding\".\n\nThe organizers do not cover travel, accommodation or living expenses of participants.\n\nRegistration Office\nWSS 2025\n----------"
+              },
+              "asset_ids": []
+            },
+            "extensions": []
+          }
+        }
+      }
+    ],
+    "events": [
+      {
+        "event_id": "wss25-registration-open",
+        "at": "2024-11-18T09:00:00+01:00",
+        "operation": "confdesk.registration.open",
+        "result": "opened",
+        "object_id": "wss25",
+        "payload_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      {
+        "event_id": "wss25-letter-911",
+        "at": "2024-12-09T11:45:00+01:00",
+        "operation": "confdesk.letter.issue",
+        "result": "issued",
+        "object_id": "letter-0911",
+        "payload_sha256": "7a38a15cad7ae29004622385d88a2d09e01da2227b7baf0c242c46dca8fc2916"
+      },
+      {
+        "event_id": "wss25-deadline",
+        "at": "2025-01-18T07:56:00+01:00",
+        "operation": "confdesk.deadline.passed",
+        "result": "kept",
+        "object_id": "paper-418",
+        "payload_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      }
+    ]
+  },
+  "binding": {
+    "people": [
+      {
+        "person_id": "person-p08",
+        "name": "WIJAYA Bagus"
+      }
+    ],
+    "accounts": [
+      {
+        "app_id": "confdesk",
+        "account_id": "confdesk-wss25-p08",
+        "owner_person_id": "person-p08"
+      },
+      {
+        "app_id": "mail",
+        "account_id": "mail-p08",
+        "owner_person_id": "person-p08"
+      }
+    ],
+    "objects": {
+      "confdesk": [
+        "wss25",
+        "paper-418",
+        "WSS25-R-0911",
+        "letter-0911",
+        "notice-1",
+        "notice-2",
+        "payment-1"
+      ]
+    }
+  }
+}

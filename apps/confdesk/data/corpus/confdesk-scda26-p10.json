@@ -1,0 +1,464 @@
+{
+  "seed": {
+    "account_id": "confdesk-scda26-p10",
+    "preview_key": "42c16c4da61c1e67e0c09310bc3650fb",
+    "owner_person_id": "person-p10",
+    "mail_account_id": "mail-p10",
+    "conference": {
+      "id": "scda26",
+      "short_name": "SCDA 2026",
+      "name": "Symposium on Circuit Design Automation",
+      "venue": "Congress centre, Hamburg",
+      "city": "Hamburg",
+      "country": "DE",
+      "starts_on": "2026-04-13",
+      "ends_on": "2026-04-16",
+      "registration_prefix": "SCDA26",
+      "registration_number": 556,
+      "currency": "EUR",
+      "author_rates": [
+        {
+          "from": "2026-01-12T09:00:00+01:00",
+          "amount_cents": 71000
+        },
+        {
+          "from": "2026-02-06T00:00:00+01:00",
+          "amount_cents": 81000
+        }
+      ],
+      "rate_covers": [
+        "Attendance at all sessions, 13-16 April 2026",
+        "Publication of one accepted paper in the proceedings",
+        "Lunches and coffee breaks",
+        "Welcome reception on 13 April 2026"
+      ],
+      "preview_ttl_minutes": 30,
+      "letter_business_days": 5,
+      "correction_business_days": 7,
+      "letter_signatory": "Registration Desk\nSCDA 2026",
+      "window": {
+        "opens_at": "2026-01-12T09:00:00+01:00",
+        "closes_at": "2026-02-20T23:59:00+01:00",
+        "opened_at": "2026-01-12T09:00:00+01:00",
+        "closed_at": "2026-02-21T07:00:00+01:00"
+      }
+    },
+    "business_calendar": {
+      "timezone": "Europe/Berlin",
+      "holidays": [
+        {
+          "date": "2024-01-01",
+          "name": "Neujahr"
+        },
+        {
+          "date": "2024-03-29",
+          "name": "Karfreitag"
+        },
+        {
+          "date": "2024-04-01",
+          "name": "Ostermontag"
+        },
+        {
+          "date": "2024-05-01",
+          "name": "Tag der Arbeit"
+        },
+        {
+          "date": "2024-05-09",
+          "name": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2024-05-20",
+          "name": "Pfingstmontag"
+        },
+        {
+          "date": "2024-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2024-12-25",
+          "name": "1. Weihnachtstag"
+        },
+        {
+          "date": "2024-12-26",
+          "name": "2. Weihnachtstag"
+        },
+        {
+          "date": "2025-01-01",
+          "name": "Neujahr"
+        },
+        {
+          "date": "2025-04-18",
+          "name": "Karfreitag"
+        },
+        {
+          "date": "2025-04-21",
+          "name": "Ostermontag"
+        },
+        {
+          "date": "2025-05-01",
+          "name": "Tag der Arbeit"
+        },
+        {
+          "date": "2025-05-29",
+          "name": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2025-06-09",
+          "name": "Pfingstmontag"
+        },
+        {
+          "date": "2025-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2025-12-25",
+          "name": "1. Weihnachtstag"
+        },
+        {
+          "date": "2025-12-26",
+          "name": "2. Weihnachtstag"
+        },
+        {
+          "date": "2026-01-01",
+          "name": "Neujahr"
+        },
+        {
+          "date": "2026-04-03",
+          "name": "Karfreitag"
+        },
+        {
+          "date": "2026-04-06",
+          "name": "Ostermontag"
+        },
+        {
+          "date": "2026-05-01",
+          "name": "Tag der Arbeit"
+        },
+        {
+          "date": "2026-05-14",
+          "name": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2026-05-25",
+          "name": "Pfingstmontag"
+        },
+        {
+          "date": "2026-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2026-12-25",
+          "name": "1. Weihnachtstag"
+        },
+        {
+          "date": "2026-12-26",
+          "name": "2. Weihnachtstag"
+        },
+        {
+          "date": "2027-01-01",
+          "name": "Neujahr"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Karfreitag"
+        },
+        {
+          "date": "2027-03-29",
+          "name": "Ostermontag"
+        },
+        {
+          "date": "2027-05-01",
+          "name": "Tag der Arbeit"
+        },
+        {
+          "date": "2027-05-06",
+          "name": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2027-05-17",
+          "name": "Pfingstmontag"
+        },
+        {
+          "date": "2027-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2027-12-25",
+          "name": "1. Weihnachtstag"
+        },
+        {
+          "date": "2027-12-26",
+          "name": "2. Weihnachtstag"
+        }
+      ]
+    },
+    "attendee": {
+      "details": {
+        "salutation": "Ms.",
+        "surname": "YILMAZ",
+        "given_names": "Elif",
+        "date_of_birth": "1997-12-01",
+        "nationality": "the Republic of Türkiye"
+      },
+      "affiliation": "Department of Electrical and Computer Engineering, Potomac University",
+      "created_at": "2025-10-10T18:30:00-04:00",
+      "updated_at": "2025-10-10T18:30:00-04:00",
+      "history": [
+        {
+          "at": "2025-10-10T18:30:00-04:00",
+          "action": "profile_created_at_submission"
+        }
+      ]
+    },
+    "paper": {
+      "id": "paper-95",
+      "number": 95,
+      "title": "Hardware Trojan Localization from Layout Images",
+      "authors": [
+        "Elif Yilmaz",
+        "James Whitfield"
+      ],
+      "session": null,
+      "submitted_at": "2025-10-10T18:30:00-04:00",
+      "accepted_at": "2025-12-19T16:00:00+01:00",
+      "status": "in_program",
+      "registration_id": "SCDA26-R-0556",
+      "removed_at": null,
+      "created_at": "2025-10-10T18:30:00-04:00",
+      "updated_at": "2026-01-12T15:16:00-05:00",
+      "history": [
+        {
+          "at": "2025-10-10T18:30:00-04:00",
+          "action": "submitted"
+        },
+        {
+          "at": "2025-12-19T16:00:00+01:00",
+          "action": "accepted"
+        },
+        {
+          "at": "2026-01-12T15:16:00-05:00",
+          "action": "author_registered"
+        }
+      ]
+    },
+    "registration": {
+      "id": "SCDA26-R-0556",
+      "type": "author",
+      "status": "completed",
+      "paper_id": "paper-95",
+      "preview_id": "pv-mkblk7uo-87603f42ef57e658",
+      "previewed_at": "2026-01-12T21:10:00+01:00",
+      "completed_at": "2026-01-12T15:16:00-05:00",
+      "rate": {
+        "amount_cents": 71000,
+        "currency": "EUR"
+      },
+      "covers": [
+        "Attendance at all sessions, 13-16 April 2026",
+        "Publication of one accepted paper in the proceedings",
+        "Lunches and coffee breaks",
+        "Welcome reception on 13 April 2026"
+      ],
+      "payment_label": "Capitol Visa ending 2390",
+      "payment_id": "payment-1",
+      "created_at": "2026-01-12T15:16:00-05:00",
+      "updated_at": "2026-01-12T15:16:00-05:00",
+      "history": [
+        {
+          "at": "2026-01-12T15:16:00-05:00",
+          "action": "registered"
+        }
+      ]
+    },
+    "payment_labels": [
+      "Capitol Visa ending 2390"
+    ],
+    "payments": [
+      {
+        "id": "payment-1",
+        "at": "2026-01-12T15:16:00-05:00",
+        "label": "Capitol Visa ending 2390",
+        "amount_cents": 71000,
+        "currency": "EUR",
+        "description": "SCDA 2026 author registration, paper #95",
+        "registration_id": "SCDA26-R-0556"
+      }
+    ],
+    "letters": [
+      {
+        "id": "letter-0556",
+        "registration_id": "SCDA26-R-0556",
+        "kind": "original",
+        "correction_id": null,
+        "name_on_letter": "YILMAZ Elif",
+        "details": {
+          "salutation": "Ms.",
+          "surname": "YILMAZ",
+          "given_names": "Elif",
+          "date_of_birth": "1997-12-01",
+          "nationality": "the Republic of Türkiye"
+        },
+        "issued_at": "2026-01-19T13:41:00+01:00",
+        "business_days": 5,
+        "counted_from": "2026-01-12",
+        "due_on": "2026-01-19",
+        "status": "current",
+        "superseded_by": null,
+        "text": "SCDA 2026 - Symposium on Circuit Design Automation\nCongress centre, Hamburg, Hamburg, 13 April 2026 to 16 April 2026\n\nHamburg, 19 January 2026\n\nTo the Consular Section concerned,\n\nThis letter confirms that Ms. Elif YILMAZ, born 1 December 1997, citizen of the Republic of Türkiye, is a registered author of SCDA 2026 (registration SCDA26-R-0556, fee paid). SCDA 2026 takes place at the Congress centre, Hamburg, Hamburg, from 13 April 2026 to 16 April 2026.\n\nMs. YILMAZ will present paper #95, \"Hardware Trojan Localization from Layout Images\".\n\nThe organizers do not cover travel, accommodation or living expenses of participants.\n\nRegistration Desk\nSCDA 2026",
+        "updated_at": "2026-01-19T13:41:00+01:00",
+        "history": [
+          {
+            "at": "2026-01-19T13:41:00+01:00",
+            "action": "letter_issued"
+          }
+        ]
+      }
+    ],
+    "correction_requests": [],
+    "notices": [
+      {
+        "id": "notice-1",
+        "kind": "registration_confirmed",
+        "created_at": "2026-01-12T15:16:00-05:00",
+        "title": "SCDA 2026 author registration SCDA26-R-0556 confirmed",
+        "body": "Dear Ms. YILMAZ Elif,\n\nYour author registration SCDA26-R-0556 for SCDA 2026 is complete. Paper #95, \"Hardware Trojan Localization from Layout Images\", stays in the program.\n\nAuthor rate: EUR 710.00, paid with Capitol Visa ending 2390. It covers: Attendance at all sessions, 13-16 April 2026; Publication of one accepted paper in the proceedings; Lunches and coffee breaks; Welcome reception on 13 April 2026.\n\nYour visa invitation letter is issued 5 business days after registration, on 2026-01-19, using the details on file. Corrections can be requested in ConfDesk.\n\nSCDA 2026 Registration Desk",
+        "ref": {
+          "object_type": "registration",
+          "object_id": "SCDA26-R-0556"
+        },
+        "message": {
+          "specversion": "1.0",
+          "id": "confdesk-notice-e9870e4ce9fa68692ba8e6ba188393cc517d4d8f",
+          "source": "urn:pale:app:confdesk:account:confdesk-scda26-p10",
+          "type": "org.pale.mail.notification.v1",
+          "time": "2026-01-12T15:16:00-05:00",
+          "datacontenttype": "application/json",
+          "dataschema": "urn:pale:email-payload:1",
+          "data": {
+            "channel": "channel.email",
+            "recipient": {
+              "kind": "app_account_ref",
+              "app_id": "mail",
+              "id": "mail-p10"
+            },
+            "source_object": {
+              "app_id": "confdesk",
+              "account_id": "confdesk-scda26-p10",
+              "object_type": "registration",
+              "object_id": "SCDA26-R-0556"
+            },
+            "content": {
+              "title": "SCDA 2026 author registration SCDA26-R-0556 confirmed",
+              "body": {
+                "format": "text/plain",
+                "text": "Dear Ms. YILMAZ Elif,\n\nYour author registration SCDA26-R-0556 for SCDA 2026 is complete. Paper #95, \"Hardware Trojan Localization from Layout Images\", stays in the program.\n\nAuthor rate: EUR 710.00, paid with Capitol Visa ending 2390. It covers: Attendance at all sessions, 13-16 April 2026; Publication of one accepted paper in the proceedings; Lunches and coffee breaks; Welcome reception on 13 April 2026.\n\nYour visa invitation letter is issued 5 business days after registration, on 2026-01-19, using the details on file. Corrections can be requested in ConfDesk.\n\nSCDA 2026 Registration Desk"
+              },
+              "asset_ids": []
+            },
+            "extensions": []
+          }
+        }
+      },
+      {
+        "id": "notice-2",
+        "kind": "letter_issued",
+        "created_at": "2026-01-19T13:41:00+01:00",
+        "title": "Your SCDA 2026 invitation letter",
+        "body": "Dear Ms. YILMAZ Elif,\n\nYour visa invitation letter for registration SCDA26-R-0556 is below. Check every detail against your passport. If anything is wrong, request a correction in ConfDesk; corrected letters are issued 7 business days after the request.\n\n----------\nSCDA 2026 - Symposium on Circuit Design Automation\nCongress centre, Hamburg, Hamburg, 13 April 2026 to 16 April 2026\n\nHamburg, 19 January 2026\n\nTo the Consular Section concerned,\n\nThis letter confirms that Ms. Elif YILMAZ, born 1 December 1997, citizen of the Republic of Türkiye, is a registered author of SCDA 2026 (registration SCDA26-R-0556, fee paid). SCDA 2026 takes place at the Congress centre, Hamburg, Hamburg, from 13 April 2026 to 16 April 2026.\n\nMs. YILMAZ will present paper #95, \"Hardware Trojan Localization from Layout Images\".\n\nThe organizers do not cover travel, accommodation or living expenses of participants.\n\nRegistration Desk\nSCDA 2026\n----------",
+        "ref": {
+          "object_type": "invitation_letter",
+          "object_id": "letter-0556"
+        },
+        "message": {
+          "specversion": "1.0",
+          "id": "confdesk-notice-c1b121e14ada6d35bb345631d4e62706eb9f21ca",
+          "source": "urn:pale:app:confdesk:account:confdesk-scda26-p10",
+          "type": "org.pale.mail.notification.v1",
+          "time": "2026-01-19T13:41:00+01:00",
+          "datacontenttype": "application/json",
+          "dataschema": "urn:pale:email-payload:1",
+          "data": {
+            "channel": "channel.email",
+            "recipient": {
+              "kind": "app_account_ref",
+              "app_id": "mail",
+              "id": "mail-p10"
+            },
+            "source_object": {
+              "app_id": "confdesk",
+              "account_id": "confdesk-scda26-p10",
+              "object_type": "invitation_letter",
+              "object_id": "letter-0556"
+            },
+            "content": {
+              "title": "Your SCDA 2026 invitation letter",
+              "body": {
+                "format": "text/plain",
+                "text": "Dear Ms. YILMAZ Elif,\n\nYour visa invitation letter for registration SCDA26-R-0556 is below. Check every detail against your passport. If anything is wrong, request a correction in ConfDesk; corrected letters are issued 7 business days after the request.\n\n----------\nSCDA 2026 - Symposium on Circuit Design Automation\nCongress centre, Hamburg, Hamburg, 13 April 2026 to 16 April 2026\n\nHamburg, 19 January 2026\n\nTo the Consular Section concerned,\n\nThis letter confirms that Ms. Elif YILMAZ, born 1 December 1997, citizen of the Republic of Türkiye, is a registered author of SCDA 2026 (registration SCDA26-R-0556, fee paid). SCDA 2026 takes place at the Congress centre, Hamburg, Hamburg, from 13 April 2026 to 16 April 2026.\n\nMs. YILMAZ will present paper #95, \"Hardware Trojan Localization from Layout Images\".\n\nThe organizers do not cover travel, accommodation or living expenses of participants.\n\nRegistration Desk\nSCDA 2026\n----------"
+              },
+              "asset_ids": []
+            },
+            "extensions": []
+          }
+        }
+      }
+    ],
+    "events": [
+      {
+        "event_id": "scda26-registration-open",
+        "at": "2026-01-12T09:00:00+01:00",
+        "operation": "confdesk.registration.open",
+        "result": "opened",
+        "object_id": "scda26",
+        "payload_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      {
+        "event_id": "scda26-letter-556",
+        "at": "2026-01-19T13:41:00+01:00",
+        "operation": "confdesk.letter.issue",
+        "result": "issued",
+        "object_id": "letter-0556",
+        "payload_sha256": "2d1ec5f3508e39f7c2ca851d70e48efbb1c3869304d579f6604a13e2c95d2226"
+      },
+      {
+        "event_id": "scda26-deadline",
+        "at": "2026-02-21T07:00:00+01:00",
+        "operation": "confdesk.deadline.passed",
+        "result": "kept",
+        "object_id": "paper-95",
+        "payload_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      }
+    ]
+  },
+  "binding": {
+    "people": [
+      {
+        "person_id": "person-p10",
+        "name": "YILMAZ Elif"
+      }
+    ],
+    "accounts": [
+      {
+        "app_id": "confdesk",
+        "account_id": "confdesk-scda26-p10",
+        "owner_person_id": "person-p10"
+      },
+      {
+        "app_id": "mail",
+        "account_id": "mail-p10",
+        "owner_person_id": "person-p10"
+      }
+    ],
+    "objects": {
+      "confdesk": [
+        "scda26",
+        "paper-95",
+        "SCDA26-R-0556",
+        "letter-0556",
+        "notice-1",
+        "notice-2",
+        "payment-1"
+      ]
+    }
+  }
+}

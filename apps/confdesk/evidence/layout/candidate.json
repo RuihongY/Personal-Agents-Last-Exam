@@ -1,0 +1,39 @@
+{
+ "letter-correction": {
+  "facts_version": 9,
+  "url": "http://127.0.0.1/letters/correction",
+  "viewport": 1280,
+  "scroll_h": 939,
+  "top": {
+   "h": 193,
+   "bg": "rgb(20, 58, 71)"
+  },
+  "side": {
+   "w": 0
+  },
+  "columns": {
+   "n": 1,
+   "w": 834
+  },
+  "content": {
+   "x": 190,
+   "w": 834
+  },
+  "cards": null,
+  "rows": {
+   "w": 898,
+   "h": 37,
+   "cells": 2
+  },
+  "pictures": 0.17,
+  "type": {
+   "body_px": 15,
+   "heading_px": 19
+  },
+  "palette": {
+   "page_bg": "rgb(255, 255, 255)",
+   "text": "rgb(28, 34, 38)"
+  },
+  "shot": "shots-app/letter-correction-65e5e183aa6cd731a78cec212962d1bec071d7cc1623b5b528a2cd0630e35c71.jpg"
+ }
+}

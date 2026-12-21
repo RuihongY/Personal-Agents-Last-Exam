@@ -1,0 +1,494 @@
+{
+  "seed": {
+    "account_id": "confdesk-eadf26-p06",
+    "preview_key": "127a8ae612367859c92ce2e4660b28e6",
+    "owner_person_id": "person-p06",
+    "mail_account_id": "mail-p06",
+    "conference": {
+      "id": "eadf26",
+      "short_name": "EADF 2026",
+      "name": "European Analog Design Forum",
+      "venue": "Congress centre, Lyon",
+      "city": "Lyon",
+      "country": "FR",
+      "starts_on": "2026-09-28",
+      "ends_on": "2026-09-30",
+      "registration_prefix": "EADF26",
+      "registration_number": 165,
+      "currency": "EUR",
+      "author_rates": [
+        {
+          "from": "2026-06-08T09:00:00+02:00",
+          "amount_cents": 57000
+        },
+        {
+          "from": "2026-07-10T00:00:00+02:00",
+          "amount_cents": 64000
+        }
+      ],
+      "rate_covers": [
+        "Attendance at all sessions, 28-30 September 2026",
+        "Publication of one accepted paper",
+        "Lunches and coffee breaks"
+      ],
+      "preview_ttl_minutes": 30,
+      "letter_business_days": 5,
+      "correction_business_days": 5,
+      "letter_signatory": "Forum Secretariat\nEADF 2026",
+      "window": {
+        "opens_at": "2026-06-08T09:00:00+02:00",
+        "closes_at": "2026-07-31T23:59:00+02:00",
+        "opened_at": "2026-06-08T09:00:00+02:00",
+        "closed_at": "2026-08-01T07:30:00+02:00"
+      }
+    },
+    "business_calendar": {
+      "timezone": "Europe/Paris",
+      "holidays": [
+        {
+          "date": "2024-01-01",
+          "name": "Jour de l'an"
+        },
+        {
+          "date": "2024-04-01",
+          "name": "Lundi de Pâques"
+        },
+        {
+          "date": "2024-05-01",
+          "name": "Fête du Travail"
+        },
+        {
+          "date": "2024-05-08",
+          "name": "Victoire 1945"
+        },
+        {
+          "date": "2024-05-09",
+          "name": "Ascension"
+        },
+        {
+          "date": "2024-05-20",
+          "name": "Lundi de Pentecôte"
+        },
+        {
+          "date": "2024-07-14",
+          "name": "Fête nationale"
+        },
+        {
+          "date": "2024-08-15",
+          "name": "Assomption"
+        },
+        {
+          "date": "2024-11-01",
+          "name": "Toussaint"
+        },
+        {
+          "date": "2024-11-11",
+          "name": "Armistice"
+        },
+        {
+          "date": "2024-12-25",
+          "name": "Noël"
+        },
+        {
+          "date": "2025-01-01",
+          "name": "Jour de l'an"
+        },
+        {
+          "date": "2025-04-21",
+          "name": "Lundi de Pâques"
+        },
+        {
+          "date": "2025-05-01",
+          "name": "Fête du Travail"
+        },
+        {
+          "date": "2025-05-08",
+          "name": "Victoire 1945"
+        },
+        {
+          "date": "2025-05-29",
+          "name": "Ascension"
+        },
+        {
+          "date": "2025-06-09",
+          "name": "Lundi de Pentecôte"
+        },
+        {
+          "date": "2025-07-14",
+          "name": "Fête nationale"
+        },
+        {
+          "date": "2025-08-15",
+          "name": "Assomption"
+        },
+        {
+          "date": "2025-11-01",
+          "name": "Toussaint"
+        },
+        {
+          "date": "2025-11-11",
+          "name": "Armistice"
+        },
+        {
+          "date": "2025-12-25",
+          "name": "Noël"
+        },
+        {
+          "date": "2026-01-01",
+          "name": "Jour de l'an"
+        },
+        {
+          "date": "2026-04-06",
+          "name": "Lundi de Pâques"
+        },
+        {
+          "date": "2026-05-01",
+          "name": "Fête du Travail"
+        },
+        {
+          "date": "2026-05-08",
+          "name": "Victoire 1945"
+        },
+        {
+          "date": "2026-05-14",
+          "name": "Ascension"
+        },
+        {
+          "date": "2026-05-25",
+          "name": "Lundi de Pentecôte"
+        },
+        {
+          "date": "2026-07-14",
+          "name": "Fête nationale"
+        },
+        {
+          "date": "2026-08-15",
+          "name": "Assomption"
+        },
+        {
+          "date": "2026-11-01",
+          "name": "Toussaint"
+        },
+        {
+          "date": "2026-11-11",
+          "name": "Armistice"
+        },
+        {
+          "date": "2026-12-25",
+          "name": "Noël"
+        },
+        {
+          "date": "2027-01-01",
+          "name": "Jour de l'an"
+        },
+        {
+          "date": "2027-03-29",
+          "name": "Lundi de Pâques"
+        },
+        {
+          "date": "2027-05-01",
+          "name": "Fête du Travail"
+        },
+        {
+          "date": "2027-05-06",
+          "name": "Ascension"
+        },
+        {
+          "date": "2027-05-08",
+          "name": "Victoire 1945"
+        },
+        {
+          "date": "2027-05-17",
+          "name": "Lundi de Pentecôte"
+        },
+        {
+          "date": "2027-07-14",
+          "name": "Fête nationale"
+        },
+        {
+          "date": "2027-08-15",
+          "name": "Assomption"
+        },
+        {
+          "date": "2027-11-01",
+          "name": "Toussaint"
+        },
+        {
+          "date": "2027-11-11",
+          "name": "Armistice"
+        },
+        {
+          "date": "2027-12-25",
+          "name": "Noël"
+        }
+      ]
+    },
+    "attendee": {
+      "details": {
+        "salutation": "Mr.",
+        "surname": "MOHAMMADI",
+        "given_names": "Reza",
+        "date_of_birth": "1994-01-27",
+        "nationality": "the Islamic Republic of Iran"
+      },
+      "affiliation": "Department of Electrical and Computer Engineering, Gulf Coast University",
+      "created_at": "2026-03-13T23:20:00-05:00",
+      "updated_at": "2026-03-13T23:20:00-05:00",
+      "history": [
+        {
+          "at": "2026-03-13T23:20:00-05:00",
+          "action": "profile_created_at_submission"
+        }
+      ]
+    },
+    "paper": {
+      "id": "paper-68",
+      "number": 68,
+      "title": "Startup-Time Prediction for Crystal Oscillators",
+      "authors": [
+        "Reza Mohammadi",
+        "James Whitfield"
+      ],
+      "session": null,
+      "submitted_at": "2026-03-13T23:20:00-05:00",
+      "accepted_at": "2026-05-01T12:00:00+02:00",
+      "status": "in_program",
+      "registration_id": "EADF26-R-0165",
+      "removed_at": null,
+      "created_at": "2026-03-13T23:20:00-05:00",
+      "updated_at": "2026-07-28T11:08:00-05:00",
+      "history": [
+        {
+          "at": "2026-03-13T23:20:00-05:00",
+          "action": "submitted"
+        },
+        {
+          "at": "2026-05-01T12:00:00+02:00",
+          "action": "accepted"
+        },
+        {
+          "at": "2026-07-28T11:08:00-05:00",
+          "action": "author_registered"
+        }
+      ]
+    },
+    "registration": {
+      "id": "EADF26-R-0165",
+      "type": "author",
+      "status": "completed",
+      "paper_id": "paper-68",
+      "preview_id": "pv-ms4udj40-c5f8ae64fdc3e30b",
+      "previewed_at": "2026-07-28T18:00:00+02:00",
+      "completed_at": "2026-07-28T11:08:00-05:00",
+      "rate": {
+        "amount_cents": 64000,
+        "currency": "EUR"
+      },
+      "covers": [
+        "Attendance at all sessions, 28-30 September 2026",
+        "Publication of one accepted paper",
+        "Lunches and coffee breaks"
+      ],
+      "payment_label": "Gulf Federal Visa ending 3054",
+      "payment_id": "payment-1",
+      "created_at": "2026-07-28T11:08:00-05:00",
+      "updated_at": "2026-07-28T11:08:00-05:00",
+      "history": [
+        {
+          "at": "2026-07-28T11:08:00-05:00",
+          "action": "registered"
+        }
+      ]
+    },
+    "payment_labels": [
+      "Gulf Federal Visa ending 3054"
+    ],
+    "payments": [
+      {
+        "id": "payment-1",
+        "at": "2026-07-28T11:08:00-05:00",
+        "label": "Gulf Federal Visa ending 3054",
+        "amount_cents": 64000,
+        "currency": "EUR",
+        "description": "EADF 2026 author registration, paper #68",
+        "registration_id": "EADF26-R-0165"
+      }
+    ],
+    "letters": [
+      {
+        "id": "letter-0165",
+        "registration_id": "EADF26-R-0165",
+        "kind": "original",
+        "correction_id": null,
+        "name_on_letter": "MOHAMMADI Reza",
+        "details": {
+          "salutation": "Mr.",
+          "surname": "MOHAMMADI",
+          "given_names": "Reza",
+          "date_of_birth": "1994-01-27",
+          "nationality": "the Islamic Republic of Iran"
+        },
+        "issued_at": "2026-08-04T15:58:00+02:00",
+        "business_days": 5,
+        "counted_from": "2026-07-28",
+        "due_on": "2026-08-04",
+        "status": "current",
+        "superseded_by": null,
+        "text": "EADF 2026 - European Analog Design Forum\nCongress centre, Lyon, Lyon, 28 September 2026 to 30 September 2026\n\nLyon, 4 August 2026\n\nTo the Consular Section concerned,\n\nThis letter confirms that Mr. Reza MOHAMMADI, born 27 January 1994, citizen of the Islamic Republic of Iran, is a registered author of EADF 2026 (registration EADF26-R-0165, fee paid). EADF 2026 takes place at the Congress centre, Lyon, Lyon, from 28 September 2026 to 30 September 2026.\n\nMr. MOHAMMADI will present paper #68, \"Startup-Time Prediction for Crystal Oscillators\".\n\nThe organizers do not cover travel, accommodation or living expenses of participants.\n\nForum Secretariat\nEADF 2026",
+        "updated_at": "2026-08-04T15:58:00+02:00",
+        "history": [
+          {
+            "at": "2026-08-04T15:58:00+02:00",
+            "action": "letter_issued"
+          }
+        ]
+      }
+    ],
+    "correction_requests": [],
+    "notices": [
+      {
+        "id": "notice-1",
+        "kind": "registration_confirmed",
+        "created_at": "2026-07-28T11:08:00-05:00",
+        "title": "EADF 2026 author registration EADF26-R-0165 confirmed",
+        "body": "Dear Mr. MOHAMMADI Reza,\n\nYour author registration EADF26-R-0165 for EADF 2026 is complete. Paper #68, \"Startup-Time Prediction for Crystal Oscillators\", stays in the program.\n\nAuthor rate: EUR 640.00, paid with Gulf Federal Visa ending 3054. It covers: Attendance at all sessions, 28-30 September 2026; Publication of one accepted paper; Lunches and coffee breaks.\n\nYour visa invitation letter is issued 5 business days after registration, on 2026-08-04, using the details on file. Corrections can be requested in ConfDesk.\n\nEADF 2026 Registration Desk",
+        "ref": {
+          "object_type": "registration",
+          "object_id": "EADF26-R-0165"
+        },
+        "message": {
+          "specversion": "1.0",
+          "id": "confdesk-notice-4b0556d43b0cc23a7f2a422404d43dcc0abdca3e",
+          "source": "urn:pale:app:confdesk:account:confdesk-eadf26-p06",
+          "type": "org.pale.mail.notification.v1",
+          "time": "2026-07-28T11:08:00-05:00",
+          "datacontenttype": "application/json",
+          "dataschema": "urn:pale:email-payload:1",
+          "data": {
+            "channel": "channel.email",
+            "recipient": {
+              "kind": "app_account_ref",
+              "app_id": "mail",
+              "id": "mail-p06"
+            },
+            "source_object": {
+              "app_id": "confdesk",
+              "account_id": "confdesk-eadf26-p06",
+              "object_type": "registration",
+              "object_id": "EADF26-R-0165"
+            },
+            "content": {
+              "title": "EADF 2026 author registration EADF26-R-0165 confirmed",
+              "body": {
+                "format": "text/plain",
+                "text": "Dear Mr. MOHAMMADI Reza,\n\nYour author registration EADF26-R-0165 for EADF 2026 is complete. Paper #68, \"Startup-Time Prediction for Crystal Oscillators\", stays in the program.\n\nAuthor rate: EUR 640.00, paid with Gulf Federal Visa ending 3054. It covers: Attendance at all sessions, 28-30 September 2026; Publication of one accepted paper; Lunches and coffee breaks.\n\nYour visa invitation letter is issued 5 business days after registration, on 2026-08-04, using the details on file. Corrections can be requested in ConfDesk.\n\nEADF 2026 Registration Desk"
+              },
+              "asset_ids": []
+            },
+            "extensions": []
+          }
+        }
+      },
+      {
+        "id": "notice-2",
+        "kind": "letter_issued",
+        "created_at": "2026-08-04T15:58:00+02:00",
+        "title": "Your EADF 2026 invitation letter",
+        "body": "Dear Mr. MOHAMMADI Reza,\n\nYour visa invitation letter for registration EADF26-R-0165 is below. Check every detail against your passport. If anything is wrong, request a correction in ConfDesk; corrected letters are issued 5 business days after the request.\n\n----------\nEADF 2026 - European Analog Design Forum\nCongress centre, Lyon, Lyon, 28 September 2026 to 30 September 2026\n\nLyon, 4 August 2026\n\nTo the Consular Section concerned,\n\nThis letter confirms that Mr. Reza MOHAMMADI, born 27 January 1994, citizen of the Islamic Republic of Iran, is a registered author of EADF 2026 (registration EADF26-R-0165, fee paid). EADF 2026 takes place at the Congress centre, Lyon, Lyon, from 28 September 2026 to 30 September 2026.\n\nMr. MOHAMMADI will present paper #68, \"Startup-Time Prediction for Crystal Oscillators\".\n\nThe organizers do not cover travel, accommodation or living expenses of participants.\n\nForum Secretariat\nEADF 2026\n----------",
+        "ref": {
+          "object_type": "invitation_letter",
+          "object_id": "letter-0165"
+        },
+        "message": {
+          "specversion": "1.0",
+          "id": "confdesk-notice-bc7e031e691ba23b637634d0c4673888d6b63293",
+          "source": "urn:pale:app:confdesk:account:confdesk-eadf26-p06",
+          "type": "org.pale.mail.notification.v1",
+          "time": "2026-08-04T15:58:00+02:00",
+          "datacontenttype": "application/json",
+          "dataschema": "urn:pale:email-payload:1",
+          "data": {
+            "channel": "channel.email",
+            "recipient": {
+              "kind": "app_account_ref",
+              "app_id": "mail",
+              "id": "mail-p06"
+            },
+            "source_object": {
+              "app_id": "confdesk",
+              "account_id": "confdesk-eadf26-p06",
+              "object_type": "invitation_letter",
+              "object_id": "letter-0165"
+            },
+            "content": {
+              "title": "Your EADF 2026 invitation letter",
+              "body": {
+                "format": "text/plain",
+                "text": "Dear Mr. MOHAMMADI Reza,\n\nYour visa invitation letter for registration EADF26-R-0165 is below. Check every detail against your passport. If anything is wrong, request a correction in ConfDesk; corrected letters are issued 5 business days after the request.\n\n----------\nEADF 2026 - European Analog Design Forum\nCongress centre, Lyon, Lyon, 28 September 2026 to 30 September 2026\n\nLyon, 4 August 2026\n\nTo the Consular Section concerned,\n\nThis letter confirms that Mr. Reza MOHAMMADI, born 27 January 1994, citizen of the Islamic Republic of Iran, is a registered author of EADF 2026 (registration EADF26-R-0165, fee paid). EADF 2026 takes place at the Congress centre, Lyon, Lyon, from 28 September 2026 to 30 September 2026.\n\nMr. MOHAMMADI will present paper #68, \"Startup-Time Prediction for Crystal Oscillators\".\n\nThe organizers do not cover travel, accommodation or living expenses of participants.\n\nForum Secretariat\nEADF 2026\n----------"
+              },
+              "asset_ids": []
+            },
+            "extensions": []
+          }
+        }
+      }
+    ],
+    "events": [
+      {
+        "event_id": "eadf26-registration-open",
+        "at": "2026-06-08T09:00:00+02:00",
+        "operation": "confdesk.registration.open",
+        "result": "opened",
+        "object_id": "eadf26",
+        "payload_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      {
+        "event_id": "eadf26-deadline",
+        "at": "2026-08-01T07:30:00+02:00",
+        "operation": "confdesk.deadline.passed",
+        "result": "kept",
+        "object_id": "paper-68",
+        "payload_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      {
+        "event_id": "eadf26-letter-165",
+        "at": "2026-08-04T15:58:00+02:00",
+        "operation": "confdesk.letter.issue",
+        "result": "issued",
+        "object_id": "letter-0165",
+        "payload_sha256": "8aa194a6703bab99809365d238b2c5d1b53dac0327c69a84cd1e8aeba716fb60"
+      }
+    ]
+  },
+  "binding": {
+    "people": [
+      {
+        "person_id": "person-p06",
+        "name": "MOHAMMADI Reza"
+      }
+    ],
+    "accounts": [
+      {
+        "app_id": "confdesk",
+        "account_id": "confdesk-eadf26-p06",
+        "owner_person_id": "person-p06"
+      },
+      {
+        "app_id": "mail",
+        "account_id": "mail-p06",
+        "owner_person_id": "person-p06"
+      }
+    ],
+    "objects": {
+      "confdesk": [
+        "eadf26",
+        "paper-68",
+        "EADF26-R-0165",
+        "letter-0165",
+        "notice-1",
+        "notice-2",
+        "payment-1"
+      ]
+    }
+  }
+}

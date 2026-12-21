@@ -1,0 +1,133 @@
+{
+  "schema_version": "pale.dataset.v1",
+  "dataset_id": "passage-2025-2026",
+  "version": "1.0.0",
+  "description": "Travel signature requests of twelve fictional students at six international offices, autumn 2024 to December 2026, with processing times and signature validity from real university and DHS pages and the OPM holiday calendar.",
+  "record_source_ids": [
+    "opm-federal-holidays",
+    "dhs-study-in-the-states-travel",
+    "usc-ois-travel-signature",
+    "cpp-isso-travel-signature",
+    "csu-isss-travel",
+    "vanderbilt-isss-travel",
+    "cohort-generator"
+  ],
+  "sources": [
+    {
+      "source_id": "opm-federal-holidays",
+      "kind": "collected",
+      "description": "Public page read with curl; only the facts in examples/workflows/trip-paperwork/dataset/sources.json are used (sha256 d1b08173e028983252e3cb0c09154b1236767448606b99cb62da01e987ec01b0).",
+      "uri": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+      "license": "Facts only; no text, images or code copied",
+      "usage": "review_required",
+      "collection": {
+        "method": "curl -L, one GET, 2026-11-30",
+        "collected_at": "2026-11-30T17:03:21-06:00"
+      },
+      "generation": null
+    },
+    {
+      "source_id": "dhs-study-in-the-states-travel",
+      "kind": "collected",
+      "description": "Public page read with curl; only the facts in examples/workflows/trip-paperwork/dataset/sources.json are used (sha256 e76578564173bf458fd650064f3f3c80355f0adef86542d418d6bf215bebdc71).",
+      "uri": "https://studyinthestates.dhs.gov/students/study/traveling-as-an-f-or-m-student",
+      "license": "Facts only; no text, images or code copied",
+      "usage": "review_required",
+      "collection": {
+        "method": "curl -L, one GET, 2026-11-30",
+        "collected_at": "2026-11-30T17:03:22-06:00"
+      },
+      "generation": null
+    },
+    {
+      "source_id": "usc-ois-travel-signature",
+      "kind": "collected",
+      "description": "Public page read with curl; only the facts in examples/workflows/trip-paperwork/dataset/sources.json are used (sha256 2bec77460ce147307a8b8e5792ba4bffacab921d16aa95f990b8dc04287079fe).",
+      "uri": "https://ois.usc.edu/students/travel/requirements-for-re-entry-to-the-us/travelsignature/",
+      "license": "Facts only; no text, images or code copied",
+      "usage": "review_required",
+      "collection": {
+        "method": "curl -L, one GET, 2026-11-30",
+        "collected_at": "2026-11-30T17:03:54-06:00"
+      },
+      "generation": null
+    },
+    {
+      "source_id": "cpp-isso-travel-signature",
+      "kind": "collected",
+      "description": "Public page read with curl; only the facts in examples/workflows/trip-paperwork/dataset/sources.json are used (sha256 2f1c71837df1ced33e732eba0f758d09ae90ad59cdffb17975782bf8ea1ae04f).",
+      "uri": "https://cpp.edu/international/students/isso-forms/travel-signature-request.shtml",
+      "license": "Facts only; no text, images or code copied",
+      "usage": "review_required",
+      "collection": {
+        "method": "curl -L, one GET, 2026-11-30",
+        "collected_at": "2026-11-30T17:03:53-06:00"
+      },
+      "generation": null
+    },
+    {
+      "source_id": "csu-isss-travel",
+      "kind": "collected",
+      "description": "Public page read with curl; only the facts in examples/workflows/trip-paperwork/dataset/sources.json are used (sha256 6d4dee2c680367c6a25893027cf9fe0142299201679baa185c5da404a56d4709).",
+      "uri": "https://international.colostate.edu/isss/resources/travel/",
+      "license": "Facts only; no text, images or code copied",
+      "usage": "review_required",
+      "collection": {
+        "method": "curl -L, one GET, 2026-11-30",
+        "collected_at": "2026-11-30T17:03:57-06:00"
+      },
+      "generation": null
+    },
+    {
+      "source_id": "vanderbilt-isss-travel",
+      "kind": "collected",
+      "description": "Public page read with curl; only the facts in examples/workflows/trip-paperwork/dataset/sources.json are used (sha256 5eaefb370a931f79767e07e6f9c5f497edf887201bf118010f853e38f87f26d3).",
+      "uri": "https://www.vanderbilt.edu/isss/immigration/travel/",
+      "license": "Facts only; no text, images or code copied",
+      "usage": "review_required",
+      "collection": {
+        "method": "curl -L, one GET, 2026-11-30",
+        "collected_at": "2026-11-30T17:03:58-06:00"
+      },
+      "generation": null
+    },
+    {
+      "source_id": "cohort-generator",
+      "kind": "synthetic",
+      "description": "Fictional people, papers, bookings, requests and notices, played through the App's own tools and events.",
+      "uri": null,
+      "license": "MIT",
+      "usage": "permitted",
+      "collection": null,
+      "generation": {
+        "method": "scripted simulation through the App test harness (tools, events, validateSeed after every step)",
+        "tool": "examples/workflows/trip-paperwork/dataset/build.cjs",
+        "tool_version": "1.0.0",
+        "seed": "pale-trip-paperwork-2025-2026",
+        "parameters": {
+          "cohort": "examples/workflows/trip-paperwork/dataset/cohort.cjs",
+          "window": "2025-01-01..2026-12-31",
+          "timezone": "America/Chicago"
+        }
+      }
+    }
+  ],
+  "transformations": [
+    "Each account is a separate seed loaded with env.load_seed; records are the App's own state after the played history.",
+    "Times carry the local offset of the desk, consulate or office."
+  ],
+  "expected_counts": {
+    "records": 327,
+    "assets": 0
+  },
+  "quality_policy": {
+    "duplicate_records": "reject",
+    "duplicate_assets": "reject",
+    "missing_assets": "allow_declared"
+  },
+  "review": {
+    "status": "pending",
+    "reviewer": null,
+    "notes": "2025-2026 evaluation dataset for proposal #192; see data/README.md. Automated checks do not replace human review of realism and reuse permissions."
+  }
+}

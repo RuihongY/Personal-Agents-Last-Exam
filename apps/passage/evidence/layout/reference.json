@@ -1,0 +1,80 @@
+{
+ "home": {
+  "facts_version": 9,
+  "url": "https://www.cpp.edu/international/students/index.shtml",
+  "viewport": 1280,
+  "scroll_h": 3188,
+  "top": {
+   "h": 271,
+   "bg": "rgb(255, 255, 255)"
+  },
+  "side": {
+   "w": 0
+  },
+  "columns": {
+   "n": 1,
+   "w": 850
+  },
+  "content": {
+   "x": 394,
+   "w": 850
+  },
+  "cards": {
+   "cols": 4,
+   "w": 278,
+   "h": 237
+  },
+  "rows": null,
+  "pictures": 0.471,
+  "type": {
+   "body_px": 16,
+   "heading_px": 24
+  },
+  "palette": {
+   "page_bg": "rgb(255, 255, 255)",
+   "text": "rgb(33, 37, 41)"
+  },
+  "shot": "shots-ref/home-4ea140588150773ce3aace786aeef7f4049ce100fa649c94fbbddb960f1da942.jpg"
+ },
+ "travel-signature": {
+  "facts_version": 9,
+  "url": "https://www.cpp.edu/international/students/isso-forms/travel-signature-request.shtml",
+  "viewport": 1280,
+  "scroll_h": 1581,
+  "top": {
+   "h": 271,
+   "bg": "rgb(255, 255, 255)"
+  },
+  "side": {
+   "w": -320
+  },
+  "columns": {
+   "n": 1,
+   "w": 857
+  },
+  "content": {
+   "x": 15,
+   "w": 857
+  },
+  "cards": {
+   "cols": 3,
+   "w": 310,
+   "h": 149
+  },
+  "rows": {
+   "w": 890,
+   "h": 32,
+   "cells": 2
+  },
+  "pictures": 0,
+  "type": {
+   "body_px": 16,
+   "heading_px": 40
+  },
+  "palette": {
+   "page_bg": "rgb(255, 255, 255)",
+   "text": "rgb(33, 37, 41)"
+  },
+  "shot": "shots-ref/travel-signature-104413ae7a67054dbb6703a4335b1d727d479aa574aac70d4c3dd0126058edcc.jpg"
+ }
+}

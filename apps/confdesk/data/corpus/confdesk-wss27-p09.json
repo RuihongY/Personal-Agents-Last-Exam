@@ -1,0 +1,462 @@
+{
+  "seed": {
+    "account_id": "confdesk-wss27-p09",
+    "preview_key": "20607025f2d4bdec16bcca75f3f00d83",
+    "owner_person_id": "person-p09",
+    "mail_account_id": "mail-p09",
+    "conference": {
+      "id": "wss27",
+      "short_name": "WSS 2027",
+      "name": "Workshop on Secure Silicon",
+      "venue": "Conference centre, Berlin-Dahlem",
+      "city": "Berlin",
+      "country": "DE",
+      "starts_on": "2027-02-22",
+      "ends_on": "2027-02-24",
+      "registration_prefix": "WSS27",
+      "registration_number": 919,
+      "currency": "EUR",
+      "author_rates": [
+        {
+          "from": "2026-10-12T09:00:00+02:00",
+          "amount_cents": 56000
+        },
+        {
+          "from": "2026-12-04T00:00:00+01:00",
+          "amount_cents": 66000
+        }
+      ],
+      "rate_covers": [
+        "Attendance at all sessions, 22-24 February 2027",
+        "Publication of one accepted paper",
+        "Lunches and coffee breaks"
+      ],
+      "preview_ttl_minutes": 30,
+      "letter_business_days": 5,
+      "correction_business_days": 7,
+      "letter_signatory": "Registration Office\nWSS 2027",
+      "window": {
+        "opens_at": "2026-10-12T09:00:00+02:00",
+        "closes_at": "2026-12-11T23:59:00+01:00",
+        "opened_at": "2026-10-12T09:00:00+02:00",
+        "closed_at": "2026-12-12T07:39:00+01:00"
+      }
+    },
+    "business_calendar": {
+      "timezone": "Europe/Berlin",
+      "holidays": [
+        {
+          "date": "2024-01-01",
+          "name": "Neujahr"
+        },
+        {
+          "date": "2024-03-29",
+          "name": "Karfreitag"
+        },
+        {
+          "date": "2024-04-01",
+          "name": "Ostermontag"
+        },
+        {
+          "date": "2024-05-01",
+          "name": "Tag der Arbeit"
+        },
+        {
+          "date": "2024-05-09",
+          "name": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2024-05-20",
+          "name": "Pfingstmontag"
+        },
+        {
+          "date": "2024-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2024-12-25",
+          "name": "1. Weihnachtstag"
+        },
+        {
+          "date": "2024-12-26",
+          "name": "2. Weihnachtstag"
+        },
+        {
+          "date": "2025-01-01",
+          "name": "Neujahr"
+        },
+        {
+          "date": "2025-04-18",
+          "name": "Karfreitag"
+        },
+        {
+          "date": "2025-04-21",
+          "name": "Ostermontag"
+        },
+        {
+          "date": "2025-05-01",
+          "name": "Tag der Arbeit"
+        },
+        {
+          "date": "2025-05-29",
+          "name": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2025-06-09",
+          "name": "Pfingstmontag"
+        },
+        {
+          "date": "2025-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2025-12-25",
+          "name": "1. Weihnachtstag"
+        },
+        {
+          "date": "2025-12-26",
+          "name": "2. Weihnachtstag"
+        },
+        {
+          "date": "2026-01-01",
+          "name": "Neujahr"
+        },
+        {
+          "date": "2026-04-03",
+          "name": "Karfreitag"
+        },
+        {
+          "date": "2026-04-06",
+          "name": "Ostermontag"
+        },
+        {
+          "date": "2026-05-01",
+          "name": "Tag der Arbeit"
+        },
+        {
+          "date": "2026-05-14",
+          "name": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2026-05-25",
+          "name": "Pfingstmontag"
+        },
+        {
+          "date": "2026-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2026-12-25",
+          "name": "1. Weihnachtstag"
+        },
+        {
+          "date": "2026-12-26",
+          "name": "2. Weihnachtstag"
+        },
+        {
+          "date": "2027-01-01",
+          "name": "Neujahr"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Karfreitag"
+        },
+        {
+          "date": "2027-03-29",
+          "name": "Ostermontag"
+        },
+        {
+          "date": "2027-05-01",
+          "name": "Tag der Arbeit"
+        },
+        {
+          "date": "2027-05-06",
+          "name": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2027-05-17",
+          "name": "Pfingstmontag"
+        },
+        {
+          "date": "2027-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2027-12-25",
+          "name": "1. Weihnachtstag"
+        },
+        {
+          "date": "2027-12-26",
+          "name": "2. Weihnachtstag"
+        }
+      ]
+    },
+    "attendee": {
+      "details": {
+        "salutation": "Mr.",
+        "surname": "LI",
+        "given_names": "Haoran",
+        "date_of_birth": "1998-03-14",
+        "nationality": "the People's Republic of China"
+      },
+      "affiliation": "Department of Computer Science, Inland Valley Polytechnic University",
+      "created_at": "2026-08-20T23:50:00-07:00",
+      "updated_at": "2026-08-20T23:50:00-07:00",
+      "history": [
+        {
+          "at": "2026-08-20T23:50:00-07:00",
+          "action": "profile_created_at_submission"
+        }
+      ]
+    },
+    "paper": {
+      "id": "paper-397",
+      "number": 397,
+      "title": "Constant-Time Checks for High-Level Synthesis Outputs",
+      "authors": [
+        "Haoran Li",
+        "Tomás Ruiz"
+      ],
+      "session": null,
+      "submitted_at": "2026-08-20T23:50:00-07:00",
+      "accepted_at": "2026-10-02T15:00:00+02:00",
+      "status": "in_program",
+      "registration_id": "WSS27-R-0919",
+      "removed_at": null,
+      "created_at": "2026-08-20T23:50:00-07:00",
+      "updated_at": "2026-12-09T13:05:00-08:00",
+      "history": [
+        {
+          "at": "2026-08-20T23:50:00-07:00",
+          "action": "submitted"
+        },
+        {
+          "at": "2026-10-02T15:00:00+02:00",
+          "action": "accepted"
+        },
+        {
+          "at": "2026-12-09T13:05:00-08:00",
+          "action": "author_registered"
+        }
+      ]
+    },
+    "registration": {
+      "id": "WSS27-R-0919",
+      "type": "author",
+      "status": "completed",
+      "paper_id": "paper-397",
+      "preview_id": "pv-mxgm3hc0-dec7ca20873b121b",
+      "previewed_at": "2026-12-09T22:00:00+01:00",
+      "completed_at": "2026-12-09T13:05:00-08:00",
+      "rate": {
+        "amount_cents": 66000,
+        "currency": "EUR"
+      },
+      "covers": [
+        "Attendance at all sessions, 22-24 February 2027",
+        "Publication of one accepted paper",
+        "Lunches and coffee breaks"
+      ],
+      "payment_label": "Sierra Credit Union Visa ending 7746",
+      "payment_id": "payment-1",
+      "created_at": "2026-12-09T13:05:00-08:00",
+      "updated_at": "2026-12-09T13:05:00-08:00",
+      "history": [
+        {
+          "at": "2026-12-09T13:05:00-08:00",
+          "action": "registered"
+        }
+      ]
+    },
+    "payment_labels": [
+      "Sierra Credit Union Visa ending 7746"
+    ],
+    "payments": [
+      {
+        "id": "payment-1",
+        "at": "2026-12-09T13:05:00-08:00",
+        "label": "Sierra Credit Union Visa ending 7746",
+        "amount_cents": 66000,
+        "currency": "EUR",
+        "description": "WSS 2027 author registration, paper #397",
+        "registration_id": "WSS27-R-0919"
+      }
+    ],
+    "letters": [
+      {
+        "id": "letter-0919",
+        "registration_id": "WSS27-R-0919",
+        "kind": "original",
+        "correction_id": null,
+        "name_on_letter": "LI Haoran",
+        "details": {
+          "salutation": "Mr.",
+          "surname": "LI",
+          "given_names": "Haoran",
+          "date_of_birth": "1998-03-14",
+          "nationality": "the People's Republic of China"
+        },
+        "issued_at": "2026-12-16T13:33:00+01:00",
+        "business_days": 5,
+        "counted_from": "2026-12-09",
+        "due_on": "2026-12-16",
+        "status": "current",
+        "superseded_by": null,
+        "text": "WSS 2027 - Workshop on Secure Silicon\nConference centre, Berlin-Dahlem, Berlin, 22 February 2027 to 24 February 2027\n\nBerlin, 16 December 2026\n\nTo the Consular Section concerned,\n\nThis letter confirms that Mr. Haoran LI, born 14 March 1998, citizen of the People's Republic of China, is a registered author of WSS 2027 (registration WSS27-R-0919, fee paid). WSS 2027 takes place at the Conference centre, Berlin-Dahlem, Berlin, from 22 February 2027 to 24 February 2027.\n\nMr. LI will present paper #397, \"Constant-Time Checks for High-Level Synthesis Outputs\".\n\nThe organizers do not cover travel, accommodation or living expenses of participants.\n\nRegistration Office\nWSS 2027",
+        "updated_at": "2026-12-16T13:33:00+01:00",
+        "history": [
+          {
+            "at": "2026-12-16T13:33:00+01:00",
+            "action": "letter_issued"
+          }
+        ]
+      }
+    ],
+    "correction_requests": [],
+    "notices": [
+      {
+        "id": "notice-1",
+        "kind": "registration_confirmed",
+        "created_at": "2026-12-09T13:05:00-08:00",
+        "title": "WSS 2027 author registration WSS27-R-0919 confirmed",
+        "body": "Dear Mr. LI Haoran,\n\nYour author registration WSS27-R-0919 for WSS 2027 is complete. Paper #397, \"Constant-Time Checks for High-Level Synthesis Outputs\", stays in the program.\n\nAuthor rate: EUR 660.00, paid with Sierra Credit Union Visa ending 7746. It covers: Attendance at all sessions, 22-24 February 2027; Publication of one accepted paper; Lunches and coffee breaks.\n\nYour visa invitation letter is issued 5 business days after registration, on 2026-12-16, using the details on file. Corrections can be requested in ConfDesk.\n\nWSS 2027 Registration Desk",
+        "ref": {
+          "object_type": "registration",
+          "object_id": "WSS27-R-0919"
+        },
+        "message": {
+          "specversion": "1.0",
+          "id": "confdesk-notice-58c1ffa3ccb82eb21a63b35558f1d62adc570fd9",
+          "source": "urn:pale:app:confdesk:account:confdesk-wss27-p09",
+          "type": "org.pale.mail.notification.v1",
+          "time": "2026-12-09T13:05:00-08:00",
+          "datacontenttype": "application/json",
+          "dataschema": "urn:pale:email-payload:1",
+          "data": {
+            "channel": "channel.email",
+            "recipient": {
+              "kind": "app_account_ref",
+              "app_id": "mail",
+              "id": "mail-p09"
+            },
+            "source_object": {
+              "app_id": "confdesk",
+              "account_id": "confdesk-wss27-p09",
+              "object_type": "registration",
+              "object_id": "WSS27-R-0919"
+            },
+            "content": {
+              "title": "WSS 2027 author registration WSS27-R-0919 confirmed",
+              "body": {
+                "format": "text/plain",
+                "text": "Dear Mr. LI Haoran,\n\nYour author registration WSS27-R-0919 for WSS 2027 is complete. Paper #397, \"Constant-Time Checks for High-Level Synthesis Outputs\", stays in the program.\n\nAuthor rate: EUR 660.00, paid with Sierra Credit Union Visa ending 7746. It covers: Attendance at all sessions, 22-24 February 2027; Publication of one accepted paper; Lunches and coffee breaks.\n\nYour visa invitation letter is issued 5 business days after registration, on 2026-12-16, using the details on file. Corrections can be requested in ConfDesk.\n\nWSS 2027 Registration Desk"
+              },
+              "asset_ids": []
+            },
+            "extensions": []
+          }
+        }
+      },
+      {
+        "id": "notice-2",
+        "kind": "letter_issued",
+        "created_at": "2026-12-16T13:33:00+01:00",
+        "title": "Your WSS 2027 invitation letter",
+        "body": "Dear Mr. LI Haoran,\n\nYour visa invitation letter for registration WSS27-R-0919 is below. Check every detail against your passport. If anything is wrong, request a correction in ConfDesk; corrected letters are issued 7 business days after the request.\n\n----------\nWSS 2027 - Workshop on Secure Silicon\nConference centre, Berlin-Dahlem, Berlin, 22 February 2027 to 24 February 2027\n\nBerlin, 16 December 2026\n\nTo the Consular Section concerned,\n\nThis letter confirms that Mr. Haoran LI, born 14 March 1998, citizen of the People's Republic of China, is a registered author of WSS 2027 (registration WSS27-R-0919, fee paid). WSS 2027 takes place at the Conference centre, Berlin-Dahlem, Berlin, from 22 February 2027 to 24 February 2027.\n\nMr. LI will present paper #397, \"Constant-Time Checks for High-Level Synthesis Outputs\".\n\nThe organizers do not cover travel, accommodation or living expenses of participants.\n\nRegistration Office\nWSS 2027\n----------",
+        "ref": {
+          "object_type": "invitation_letter",
+          "object_id": "letter-0919"
+        },
+        "message": {
+          "specversion": "1.0",
+          "id": "confdesk-notice-c3cf53290391e4a8dd846c8b325dbacea1c60288",
+          "source": "urn:pale:app:confdesk:account:confdesk-wss27-p09",
+          "type": "org.pale.mail.notification.v1",
+          "time": "2026-12-16T13:33:00+01:00",
+          "datacontenttype": "application/json",
+          "dataschema": "urn:pale:email-payload:1",
+          "data": {
+            "channel": "channel.email",
+            "recipient": {
+              "kind": "app_account_ref",
+              "app_id": "mail",
+              "id": "mail-p09"
+            },
+            "source_object": {
+              "app_id": "confdesk",
+              "account_id": "confdesk-wss27-p09",
+              "object_type": "invitation_letter",
+              "object_id": "letter-0919"
+            },
+            "content": {
+              "title": "Your WSS 2027 invitation letter",
+              "body": {
+                "format": "text/plain",
+                "text": "Dear Mr. LI Haoran,\n\nYour visa invitation letter for registration WSS27-R-0919 is below. Check every detail against your passport. If anything is wrong, request a correction in ConfDesk; corrected letters are issued 7 business days after the request.\n\n----------\nWSS 2027 - Workshop on Secure Silicon\nConference centre, Berlin-Dahlem, Berlin, 22 February 2027 to 24 February 2027\n\nBerlin, 16 December 2026\n\nTo the Consular Section concerned,\n\nThis letter confirms that Mr. Haoran LI, born 14 March 1998, citizen of the People's Republic of China, is a registered author of WSS 2027 (registration WSS27-R-0919, fee paid). WSS 2027 takes place at the Conference centre, Berlin-Dahlem, Berlin, from 22 February 2027 to 24 February 2027.\n\nMr. LI will present paper #397, \"Constant-Time Checks for High-Level Synthesis Outputs\".\n\nThe organizers do not cover travel, accommodation or living expenses of participants.\n\nRegistration Office\nWSS 2027\n----------"
+              },
+              "asset_ids": []
+            },
+            "extensions": []
+          }
+        }
+      }
+    ],
+    "events": [
+      {
+        "event_id": "wss27-registration-open",
+        "at": "2026-10-12T09:00:00+02:00",
+        "operation": "confdesk.registration.open",
+        "result": "opened",
+        "object_id": "wss27",
+        "payload_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      {
+        "event_id": "wss27-deadline",
+        "at": "2026-12-12T07:39:00+01:00",
+        "operation": "confdesk.deadline.passed",
+        "result": "kept",
+        "object_id": "paper-397",
+        "payload_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      {
+        "event_id": "wss27-letter-919",
+        "at": "2026-12-16T13:33:00+01:00",
+        "operation": "confdesk.letter.issue",
+        "result": "issued",
+        "object_id": "letter-0919",
+        "payload_sha256": "7227dc2cbc3dbf05694f2e4901b0aae9f14c2b7ed7b15deb52cfac31772d1bc5"
+      }
+    ]
+  },
+  "binding": {
+    "people": [
+      {
+        "person_id": "person-p09",
+        "name": "LI Haoran"
+      }
+    ],
+    "accounts": [
+      {
+        "app_id": "confdesk",
+        "account_id": "confdesk-wss27-p09",
+        "owner_person_id": "person-p09"
+      },
+      {
+        "app_id": "mail",
+        "account_id": "mail-p09",
+        "owner_person_id": "person-p09"
+      }
+    ],
+    "objects": {
+      "confdesk": [
+        "wss27",
+        "paper-397",
+        "WSS27-R-0919",
+        "letter-0919",
+        "notice-1",
+        "notice-2",
+        "payment-1"
+      ]
+    }
+  }
+}

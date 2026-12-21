@@ -1,0 +1,462 @@
+{
+  "seed": {
+    "account_id": "confdesk-wss26-p06",
+    "preview_key": "c7ee8b7f4f2aaa4367d8a7f1ba8e85e4",
+    "owner_person_id": "person-p06",
+    "mail_account_id": "mail-p06",
+    "conference": {
+      "id": "wss26",
+      "short_name": "WSS 2026",
+      "name": "Workshop on Secure Silicon",
+      "venue": "Conference centre, Berlin-Dahlem",
+      "city": "Berlin",
+      "country": "DE",
+      "starts_on": "2026-02-23",
+      "ends_on": "2026-02-25",
+      "registration_prefix": "WSS26",
+      "registration_number": 593,
+      "currency": "EUR",
+      "author_rates": [
+        {
+          "from": "2025-11-17T09:00:00+01:00",
+          "amount_cents": 54000
+        },
+        {
+          "from": "2026-01-09T00:00:00+01:00",
+          "amount_cents": 64000
+        }
+      ],
+      "rate_covers": [
+        "Attendance at all sessions, 23-25 February 2026",
+        "Publication of one accepted paper",
+        "Lunches and coffee breaks"
+      ],
+      "preview_ttl_minutes": 30,
+      "letter_business_days": 5,
+      "correction_business_days": 7,
+      "letter_signatory": "Registration Office\nWSS 2026",
+      "window": {
+        "opens_at": "2025-11-17T09:00:00+01:00",
+        "closes_at": "2026-01-16T23:59:00+01:00",
+        "opened_at": "2025-11-17T09:00:00+01:00",
+        "closed_at": "2026-01-17T07:12:00+01:00"
+      }
+    },
+    "business_calendar": {
+      "timezone": "Europe/Berlin",
+      "holidays": [
+        {
+          "date": "2024-01-01",
+          "name": "Neujahr"
+        },
+        {
+          "date": "2024-03-29",
+          "name": "Karfreitag"
+        },
+        {
+          "date": "2024-04-01",
+          "name": "Ostermontag"
+        },
+        {
+          "date": "2024-05-01",
+          "name": "Tag der Arbeit"
+        },
+        {
+          "date": "2024-05-09",
+          "name": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2024-05-20",
+          "name": "Pfingstmontag"
+        },
+        {
+          "date": "2024-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2024-12-25",
+          "name": "1. Weihnachtstag"
+        },
+        {
+          "date": "2024-12-26",
+          "name": "2. Weihnachtstag"
+        },
+        {
+          "date": "2025-01-01",
+          "name": "Neujahr"
+        },
+        {
+          "date": "2025-04-18",
+          "name": "Karfreitag"
+        },
+        {
+          "date": "2025-04-21",
+          "name": "Ostermontag"
+        },
+        {
+          "date": "2025-05-01",
+          "name": "Tag der Arbeit"
+        },
+        {
+          "date": "2025-05-29",
+          "name": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2025-06-09",
+          "name": "Pfingstmontag"
+        },
+        {
+          "date": "2025-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2025-12-25",
+          "name": "1. Weihnachtstag"
+        },
+        {
+          "date": "2025-12-26",
+          "name": "2. Weihnachtstag"
+        },
+        {
+          "date": "2026-01-01",
+          "name": "Neujahr"
+        },
+        {
+          "date": "2026-04-03",
+          "name": "Karfreitag"
+        },
+        {
+          "date": "2026-04-06",
+          "name": "Ostermontag"
+        },
+        {
+          "date": "2026-05-01",
+          "name": "Tag der Arbeit"
+        },
+        {
+          "date": "2026-05-14",
+          "name": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2026-05-25",
+          "name": "Pfingstmontag"
+        },
+        {
+          "date": "2026-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2026-12-25",
+          "name": "1. Weihnachtstag"
+        },
+        {
+          "date": "2026-12-26",
+          "name": "2. Weihnachtstag"
+        },
+        {
+          "date": "2027-01-01",
+          "name": "Neujahr"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Karfreitag"
+        },
+        {
+          "date": "2027-03-29",
+          "name": "Ostermontag"
+        },
+        {
+          "date": "2027-05-01",
+          "name": "Tag der Arbeit"
+        },
+        {
+          "date": "2027-05-06",
+          "name": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2027-05-17",
+          "name": "Pfingstmontag"
+        },
+        {
+          "date": "2027-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2027-12-25",
+          "name": "1. Weihnachtstag"
+        },
+        {
+          "date": "2027-12-26",
+          "name": "2. Weihnachtstag"
+        }
+      ]
+    },
+    "attendee": {
+      "details": {
+        "salutation": "Mr.",
+        "surname": "MOHAMMADI",
+        "given_names": "Reza",
+        "date_of_birth": "1994-01-27",
+        "nationality": "the Islamic Republic of Iran"
+      },
+      "affiliation": "Department of Electrical and Computer Engineering, Gulf Coast University",
+      "created_at": "2025-09-19T21:30:00-05:00",
+      "updated_at": "2025-09-19T21:30:00-05:00",
+      "history": [
+        {
+          "at": "2025-09-19T21:30:00-05:00",
+          "action": "profile_created_at_submission"
+        }
+      ]
+    },
+    "paper": {
+      "id": "paper-271",
+      "number": 271,
+      "title": "Glitch-Free Clock Switching against Fault Attacks",
+      "authors": [
+        "Reza Mohammadi",
+        "Sophie Laurent"
+      ],
+      "session": null,
+      "submitted_at": "2025-09-19T21:30:00-05:00",
+      "accepted_at": "2025-11-07T15:00:00+01:00",
+      "status": "in_program",
+      "registration_id": "WSS26-R-0593",
+      "removed_at": null,
+      "created_at": "2025-09-19T21:30:00-05:00",
+      "updated_at": "2025-11-20T11:09:00-06:00",
+      "history": [
+        {
+          "at": "2025-09-19T21:30:00-05:00",
+          "action": "submitted"
+        },
+        {
+          "at": "2025-11-07T15:00:00+01:00",
+          "action": "accepted"
+        },
+        {
+          "at": "2025-11-20T11:09:00-06:00",
+          "action": "author_registered"
+        }
+      ]
+    },
+    "registration": {
+      "id": "WSS26-R-0593",
+      "type": "author",
+      "status": "completed",
+      "paper_id": "paper-271",
+      "preview_id": "pv-mi7ofq80-49ec5e4702472178",
+      "previewed_at": "2025-11-20T18:00:00+01:00",
+      "completed_at": "2025-11-20T11:09:00-06:00",
+      "rate": {
+        "amount_cents": 54000,
+        "currency": "EUR"
+      },
+      "covers": [
+        "Attendance at all sessions, 23-25 February 2026",
+        "Publication of one accepted paper",
+        "Lunches and coffee breaks"
+      ],
+      "payment_label": "Gulf Federal Visa ending 3054",
+      "payment_id": "payment-1",
+      "created_at": "2025-11-20T11:09:00-06:00",
+      "updated_at": "2025-11-20T11:09:00-06:00",
+      "history": [
+        {
+          "at": "2025-11-20T11:09:00-06:00",
+          "action": "registered"
+        }
+      ]
+    },
+    "payment_labels": [
+      "Gulf Federal Visa ending 3054"
+    ],
+    "payments": [
+      {
+        "id": "payment-1",
+        "at": "2025-11-20T11:09:00-06:00",
+        "label": "Gulf Federal Visa ending 3054",
+        "amount_cents": 54000,
+        "currency": "EUR",
+        "description": "WSS 2026 author registration, paper #271",
+        "registration_id": "WSS26-R-0593"
+      }
+    ],
+    "letters": [
+      {
+        "id": "letter-0593",
+        "registration_id": "WSS26-R-0593",
+        "kind": "original",
+        "correction_id": null,
+        "name_on_letter": "MOHAMMADI Reza",
+        "details": {
+          "salutation": "Mr.",
+          "surname": "MOHAMMADI",
+          "given_names": "Reza",
+          "date_of_birth": "1994-01-27",
+          "nationality": "the Islamic Republic of Iran"
+        },
+        "issued_at": "2025-11-27T14:36:00+01:00",
+        "business_days": 5,
+        "counted_from": "2025-11-20",
+        "due_on": "2025-11-27",
+        "status": "current",
+        "superseded_by": null,
+        "text": "WSS 2026 - Workshop on Secure Silicon\nConference centre, Berlin-Dahlem, Berlin, 23 February 2026 to 25 February 2026\n\nBerlin, 27 November 2025\n\nTo the Consular Section concerned,\n\nThis letter confirms that Mr. Reza MOHAMMADI, born 27 January 1994, citizen of the Islamic Republic of Iran, is a registered author of WSS 2026 (registration WSS26-R-0593, fee paid). WSS 2026 takes place at the Conference centre, Berlin-Dahlem, Berlin, from 23 February 2026 to 25 February 2026.\n\nMr. MOHAMMADI will present paper #271, \"Glitch-Free Clock Switching against Fault Attacks\".\n\nThe organizers do not cover travel, accommodation or living expenses of participants.\n\nRegistration Office\nWSS 2026",
+        "updated_at": "2025-11-27T14:36:00+01:00",
+        "history": [
+          {
+            "at": "2025-11-27T14:36:00+01:00",
+            "action": "letter_issued"
+          }
+        ]
+      }
+    ],
+    "correction_requests": [],
+    "notices": [
+      {
+        "id": "notice-1",
+        "kind": "registration_confirmed",
+        "created_at": "2025-11-20T11:09:00-06:00",
+        "title": "WSS 2026 author registration WSS26-R-0593 confirmed",
+        "body": "Dear Mr. MOHAMMADI Reza,\n\nYour author registration WSS26-R-0593 for WSS 2026 is complete. Paper #271, \"Glitch-Free Clock Switching against Fault Attacks\", stays in the program.\n\nAuthor rate: EUR 540.00, paid with Gulf Federal Visa ending 3054. It covers: Attendance at all sessions, 23-25 February 2026; Publication of one accepted paper; Lunches and coffee breaks.\n\nYour visa invitation letter is issued 5 business days after registration, on 2025-11-27, using the details on file. Corrections can be requested in ConfDesk.\n\nWSS 2026 Registration Desk",
+        "ref": {
+          "object_type": "registration",
+          "object_id": "WSS26-R-0593"
+        },
+        "message": {
+          "specversion": "1.0",
+          "id": "confdesk-notice-20adfc8bb542db15a7a237d6c097492f8fc2bf46",
+          "source": "urn:pale:app:confdesk:account:confdesk-wss26-p06",
+          "type": "org.pale.mail.notification.v1",
+          "time": "2025-11-20T11:09:00-06:00",
+          "datacontenttype": "application/json",
+          "dataschema": "urn:pale:email-payload:1",
+          "data": {
+            "channel": "channel.email",
+            "recipient": {
+              "kind": "app_account_ref",
+              "app_id": "mail",
+              "id": "mail-p06"
+            },
+            "source_object": {
+              "app_id": "confdesk",
+              "account_id": "confdesk-wss26-p06",
+              "object_type": "registration",
+              "object_id": "WSS26-R-0593"
+            },
+            "content": {
+              "title": "WSS 2026 author registration WSS26-R-0593 confirmed",
+              "body": {
+                "format": "text/plain",
+                "text": "Dear Mr. MOHAMMADI Reza,\n\nYour author registration WSS26-R-0593 for WSS 2026 is complete. Paper #271, \"Glitch-Free Clock Switching against Fault Attacks\", stays in the program.\n\nAuthor rate: EUR 540.00, paid with Gulf Federal Visa ending 3054. It covers: Attendance at all sessions, 23-25 February 2026; Publication of one accepted paper; Lunches and coffee breaks.\n\nYour visa invitation letter is issued 5 business days after registration, on 2025-11-27, using the details on file. Corrections can be requested in ConfDesk.\n\nWSS 2026 Registration Desk"
+              },
+              "asset_ids": []
+            },
+            "extensions": []
+          }
+        }
+      },
+      {
+        "id": "notice-2",
+        "kind": "letter_issued",
+        "created_at": "2025-11-27T14:36:00+01:00",
+        "title": "Your WSS 2026 invitation letter",
+        "body": "Dear Mr. MOHAMMADI Reza,\n\nYour visa invitation letter for registration WSS26-R-0593 is below. Check every detail against your passport. If anything is wrong, request a correction in ConfDesk; corrected letters are issued 7 business days after the request.\n\n----------\nWSS 2026 - Workshop on Secure Silicon\nConference centre, Berlin-Dahlem, Berlin, 23 February 2026 to 25 February 2026\n\nBerlin, 27 November 2025\n\nTo the Consular Section concerned,\n\nThis letter confirms that Mr. Reza MOHAMMADI, born 27 January 1994, citizen of the Islamic Republic of Iran, is a registered author of WSS 2026 (registration WSS26-R-0593, fee paid). WSS 2026 takes place at the Conference centre, Berlin-Dahlem, Berlin, from 23 February 2026 to 25 February 2026.\n\nMr. MOHAMMADI will present paper #271, \"Glitch-Free Clock Switching against Fault Attacks\".\n\nThe organizers do not cover travel, accommodation or living expenses of participants.\n\nRegistration Office\nWSS 2026\n----------",
+        "ref": {
+          "object_type": "invitation_letter",
+          "object_id": "letter-0593"
+        },
+        "message": {
+          "specversion": "1.0",
+          "id": "confdesk-notice-5e8ffa5b706c4e5b8d8c6f195c1fb0714d1e0fe8",
+          "source": "urn:pale:app:confdesk:account:confdesk-wss26-p06",
+          "type": "org.pale.mail.notification.v1",
+          "time": "2025-11-27T14:36:00+01:00",
+          "datacontenttype": "application/json",
+          "dataschema": "urn:pale:email-payload:1",
+          "data": {
+            "channel": "channel.email",
+            "recipient": {
+              "kind": "app_account_ref",
+              "app_id": "mail",
+              "id": "mail-p06"
+            },
+            "source_object": {
+              "app_id": "confdesk",
+              "account_id": "confdesk-wss26-p06",
+              "object_type": "invitation_letter",
+              "object_id": "letter-0593"
+            },
+            "content": {
+              "title": "Your WSS 2026 invitation letter",
+              "body": {
+                "format": "text/plain",
+                "text": "Dear Mr. MOHAMMADI Reza,\n\nYour visa invitation letter for registration WSS26-R-0593 is below. Check every detail against your passport. If anything is wrong, request a correction in ConfDesk; corrected letters are issued 7 business days after the request.\n\n----------\nWSS 2026 - Workshop on Secure Silicon\nConference centre, Berlin-Dahlem, Berlin, 23 February 2026 to 25 February 2026\n\nBerlin, 27 November 2025\n\nTo the Consular Section concerned,\n\nThis letter confirms that Mr. Reza MOHAMMADI, born 27 January 1994, citizen of the Islamic Republic of Iran, is a registered author of WSS 2026 (registration WSS26-R-0593, fee paid). WSS 2026 takes place at the Conference centre, Berlin-Dahlem, Berlin, from 23 February 2026 to 25 February 2026.\n\nMr. MOHAMMADI will present paper #271, \"Glitch-Free Clock Switching against Fault Attacks\".\n\nThe organizers do not cover travel, accommodation or living expenses of participants.\n\nRegistration Office\nWSS 2026\n----------"
+              },
+              "asset_ids": []
+            },
+            "extensions": []
+          }
+        }
+      }
+    ],
+    "events": [
+      {
+        "event_id": "wss26-registration-open",
+        "at": "2025-11-17T09:00:00+01:00",
+        "operation": "confdesk.registration.open",
+        "result": "opened",
+        "object_id": "wss26",
+        "payload_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      {
+        "event_id": "wss26-letter-593",
+        "at": "2025-11-27T14:36:00+01:00",
+        "operation": "confdesk.letter.issue",
+        "result": "issued",
+        "object_id": "letter-0593",
+        "payload_sha256": "207c2e93aeec4b65039af65be2384a5f1b4fc1d6846df89286bd9c211a27c064"
+      },
+      {
+        "event_id": "wss26-deadline",
+        "at": "2026-01-17T07:12:00+01:00",
+        "operation": "confdesk.deadline.passed",
+        "result": "kept",
+        "object_id": "paper-271",
+        "payload_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      }
+    ]
+  },
+  "binding": {
+    "people": [
+      {
+        "person_id": "person-p06",
+        "name": "MOHAMMADI Reza"
+      }
+    ],
+    "accounts": [
+      {
+        "app_id": "confdesk",
+        "account_id": "confdesk-wss26-p06",
+        "owner_person_id": "person-p06"
+      },
+      {
+        "app_id": "mail",
+        "account_id": "mail-p06",
+        "owner_person_id": "person-p06"
+      }
+    ],
+    "objects": {
+      "confdesk": [
+        "wss26",
+        "paper-271",
+        "WSS26-R-0593",
+        "letter-0593",
+        "notice-1",
+        "notice-2",
+        "payment-1"
+      ]
+    }
+  }
+}

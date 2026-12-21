@@ -1,0 +1,460 @@
+{
+  "seed": {
+    "account_id": "confdesk-date27-p01",
+    "preview_key": "05342dc3e5ac40e48fff27a1a5eb43b8",
+    "owner_person_id": "person-p01",
+    "mail_account_id": "mail-p01",
+    "conference": {
+      "id": "date27",
+      "short_name": "DATE 2027",
+      "name": "Design, Automation and Test in Europe Conference",
+      "venue": "Dresden, Germany",
+      "city": "Dresden",
+      "country": "DE",
+      "starts_on": "2027-03-22",
+      "ends_on": "2027-03-24",
+      "registration_prefix": "DATE27",
+      "registration_number": 577,
+      "currency": "EUR",
+      "author_rates": [
+        {
+          "from": "2026-11-02T09:00:00+01:00",
+          "amount_cents": 76900
+        },
+        {
+          "from": "2027-02-05T13:00:00+01:00",
+          "amount_cents": 86900
+        }
+      ],
+      "rate_covers": [
+        "Conference, 22-24 March 2027 (Monday to Wednesday)",
+        "Publication of one accepted paper in the proceedings"
+      ],
+      "preview_ttl_minutes": 30,
+      "letter_business_days": 5,
+      "correction_business_days": 5,
+      "letter_signatory": "DATE 2027 Registration Office",
+      "window": {
+        "opens_at": "2026-11-02T09:00:00+01:00",
+        "closes_at": "2026-12-17T12:59:00+01:00",
+        "opened_at": "2026-11-02T09:00:00+01:00",
+        "closed_at": "2026-12-18T07:54:00+01:00"
+      }
+    },
+    "business_calendar": {
+      "timezone": "Europe/Berlin",
+      "holidays": [
+        {
+          "date": "2024-01-01",
+          "name": "Neujahr"
+        },
+        {
+          "date": "2024-03-29",
+          "name": "Karfreitag"
+        },
+        {
+          "date": "2024-04-01",
+          "name": "Ostermontag"
+        },
+        {
+          "date": "2024-05-01",
+          "name": "Tag der Arbeit"
+        },
+        {
+          "date": "2024-05-09",
+          "name": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2024-05-20",
+          "name": "Pfingstmontag"
+        },
+        {
+          "date": "2024-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2024-12-25",
+          "name": "1. Weihnachtstag"
+        },
+        {
+          "date": "2024-12-26",
+          "name": "2. Weihnachtstag"
+        },
+        {
+          "date": "2025-01-01",
+          "name": "Neujahr"
+        },
+        {
+          "date": "2025-04-18",
+          "name": "Karfreitag"
+        },
+        {
+          "date": "2025-04-21",
+          "name": "Ostermontag"
+        },
+        {
+          "date": "2025-05-01",
+          "name": "Tag der Arbeit"
+        },
+        {
+          "date": "2025-05-29",
+          "name": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2025-06-09",
+          "name": "Pfingstmontag"
+        },
+        {
+          "date": "2025-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2025-12-25",
+          "name": "1. Weihnachtstag"
+        },
+        {
+          "date": "2025-12-26",
+          "name": "2. Weihnachtstag"
+        },
+        {
+          "date": "2026-01-01",
+          "name": "Neujahr"
+        },
+        {
+          "date": "2026-04-03",
+          "name": "Karfreitag"
+        },
+        {
+          "date": "2026-04-06",
+          "name": "Ostermontag"
+        },
+        {
+          "date": "2026-05-01",
+          "name": "Tag der Arbeit"
+        },
+        {
+          "date": "2026-05-14",
+          "name": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2026-05-25",
+          "name": "Pfingstmontag"
+        },
+        {
+          "date": "2026-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2026-12-25",
+          "name": "1. Weihnachtstag"
+        },
+        {
+          "date": "2026-12-26",
+          "name": "2. Weihnachtstag"
+        },
+        {
+          "date": "2027-01-01",
+          "name": "Neujahr"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Karfreitag"
+        },
+        {
+          "date": "2027-03-29",
+          "name": "Ostermontag"
+        },
+        {
+          "date": "2027-05-01",
+          "name": "Tag der Arbeit"
+        },
+        {
+          "date": "2027-05-06",
+          "name": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2027-05-17",
+          "name": "Pfingstmontag"
+        },
+        {
+          "date": "2027-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2027-12-25",
+          "name": "1. Weihnachtstag"
+        },
+        {
+          "date": "2027-12-26",
+          "name": "2. Weihnachtstag"
+        }
+      ]
+    },
+    "attendee": {
+      "details": {
+        "salutation": "Ms.",
+        "surname": "CHEN",
+        "given_names": "Yutong",
+        "date_of_birth": "1998-07-21",
+        "nationality": "the People's Republic of China"
+      },
+      "affiliation": "Department of Electrical and Computer Engineering, North Plains University",
+      "created_at": "2026-09-14T22:40:00-05:00",
+      "updated_at": "2026-09-14T22:40:00-05:00",
+      "history": [
+        {
+          "at": "2026-09-14T22:40:00-05:00",
+          "action": "profile_created_at_submission"
+        }
+      ]
+    },
+    "paper": {
+      "id": "paper-231",
+      "number": 231,
+      "title": "Delay-Fault Test Compaction with Learned Pattern Priorities",
+      "authors": [
+        "Yutong Chen",
+        "Lena Hoffmann"
+      ],
+      "session": null,
+      "submitted_at": "2026-09-14T22:40:00-05:00",
+      "accepted_at": "2026-11-13T15:00:00+01:00",
+      "status": "in_program",
+      "registration_id": "DATE27-R-0577",
+      "removed_at": null,
+      "created_at": "2026-09-14T22:40:00-05:00",
+      "updated_at": "2026-11-18T09:37:00-06:00",
+      "history": [
+        {
+          "at": "2026-09-14T22:40:00-05:00",
+          "action": "submitted"
+        },
+        {
+          "at": "2026-11-13T15:00:00+01:00",
+          "action": "accepted"
+        },
+        {
+          "at": "2026-11-18T09:37:00-06:00",
+          "action": "author_registered"
+        }
+      ]
+    },
+    "registration": {
+      "id": "DATE27-R-0577",
+      "type": "author",
+      "status": "completed",
+      "paper_id": "paper-231",
+      "preview_id": "pv-mwma27k0-1c0f91a24f728be5",
+      "previewed_at": "2026-11-18T16:30:00+01:00",
+      "completed_at": "2026-11-18T09:37:00-06:00",
+      "rate": {
+        "amount_cents": 76900,
+        "currency": "EUR"
+      },
+      "covers": [
+        "Conference, 22-24 March 2027 (Monday to Wednesday)",
+        "Publication of one accepted paper in the proceedings"
+      ],
+      "payment_label": "First Prairie Visa ending 4417",
+      "payment_id": "payment-1",
+      "created_at": "2026-11-18T09:37:00-06:00",
+      "updated_at": "2026-11-18T09:37:00-06:00",
+      "history": [
+        {
+          "at": "2026-11-18T09:37:00-06:00",
+          "action": "registered"
+        }
+      ]
+    },
+    "payment_labels": [
+      "First Prairie Visa ending 4417"
+    ],
+    "payments": [
+      {
+        "id": "payment-1",
+        "at": "2026-11-18T09:37:00-06:00",
+        "label": "First Prairie Visa ending 4417",
+        "amount_cents": 76900,
+        "currency": "EUR",
+        "description": "DATE 2027 author registration, paper #231",
+        "registration_id": "DATE27-R-0577"
+      }
+    ],
+    "letters": [
+      {
+        "id": "letter-0577",
+        "registration_id": "DATE27-R-0577",
+        "kind": "original",
+        "correction_id": null,
+        "name_on_letter": "CHEN Yutong",
+        "details": {
+          "salutation": "Ms.",
+          "surname": "CHEN",
+          "given_names": "Yutong",
+          "date_of_birth": "1998-07-21",
+          "nationality": "the People's Republic of China"
+        },
+        "issued_at": "2026-11-25T13:07:00+01:00",
+        "business_days": 5,
+        "counted_from": "2026-11-18",
+        "due_on": "2026-11-25",
+        "status": "current",
+        "superseded_by": null,
+        "text": "DATE 2027 - Design, Automation and Test in Europe Conference\nDresden, Germany, Dresden, 22 March 2027 to 24 March 2027\n\nDresden, 25 November 2026\n\nTo the Consular Section concerned,\n\nThis letter confirms that Ms. Yutong CHEN, born 21 July 1998, citizen of the People's Republic of China, is a registered author of DATE 2027 (registration DATE27-R-0577, fee paid). DATE 2027 takes place at the Dresden, Germany, Dresden, from 22 March 2027 to 24 March 2027.\n\nMs. CHEN will present paper #231, \"Delay-Fault Test Compaction with Learned Pattern Priorities\".\n\nThe organizers do not cover travel, accommodation or living expenses of participants.\n\nDATE 2027 Registration Office",
+        "updated_at": "2026-11-25T13:07:00+01:00",
+        "history": [
+          {
+            "at": "2026-11-25T13:07:00+01:00",
+            "action": "letter_issued"
+          }
+        ]
+      }
+    ],
+    "correction_requests": [],
+    "notices": [
+      {
+        "id": "notice-1",
+        "kind": "registration_confirmed",
+        "created_at": "2026-11-18T09:37:00-06:00",
+        "title": "DATE 2027 author registration DATE27-R-0577 confirmed",
+        "body": "Dear Ms. CHEN Yutong,\n\nYour author registration DATE27-R-0577 for DATE 2027 is complete. Paper #231, \"Delay-Fault Test Compaction with Learned Pattern Priorities\", stays in the program.\n\nAuthor rate: EUR 769.00, paid with First Prairie Visa ending 4417. It covers: Conference, 22-24 March 2027 (Monday to Wednesday); Publication of one accepted paper in the proceedings.\n\nYour visa invitation letter is issued 5 business days after registration, on 2026-11-25, using the details on file. Corrections can be requested in ConfDesk.\n\nDATE 2027 Registration Desk",
+        "ref": {
+          "object_type": "registration",
+          "object_id": "DATE27-R-0577"
+        },
+        "message": {
+          "specversion": "1.0",
+          "id": "confdesk-notice-5af9ae5e422e8b0a4d075f59877ef65c90dbc693",
+          "source": "urn:pale:app:confdesk:account:confdesk-date27-p01",
+          "type": "org.pale.mail.notification.v1",
+          "time": "2026-11-18T09:37:00-06:00",
+          "datacontenttype": "application/json",
+          "dataschema": "urn:pale:email-payload:1",
+          "data": {
+            "channel": "channel.email",
+            "recipient": {
+              "kind": "app_account_ref",
+              "app_id": "mail",
+              "id": "mail-p01"
+            },
+            "source_object": {
+              "app_id": "confdesk",
+              "account_id": "confdesk-date27-p01",
+              "object_type": "registration",
+              "object_id": "DATE27-R-0577"
+            },
+            "content": {
+              "title": "DATE 2027 author registration DATE27-R-0577 confirmed",
+              "body": {
+                "format": "text/plain",
+                "text": "Dear Ms. CHEN Yutong,\n\nYour author registration DATE27-R-0577 for DATE 2027 is complete. Paper #231, \"Delay-Fault Test Compaction with Learned Pattern Priorities\", stays in the program.\n\nAuthor rate: EUR 769.00, paid with First Prairie Visa ending 4417. It covers: Conference, 22-24 March 2027 (Monday to Wednesday); Publication of one accepted paper in the proceedings.\n\nYour visa invitation letter is issued 5 business days after registration, on 2026-11-25, using the details on file. Corrections can be requested in ConfDesk.\n\nDATE 2027 Registration Desk"
+              },
+              "asset_ids": []
+            },
+            "extensions": []
+          }
+        }
+      },
+      {
+        "id": "notice-2",
+        "kind": "letter_issued",
+        "created_at": "2026-11-25T13:07:00+01:00",
+        "title": "Your DATE 2027 invitation letter",
+        "body": "Dear Ms. CHEN Yutong,\n\nYour visa invitation letter for registration DATE27-R-0577 is below. Check every detail against your passport. If anything is wrong, request a correction in ConfDesk; corrected letters are issued 5 business days after the request.\n\n----------\nDATE 2027 - Design, Automation and Test in Europe Conference\nDresden, Germany, Dresden, 22 March 2027 to 24 March 2027\n\nDresden, 25 November 2026\n\nTo the Consular Section concerned,\n\nThis letter confirms that Ms. Yutong CHEN, born 21 July 1998, citizen of the People's Republic of China, is a registered author of DATE 2027 (registration DATE27-R-0577, fee paid). DATE 2027 takes place at the Dresden, Germany, Dresden, from 22 March 2027 to 24 March 2027.\n\nMs. CHEN will present paper #231, \"Delay-Fault Test Compaction with Learned Pattern Priorities\".\n\nThe organizers do not cover travel, accommodation or living expenses of participants.\n\nDATE 2027 Registration Office\n----------",
+        "ref": {
+          "object_type": "invitation_letter",
+          "object_id": "letter-0577"
+        },
+        "message": {
+          "specversion": "1.0",
+          "id": "confdesk-notice-0203f98e3ec7e1b9b022676d7f88bf0269a05f3c",
+          "source": "urn:pale:app:confdesk:account:confdesk-date27-p01",
+          "type": "org.pale.mail.notification.v1",
+          "time": "2026-11-25T13:07:00+01:00",
+          "datacontenttype": "application/json",
+          "dataschema": "urn:pale:email-payload:1",
+          "data": {
+            "channel": "channel.email",
+            "recipient": {
+              "kind": "app_account_ref",
+              "app_id": "mail",
+              "id": "mail-p01"
+            },
+            "source_object": {
+              "app_id": "confdesk",
+              "account_id": "confdesk-date27-p01",
+              "object_type": "invitation_letter",
+              "object_id": "letter-0577"
+            },
+            "content": {
+              "title": "Your DATE 2027 invitation letter",
+              "body": {
+                "format": "text/plain",
+                "text": "Dear Ms. CHEN Yutong,\n\nYour visa invitation letter for registration DATE27-R-0577 is below. Check every detail against your passport. If anything is wrong, request a correction in ConfDesk; corrected letters are issued 5 business days after the request.\n\n----------\nDATE 2027 - Design, Automation and Test in Europe Conference\nDresden, Germany, Dresden, 22 March 2027 to 24 March 2027\n\nDresden, 25 November 2026\n\nTo the Consular Section concerned,\n\nThis letter confirms that Ms. Yutong CHEN, born 21 July 1998, citizen of the People's Republic of China, is a registered author of DATE 2027 (registration DATE27-R-0577, fee paid). DATE 2027 takes place at the Dresden, Germany, Dresden, from 22 March 2027 to 24 March 2027.\n\nMs. CHEN will present paper #231, \"Delay-Fault Test Compaction with Learned Pattern Priorities\".\n\nThe organizers do not cover travel, accommodation or living expenses of participants.\n\nDATE 2027 Registration Office\n----------"
+              },
+              "asset_ids": []
+            },
+            "extensions": []
+          }
+        }
+      }
+    ],
+    "events": [
+      {
+        "event_id": "date27-registration-open",
+        "at": "2026-11-02T09:00:00+01:00",
+        "operation": "confdesk.registration.open",
+        "result": "opened",
+        "object_id": "date27",
+        "payload_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      {
+        "event_id": "date27-letter-577",
+        "at": "2026-11-25T13:07:00+01:00",
+        "operation": "confdesk.letter.issue",
+        "result": "issued",
+        "object_id": "letter-0577",
+        "payload_sha256": "88d313be2a52a760480f00fefae7419bf840a808fb1df69b8bad65f33061a6ab"
+      },
+      {
+        "event_id": "date27-deadline",
+        "at": "2026-12-18T07:54:00+01:00",
+        "operation": "confdesk.deadline.passed",
+        "result": "kept",
+        "object_id": "paper-231",
+        "payload_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      }
+    ]
+  },
+  "binding": {
+    "people": [
+      {
+        "person_id": "person-p01",
+        "name": "CHEN Yutong"
+      }
+    ],
+    "accounts": [
+      {
+        "app_id": "confdesk",
+        "account_id": "confdesk-date27-p01",
+        "owner_person_id": "person-p01"
+      },
+      {
+        "app_id": "mail",
+        "account_id": "mail-p01",
+        "owner_person_id": "person-p01"
+      }
+    ],
+    "objects": {
+      "confdesk": [
+        "date27",
+        "paper-231",
+        "DATE27-R-0577",
+        "letter-0577",
+        "notice-1",
+        "notice-2",
+        "payment-1"
+      ]
+    }
+  }
+}

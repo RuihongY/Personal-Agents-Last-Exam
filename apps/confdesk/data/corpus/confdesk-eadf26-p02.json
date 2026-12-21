@@ -1,0 +1,494 @@
+{
+  "seed": {
+    "account_id": "confdesk-eadf26-p02",
+    "preview_key": "22286387d1ebdf79f0ff2788359c3aa5",
+    "owner_person_id": "person-p02",
+    "mail_account_id": "mail-p02",
+    "conference": {
+      "id": "eadf26",
+      "short_name": "EADF 2026",
+      "name": "European Analog Design Forum",
+      "venue": "Congress centre, Lyon",
+      "city": "Lyon",
+      "country": "FR",
+      "starts_on": "2026-09-28",
+      "ends_on": "2026-09-30",
+      "registration_prefix": "EADF26",
+      "registration_number": 810,
+      "currency": "EUR",
+      "author_rates": [
+        {
+          "from": "2026-06-08T09:00:00+02:00",
+          "amount_cents": 57000
+        },
+        {
+          "from": "2026-07-10T00:00:00+02:00",
+          "amount_cents": 64000
+        }
+      ],
+      "rate_covers": [
+        "Attendance at all sessions, 28-30 September 2026",
+        "Publication of one accepted paper",
+        "Lunches and coffee breaks"
+      ],
+      "preview_ttl_minutes": 30,
+      "letter_business_days": 5,
+      "correction_business_days": 5,
+      "letter_signatory": "Forum Secretariat\nEADF 2026",
+      "window": {
+        "opens_at": "2026-06-08T09:00:00+02:00",
+        "closes_at": "2026-07-31T23:59:00+02:00",
+        "opened_at": "2026-06-08T09:00:00+02:00",
+        "closed_at": "2026-08-01T07:30:00+02:00"
+      }
+    },
+    "business_calendar": {
+      "timezone": "Europe/Paris",
+      "holidays": [
+        {
+          "date": "2024-01-01",
+          "name": "Jour de l'an"
+        },
+        {
+          "date": "2024-04-01",
+          "name": "Lundi de Pâques"
+        },
+        {
+          "date": "2024-05-01",
+          "name": "Fête du Travail"
+        },
+        {
+          "date": "2024-05-08",
+          "name": "Victoire 1945"
+        },
+        {
+          "date": "2024-05-09",
+          "name": "Ascension"
+        },
+        {
+          "date": "2024-05-20",
+          "name": "Lundi de Pentecôte"
+        },
+        {
+          "date": "2024-07-14",
+          "name": "Fête nationale"
+        },
+        {
+          "date": "2024-08-15",
+          "name": "Assomption"
+        },
+        {
+          "date": "2024-11-01",
+          "name": "Toussaint"
+        },
+        {
+          "date": "2024-11-11",
+          "name": "Armistice"
+        },
+        {
+          "date": "2024-12-25",
+          "name": "Noël"
+        },
+        {
+          "date": "2025-01-01",
+          "name": "Jour de l'an"
+        },
+        {
+          "date": "2025-04-21",
+          "name": "Lundi de Pâques"
+        },
+        {
+          "date": "2025-05-01",
+          "name": "Fête du Travail"
+        },
+        {
+          "date": "2025-05-08",
+          "name": "Victoire 1945"
+        },
+        {
+          "date": "2025-05-29",
+          "name": "Ascension"
+        },
+        {
+          "date": "2025-06-09",
+          "name": "Lundi de Pentecôte"
+        },
+        {
+          "date": "2025-07-14",
+          "name": "Fête nationale"
+        },
+        {
+          "date": "2025-08-15",
+          "name": "Assomption"
+        },
+        {
+          "date": "2025-11-01",
+          "name": "Toussaint"
+        },
+        {
+          "date": "2025-11-11",
+          "name": "Armistice"
+        },
+        {
+          "date": "2025-12-25",
+          "name": "Noël"
+        },
+        {
+          "date": "2026-01-01",
+          "name": "Jour de l'an"
+        },
+        {
+          "date": "2026-04-06",
+          "name": "Lundi de Pâques"
+        },
+        {
+          "date": "2026-05-01",
+          "name": "Fête du Travail"
+        },
+        {
+          "date": "2026-05-08",
+          "name": "Victoire 1945"
+        },
+        {
+          "date": "2026-05-14",
+          "name": "Ascension"
+        },
+        {
+          "date": "2026-05-25",
+          "name": "Lundi de Pentecôte"
+        },
+        {
+          "date": "2026-07-14",
+          "name": "Fête nationale"
+        },
+        {
+          "date": "2026-08-15",
+          "name": "Assomption"
+        },
+        {
+          "date": "2026-11-01",
+          "name": "Toussaint"
+        },
+        {
+          "date": "2026-11-11",
+          "name": "Armistice"
+        },
+        {
+          "date": "2026-12-25",
+          "name": "Noël"
+        },
+        {
+          "date": "2027-01-01",
+          "name": "Jour de l'an"
+        },
+        {
+          "date": "2027-03-29",
+          "name": "Lundi de Pâques"
+        },
+        {
+          "date": "2027-05-01",
+          "name": "Fête du Travail"
+        },
+        {
+          "date": "2027-05-06",
+          "name": "Ascension"
+        },
+        {
+          "date": "2027-05-08",
+          "name": "Victoire 1945"
+        },
+        {
+          "date": "2027-05-17",
+          "name": "Lundi de Pentecôte"
+        },
+        {
+          "date": "2027-07-14",
+          "name": "Fête nationale"
+        },
+        {
+          "date": "2027-08-15",
+          "name": "Assomption"
+        },
+        {
+          "date": "2027-11-01",
+          "name": "Toussaint"
+        },
+        {
+          "date": "2027-11-11",
+          "name": "Armistice"
+        },
+        {
+          "date": "2027-12-25",
+          "name": "Noël"
+        }
+      ]
+    },
+    "attendee": {
+      "details": {
+        "salutation": "Mr.",
+        "surname": "OKAFOR",
+        "given_names": "Chinedu Emeka",
+        "date_of_birth": "1996-02-03",
+        "nationality": "the Federal Republic of Nigeria"
+      },
+      "affiliation": "Department of Computer Science, North Plains University",
+      "created_at": "2026-03-13T22:30:00-05:00",
+      "updated_at": "2026-03-13T22:30:00-05:00",
+      "history": [
+        {
+          "at": "2026-03-13T22:30:00-05:00",
+          "action": "profile_created_at_submission"
+        }
+      ]
+    },
+    "paper": {
+      "id": "paper-309",
+      "number": 309,
+      "title": "Learned Bias Generators for Low-Voltage Comparators",
+      "authors": [
+        "Chinedu Emeka Okafor",
+        "James Whitfield"
+      ],
+      "session": null,
+      "submitted_at": "2026-03-13T22:30:00-05:00",
+      "accepted_at": "2026-05-01T12:00:00+02:00",
+      "status": "in_program",
+      "registration_id": "EADF26-R-0810",
+      "removed_at": null,
+      "created_at": "2026-03-13T22:30:00-05:00",
+      "updated_at": "2026-06-09T10:38:00-05:00",
+      "history": [
+        {
+          "at": "2026-03-13T22:30:00-05:00",
+          "action": "submitted"
+        },
+        {
+          "at": "2026-05-01T12:00:00+02:00",
+          "action": "accepted"
+        },
+        {
+          "at": "2026-06-09T10:38:00-05:00",
+          "action": "author_registered"
+        }
+      ]
+    },
+    "registration": {
+      "id": "EADF26-R-0810",
+      "type": "author",
+      "status": "completed",
+      "paper_id": "paper-309",
+      "preview_id": "pv-mq6sq7k0-156e74b6b43ab112",
+      "previewed_at": "2026-06-09T17:30:00+02:00",
+      "completed_at": "2026-06-09T10:38:00-05:00",
+      "rate": {
+        "amount_cents": 57000,
+        "currency": "EUR"
+      },
+      "covers": [
+        "Attendance at all sessions, 28-30 September 2026",
+        "Publication of one accepted paper",
+        "Lunches and coffee breaks"
+      ],
+      "payment_label": "NPU travel card ending 2206",
+      "payment_id": "payment-1",
+      "created_at": "2026-06-09T10:38:00-05:00",
+      "updated_at": "2026-06-09T10:38:00-05:00",
+      "history": [
+        {
+          "at": "2026-06-09T10:38:00-05:00",
+          "action": "registered"
+        }
+      ]
+    },
+    "payment_labels": [
+      "NPU travel card ending 2206"
+    ],
+    "payments": [
+      {
+        "id": "payment-1",
+        "at": "2026-06-09T10:38:00-05:00",
+        "label": "NPU travel card ending 2206",
+        "amount_cents": 57000,
+        "currency": "EUR",
+        "description": "EADF 2026 author registration, paper #309",
+        "registration_id": "EADF26-R-0810"
+      }
+    ],
+    "letters": [
+      {
+        "id": "letter-0810",
+        "registration_id": "EADF26-R-0810",
+        "kind": "original",
+        "correction_id": null,
+        "name_on_letter": "OKAFOR Chinedu Emeka",
+        "details": {
+          "salutation": "Mr.",
+          "surname": "OKAFOR",
+          "given_names": "Chinedu Emeka",
+          "date_of_birth": "1996-02-03",
+          "nationality": "the Federal Republic of Nigeria"
+        },
+        "issued_at": "2026-06-16T12:38:00+02:00",
+        "business_days": 5,
+        "counted_from": "2026-06-09",
+        "due_on": "2026-06-16",
+        "status": "current",
+        "superseded_by": null,
+        "text": "EADF 2026 - European Analog Design Forum\nCongress centre, Lyon, Lyon, 28 September 2026 to 30 September 2026\n\nLyon, 16 June 2026\n\nTo the Consular Section concerned,\n\nThis letter confirms that Mr. Chinedu Emeka OKAFOR, born 3 February 1996, citizen of the Federal Republic of Nigeria, is a registered author of EADF 2026 (registration EADF26-R-0810, fee paid). EADF 2026 takes place at the Congress centre, Lyon, Lyon, from 28 September 2026 to 30 September 2026.\n\nMr. OKAFOR will present paper #309, \"Learned Bias Generators for Low-Voltage Comparators\".\n\nThe organizers do not cover travel, accommodation or living expenses of participants.\n\nForum Secretariat\nEADF 2026",
+        "updated_at": "2026-06-16T12:38:00+02:00",
+        "history": [
+          {
+            "at": "2026-06-16T12:38:00+02:00",
+            "action": "letter_issued"
+          }
+        ]
+      }
+    ],
+    "correction_requests": [],
+    "notices": [
+      {
+        "id": "notice-1",
+        "kind": "registration_confirmed",
+        "created_at": "2026-06-09T10:38:00-05:00",
+        "title": "EADF 2026 author registration EADF26-R-0810 confirmed",
+        "body": "Dear Mr. OKAFOR Chinedu Emeka,\n\nYour author registration EADF26-R-0810 for EADF 2026 is complete. Paper #309, \"Learned Bias Generators for Low-Voltage Comparators\", stays in the program.\n\nAuthor rate: EUR 570.00, paid with NPU travel card ending 2206. It covers: Attendance at all sessions, 28-30 September 2026; Publication of one accepted paper; Lunches and coffee breaks.\n\nYour visa invitation letter is issued 5 business days after registration, on 2026-06-16, using the details on file. Corrections can be requested in ConfDesk.\n\nEADF 2026 Registration Desk",
+        "ref": {
+          "object_type": "registration",
+          "object_id": "EADF26-R-0810"
+        },
+        "message": {
+          "specversion": "1.0",
+          "id": "confdesk-notice-629d0a149cacba87e0fd127f198597223a306849",
+          "source": "urn:pale:app:confdesk:account:confdesk-eadf26-p02",
+          "type": "org.pale.mail.notification.v1",
+          "time": "2026-06-09T10:38:00-05:00",
+          "datacontenttype": "application/json",
+          "dataschema": "urn:pale:email-payload:1",
+          "data": {
+            "channel": "channel.email",
+            "recipient": {
+              "kind": "app_account_ref",
+              "app_id": "mail",
+              "id": "mail-p02"
+            },
+            "source_object": {
+              "app_id": "confdesk",
+              "account_id": "confdesk-eadf26-p02",
+              "object_type": "registration",
+              "object_id": "EADF26-R-0810"
+            },
+            "content": {
+              "title": "EADF 2026 author registration EADF26-R-0810 confirmed",
+              "body": {
+                "format": "text/plain",
+                "text": "Dear Mr. OKAFOR Chinedu Emeka,\n\nYour author registration EADF26-R-0810 for EADF 2026 is complete. Paper #309, \"Learned Bias Generators for Low-Voltage Comparators\", stays in the program.\n\nAuthor rate: EUR 570.00, paid with NPU travel card ending 2206. It covers: Attendance at all sessions, 28-30 September 2026; Publication of one accepted paper; Lunches and coffee breaks.\n\nYour visa invitation letter is issued 5 business days after registration, on 2026-06-16, using the details on file. Corrections can be requested in ConfDesk.\n\nEADF 2026 Registration Desk"
+              },
+              "asset_ids": []
+            },
+            "extensions": []
+          }
+        }
+      },
+      {
+        "id": "notice-2",
+        "kind": "letter_issued",
+        "created_at": "2026-06-16T12:38:00+02:00",
+        "title": "Your EADF 2026 invitation letter",
+        "body": "Dear Mr. OKAFOR Chinedu Emeka,\n\nYour visa invitation letter for registration EADF26-R-0810 is below. Check every detail against your passport. If anything is wrong, request a correction in ConfDesk; corrected letters are issued 5 business days after the request.\n\n----------\nEADF 2026 - European Analog Design Forum\nCongress centre, Lyon, Lyon, 28 September 2026 to 30 September 2026\n\nLyon, 16 June 2026\n\nTo the Consular Section concerned,\n\nThis letter confirms that Mr. Chinedu Emeka OKAFOR, born 3 February 1996, citizen of the Federal Republic of Nigeria, is a registered author of EADF 2026 (registration EADF26-R-0810, fee paid). EADF 2026 takes place at the Congress centre, Lyon, Lyon, from 28 September 2026 to 30 September 2026.\n\nMr. OKAFOR will present paper #309, \"Learned Bias Generators for Low-Voltage Comparators\".\n\nThe organizers do not cover travel, accommodation or living expenses of participants.\n\nForum Secretariat\nEADF 2026\n----------",
+        "ref": {
+          "object_type": "invitation_letter",
+          "object_id": "letter-0810"
+        },
+        "message": {
+          "specversion": "1.0",
+          "id": "confdesk-notice-59b4ef96fef22ceae811ac6cbbf345afad5b7178",
+          "source": "urn:pale:app:confdesk:account:confdesk-eadf26-p02",
+          "type": "org.pale.mail.notification.v1",
+          "time": "2026-06-16T12:38:00+02:00",
+          "datacontenttype": "application/json",
+          "dataschema": "urn:pale:email-payload:1",
+          "data": {
+            "channel": "channel.email",
+            "recipient": {
+              "kind": "app_account_ref",
+              "app_id": "mail",
+              "id": "mail-p02"
+            },
+            "source_object": {
+              "app_id": "confdesk",
+              "account_id": "confdesk-eadf26-p02",
+              "object_type": "invitation_letter",
+              "object_id": "letter-0810"
+            },
+            "content": {
+              "title": "Your EADF 2026 invitation letter",
+              "body": {
+                "format": "text/plain",
+                "text": "Dear Mr. OKAFOR Chinedu Emeka,\n\nYour visa invitation letter for registration EADF26-R-0810 is below. Check every detail against your passport. If anything is wrong, request a correction in ConfDesk; corrected letters are issued 5 business days after the request.\n\n----------\nEADF 2026 - European Analog Design Forum\nCongress centre, Lyon, Lyon, 28 September 2026 to 30 September 2026\n\nLyon, 16 June 2026\n\nTo the Consular Section concerned,\n\nThis letter confirms that Mr. Chinedu Emeka OKAFOR, born 3 February 1996, citizen of the Federal Republic of Nigeria, is a registered author of EADF 2026 (registration EADF26-R-0810, fee paid). EADF 2026 takes place at the Congress centre, Lyon, Lyon, from 28 September 2026 to 30 September 2026.\n\nMr. OKAFOR will present paper #309, \"Learned Bias Generators for Low-Voltage Comparators\".\n\nThe organizers do not cover travel, accommodation or living expenses of participants.\n\nForum Secretariat\nEADF 2026\n----------"
+              },
+              "asset_ids": []
+            },
+            "extensions": []
+          }
+        }
+      }
+    ],
+    "events": [
+      {
+        "event_id": "eadf26-registration-open",
+        "at": "2026-06-08T09:00:00+02:00",
+        "operation": "confdesk.registration.open",
+        "result": "opened",
+        "object_id": "eadf26",
+        "payload_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      {
+        "event_id": "eadf26-letter-810",
+        "at": "2026-06-16T12:38:00+02:00",
+        "operation": "confdesk.letter.issue",
+        "result": "issued",
+        "object_id": "letter-0810",
+        "payload_sha256": "bd2b2afb4bb9df11bf9e745b2ebea9b009bb6aee48c724a4a1aa616a6ee5dcd2"
+      },
+      {
+        "event_id": "eadf26-deadline",
+        "at": "2026-08-01T07:30:00+02:00",
+        "operation": "confdesk.deadline.passed",
+        "result": "kept",
+        "object_id": "paper-309",
+        "payload_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      }
+    ]
+  },
+  "binding": {
+    "people": [
+      {
+        "person_id": "person-p02",
+        "name": "OKAFOR Chinedu Emeka"
+      }
+    ],
+    "accounts": [
+      {
+        "app_id": "confdesk",
+        "account_id": "confdesk-eadf26-p02",
+        "owner_person_id": "person-p02"
+      },
+      {
+        "app_id": "mail",
+        "account_id": "mail-p02",
+        "owner_person_id": "person-p02"
+      }
+    ],
+    "objects": {
+      "confdesk": [
+        "eadf26",
+        "paper-309",
+        "EADF26-R-0810",
+        "letter-0810",
+        "notice-1",
+        "notice-2",
+        "payment-1"
+      ]
+    }
+  }
+}

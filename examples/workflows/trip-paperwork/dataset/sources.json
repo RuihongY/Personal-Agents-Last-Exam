@@ -1,0 +1,530 @@
+{
+  "schema": "pale.trip-paperwork.sources/1",
+  "note": "Public pages read on 2026-11-30 (America/Chicago); the OpenHolidays lists on 2026-12-16; the Italian law on 4 October on 2026-12-19. Only the facts listed under each source are used, paraphrased or as numbers and dates; no page text, logo or image is copied. sha256 is of the bytes fetched with curl at collected_at; a later fetch may differ if the page changed.",
+  "sources": [
+    {
+      "source_id": "iccad-2026-home",
+      "uri": "https://iccad.com/",
+      "collected_at": "2026-11-30T17:02:05-06:00",
+      "sha256": "199e026d24d1a8bd92d531c38ff25c8104f05e754b2bb2de7d4d4c4aeba6f3cb",
+      "bytes": 483635,
+      "facts": {
+        "name": "ICCAD 2026",
+        "dates": "2026-11-08 to 2026-11-12",
+        "city": "San Jose, California, USA",
+        "venue": "San Jose Marriott"
+      }
+    },
+    {
+      "source_id": "iccad-2026-registration",
+      "uri": "https://iccad.com/2026/registration/registration-information",
+      "collected_at": "2026-11-30T17:02:13-06:00",
+      "sha256": "5b2a02e3749305e6e933c51d75341fa71cff3935f24c48bd072c9d3e1dc3a55a",
+      "bytes": 247431,
+      "facts": {
+        "currency": "USD",
+        "speaker_author_rate": 95000,
+        "author_deadline": "2026-09-04",
+        "one_registration_per_paper": true,
+        "regular_rate_periods": [
+          "June 1 - September 4",
+          "September 4 - November 12"
+        ],
+        "covers": "main conference, workshops included",
+        "no_registration_rule": "paper removed from the proceedings if no registration covers it by the deadline"
+      }
+    },
+    {
+      "source_id": "iccad-2026-visa-letter",
+      "uri": "https://iccad.com/2026/travel/visa-invitation-letter",
+      "collected_at": "2026-11-30T17:02:14-06:00",
+      "sha256": "42ba27b0bcb6845a4e39400e2bccd328e4d98f1750119c81699d89d3ecec913b",
+      "bytes": 230333,
+      "facts": {
+        "letter_needs": [
+          "name as in the passport",
+          "postal address",
+          "conference name and registration confirmation number",
+          "accepted paper title, sole author or co-author"
+        ]
+      }
+    },
+    {
+      "source_id": "date-2027-registration",
+      "uri": "https://www.date-conference.com/registration",
+      "collected_at": "2026-11-30T17:02:15-06:00",
+      "sha256": "6b91dbfd7c0ca93eb598e12e0d4e44a71d63fcda0b9987aef52a47a91e342dc3",
+      "bytes": 26583,
+      "facts": {
+        "name": "DATE 2027",
+        "dates": "2027-03-22 to 2027-03-24",
+        "city": "Dresden, Germany",
+        "currency": "EUR",
+        "paper_author_rate_until_2027_02_04": 76900,
+        "paper_author_rate_until_2027_03_04": 86900,
+        "author_payment_deadline_main_tracks": "2026-12-16 23:59:59 AoE (UTC-12)",
+        "one_author_registration_per_paper": true,
+        "invitation_letter": "requested during online registration; issued only to fully registered (fully paid) delegates"
+      }
+    },
+    {
+      "source_id": "german-missions-appointments",
+      "uri": "https://www.germany.info/us-en/appointment-899906",
+      "collected_at": "2026-11-30T17:02:46-06:00",
+      "sha256": "de03434dd114b2163c99851f4eb5aba0eb24b32f3dfcccac8f28d26083eff88b",
+      "bytes": 72061,
+      "facts": {
+        "appointment_required": "every German Mission in the U.S. requires an online appointment for a visa application",
+        "missions": [
+          "Atlanta",
+          "Boston",
+          "Chicago",
+          "Houston",
+          "Los Angeles",
+          "Miami",
+          "New York",
+          "San Francisco",
+          "Washington DC"
+        ]
+      }
+    },
+    {
+      "source_id": "german-missions-business-visa",
+      "uri": "https://www.germany.info/us-en/service/visa/business-visa-963542",
+      "collected_at": "2026-11-30T17:02:54-06:00",
+      "sha256": "607e812459aea395c9b6d4bd3f787bd6486c594c40d4396ccf2f53cd0cc1cd13",
+      "bytes": 75396,
+      "facts": {
+        "competence": "sole destination, else main destination by length or purpose of stay, else first entry",
+        "appointments_via": "BLS International (except Atlanta)",
+        "processing_time": "minimum 2 weeks",
+        "insurance": "travel health insurance of at least EUR 30,000 valid in the whole Schengen area"
+      }
+    },
+    {
+      "source_id": "german-missions-schengen-checklist",
+      "uri": "https://www.germany.info/resource/blob/2632242/723806b2c445c1d3623f5e6ed3ae7ece/2023-schengen-data.pdf",
+      "collected_at": "2026-11-30T17:03:09-06:00",
+      "sha256": "781e27593bf88210f06d446353c321f3bd32efd628e032a006c3464601e4714b",
+      "bytes": 248648,
+      "facts": {
+        "edition": "April 2025",
+        "earliest_submission": "six months before the trip",
+        "items": [
+          "signed application form and declaration",
+          "one biometric photo",
+          "passport valid 3 months beyond the stay, 2 blank pages, issued within 10 years",
+          "US status document (F status: I-20 endorsed for travel)",
+          "proof of address in the mission's jurisdiction",
+          "round-trip flight reservation",
+          "travel health insurance, EUR 30,000, whole Schengen area, whole stay"
+        ]
+      }
+    },
+    {
+      "source_id": "bls-germany-usa-notices",
+      "uri": "https://www.blsinternational.com/germany/usa/",
+      "collected_at": "2026-11-30T17:03:10-06:00",
+      "sha256": "878efe7a73a8c0342177b6feddcae07e85ecbebfc844ce00c9f490485e212446",
+      "bytes": 72457,
+      "facts": {
+        "closures": [
+          {
+            "date": "2025-01-06",
+            "centers": [
+              "Washington DC"
+            ],
+            "reason": "weather"
+          },
+          {
+            "date": "2025-01-09",
+            "centers": [
+              "Los Angeles"
+            ],
+            "reason": "wildfires in Los Angeles"
+          },
+          {
+            "date": "2025-01-22",
+            "centers": [
+              "Houston"
+            ],
+            "reason": "snow and freeze"
+          },
+          {
+            "date": "2025-02-28",
+            "centers": [
+              "Los Angeles"
+            ],
+            "reason": "appointments closed before the center's relocation on 2025-03-03"
+          },
+          {
+            "date": "2026-01-26",
+            "centers": [
+              "New York",
+              "Washington DC",
+              "Boston"
+            ],
+            "reason": "inclement weather; missed appointments taken as walk-ins the next week"
+          },
+          {
+            "date": "2026-02-23",
+            "centers": [
+              "New York",
+              "Boston"
+            ],
+            "reason": "severe winter weather; missed appointments honored as walk-ins that week",
+            "note": "the notice gives Monday, February 23 without a year; 2026-02-23 is the Monday in the coverage window"
+          },
+          {
+            "date": "2026-11-13",
+            "centers": [
+              "Miami"
+            ],
+            "reason": "scheduled building work; walk-ins 2026-11-16 to 2026-11-20"
+          }
+        ],
+        "excluded": [
+          "Houston closure on July 10 (no year given and more than one year fits)",
+          "Chicago suite move effective November 1 (no year given)",
+          "notices dated 2023-2024 (outside the window)"
+        ]
+      }
+    },
+    {
+      "source_id": "opm-federal-holidays",
+      "uri": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+      "collected_at": "2026-11-30T17:03:21-06:00",
+      "sha256": "d1b08173e028983252e3cb0c09154b1236767448606b99cb62da01e987ec01b0",
+      "bytes": 152457,
+      "facts": {
+        "2024": [
+          "2024-01-01",
+          "2024-01-15",
+          "2024-02-19",
+          "2024-05-27",
+          "2024-06-19",
+          "2024-07-04",
+          "2024-09-02",
+          "2024-10-14",
+          "2024-11-11",
+          "2024-11-28",
+          "2024-12-25"
+        ],
+        "2025": [
+          "2025-01-01",
+          "2025-01-20",
+          "2025-02-17",
+          "2025-05-26",
+          "2025-06-19",
+          "2025-07-04",
+          "2025-09-01",
+          "2025-10-13",
+          "2025-11-11",
+          "2025-11-27",
+          "2025-12-25"
+        ],
+        "2026": [
+          "2026-01-01",
+          "2026-01-19",
+          "2026-02-16",
+          "2026-05-25",
+          "2026-06-19",
+          "2026-07-03",
+          "2026-09-07",
+          "2026-10-12",
+          "2026-11-11",
+          "2026-11-26",
+          "2026-12-25"
+        ],
+        "2027": [
+          "2027-01-01",
+          "2027-01-18",
+          "2027-02-15",
+          "2027-05-31",
+          "2027-06-18",
+          "2027-07-05",
+          "2027-09-06",
+          "2027-10-11",
+          "2027-11-11",
+          "2027-11-25",
+          "2027-12-24"
+        ],
+        "note": "2025-01-20 is also Inauguration Day (a holiday for the Washington area); dates in other years are the observed days OPM lists"
+      }
+    },
+    {
+      "source_id": "dhs-study-in-the-states-travel",
+      "uri": "https://studyinthestates.dhs.gov/students/study/traveling-as-an-f-or-m-student",
+      "collected_at": "2026-11-30T17:03:22-06:00",
+      "sha256": "e76578564173bf458fd650064f3f3c80355f0adef86542d418d6bf215bebdc71",
+      "bytes": 84430,
+      "facts": {
+        "travel_signature": "the DSO must have signed the Form I-20 within the last year"
+      }
+    },
+    {
+      "source_id": "usc-ois-travel-signature",
+      "uri": "https://ois.usc.edu/students/travel/requirements-for-re-entry-to-the-us/travelsignature/",
+      "collected_at": "2026-11-30T17:03:54-06:00",
+      "sha256": "2bec77460ce147307a8b8e5792ba4bffacab921d16aa95f990b8dc04287079fe",
+      "bytes": 202999,
+      "facts": {
+        "validity_months_enrolled": 12,
+        "validity_months_opt": 6
+      }
+    },
+    {
+      "source_id": "cpp-isso-travel-signature",
+      "uri": "https://cpp.edu/international/students/isso-forms/travel-signature-request.shtml",
+      "collected_at": "2026-11-30T17:03:53-06:00",
+      "sha256": "2f1c71837df1ced33e732eba0f758d09ae90ad59cdffb17975782bf8ea1ae04f",
+      "bytes": 96427,
+      "facts": {
+        "processing_business_days": 10,
+        "excluded_days": "weekends and holidays"
+      }
+    },
+    {
+      "source_id": "csu-isss-travel",
+      "uri": "https://international.colostate.edu/isss/resources/travel/",
+      "collected_at": "2026-11-30T17:03:57-06:00",
+      "sha256": "6d4dee2c680367c6a25893027cf9fe0142299201679baa185c5da404a56d4709",
+      "bytes": 89909,
+      "facts": {
+        "processing_business_days": "2-3, longer at the start of semesters and around holidays"
+      }
+    },
+    {
+      "source_id": "vanderbilt-isss-travel",
+      "uri": "https://www.vanderbilt.edu/isss/immigration/travel/",
+      "collected_at": "2026-11-30T17:03:58-06:00",
+      "sha256": "5eaefb370a931f79767e07e6f9c5f497edf887201bf118010f853e38f87f26d3",
+      "bytes": 161712,
+      "facts": {
+        "processing_business_days": "5-7",
+        "validity": "one year"
+      }
+    },
+    {
+      "source_id": "openholidays-de-2024-2025",
+      "uri": "https://openholidaysapi.org/PublicHolidays?countryIsoCode=DE&validFrom=2024-01-01&validTo=2025-12-31&languageIsoCode=DE",
+      "collected_at": "2026-12-16T16:22:19-06:00",
+      "sha256": "690dcb91220ead2ab2f404f555afc45ea7677de730d8c0180e7668eaef232670",
+      "bytes": 12227,
+      "facts": {
+        "country": "Germany",
+        "nationwide_public_holidays": [
+          "2024-01-01",
+          "2024-03-29",
+          "2024-04-01",
+          "2024-05-01",
+          "2024-05-09",
+          "2024-05-20",
+          "2024-10-03",
+          "2024-12-25",
+          "2024-12-26",
+          "2025-01-01",
+          "2025-04-18",
+          "2025-04-21",
+          "2025-05-01",
+          "2025-05-29",
+          "2025-06-09",
+          "2025-10-03",
+          "2025-12-25",
+          "2025-12-26"
+        ],
+        "excluded": "holidays the list marks as regional"
+      }
+    },
+    {
+      "source_id": "openholidays-de-2026-2027",
+      "uri": "https://openholidaysapi.org/PublicHolidays?countryIsoCode=DE&validFrom=2026-01-01&validTo=2027-12-31&languageIsoCode=DE",
+      "collected_at": "2026-12-16T16:22:21-06:00",
+      "sha256": "68359d674688cff1c39e5a0ccd2667c2529146916ed602535be8ea1423b95381",
+      "bytes": 11921,
+      "facts": {
+        "country": "Germany",
+        "nationwide_public_holidays": [
+          "2026-01-01",
+          "2026-04-03",
+          "2026-04-06",
+          "2026-05-01",
+          "2026-05-14",
+          "2026-05-25",
+          "2026-10-03",
+          "2026-12-25",
+          "2026-12-26",
+          "2027-01-01",
+          "2027-03-26",
+          "2027-03-29",
+          "2027-05-01",
+          "2027-05-06",
+          "2027-05-17",
+          "2027-10-03",
+          "2027-12-25",
+          "2027-12-26"
+        ],
+        "excluded": "holidays the list marks as regional"
+      }
+    },
+    {
+      "source_id": "openholidays-fr-2024-2025",
+      "uri": "https://openholidaysapi.org/PublicHolidays?countryIsoCode=FR&validFrom=2024-01-01&validTo=2025-12-31&languageIsoCode=FR",
+      "collected_at": "2026-12-16T16:22:23-06:00",
+      "sha256": "8bcb9729673873e23269c5af5785c28e89d4b32b8f5a8cbe7e8af288ec2f8593",
+      "bytes": 10147,
+      "facts": {
+        "country": "France",
+        "nationwide_public_holidays": [
+          "2024-01-01",
+          "2024-04-01",
+          "2024-05-01",
+          "2024-05-08",
+          "2024-05-09",
+          "2024-05-20",
+          "2024-07-14",
+          "2024-08-15",
+          "2024-11-01",
+          "2024-11-11",
+          "2024-12-25",
+          "2025-01-01",
+          "2025-04-21",
+          "2025-05-01",
+          "2025-05-08",
+          "2025-05-29",
+          "2025-06-09",
+          "2025-07-14",
+          "2025-08-15",
+          "2025-11-01",
+          "2025-11-11",
+          "2025-12-25"
+        ],
+        "excluded": "holidays the list marks as regional"
+      }
+    },
+    {
+      "source_id": "openholidays-fr-2026-2027",
+      "uri": "https://openholidaysapi.org/PublicHolidays?countryIsoCode=FR&validFrom=2026-01-01&validTo=2027-12-31&languageIsoCode=FR",
+      "collected_at": "2026-12-16T16:22:24-06:00",
+      "sha256": "dd443939c432f9f965c42e9078e39ffdf5d06b869e70ebea75354a5eb2e20c3a",
+      "bytes": 10147,
+      "facts": {
+        "country": "France",
+        "nationwide_public_holidays": [
+          "2026-01-01",
+          "2026-04-06",
+          "2026-05-01",
+          "2026-05-08",
+          "2026-05-14",
+          "2026-05-25",
+          "2026-07-14",
+          "2026-08-15",
+          "2026-11-01",
+          "2026-11-11",
+          "2026-12-25",
+          "2027-01-01",
+          "2027-03-29",
+          "2027-05-01",
+          "2027-05-06",
+          "2027-05-08",
+          "2027-05-17",
+          "2027-07-14",
+          "2027-08-15",
+          "2027-11-01",
+          "2027-11-11",
+          "2027-12-25"
+        ],
+        "excluded": "holidays the list marks as regional"
+      }
+    },
+    {
+      "source_id": "openholidays-it-2024-2025",
+      "uri": "https://openholidaysapi.org/PublicHolidays?countryIsoCode=IT&validFrom=2024-01-01&validTo=2025-12-31&languageIsoCode=IT",
+      "collected_at": "2026-12-16T16:22:26-06:00",
+      "sha256": "21419e1e5de2226e5a29a10c8a7a8830a0b7538a86c1cdec3a9844f44eee7811",
+      "bytes": 12235,
+      "facts": {
+        "country": "Italy",
+        "nationwide_public_holidays": [
+          "2024-01-01",
+          "2024-01-06",
+          "2024-04-01",
+          "2024-04-25",
+          "2024-05-01",
+          "2024-06-02",
+          "2024-08-15",
+          "2024-11-01",
+          "2024-12-08",
+          "2024-12-25",
+          "2024-12-26",
+          "2025-01-01",
+          "2025-01-06",
+          "2025-04-21",
+          "2025-04-25",
+          "2025-05-01",
+          "2025-06-02",
+          "2025-08-15",
+          "2025-11-01",
+          "2025-12-08",
+          "2025-12-25",
+          "2025-12-26"
+        ],
+        "excluded": "holidays the list marks as regional"
+      }
+    },
+    {
+      "source_id": "openholidays-it-2026-2027",
+      "uri": "https://openholidaysapi.org/PublicHolidays?countryIsoCode=IT&validFrom=2026-01-01&validTo=2027-12-31&languageIsoCode=IT",
+      "collected_at": "2026-12-16T16:22:28-06:00",
+      "sha256": "e45a36ac0008db36d88123b132962011c38d3ddc828c88053bb2a660ffaa20d7",
+      "bytes": 12235,
+      "facts": {
+        "country": "Italy",
+        "nationwide_public_holidays": [
+          "2026-01-01",
+          "2026-01-06",
+          "2026-04-06",
+          "2026-04-25",
+          "2026-05-01",
+          "2026-06-02",
+          "2026-08-15",
+          "2026-11-01",
+          "2026-12-08",
+          "2026-12-25",
+          "2026-12-26",
+          "2027-01-01",
+          "2027-01-06",
+          "2027-03-29",
+          "2027-04-25",
+          "2027-05-01",
+          "2027-06-02",
+          "2027-08-15",
+          "2027-11-01",
+          "2027-12-08",
+          "2027-12-25",
+          "2027-12-26"
+        ],
+        "excluded": "holidays the list marks as regional"
+      }
+    },
+    {
+      "source_id": "gazzetta-ufficiale-legge-151-2025",
+      "uri": "https://www.gazzettaufficiale.it/eli/id/2025/10/10/25G00153/sg",
+      "collected_at": "2026-12-19T16:49:24-06:00",
+      "sha256": "b8388ebcf0a14247574f55225240e5fb1cc92b665cba25514b0d36073fbeaf2c",
+      "bytes": 17475,
+      "facts": {
+        "country": "Italy",
+        "law": "Legge 8 ottobre 2025, n. 151, Istituzione della festa nazionale di San Francesco d'Assisi",
+        "published": "Gazzetta Ufficiale, Serie Generale n. 236, 2025-10-10",
+        "in_force_from": "2026-01-01",
+        "rule": "4 October is a national public holiday every year (added to article 2 of law 260 of 1949)",
+        "nationwide_public_holidays": [
+          "2026-10-04",
+          "2027-10-04"
+        ],
+        "not_in": "openholidays-it-2026-2027, which on 2026-12-19 still returned the bytes of 2026-12-16 and lists 4 October only as a regional day"
+      }
+    }
+  ]
+}

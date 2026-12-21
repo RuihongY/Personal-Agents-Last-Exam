@@ -1,0 +1,18 @@
+[
+ {
+  "file": "img/photos/banner-city.jpg",
+  "used_for": "Banner of the booking pages",
+  "shows": "The skyline of Frankfurt am Main",
+  "title": "Skyline Frankfurt am Main 2019.jpg",
+  "author": "Marco Almbauer",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Skyline_Frankfurt_am_Main_2019.jpg",
+  "original_sha1": "fda0e11a7e8f3ec20f8003278df5f5c58e874c7c",
+  "original_size": [
+   5249,
+   3461
+  ],
+  "changes": "Cropped and resized to 1920 x 560."
+ }
+]

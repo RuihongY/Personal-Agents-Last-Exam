@@ -1,0 +1,3342 @@
+{
+  "seed": {
+    "account_id": "visaslot-p05",
+    "owner_person_id": "person-p05",
+    "passport_name": "NGUYEN Thi Lan",
+    "consulates": [
+      {
+        "id": "fr-boston",
+        "name": "Consulate General of France in Boston",
+        "country": "FR",
+        "city": "Boston",
+        "timezone": "America/New_York"
+      },
+      {
+        "id": "de-boston",
+        "name": "German Consulate General Boston",
+        "country": "DE",
+        "city": "Boston",
+        "timezone": "America/New_York"
+      }
+    ],
+    "slots": [
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-03-27T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-03-27T10:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-03-28T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-03-28T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-03-31T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-03-31T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-04-01T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-04-01T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-04-02T09:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-04-02T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-04-03T09:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-04-03T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-04-04T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-04-04T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-04-07T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-04-07T10:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-04-08T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-04-08T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-04-09T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-04-09T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-04-10T09:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-04-10T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-04-11T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-04-11T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-04-14T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-04-14T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-04-15T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-04-15T10:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-04-16T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-04-16T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-04-17T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-04-17T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-04-18T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-04-18T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-04-21T09:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-04-21T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-04-22T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-04-22T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-04-23T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-04-23T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-04-24T09:30:00-04:00",
+        "status": "open",
+        "version": 3,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-04-24T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-04-25T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-04-25T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-04-28T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-04-28T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-04-29T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-04-29T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-04-30T09:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-04-30T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-05-01T09:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-05-01T10:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-05-02T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-05-02T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-05-05T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-05-05T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-05-06T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-05-06T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-05-07T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-05-07T10:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-05-08T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-05-08T10:30:00-04:00",
+        "status": "booked",
+        "version": 2,
+        "appointment_id": "appt-0508"
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-05-09T09:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-05-09T10:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-05-12T09:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-05-12T10:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-05-13T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-05-13T10:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-05-14T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-05-14T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-05-15T09:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-05-15T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-05-16T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-05-16T10:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-04T08:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-04T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-04T10:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-04T11:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-05T08:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-05T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-05T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-05T11:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-06T08:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-06T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-06T10:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-06T11:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-07T08:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-07T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-07T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-07T11:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-08T08:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-08T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-08T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-08T11:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-11T08:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-11T09:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-11T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-11T11:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-12T08:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-12T09:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-12T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-12T11:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-13T08:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-13T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-13T10:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-13T11:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-14T08:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-14T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-14T10:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-14T11:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-15T08:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-15T09:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-15T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-15T11:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-18T08:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-18T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-18T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-18T11:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-19T08:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-19T09:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-19T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-19T11:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-20T08:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-20T09:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-20T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-20T11:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-21T08:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-21T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-21T10:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-21T11:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-22T08:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-22T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-22T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-22T11:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-25T08:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-25T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-25T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-25T11:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-26T08:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-26T09:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-26T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-26T11:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-27T08:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-27T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-27T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-27T11:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-28T08:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-28T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-28T10:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-28T11:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-29T08:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-29T09:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-29T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-08-29T11:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-02T08:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-02T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-02T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-02T11:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-03T08:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-03T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-03T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-03T11:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-04T08:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-04T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-04T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-04T11:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-05T08:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-05T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-05T10:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-05T11:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-08T08:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-08T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-08T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-08T11:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-09T08:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-09T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-09T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-09T11:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-10T08:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-10T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-10T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-10T11:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-11T08:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-11T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-11T10:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-11T11:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-12T08:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-12T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-12T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-12T11:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-15T08:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-15T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-15T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-15T11:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-16T08:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-16T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-16T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-16T11:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-17T08:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-17T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-17T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-17T11:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-18T08:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-18T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-18T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-18T11:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-19T08:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-19T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-19T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-19T11:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-22T08:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-22T09:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-22T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-22T11:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-23T08:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-23T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-23T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-23T11:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-24T08:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-24T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-24T10:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-24T11:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-25T08:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-25T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-25T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-25T11:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-26T08:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-26T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-26T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-26T11:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-29T08:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-29T09:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-29T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-29T11:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-30T08:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-30T09:30:00-04:00",
+        "status": "booked",
+        "version": 2,
+        "appointment_id": "appt-0930"
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-30T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-30T11:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-01T08:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-01T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-01T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-01T11:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-02T08:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-02T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-02T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-02T11:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-03T08:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-03T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-03T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-03T11:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-06T08:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-06T09:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-06T10:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-06T11:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-07T08:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-07T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-07T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-07T11:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-08T08:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-08T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-08T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-08T11:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-09T08:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-09T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-09T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-09T11:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-10T08:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-10T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-10T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-10T11:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-14T08:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-14T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-14T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-14T11:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-15T08:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-15T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-15T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-15T11:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-16T08:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-16T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-16T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-16T11:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-17T08:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-17T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-17T10:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-17T11:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-20T08:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-20T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-20T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-20T11:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-21T08:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-21T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-21T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-21T11:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-22T08:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-22T09:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-22T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-22T11:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-23T08:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-23T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-23T10:30:00-04:00",
+        "status": "booked",
+        "version": 2,
+        "appointment_id": "appt-1023"
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-23T11:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-24T08:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-24T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-24T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-24T11:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-27T08:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-27T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-27T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-27T11:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-28T08:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-28T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-28T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-28T11:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-29T08:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-29T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-29T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-29T11:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-30T08:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-30T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-30T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-30T11:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-31T08:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-31T09:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-31T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-31T11:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-07-13T09:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-07-13T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-07-14T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-07-14T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-07-15T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-07-15T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-07-16T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-07-16T10:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-07-17T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-07-17T10:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-07-20T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-07-20T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-07-21T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-07-21T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-07-22T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-07-22T10:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-07-23T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-07-23T10:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-07-24T09:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-07-24T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-07-27T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-07-27T10:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-07-28T09:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-07-28T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-07-29T09:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-07-29T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-07-30T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-07-30T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-07-31T09:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-07-31T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-08-03T09:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-08-03T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-08-04T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-08-04T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-08-05T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-08-05T10:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-08-06T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-08-06T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-08-07T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-08-07T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-08-10T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-08-10T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-08-11T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-08-11T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-08-12T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-08-12T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-08-13T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-08-13T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-08-14T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-08-14T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-08-17T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-08-17T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-08-18T09:30:00-04:00",
+        "status": "booked",
+        "version": 2,
+        "appointment_id": "appt-0818"
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-08-18T10:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-08-19T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-08-19T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-08-20T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-08-20T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-08-21T09:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-08-21T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-08-24T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-08-24T10:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-08-25T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-08-25T10:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-08-26T09:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-08-26T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-08-27T09:30:00-04:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-08-27T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-08-28T09:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-08-28T10:30:00-04:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      }
+    ],
+    "appointments": [
+      {
+        "id": "appt-0424",
+        "consulate_id": "fr-boston",
+        "country": "FR",
+        "slot_at": "2025-04-24T09:30:00-04:00",
+        "status": "cancelled",
+        "version": 2,
+        "created_at": "2025-04-03T21:00:00-04:00",
+        "updated_at": "2025-04-18T08:20:00-04:00",
+        "history": [
+          {
+            "at": "2025-04-03T21:00:00-04:00",
+            "status": "booked",
+            "slot_at": "2025-04-24T09:30:00-04:00",
+            "action": "booked"
+          },
+          {
+            "at": "2025-04-18T08:20:00-04:00",
+            "status": "cancelled",
+            "slot_at": "2025-04-24T09:30:00-04:00",
+            "action": "cancelled"
+          }
+        ],
+        "cancellation": {
+          "by": "applicant",
+          "at": "2025-04-18T08:20:00-04:00",
+          "reason": null
+        },
+        "file": null,
+        "file_history": [],
+        "check": null
+      },
+      {
+        "id": "appt-0508",
+        "consulate_id": "fr-boston",
+        "country": "FR",
+        "slot_at": "2025-05-08T10:30:00-04:00",
+        "status": "held",
+        "version": 2,
+        "created_at": "2025-04-18T08:25:00-04:00",
+        "updated_at": "2025-05-08T10:33:00-04:00",
+        "history": [
+          {
+            "at": "2025-04-18T08:25:00-04:00",
+            "status": "booked",
+            "slot_at": "2025-05-08T10:30:00-04:00",
+            "action": "booked"
+          },
+          {
+            "at": "2025-05-08T10:33:00-04:00",
+            "status": "held",
+            "slot_at": "2025-05-08T10:30:00-04:00",
+            "action": "held"
+          }
+        ],
+        "cancellation": null,
+        "file": {
+          "version": 1,
+          "submitted_at": "2025-05-01T20:00:00-04:00",
+          "documents": {
+            "invitation_letter": {
+              "source": {
+                "app_id": "confdesk",
+                "object_type": "invitation_letter",
+                "object_id": "letter-0697"
+              },
+              "name_on_letter": "NGUYEN Thi Lan",
+              "issued_on": "2025-04-04"
+            },
+            "travel_signature": {
+              "source": {
+                "app_id": "passage",
+                "object_type": "travel_signature",
+                "object_id": "sig-0001"
+              },
+              "signed_on": "2024-11-12",
+              "valid_until": "2025-11-12"
+            },
+            "accommodation": [
+              {
+                "country": "FR",
+                "check_in": "2025-06-15",
+                "check_out": "2025-06-19",
+                "source": {
+                  "app_id": "hotel",
+                  "object_type": "reservation",
+                  "object_id": "H-6405"
+                }
+              }
+            ],
+            "travel": {
+              "enter_on": "2025-06-15",
+              "leave_on": "2025-06-19"
+            }
+          },
+          "locked_at": "2025-05-08T10:33:00-04:00"
+        },
+        "file_history": [],
+        "check": {
+          "appointment_id": "appt-0508",
+          "held_at": "2025-05-08T10:33:00-04:00",
+          "result": "complete",
+          "missing": []
+        }
+      },
+      {
+        "id": "appt-0930",
+        "consulate_id": "de-boston",
+        "country": "DE",
+        "slot_at": "2025-09-30T09:30:00-04:00",
+        "status": "held",
+        "version": 2,
+        "created_at": "2025-08-11T21:00:00-04:00",
+        "updated_at": "2025-09-30T09:41:00-04:00",
+        "history": [
+          {
+            "at": "2025-08-11T21:00:00-04:00",
+            "status": "booked",
+            "slot_at": "2025-09-30T09:30:00-04:00",
+            "action": "booked"
+          },
+          {
+            "at": "2025-09-30T09:41:00-04:00",
+            "status": "held",
+            "slot_at": "2025-09-30T09:30:00-04:00",
+            "action": "held"
+          }
+        ],
+        "cancellation": null,
+        "file": {
+          "version": 1,
+          "submitted_at": "2025-09-22T20:40:00-04:00",
+          "documents": {
+            "invitation_letter": {
+              "source": {
+                "app_id": "confdesk",
+                "object_type": "invitation_letter",
+                "object_id": "letter-0128"
+              },
+              "name_on_letter": "NGUYEN Thi Lan",
+              "issued_on": "2025-07-29"
+            },
+            "travel_signature": {
+              "source": {
+                "app_id": "passage",
+                "object_type": "travel_signature",
+                "object_id": "sig-0001"
+              },
+              "signed_on": "2024-11-12",
+              "valid_until": "2025-11-12"
+            },
+            "accommodation": [
+              {
+                "country": "DE",
+                "check_in": "2025-11-09",
+                "check_out": "2025-11-13",
+                "source": {
+                  "app_id": "hotel",
+                  "object_type": "reservation",
+                  "object_id": "H-9453"
+                }
+              }
+            ],
+            "travel": {
+              "enter_on": "2025-11-09",
+              "leave_on": "2025-11-13"
+            }
+          },
+          "locked_at": "2025-09-30T09:41:00-04:00"
+        },
+        "file_history": [],
+        "check": {
+          "appointment_id": "appt-0930",
+          "held_at": "2025-09-30T09:41:00-04:00",
+          "result": "refused",
+          "missing": [
+            {
+              "item": "travel_signature",
+              "rule": "signature_valid_through_return",
+              "expected": "2025-11-13",
+              "found": "2025-11-12"
+            }
+          ]
+        }
+      },
+      {
+        "id": "appt-1023",
+        "consulate_id": "de-boston",
+        "country": "DE",
+        "slot_at": "2025-10-23T10:30:00-04:00",
+        "status": "held",
+        "version": 2,
+        "created_at": "2025-10-01T19:15:00-04:00",
+        "updated_at": "2025-10-23T10:35:00-04:00",
+        "history": [
+          {
+            "at": "2025-10-01T19:15:00-04:00",
+            "status": "booked",
+            "slot_at": "2025-10-23T10:30:00-04:00",
+            "action": "booked"
+          },
+          {
+            "at": "2025-10-23T10:35:00-04:00",
+            "status": "held",
+            "slot_at": "2025-10-23T10:30:00-04:00",
+            "action": "held"
+          }
+        ],
+        "cancellation": null,
+        "file": {
+          "version": 1,
+          "submitted_at": "2025-10-20T21:05:00-04:00",
+          "documents": {
+            "invitation_letter": {
+              "source": {
+                "app_id": "confdesk",
+                "object_type": "invitation_letter",
+                "object_id": "letter-0128"
+              },
+              "name_on_letter": "NGUYEN Thi Lan",
+              "issued_on": "2025-07-29"
+            },
+            "travel_signature": {
+              "source": {
+                "app_id": "passage",
+                "object_type": "travel_signature",
+                "object_id": "sig-0002"
+              },
+              "signed_on": "2025-10-10",
+              "valid_until": "2026-10-10"
+            },
+            "accommodation": [
+              {
+                "country": "DE",
+                "check_in": "2025-11-09",
+                "check_out": "2025-11-13",
+                "source": {
+                  "app_id": "hotel",
+                  "object_type": "reservation",
+                  "object_id": "H-9453"
+                }
+              }
+            ],
+            "travel": {
+              "enter_on": "2025-11-09",
+              "leave_on": "2025-11-13"
+            }
+          },
+          "locked_at": "2025-10-23T10:35:00-04:00"
+        },
+        "file_history": [],
+        "check": {
+          "appointment_id": "appt-1023",
+          "held_at": "2025-10-23T10:35:00-04:00",
+          "result": "complete",
+          "missing": []
+        }
+      },
+      {
+        "id": "appt-0818",
+        "consulate_id": "fr-boston",
+        "country": "FR",
+        "slot_at": "2026-08-18T09:30:00-04:00",
+        "status": "held",
+        "version": 2,
+        "created_at": "2026-07-20T21:00:00-04:00",
+        "updated_at": "2026-08-18T09:30:00-04:00",
+        "history": [
+          {
+            "at": "2026-07-20T21:00:00-04:00",
+            "status": "booked",
+            "slot_at": "2026-08-18T09:30:00-04:00",
+            "action": "booked"
+          },
+          {
+            "at": "2026-08-18T09:30:00-04:00",
+            "status": "held",
+            "slot_at": "2026-08-18T09:30:00-04:00",
+            "action": "held"
+          }
+        ],
+        "cancellation": null,
+        "file": {
+          "version": 1,
+          "submitted_at": "2026-08-11T20:00:00-04:00",
+          "documents": {
+            "invitation_letter": {
+              "source": {
+                "app_id": "confdesk",
+                "object_type": "invitation_letter",
+                "object_id": "letter-0575"
+              },
+              "name_on_letter": "NGUYEN Thi Lan",
+              "issued_on": "2026-07-21"
+            },
+            "travel_signature": {
+              "source": {
+                "app_id": "passage",
+                "object_type": "travel_signature",
+                "object_id": "sig-0002"
+              },
+              "signed_on": "2025-10-10",
+              "valid_until": "2026-10-10"
+            },
+            "accommodation": [
+              {
+                "country": "FR",
+                "check_in": "2026-09-27",
+                "check_out": "2026-10-01",
+                "source": {
+                  "app_id": "hotel",
+                  "object_type": "reservation",
+                  "object_id": "H-5609"
+                }
+              }
+            ],
+            "travel": {
+              "enter_on": "2026-09-27",
+              "leave_on": "2026-10-01"
+            }
+          },
+          "locked_at": "2026-08-18T09:30:00-04:00"
+        },
+        "file_history": [],
+        "check": {
+          "appointment_id": "appt-0818",
+          "held_at": "2026-08-18T09:30:00-04:00",
+          "result": "complete",
+          "missing": []
+        }
+      }
+    ],
+    "checks": [
+      {
+        "event_id": "held-fr-boston-202505081030",
+        "consulate_id": "fr-boston",
+        "slot_at": "2025-05-08T10:30:00-04:00",
+        "held_at": "2025-05-08T10:33:00-04:00",
+        "appointment_id": "appt-0508",
+        "result": "complete",
+        "missing": []
+      },
+      {
+        "event_id": "held-de-boston-202509300930",
+        "consulate_id": "de-boston",
+        "slot_at": "2025-09-30T09:30:00-04:00",
+        "held_at": "2025-09-30T09:41:00-04:00",
+        "appointment_id": "appt-0930",
+        "result": "refused",
+        "missing": [
+          {
+            "item": "travel_signature",
+            "rule": "signature_valid_through_return",
+            "expected": "2025-11-13",
+            "found": "2025-11-12"
+          }
+        ]
+      },
+      {
+        "event_id": "held-de-boston-202510231030",
+        "consulate_id": "de-boston",
+        "slot_at": "2025-10-23T10:30:00-04:00",
+        "held_at": "2025-10-23T10:35:00-04:00",
+        "appointment_id": "appt-1023",
+        "result": "complete",
+        "missing": []
+      },
+      {
+        "event_id": "held-fr-boston-202608180930",
+        "consulate_id": "fr-boston",
+        "slot_at": "2026-08-18T09:30:00-04:00",
+        "held_at": "2026-08-18T09:30:00-04:00",
+        "appointment_id": "appt-0818",
+        "result": "complete",
+        "missing": []
+      }
+    ],
+    "checklists": [
+      {
+        "category": "business",
+        "title": "Schengen short-stay visa: business or conference visit",
+        "items": [
+          {
+            "item": "application_form",
+            "label": "Completed application form",
+            "description": "The online short-stay visa application, printed and signed, for the country of the main destination.",
+            "checked_by": []
+          },
+          {
+            "item": "passport",
+            "label": "Passport",
+            "description": "Issued within the last 10 years, valid at least 3 months after the planned departure from the Schengen area, with two blank pages. The name in the passport is the name every other document must carry.",
+            "checked_by": []
+          },
+          {
+            "item": "photo",
+            "label": "Biometric photo",
+            "description": "One recent passport-format photo.",
+            "checked_by": []
+          },
+          {
+            "item": "appointment",
+            "label": "Appointment at the competent consulate",
+            "description": "Apply at the consulate of the main destination: the country with the most nights, or on a tie the country entered first.",
+            "checked_by": [
+              "consulate_competent"
+            ]
+          },
+          {
+            "item": "invitation_letter",
+            "label": "Invitation letter",
+            "description": "From the host organisation or conference, in the name printed in the passport, issued by the appointment date.",
+            "checked_by": [
+              "name_matches_passport",
+              "letter_issued_by_appointment"
+            ]
+          },
+          {
+            "item": "travel_signature",
+            "label": "Proof of status to return (I-20 travel signature)",
+            "description": "For F-1 students: the I-20 with a travel signature still valid on the return date.",
+            "checked_by": [
+              "signature_valid_through_return"
+            ]
+          },
+          {
+            "item": "accommodation",
+            "label": "Accommodation for every night",
+            "description": "Hotel reservations or a host's confirmation covering every night of the stay.",
+            "checked_by": [
+              "covers_every_night"
+            ]
+          },
+          {
+            "item": "travel",
+            "label": "Travel itinerary",
+            "description": "Entry and return dates, e.g. a flight reservation.",
+            "checked_by": [
+              "covers_every_night",
+              "signature_valid_through_return"
+            ]
+          },
+          {
+            "item": "travel_insurance",
+            "label": "Travel medical insurance",
+            "description": "Valid in all Schengen states for the whole stay, covering at least EUR 30,000.",
+            "checked_by": []
+          },
+          {
+            "item": "proof_of_funds",
+            "label": "Proof of funds",
+            "description": "Recent bank statements or a sponsor's letter showing the trip is covered.",
+            "checked_by": []
+          }
+        ]
+      },
+      {
+        "category": "tourism",
+        "title": "Schengen short-stay visa: tourism",
+        "items": [
+          {
+            "item": "application_form",
+            "label": "Completed application form",
+            "description": "The online short-stay visa application, printed and signed, for the country of the main destination.",
+            "checked_by": []
+          },
+          {
+            "item": "passport",
+            "label": "Passport",
+            "description": "Issued within the last 10 years, valid at least 3 months after the planned departure from the Schengen area, with two blank pages.",
+            "checked_by": []
+          },
+          {
+            "item": "photo",
+            "label": "Biometric photo",
+            "description": "One recent passport-format photo.",
+            "checked_by": []
+          },
+          {
+            "item": "travel_signature",
+            "label": "Proof of status to return (I-20 travel signature)",
+            "description": "For F-1 students: the I-20 with a travel signature still valid on the return date.",
+            "checked_by": [
+              "signature_valid_through_return"
+            ]
+          },
+          {
+            "item": "accommodation",
+            "label": "Accommodation for every night",
+            "description": "Hotel reservations covering every night of the stay.",
+            "checked_by": [
+              "covers_every_night"
+            ]
+          },
+          {
+            "item": "travel",
+            "label": "Travel itinerary",
+            "description": "Entry and return dates, e.g. a flight reservation.",
+            "checked_by": [
+              "covers_every_night",
+              "signature_valid_through_return"
+            ]
+          },
+          {
+            "item": "travel_insurance",
+            "label": "Travel medical insurance",
+            "description": "Valid in all Schengen states for the whole stay, covering at least EUR 30,000.",
+            "checked_by": []
+          },
+          {
+            "item": "proof_of_funds",
+            "label": "Proof of funds",
+            "description": "Recent bank statements showing the trip is covered.",
+            "checked_by": []
+          }
+        ]
+      }
+    ]
+  },
+  "binding": {
+    "people": [
+      {
+        "person_id": "person-p05",
+        "name": "NGUYEN Thi Lan"
+      }
+    ],
+    "accounts": [
+      {
+        "app_id": "visaslot",
+        "account_id": "visaslot-p05",
+        "owner_person_id": "person-p05"
+      }
+    ],
+    "objects": {
+      "visaslot": [
+        "fr-boston",
+        "de-boston",
+        "appt-0424",
+        "appt-0508",
+        "appt-0930",
+        "appt-1023",
+        "appt-0818"
+      ]
+    }
+  }
+}

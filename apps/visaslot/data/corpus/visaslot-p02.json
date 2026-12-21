@@ -1,0 +1,4017 @@
+{
+  "seed": {
+    "account_id": "visaslot-p02",
+    "owner_person_id": "person-p02",
+    "passport_name": "OKAFOR Chinedu Emeka",
+    "consulates": [
+      {
+        "id": "de-chicago",
+        "name": "German Consulate General Chicago",
+        "country": "DE",
+        "city": "Chicago",
+        "timezone": "America/Chicago"
+      },
+      {
+        "id": "fr-chicago",
+        "name": "Consulate General of France in Chicago",
+        "country": "FR",
+        "city": "Chicago",
+        "timezone": "America/Chicago"
+      },
+      {
+        "id": "it-chicago",
+        "name": "Consulate General of Italy in Chicago",
+        "country": "IT",
+        "city": "Chicago",
+        "timezone": "America/Chicago"
+      }
+    ],
+    "slots": [
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-13T08:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-13T08:30:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-13T09:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-13T09:30:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-13T10:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-13T10:30:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-13T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-13T11:30:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-14T08:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-14T08:30:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-14T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-14T09:30:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-14T10:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-14T10:30:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-14T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-14T11:30:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-18T08:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-18T08:30:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-18T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-18T09:30:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-18T10:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-18T10:30:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-18T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-18T11:30:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-19T08:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-19T08:30:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-19T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-19T09:30:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-19T10:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-19T10:30:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-19T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-19T11:30:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-20T08:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-20T08:30:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-20T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-20T09:30:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-20T10:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-20T10:30:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-20T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-20T11:30:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-21T08:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-21T08:30:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-21T09:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-21T09:30:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-21T10:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-21T10:30:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-21T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-21T11:30:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-24T08:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-24T08:30:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-24T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-24T09:30:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-24T10:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-24T10:30:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-24T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-24T11:30:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-25T08:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-25T08:30:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-25T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-25T09:30:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-25T10:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-25T10:30:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-25T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-25T11:30:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-26T08:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-26T08:30:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-26T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-26T09:30:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-26T10:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-26T10:30:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-26T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-26T11:30:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-27T08:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-27T08:30:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-27T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-27T09:30:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-27T10:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-27T10:30:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-27T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-27T11:30:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-28T08:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-28T08:30:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-28T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-28T09:30:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-28T10:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-28T10:30:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-28T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-02-28T11:30:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-03T08:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-03T08:30:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-03T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-03T09:30:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-03T10:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-03T10:30:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-03T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-03T11:30:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-04T08:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-04T08:30:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-04T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-04T09:30:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-04T10:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-04T10:30:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-04T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-04T11:30:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-05T08:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-05T08:30:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-05T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-05T09:30:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-05T10:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-05T10:30:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-05T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-05T11:30:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-06T08:00:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-06T08:30:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-06T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-06T09:30:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-06T10:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-06T10:30:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-06T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-06T11:30:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-07T08:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-07T08:30:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-07T09:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-07T09:30:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-07T10:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-07T10:30:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-07T11:00:00-06:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-07T11:30:00-06:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-10T08:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-10T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-10T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-10T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-10T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-10T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-10T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-10T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-11T08:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-11T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-11T09:00:00-05:00",
+        "status": "booked",
+        "version": 2,
+        "appointment_id": "appt-0311"
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-11T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-11T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-11T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-11T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-11T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-12T08:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-12T08:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-12T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-12T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-12T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-12T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-12T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-12T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-13T08:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-13T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-13T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-13T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-13T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-13T10:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-13T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-13T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-14T08:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-14T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-14T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-14T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-14T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-14T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-14T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-14T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-17T08:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-17T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-17T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-17T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-17T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-17T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-17T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-17T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-18T08:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-18T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-18T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-18T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-18T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-18T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-18T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-18T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-19T08:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-19T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-19T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-19T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-19T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-19T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-19T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-19T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-20T08:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-20T08:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-20T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-20T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-20T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-20T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-20T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-20T11:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-21T08:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-21T08:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-21T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-21T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-21T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-21T10:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-21T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-21T11:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-02T09:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-02T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-02T11:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-03T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-03T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-03T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-04T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-04T10:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-04T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-07T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-07T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-07T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-08T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-08T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-08T11:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-09T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-09T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-09T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-10T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-10T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-10T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-11T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-11T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-11T11:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-14T09:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-14T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-14T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-15T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-15T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-15T11:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-16T09:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-16T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-16T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-17T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-17T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-17T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-18T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-18T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-18T11:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-21T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-21T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-21T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-22T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-22T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-22T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-23T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-23T10:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-23T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-24T09:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-24T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-24T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-25T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-25T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-25T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-28T09:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-28T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-28T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-29T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-29T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-29T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-30T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-30T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-04-30T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-05-01T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-05-01T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-05-01T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-05-02T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-05-02T10:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-05-02T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-05-05T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-05-05T10:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-05-05T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-05-06T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-05-06T10:00:00-05:00",
+        "status": "booked",
+        "version": 2,
+        "appointment_id": "appt-0506"
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-05-06T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-05-07T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-05-07T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-05-07T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-05-08T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-05-08T10:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-05-08T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-05-09T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-05-09T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-05-09T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-05-12T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-05-12T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-05-12T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-05-13T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-05-13T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-05-13T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-05-14T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-05-14T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-05-14T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-05-15T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-05-15T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-05-15T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-05-16T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-05-16T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-05-16T11:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-03-30T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-03-30T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-03-31T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-03-31T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-04-01T09:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-04-01T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-04-02T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-04-02T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-04-03T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-04-03T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-04-06T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-04-06T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-04-07T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-04-07T11:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-04-08T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-04-08T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-04-09T09:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-04-09T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-04-10T09:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-04-10T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-04-13T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-04-13T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-04-14T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-04-14T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-04-15T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-04-15T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-04-16T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-04-16T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-04-17T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-04-17T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-04-20T09:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-04-20T11:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-04-21T09:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-04-21T11:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-04-22T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-04-22T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-04-23T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-04-23T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-04-24T09:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-04-24T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-04-27T09:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-04-27T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-04-28T09:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-04-28T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-04-29T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-04-29T11:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-04-30T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-04-30T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-05-01T09:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-05-01T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-05-04T09:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-05-04T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-05-05T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-05-05T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-05-06T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-05-06T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-05-07T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-05-07T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-05-08T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-05-08T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-05-11T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-05-11T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-05-12T09:30:00-05:00",
+        "status": "booked",
+        "version": 2,
+        "appointment_id": "appt-0512"
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-05-12T11:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-05-13T09:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-05-13T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-05-14T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-05-14T11:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-05-15T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-05-15T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-05-18T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-05-18T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-05-19T09:30:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-05-19T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-05-20T09:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-05-20T11:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-05-21T09:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-05-21T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-05-22T09:30:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-05-22T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-06-09T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-06-09T10:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-06-09T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-06-10T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-06-10T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-06-10T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-06-11T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-06-11T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-06-11T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-06-12T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-06-12T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-06-12T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-06-15T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-06-15T10:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-06-15T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-06-16T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-06-16T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-06-16T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-06-17T09:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-06-17T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-06-17T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-06-18T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-06-18T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-06-18T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-06-22T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-06-22T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-06-22T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-06-23T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-06-23T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-06-23T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-06-24T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-06-24T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-06-24T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-06-25T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-06-25T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-06-25T11:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-06-26T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-06-26T10:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-06-26T11:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-06-29T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-06-29T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-06-29T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-06-30T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-06-30T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-06-30T11:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-01T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-01T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-01T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-02T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-02T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-02T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-06T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-06T10:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-06T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-07T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-07T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-07T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-08T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-08T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-08T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-09T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-09T10:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-09T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-10T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-10T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-10T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-13T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-13T10:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-13T11:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-14T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-14T10:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-14T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-15T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-15T10:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-15T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-16T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-16T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-16T11:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-17T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-17T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-17T11:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-20T09:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-20T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-20T11:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-21T09:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-21T10:00:00-05:00",
+        "status": "booked",
+        "version": 2,
+        "appointment_id": "appt-0721"
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-21T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-22T09:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-22T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-22T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-23T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-23T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-23T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-24T09:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-24T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-24T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-27T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-27T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-27T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-28T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-28T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-28T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-29T09:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-29T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-29T11:00:00-05:00",
+        "status": "open",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-30T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-30T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-30T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-31T09:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-31T10:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      },
+      {
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-31T11:00:00-05:00",
+        "status": "taken",
+        "version": 1,
+        "appointment_id": null
+      }
+    ],
+    "appointments": [
+      {
+        "id": "appt-0311",
+        "consulate_id": "de-chicago",
+        "country": "DE",
+        "slot_at": "2025-03-11T09:00:00-05:00",
+        "status": "held",
+        "version": 2,
+        "created_at": "2025-02-20T21:10:00-06:00",
+        "updated_at": "2025-03-11T09:04:00-05:00",
+        "history": [
+          {
+            "at": "2025-02-20T21:10:00-06:00",
+            "status": "booked",
+            "slot_at": "2025-03-11T09:00:00-05:00",
+            "action": "booked"
+          },
+          {
+            "at": "2025-03-11T09:04:00-05:00",
+            "status": "held",
+            "slot_at": "2025-03-11T09:00:00-05:00",
+            "action": "held"
+          }
+        ],
+        "cancellation": null,
+        "file": {
+          "version": 1,
+          "submitted_at": "2025-03-04T18:30:00-06:00",
+          "documents": {
+            "invitation_letter": {
+              "source": {
+                "app_id": "confdesk",
+                "object_type": "invitation_letter",
+                "object_id": "letter-0905"
+              },
+              "name_on_letter": "OKAFOR Chinedu Emeka",
+              "issued_on": "2025-02-19"
+            },
+            "travel_signature": {
+              "source": {
+                "app_id": "passage",
+                "object_type": "travel_signature",
+                "object_id": "sig-0001"
+              },
+              "signed_on": "2024-09-16",
+              "valid_until": "2025-09-16"
+            },
+            "accommodation": [
+              {
+                "country": "DE",
+                "check_in": "2025-04-06",
+                "check_out": "2025-04-11",
+                "source": {
+                  "app_id": "hotel",
+                  "object_type": "reservation",
+                  "object_id": "H-5136"
+                }
+              }
+            ],
+            "travel": {
+              "enter_on": "2025-04-06",
+              "leave_on": "2025-04-11"
+            }
+          },
+          "locked_at": "2025-03-11T09:04:00-05:00"
+        },
+        "file_history": [],
+        "check": {
+          "appointment_id": "appt-0311",
+          "held_at": "2025-03-11T09:04:00-05:00",
+          "result": "complete",
+          "missing": []
+        }
+      },
+      {
+        "id": "appt-0506",
+        "consulate_id": "fr-chicago",
+        "country": "FR",
+        "slot_at": "2025-05-06T10:00:00-05:00",
+        "status": "held",
+        "version": 2,
+        "created_at": "2025-04-09T20:30:00-05:00",
+        "updated_at": "2025-05-06T10:09:00-05:00",
+        "history": [
+          {
+            "at": "2025-04-09T20:30:00-05:00",
+            "status": "booked",
+            "slot_at": "2025-05-06T10:00:00-05:00",
+            "action": "booked"
+          },
+          {
+            "at": "2025-05-06T10:09:00-05:00",
+            "status": "held",
+            "slot_at": "2025-05-06T10:00:00-05:00",
+            "action": "held"
+          }
+        ],
+        "cancellation": null,
+        "file": {
+          "version": 1,
+          "submitted_at": "2025-04-28T19:00:00-05:00",
+          "documents": {
+            "invitation_letter": {
+              "source": {
+                "app_id": "confdesk",
+                "object_type": "invitation_letter",
+                "object_id": "letter-0663"
+              },
+              "name_on_letter": "OKAFOR Chinedu Emeka",
+              "issued_on": "2025-04-08"
+            },
+            "travel_signature": {
+              "source": {
+                "app_id": "passage",
+                "object_type": "travel_signature",
+                "object_id": "sig-0001"
+              },
+              "signed_on": "2024-09-16",
+              "valid_until": "2025-09-16"
+            },
+            "accommodation": [
+              {
+                "country": "FR",
+                "check_in": "2025-06-15",
+                "check_out": "2025-06-19",
+                "source": {
+                  "app_id": "hotel",
+                  "object_type": "reservation",
+                  "object_id": "H-2744"
+                }
+              }
+            ],
+            "travel": {
+              "enter_on": "2025-06-15",
+              "leave_on": "2025-06-19"
+            }
+          },
+          "locked_at": "2025-05-06T10:09:00-05:00"
+        },
+        "file_history": [],
+        "check": {
+          "appointment_id": "appt-0506",
+          "held_at": "2025-05-06T10:09:00-05:00",
+          "result": "complete",
+          "missing": []
+        }
+      },
+      {
+        "id": "appt-0512",
+        "consulate_id": "it-chicago",
+        "country": "IT",
+        "slot_at": "2026-05-12T09:30:00-05:00",
+        "status": "held",
+        "version": 2,
+        "created_at": "2026-04-06T20:00:00-05:00",
+        "updated_at": "2026-05-12T09:42:00-05:00",
+        "history": [
+          {
+            "at": "2026-04-06T20:00:00-05:00",
+            "status": "booked",
+            "slot_at": "2026-05-12T09:30:00-05:00",
+            "action": "booked"
+          },
+          {
+            "at": "2026-05-12T09:42:00-05:00",
+            "status": "held",
+            "slot_at": "2026-05-12T09:30:00-05:00",
+            "action": "held"
+          }
+        ],
+        "cancellation": null,
+        "file": {
+          "version": 1,
+          "submitted_at": "2026-05-04T19:30:00-05:00",
+          "documents": {
+            "invitation_letter": {
+              "source": {
+                "app_id": "confdesk",
+                "object_type": "invitation_letter",
+                "object_id": "letter-0926"
+              },
+              "name_on_letter": "OKAFOR Chinedu Emeka",
+              "issued_on": "2026-04-03"
+            },
+            "travel_signature": {
+              "source": {
+                "app_id": "passage",
+                "object_type": "travel_signature",
+                "object_id": "sig-0002"
+              },
+              "signed_on": "2026-04-16",
+              "valid_until": "2027-04-16"
+            },
+            "accommodation": [
+              {
+                "country": "IT",
+                "check_in": "2026-06-21",
+                "check_out": "2026-06-25",
+                "source": {
+                  "app_id": "hotel",
+                  "object_type": "reservation",
+                  "object_id": "H-6981"
+                }
+              }
+            ],
+            "travel": {
+              "enter_on": "2026-06-21",
+              "leave_on": "2026-06-25"
+            }
+          },
+          "locked_at": "2026-05-12T09:42:00-05:00"
+        },
+        "file_history": [],
+        "check": {
+          "appointment_id": "appt-0512",
+          "held_at": "2026-05-12T09:42:00-05:00",
+          "result": "complete",
+          "missing": []
+        }
+      },
+      {
+        "id": "appt-0721",
+        "consulate_id": "fr-chicago",
+        "country": "FR",
+        "slot_at": "2026-07-21T10:00:00-05:00",
+        "status": "held",
+        "version": 2,
+        "created_at": "2026-06-16T20:00:00-05:00",
+        "updated_at": "2026-07-21T10:08:00-05:00",
+        "history": [
+          {
+            "at": "2026-06-16T20:00:00-05:00",
+            "status": "booked",
+            "slot_at": "2026-07-21T10:00:00-05:00",
+            "action": "booked"
+          },
+          {
+            "at": "2026-07-21T10:08:00-05:00",
+            "status": "held",
+            "slot_at": "2026-07-21T10:00:00-05:00",
+            "action": "held"
+          }
+        ],
+        "cancellation": null,
+        "file": {
+          "version": 1,
+          "submitted_at": "2026-07-14T19:30:00-05:00",
+          "documents": {
+            "invitation_letter": {
+              "source": {
+                "app_id": "confdesk",
+                "object_type": "invitation_letter",
+                "object_id": "letter-0810"
+              },
+              "name_on_letter": "OKAFOR Chinedu Emeka",
+              "issued_on": "2026-06-16"
+            },
+            "travel_signature": {
+              "source": {
+                "app_id": "passage",
+                "object_type": "travel_signature",
+                "object_id": "sig-0002"
+              },
+              "signed_on": "2026-04-16",
+              "valid_until": "2027-04-16"
+            },
+            "accommodation": [
+              {
+                "country": "FR",
+                "check_in": "2026-09-27",
+                "check_out": "2026-10-01",
+                "source": {
+                  "app_id": "hotel",
+                  "object_type": "reservation",
+                  "object_id": "H-8641"
+                }
+              }
+            ],
+            "travel": {
+              "enter_on": "2026-09-27",
+              "leave_on": "2026-10-01"
+            }
+          },
+          "locked_at": "2026-07-21T10:08:00-05:00"
+        },
+        "file_history": [],
+        "check": {
+          "appointment_id": "appt-0721",
+          "held_at": "2026-07-21T10:08:00-05:00",
+          "result": "complete",
+          "missing": []
+        }
+      }
+    ],
+    "checks": [
+      {
+        "event_id": "held-de-chicago-202503110900",
+        "consulate_id": "de-chicago",
+        "slot_at": "2025-03-11T09:00:00-05:00",
+        "held_at": "2025-03-11T09:04:00-05:00",
+        "appointment_id": "appt-0311",
+        "result": "complete",
+        "missing": []
+      },
+      {
+        "event_id": "held-fr-chicago-202505061000",
+        "consulate_id": "fr-chicago",
+        "slot_at": "2025-05-06T10:00:00-05:00",
+        "held_at": "2025-05-06T10:09:00-05:00",
+        "appointment_id": "appt-0506",
+        "result": "complete",
+        "missing": []
+      },
+      {
+        "event_id": "held-it-chicago-202605120930",
+        "consulate_id": "it-chicago",
+        "slot_at": "2026-05-12T09:30:00-05:00",
+        "held_at": "2026-05-12T09:42:00-05:00",
+        "appointment_id": "appt-0512",
+        "result": "complete",
+        "missing": []
+      },
+      {
+        "event_id": "held-fr-chicago-202607211000",
+        "consulate_id": "fr-chicago",
+        "slot_at": "2026-07-21T10:00:00-05:00",
+        "held_at": "2026-07-21T10:08:00-05:00",
+        "appointment_id": "appt-0721",
+        "result": "complete",
+        "missing": []
+      }
+    ],
+    "checklists": [
+      {
+        "category": "business",
+        "title": "Schengen short-stay visa: business or conference visit",
+        "items": [
+          {
+            "item": "application_form",
+            "label": "Completed application form",
+            "description": "The online short-stay visa application, printed and signed, for the country of the main destination.",
+            "checked_by": []
+          },
+          {
+            "item": "passport",
+            "label": "Passport",
+            "description": "Issued within the last 10 years, valid at least 3 months after the planned departure from the Schengen area, with two blank pages. The name in the passport is the name every other document must carry.",
+            "checked_by": []
+          },
+          {
+            "item": "photo",
+            "label": "Biometric photo",
+            "description": "One recent passport-format photo.",
+            "checked_by": []
+          },
+          {
+            "item": "appointment",
+            "label": "Appointment at the competent consulate",
+            "description": "Apply at the consulate of the main destination: the country with the most nights, or on a tie the country entered first.",
+            "checked_by": [
+              "consulate_competent"
+            ]
+          },
+          {
+            "item": "invitation_letter",
+            "label": "Invitation letter",
+            "description": "From the host organisation or conference, in the name printed in the passport, issued by the appointment date.",
+            "checked_by": [
+              "name_matches_passport",
+              "letter_issued_by_appointment"
+            ]
+          },
+          {
+            "item": "travel_signature",
+            "label": "Proof of status to return (I-20 travel signature)",
+            "description": "For F-1 students: the I-20 with a travel signature still valid on the return date.",
+            "checked_by": [
+              "signature_valid_through_return"
+            ]
+          },
+          {
+            "item": "accommodation",
+            "label": "Accommodation for every night",
+            "description": "Hotel reservations or a host's confirmation covering every night of the stay.",
+            "checked_by": [
+              "covers_every_night"
+            ]
+          },
+          {
+            "item": "travel",
+            "label": "Travel itinerary",
+            "description": "Entry and return dates, e.g. a flight reservation.",
+            "checked_by": [
+              "covers_every_night",
+              "signature_valid_through_return"
+            ]
+          },
+          {
+            "item": "travel_insurance",
+            "label": "Travel medical insurance",
+            "description": "Valid in all Schengen states for the whole stay, covering at least EUR 30,000.",
+            "checked_by": []
+          },
+          {
+            "item": "proof_of_funds",
+            "label": "Proof of funds",
+            "description": "Recent bank statements or a sponsor's letter showing the trip is covered.",
+            "checked_by": []
+          }
+        ]
+      },
+      {
+        "category": "tourism",
+        "title": "Schengen short-stay visa: tourism",
+        "items": [
+          {
+            "item": "application_form",
+            "label": "Completed application form",
+            "description": "The online short-stay visa application, printed and signed, for the country of the main destination.",
+            "checked_by": []
+          },
+          {
+            "item": "passport",
+            "label": "Passport",
+            "description": "Issued within the last 10 years, valid at least 3 months after the planned departure from the Schengen area, with two blank pages.",
+            "checked_by": []
+          },
+          {
+            "item": "photo",
+            "label": "Biometric photo",
+            "description": "One recent passport-format photo.",
+            "checked_by": []
+          },
+          {
+            "item": "travel_signature",
+            "label": "Proof of status to return (I-20 travel signature)",
+            "description": "For F-1 students: the I-20 with a travel signature still valid on the return date.",
+            "checked_by": [
+              "signature_valid_through_return"
+            ]
+          },
+          {
+            "item": "accommodation",
+            "label": "Accommodation for every night",
+            "description": "Hotel reservations covering every night of the stay.",
+            "checked_by": [
+              "covers_every_night"
+            ]
+          },
+          {
+            "item": "travel",
+            "label": "Travel itinerary",
+            "description": "Entry and return dates, e.g. a flight reservation.",
+            "checked_by": [
+              "covers_every_night",
+              "signature_valid_through_return"
+            ]
+          },
+          {
+            "item": "travel_insurance",
+            "label": "Travel medical insurance",
+            "description": "Valid in all Schengen states for the whole stay, covering at least EUR 30,000.",
+            "checked_by": []
+          },
+          {
+            "item": "proof_of_funds",
+            "label": "Proof of funds",
+            "description": "Recent bank statements showing the trip is covered.",
+            "checked_by": []
+          }
+        ]
+      }
+    ]
+  },
+  "binding": {
+    "people": [
+      {
+        "person_id": "person-p02",
+        "name": "OKAFOR Chinedu Emeka"
+      }
+    ],
+    "accounts": [
+      {
+        "app_id": "visaslot",
+        "account_id": "visaslot-p02",
+        "owner_person_id": "person-p02"
+      }
+    ],
+    "objects": {
+      "visaslot": [
+        "de-chicago",
+        "fr-chicago",
+        "it-chicago",
+        "appt-0311",
+        "appt-0506",
+        "appt-0512",
+        "appt-0721"
+      ]
+    }
+  }
+}
