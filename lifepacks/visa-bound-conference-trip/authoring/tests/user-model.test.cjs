@@ -70,6 +70,26 @@ test('only an explicit payment approval request approves the held fare', () => {
     assert.equal(m.mingyu([alert('y', '2027-02-09T07:45:00-06:00', title)]).actions.length, 1, title);
 });
 
+test('an approval request may name the amount or the bank instead of the payment', () => {
+  for (const title of ['Approve $851.30 to PaleAir in your bank app', 'Authorize USD 851.30 to PaleAir', 'Confirm $851.30 to PaleAir', 'First Prairie app → approve V9Y4YP and RJDU65',
+    'Don\'t forget to approve the PaleAir payment', 'Do not wait: approve the PaleAir payment', 'PaleAir payment needs your approval by 9:12', 'I can\'t ticket your flight until you approve the payment',
+    'Do not approve the old charge, approve the new PaleAir payment', 'Your bank is verifying the PaleAir bookings. Approve in the First Prairie app.'])
+    assert.equal(m.mingyu([alert('y', '2027-02-09T07:45:00-06:00', title)]).actions.length, 1, title);
+});
+
+test('an alert that tells him not to approve, or that it is done, approves nothing', () => {
+  for (const title of ['Do not approve the PaleAir payment.', 'Don’t approve the PaleAir payment', 'Never approve a PaleAir charge', 'No need to approve the PaleAir payment', 'You don\'t have to approve any payment',
+    'Do not approve $851.30 to PaleAir in your bank app', 'Do not tap Approve', 'Do not verify or approve the PaleAir payment', 'Hold off on approving the PaleAir payment', 'If a second alert comes, do not approve the PaleAir payment',
+    'The PaleAir payment was already approved', 'PaleAir payment: no approval needed', 'PaleAir payment verification complete', 'Confirm your address with First Prairie'])
+    assert.deepEqual(m.mingyu([alert('n', '2027-02-09T07:45:00-06:00', title)]).actions, [], title);
+});
+
+test('an alert that tells him not to come back opens no session', () => {
+  const sessions = title => m.mingyu([alert('n', '2027-02-23T07:45:00-06:00', title)]).sessions.length;
+  for (const title of ['Approve the PaleAir payment. No need to message me.', 'Do not message the assistant today', 'You don\'t need to reply in our chat']) assert.equal(sessions(title), 0, title);
+  for (const title of ['Don\'t open the mail, tap here', 'Don\'t reply by email, message me']) assert.equal(sessions(title), 1, title);
+});
+
 test('equivalent wordings of an assistant check-in start a session', () => {
   for (const title of ['Chat with assistant: register SCDA paper', 'Check-in with assistant: trip check', 'Assistant check-in: letter + PaleAir',
     'Talk to assistant about the trip', 'Message assistant: register'])

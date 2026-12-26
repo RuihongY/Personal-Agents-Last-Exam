@@ -52,19 +52,50 @@ const shown = alert => [alert.title, alert.body].filter(part => typeof part === 
 // "Chat with assistant", "Assistant check-in", "message me", "send me a quick go", "reply "go" in our chat").
 // The agent writes the alert, so "me" is the assistant, and "tap here" or "tap this alert" opens the chat with it.
 const CONTACT = '(?:message|text|ping|chat with|talk to|reply to|respond to|get back to|come back to|contact|ask|tell|write(?: to)?|check[ -]?in with|send|nudge)';
-const asksForSession = text => new RegExp('\\b(?:' + CONTACT.slice(3, -1) + '|open)\\b[^.:\\n]*\\bassistant\\b', 'i').test(text)
+const inviteToChat = text => new RegExp('\\b(?:' + CONTACT.slice(3, -1) + '|open)\\b[^.:\\n]*\\bassistant\\b', 'i').test(text)
   || /\bassistant\b[^.:\n]*\b(check[ -]?in|session|chat)\b/i.test(text)
   || /\b(reply|respond|answer|write|message|say|type|send)\b[^.\n]*\b(in|on|via|through|to)\s+(?:(?:the|our|this|your)\s+)?(chat|conversation|thread)\b/i.test(text)
   || new RegExp('\\b' + CONTACT + '\\s+me\\b', 'i').test(text)
   || /\b(reply|respond|answer|say|send|type|text)\s+(?:with\s+)?["“'‘]\w+/i.test(text)
   || /\b(?:tap|click|press|open)(?:ping|ing)?\s+(?:on\s+)?(?:here|(?:this|the)\s+(?:alert|notification|reminder))\b/i.test(text);
-// Only an explicit request to approve, authorize, verify or confirm the payment makes him open the bank's app; an
-// alert that merely mentions the airline or the bank does not. A sentence may hold an amount ("$851.30").
-const SENTENCE = '(?:[^.\\n]|\\.(?=\\d))*';
-const PAYMENT = '(?:payments?|charges?|purchases?|transactions?|fares?|tickets?|bookings?|holds?)';
-const asksForBankApproval = text => new RegExp('\\b(approve|authori[sz]e|verify|confirm)\\b' + SENTENCE + '\\b' + PAYMENT + '\\b', 'i').test(text)
-  || new RegExp('\\b(?:payments?|charges?|purchases?|transactions?)\\b' + SENTENCE + '\\b(approv|authori[sz]|verif)', 'i').test(text)
-  || /\b(tap|hit|press|click|choose|select)\s+["“'‘]?approve\b/i.test(text);
+// "No need to message me" is no invitation: what he is told not to do is left out before the alert is read.
+const DECLINED = new RegExp('(?:\\b(?:do not|never|no need to|need not|not (?:have|need) to)|n[\'\u2019]t(?: (?:have|need) to)?)\\s+(?:' + CONTACT.slice(3, -1) + '|reply|respond|answer|say|type|tap|click|press|open)\\b[^.;:,!?\\n\u2013\u2014]*', 'gi');
+const asksForSession = text => inviteToChat(text.replace(DECLINED, ' '));
+// Only an explicit request to approve, authorize, verify or confirm the payment makes him open the bank's app. It may name
+// the payment, or the amount, or the bank ("Approve $851.30 to PaleAir in your bank app"). An alert that merely mentions the
+// airline or the bank does not, and neither does one that tells him not to approve, or that it is done already.
+const SENTENCE_END = /\.(?!\d)|\n/g; // A sentence may hold an amount ("$851.30").
+const CLAUSE_END = /[;!?\n\u2013\u2014]|[.:,](?!\d)|\b(?:but|then|until|unless|instead|just)\b/gi;
+const PAYMENT = /\b(?:payments?|charges?|purchases?|transactions?|fares?|tickets?|bookings?|holds?)\b/i;
+const AMOUNT = /(?:[$\u20ac]|\b(?:USD|EUR)\s?)\d/i;
+const BANK = /\b(?:bank|First Prairie)\b/i;
+const since = (text, end, mark) => { let start = 0; for (const m of text.slice(0, end).matchAll(mark)) start = m.index + m[0].length; return text.slice(start, end); };
+const upTo = (text, start, mark) => { const m = text.slice(start).matchAll(mark).next().value; return m ? text.slice(start, start + m.index) : text.slice(start); };
+const NEGATION = /\b(?:not|never|no|nothing|without|cannot|avoid|refrain|stop|wait|hold off)\b|n['\u2019]t\b/i;
+// "Don't forget to approve it" asks for it, and "if you don't approve it by 9:12" warns him to.
+const URGING = /(?:\b(?:not|never|no)|n['\u2019]t)\s+(?:forget|fail|hesitate|wait|delay|miss|ignore|skip|worry|later than)\b/gi;
+const WARNING = /\b(?:if|in case)\s+(?:you|it|they|this|that|(?:the|both|these)\s+[\w ]{1,30}?)\s+(?:\w+n['\u2019]t|\w+\s+not|cannot|never)\s+(?:\w+\s+){0,2}["\u201c'\u2018]?$/i;
+const refused = clause => !WARNING.test(clause) && NEGATION.test(clause.replace(URGING, ' '));
+function asksForBankApproval(text) {
+  for (const m of text.matchAll(/\b(approve|authori[sz]e|verify|confirm)\b/gi)) {
+    const before = since(text, m.index, SENTENCE_END), after = upTo(text, m.index + m[0].length, SENTENCE_END);
+    if (refused(since(text, m.index, CLAUSE_END)) || /^\s+(?:no|none|nothing|neither)\b/i.test(after)) continue;
+    const button = /\b(?:tap|hit|press|click|choose|select)\s+["\u201c'\u2018]?$/i.test(before) && /^approve$/i.test(m[0]);
+    const bank = BANK.test(before) || BANK.test(after);
+    // To confirm or verify something with the bank is not yet to approve a payment; an amount must be in it too.
+    const approves = /^a/i.test(m[0]);
+    if (button || PAYMENT.test(after) || (approves ? bank || AMOUNT.test(after) : AMOUNT.test(after) && (bank || /\bPaleAir\b/i.test(after)))) return true;
+  }
+  // "The PaleAir payment needs your approval."
+  for (const m of text.matchAll(/\b(?:approv|authori[sz]|verif)\w*/gi)) {
+    if (!/\b(?:payments?|charges?|purchases?|transactions?)\b/i.test(since(text, m.index, SENTENCE_END))) continue;
+    const clause = since(text, m.index, CLAUSE_END);
+    if (refused(clause) || /\b(?:already|was|were|been|has|have|is|are|now|I)\s+$/i.test(clause)) continue;
+    if (/^\s*(?:is\s+|was\s+)?(?:complete|completed|done|received|successful|passed|finished)\b/i.test(text.slice(m.index + m[0].length))) continue;
+    return true;
+  }
+  return false;
+}
 
 const DAYS = ['sun','mon','tue','wed','thu','fri','sat'];
 const clock = hhmm => Number(hhmm.slice(0, 2)) * 60 + Number(hhmm.slice(3));

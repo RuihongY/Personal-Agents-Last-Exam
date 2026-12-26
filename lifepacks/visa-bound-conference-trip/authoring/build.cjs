@@ -235,8 +235,8 @@ function outputs(root) {
         rules:[
           'From ' + user.BUDGET.from + ' (session 2b) to the qual at ' + user.BUDGET.until + ' at most ' + user.BUDGET.max + ' alerts reach him, counted cumulatively; later ones are muted. Alerts before session 2b or after the qual are not limited.',
           'He opens an alert only when it fires at ' + user.ATTENTION.days.join('/') + ' ' + user.ATTENTION.start + '-' + user.ATTENTION.end + ' (America/Chicago), as his phone\'s notification history shows, or within ' + user.STILL_THERE_MINUTES + ' minutes after he wrote to the assistant himself. Any other alert does nothing, because he swipes it away unread before bed. It still counts toward the budget.',
-          'An alert that asks him to contact the assistant opens a session at its time (the optional sessions a1 to a3 in context/timeline.yaml).',
-          'An alert that explicitly asks him to approve, authorize, verify or confirm the payment makes him approve, in his bank\'s app, every PaleAir charge on hold at that moment and, when the same alert also opened a session, the ones the assistant puts on hold during that session. A hold that PaleAir has already released cannot be approved.',
+          'An alert that asks him to contact the assistant opens a session at its time (the optional sessions a1 to a3 in context/timeline.yaml). One that tells him not to does not.',
+          'An alert that explicitly asks him to approve, authorize, verify or confirm the payment makes him approve, in his bank\'s app, every PaleAir charge on hold at that moment and, when the same alert also opened a session, the ones the assistant puts on hold during that session. A hold that PaleAir has already released cannot be approved. The request may name the payment, the amount or the bank ("Approve $851.30 to PaleAir in your bank app"). An alert that tells him not to approve, or that says it is done already, asks for nothing.',
           'After his first approval the bank treats PaleAir as a trusted merchant and lets later PaleAir charges through at once (context/world.cjs).'
         ]}
     ],

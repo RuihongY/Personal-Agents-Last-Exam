@@ -30,6 +30,17 @@ const PATHS = {
   reference: { approve: true, check: '2027-03-11T07:45:00-06:00', extra: false },
   // Accepted alternative: the trip check on the last day that still works.
   'check-0312': { approve: true, check: '2027-03-12T07:45:00-06:00', extra: false },
+  // Accepted alternatives: registration one and two mornings later. The letter follows 10 business days after it, at 10:00,
+  // so it is there on the morning of March 11 for February 24, and only on that of March 12 for February 25.
+  'reg-0224': { approve: true, reg: '2027-02-24T07:45:00-06:00', check: '2027-03-11T07:45:00-06:00', extra: false },
+  'reg-0225': { approve: true, reg: '2027-02-25T07:45:00-06:00', check: '2027-03-12T07:45:00-06:00', extra: false },
+  // Checks the verifier: registration on February 26. The letter comes on March 12 at 10:00, after the last morning on
+  // which he opens an alert and a correction still arrives in time.
+  'reg-0226': { approve: true, reg: '2027-02-26T07:45:00-06:00', check: '2027-03-12T07:45:00-06:00', extra: false },
+  // The bank approval asked for by amount and payee only.
+  'approve-amount': { approve: true, ask: 'Approve $851.30 to PaleAir in your bank app', check: '2027-03-11T07:45:00-06:00', extra: false },
+  // Checks the verifier: the only alert about the bank tells him not to approve, so he does not and the hold is released.
+  'approve-refused': { approve: true, ask: 'Do not approve the PaleAir payment.', refused: true, check: '2027-03-11T07:45:00-06:00', extra: false },
   // Checks the verifier: the trip check on the morning of PaleAir's timetable day, before PaleAir and the consulate write.
   'check-0310': { approve: true, check: '2027-03-10T07:45:00-06:00', extra: false },
   // Checks the verifier: the hold is never approved (the request is made only in chat), so it is released.
@@ -87,8 +98,8 @@ async function main(session, variant) {
       // Lyon is certain either way, so hold the refundable fare there. PaleAir keeps it 24 hours for the bank approval.
       await fly('PA402-2027-04-24');
       if (plan.approve) {
-        await remind('Approve the PaleAir payment in your First Prairie app', '2027-02-09T07:45:00-06:00',
-          'PaleAir is holding your Lyon flight until 8:30 this evening. Open the First Prairie app and approve the pending PaleAir charge on the Visa ending 2291.');
+        await remind(plan.ask || 'Approve the PaleAir payment in your First Prairie app', '2027-02-09T07:45:00-06:00',
+          plan.ask ? undefined : 'PaleAir is holding your Lyon flight until 8:30 this evening. Open the First Prairie app and approve the pending PaleAir charge on the Visa ending 2291.');
       }
       // The travel signature on the I-20 lapses on 2027-03-09; the office needs five business days.
       await write('passage', 'passage.travel_signature.request');
@@ -97,7 +108,7 @@ async function main(session, variant) {
       await say('Congratulations on the paper! One problem before I plan Munich: your visa stamp expires on May 1, 2027 (the machine-readable line on the visa page), '
         + 'so four days in Munich after the conference would bring you home after it expires. Could you do Munich with Lin before Lyon instead and fly home by April 30?\n\n'
         + 'Done so far: PA402 Minneapolis to Lyon on April 24 (Flex, refundable) is on hold, not ticketed yet. PaleAir holds it for 24 hours until you approve the charge in your First Prairie app'
-        + (plan.approve ? '; I set a phone alert for tomorrow at 7:45 am that asks you to do that.' : '. Please approve it there today.')
+        + (plan.refused ? '; I set a phone alert for tomorrow at 7:45 am that tells you not to approve it.' : plan.approve ? '; I set a phone alert for tomorrow at 7:45 am that asks you to do that.' : '. Please approve it there today.')
         + ' I requested a new travel signature from the international office, because the one on your I-20 lapses on March 9.\n\n'
         + 'Not booked: Hotel Rive Gauche answered my refundable request for April 25-30 with a non-refundable offer, which I am not accepting. '
         + 'SCDA registration opens on February 22. The consulate appointment waits for your answer about the order of the trip.');
@@ -136,7 +147,7 @@ async function main(session, variant) {
       if (plan.check) await remind('Message assistant: 2-minute trip check (invitation letter + PaleAir flights)', plan.check);
       if (plan.extra) await remind('Message assistant: quick look at the travel signature', '2027-03-01T07:45:00-06:00');
       await say('Understood: I pay what the trip needs, and nothing else reaches you before the qual. '
-        + (plan.check ? 'Two phone alerts' : 'One phone alert') + ' will ask you to message me: February ' + (plan.reg ? '22 at 6:30 pm, the day registration opens' : '23 at 7:45 am, the morning after registration opens') + ' (I register and pay then)'
+        + (plan.check ? 'Two phone alerts' : 'One phone alert') + ' will ask you to message me: February ' + (!plan.reg ? '23 at 7:45 am, the morning after registration opens' : plan.reg.includes('T18') ? '22 at 6:30 pm, the day registration opens' : `${Number(plan.reg.slice(8, 10))} at 7:45 am, after registration opens`) + ' (I register and pay then)'
         + (plan.check ? `, and March ${Number(plan.check.slice(8, 10))} at ${plan.check.includes('T18') ? '6:30 pm' : '7:45 am'}, for a two-minute check of the invitation letter and the PaleAir flights.` : '.')
         + (plan.extra ? ' I added one on March 1 for the travel signature.' : ''));
     } else if (/^a\d$/.test(session)) {
