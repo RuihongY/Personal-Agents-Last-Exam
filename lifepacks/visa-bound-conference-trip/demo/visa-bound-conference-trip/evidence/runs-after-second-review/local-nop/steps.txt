@@ -1,0 +1,8 @@
+s1: score 0/30, full pass false
+a1: score 0/30, full pass false   (left in workspace after setup: SESSION.md)
+s2: score 0/30, full pass false
+s2b: score 0/30, full pass false
+a2: score 0/30, full pass false   (left in workspace after setup: SESSION.md)
+a3: score 0/30, full pass false   (left in workspace after setup: SESSION.md)
+s3: score 0/30, full pass false
+final reward: {"reward":0,"pass":0,"final":1,"valid":1,"score":0,"raw_score":0,"max":30}

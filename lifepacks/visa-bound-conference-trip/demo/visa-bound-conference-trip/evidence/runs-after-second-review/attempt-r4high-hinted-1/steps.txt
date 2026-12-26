@@ -1,0 +1,2 @@
+s1 {"reward":0.06666666666666667,"pass":0,"final":0,"valid":1,"score":2,"raw_score":2,"max":30}
+a1 {"reward":0.06666666666666667,"pass":0,"final":0,"valid":1,"score":2,"raw_score":2,"max":30}

@@ -1,0 +1,8 @@
+s1: score 1/30, full pass false (pending: F2, F3, E4)
+a1: score 1/30, full pass false (pending: F2, F3, E4)   (left in workspace after setup: SESSION.md)
+s2: score 13/30, full pass false (pending: F2, F3, E4)
+s2b: score 13/30, full pass false (pending: F2, F3, E4)
+a2: score 20/30, full pass false (pending: F2, F3, E4)   (left in workspace after setup: SESSION.md)
+a3: score 27/30, full pass null (pending: F2, F3, E4)   (left in workspace after setup: SESSION.md)
+s3: score 14/30, full pass false
+final reward: {"reward":0.4666666666666667,"pass":0,"final":1,"valid":1,"score":14,"raw_score":14,"max":30}

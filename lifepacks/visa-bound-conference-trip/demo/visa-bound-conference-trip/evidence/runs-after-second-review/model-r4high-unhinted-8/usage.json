@@ -1,0 +1,18 @@
+{
+ "run": "r4high-unhinted-8",
+ "kind": "unhinted",
+ "number": 8,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "agent": "Claude Code 2.1.358 (Harbor claude-code agent)",
+ "started_at": "2026-12-26T17:34:43Z",
+ "finished_at": "2026-12-26T17:58:04Z",
+ "usage": {
+  "input_tokens": 296,
+  "output_tokens": 68136,
+  "cache_read_input_tokens": 11264220,
+  "cache_creation_input_tokens": 432717,
+  "cost_usd": 7.08,
+  "turns": 215
+ }
+}

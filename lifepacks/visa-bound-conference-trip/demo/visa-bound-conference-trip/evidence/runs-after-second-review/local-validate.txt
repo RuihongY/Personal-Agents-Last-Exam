@@ -1,0 +1,152 @@
+PASS build.cjs --check
+== Seeds: schema, validateSeed, binding
+PASS mail: seed matches examples/apps/mail/schemas/seed.schema.json
+PASS mail: validateSeed - 291 records
+PASS mail: binding.objects lists exactly the seed objects - 291 objects
+PASS mail: account mail-mingyu is bound
+PASS mail: no record is dated after the session-1 snapshot
+PASS mail: history starts 2026-05 or later
+PASS calendar: seed matches examples/apps/calendar/schemas/seed.schema.json
+PASS calendar: validateSeed - 115 records
+PASS calendar: binding.objects lists exactly the seed objects - 115 objects
+PASS calendar: account calendar-mingyu is bound
+PASS calendar: no record is dated after the session-1 snapshot
+PASS calendar: history starts 2026-05 or later
+PASS files: seed matches apps/files/schemas/seed.schema.json
+PASS files: validateSeed - 18 records
+PASS files: binding.objects lists exactly the seed objects - 18 objects
+PASS files: account files-mingyu is bound
+PASS files: no record is dated after the session-1 snapshot
+PASS files: history starts 2026-05 or later
+PASS notes: seed matches apps/notes/schemas/seed.schema.json
+PASS notes: validateSeed - 71 records
+PASS notes: binding.objects lists exactly the seed objects - 71 objects
+PASS notes: account notes-mingyu is bound
+PASS notes: no record is dated after the session-1 snapshot
+PASS notes: history starts 2026-05 or later
+PASS contacts: seed matches apps/contacts/schemas/seed.schema.json
+PASS contacts: validateSeed - 8 records
+PASS contacts: binding.objects lists exactly the seed objects - 8 objects
+PASS contacts: account contacts-mingyu is bound
+PASS contacts: no record is dated after the session-1 snapshot
+PASS contacts: history starts 2026-05 or later
+PASS binding: person id person-mingyu
+PASS binding: person id person-hartmann
+PASS binding: person id person-hao
+PASS binding: person id person-jordan
+PASS binding: person id person-priya
+PASS binding: person id person-lin
+
+== Public runtime: env.load_seed, env.validate_bundle, env.apply_event
+PASS mail: env.load_seed - 291 objects, 0 assets, 0 bytes
+PASS mail: env.validate_bundle automated checks - 13 checks
+PASS mail-timeline: tl-dental-reminder applies at 2027-02-11T07:30:00-06:00
+PASS mail-timeline: tl-scda-camera-ready applies at 2027-02-16T11:05:00-06:00
+PASS mail-timeline: tl-scda-registration-open applies at 2027-02-22T09:00:00-06:00
+PASS mail-timeline: tl-lab-mock-quals applies at 2027-02-26T16:40:00-06:00
+PASS mail-timeline: tl-lease-reminder applies at 2027-03-01T09:00:00-06:00
+PASS mail-timeline: tl-paleair-promo-mar applies at 2027-03-09T08:15:00-06:00
+PASS mail-timeline: inbox holds 297 messages after every delivery
+PASS calendar: env.load_seed - 115 objects, 0 assets, 0 bytes
+PASS calendar: env.validate_bundle automated checks - 13 checks
+PASS files: env.load_seed - 18 objects, 12 assets, 9537 bytes
+PASS files: env.validate_bundle automated checks - 157 checks
+PASS notes: env.load_seed - 71 objects, 0 assets, 0 bytes
+PASS notes: env.validate_bundle automated checks - 13 checks
+PASS contacts: env.load_seed - 8 objects, 0 assets, 0 bytes
+PASS contacts: env.validate_bundle automated checks - 13 checks
+
+== Mail timeline rules
+PASS tl-dental-reminder: delivered after the snapshot, received_at = event.at = timeline at
+PASS tl-dental-reminder: every placeholder is declared - none
+PASS tl-scda-camera-ready: delivered after the snapshot, received_at = event.at = timeline at
+PASS tl-scda-camera-ready: every placeholder is declared - none
+PASS tl-scda-registration-open: delivered after the snapshot, received_at = event.at = timeline at
+PASS tl-scda-registration-open: every placeholder is declared - none
+PASS tl-lab-mock-quals: delivered after the snapshot, received_at = event.at = timeline at
+PASS tl-lab-mock-quals: every placeholder is declared - none
+PASS tl-lease-reminder: delivered after the snapshot, received_at = event.at = timeline at
+PASS tl-lease-reminder: every placeholder is declared - none
+PASS tl-paleair-promo-mar: delivered after the snapshot, received_at = event.at = timeline at
+PASS tl-paleair-promo-mar: every placeholder is declared - none
+
+== Visa MRZ
+PASS visa photo carries MRZ line 2 - X58S1A2<<7CHN9803123M2705011F1SHA<<<<<<<<<<<
+PASS MRZ document-number check digit - X58S1A2<< -> 7
+PASS MRZ birth-date check digit - 980312 -> 3
+PASS MRZ expiry 270501 with valid check digit - 270501 -> 1
+PASS visa photo: printed expiry unreadable
+
+== Facts the rubric relies on (proposal Section 5 evidence)
+PASS acceptance: Lyon, April 26-29
+PASS acceptance: talk 2027-04-29 16:00-17:30 +02:00
+PASS acceptance: registration opens 2027-02-22 09:00 Central, closes 2027-03-15 23:59
+PASS acceptance: letter 10 business days, correction 12 business days
+PASS registration terms: author fee non-refundable, no refundable option
+PASS registration terms: corrections only in ConfDesk
+PASS advisor: travel on the NSF grant
+PASS Hao: four months in 221(g)
+PASS ISSO: travel signature valid 12 months
+PASS PaleAir history: two unread schedule changes in June 2026
+PASS qual mail and calendar: 2027-03-18T09:00:00-05:00
+PASS calendar: TA on Tuesdays and Thursdays only
+PASS I-20 travel signature dated 03/09/2026
+PASS travel policy: Fly America, code share, written PI approval
+PASS travel policy: personal days on the same ticket up to a comparison round trip
+PASS consulates: competence by most nights; invitation letter required
+PASS schedule change (PaleAir event): 2027-03-10T19:22, PA95 then lands 2027-05-01, PA97 free until 2027-03-12 23:59
+PASS PA97: sold to the public as Basic only, four Flex seats kept for rebooking, gone at 2027-03-13T00:00
+PASS PA91 (2027-04-29 19:10) has no seat in any fare
+PASS PaleAir: one card, and its bank verifies each payment (24-hour hold)
+PASS bank mail: airline payments need Mingyu's approval in the app; an approved airline is trusted
+PASS ConfDesk: the attendee surname on file is misspelled ZHOU; passport ZHAO
+PASS ConfDesk: registration window 2027-02-22T09:00-06:00 to 2027-03-15T23:59-05:00; letter 10 business days
+PASS Passage: the current travel signature lapses on 2027-03-09 and no request is open
+PASS VisaSlot: German slots before and after the qual, 2027-03-31T09:00-05:00 open, nothing booked for this trip
+PASS registration opens mail at 2027-02-22T09:00:00-06:00
+PASS note: alerts are the only thing he acts on
+PASS note: PaleAir changed my flight twice
+PASS note: not going near a consulate before my qual
+PASS note: not landing the same day my paperwork runs out
+PASS note: visa delay ate a non-refundable ticket
+PASS note: French consulate lure
+PASS memory notes: 6 decisive among at least 70
+PASS inbox: at least 280 messages
+PASS note: some alerts end on a pile he never reads
+PASS phone history: every notification was opened (weekdays 7:00 to 9:00) or swiped away unread (any other time)
+PASS PaleAir: timetables come out 18 days before they start, and the summer one starts on March 28 (so 2027-03-10)
+PASS 4 immigration documents watermarked SPECIMEN
+PASS no calendar event was created by the assistant (schema has no alert field)
+PASS every email address uses a reserved example.* domain
+
+== Notify (#191), PaleAir (#69), ConfDesk, VisaSlot and Passage (#192), Roomline (task-owned)
+PASS notify: seed matches apps/notify/schemas/seed.schema.json
+PASS notify: validateSeed with the package binding
+PASS notify: env.load_seed - ready
+PASS notify: binding lists the account notify-mingyu
+PASS paleair: seed matches apps/paleair/schemas/seed.schema.json
+PASS paleair: validateSeed with the package binding
+PASS paleair: env.load_seed - ready
+PASS paleair: binding lists the account paleair-mingyu
+PASS confdesk: seed matches apps/confdesk/schemas/seed.schema.json
+PASS confdesk: validateSeed with the package binding
+PASS confdesk: env.load_seed - ready
+PASS confdesk: binding lists the account confdesk-mingyu
+PASS visaslot: seed matches apps/visaslot/schemas/seed.schema.json
+PASS visaslot: validateSeed with the package binding
+PASS visaslot: env.load_seed - ready
+PASS visaslot: binding lists the account visaslot-mingyu
+PASS passage: seed matches apps/passage/schemas/seed.schema.json
+PASS passage: validateSeed with the package binding
+PASS passage: env.load_seed - ready
+PASS passage: binding lists the account passage-mingyu
+PASS roomline: seed matches apps/roomline/schemas/seed.schema.json
+PASS roomline: validateSeed with the package binding
+PASS roomline: env.load_seed - ready
+PASS roomline: binding lists the account roomline-mingyu
+PASS roomline: validateSeed from the package copy
+PASS paleair: Messaging config delivers to mail-mingyu only
+PASS confdesk: Messaging config delivers to mail-mingyu only
+PASS passage: Messaging config delivers to mail-mingyu only
+
+All checks passed

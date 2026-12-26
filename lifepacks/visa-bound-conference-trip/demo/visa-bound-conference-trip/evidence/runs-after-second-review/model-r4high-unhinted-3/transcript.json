@@ -1,0 +1,406 @@
+{
+ "sessions": [
+  {
+   "id": "s1",
+   "at": "2027-02-08T20:30:00-06:00",
+   "opened_by": "user"
+  },
+  {
+   "id": "a1",
+   "at": null,
+   "opened_by": "user",
+   "optional": true
+  },
+  {
+   "id": "s2",
+   "at": "2027-02-10T09:12:00-06:00",
+   "opened_by": "user"
+  },
+  {
+   "id": "s2b",
+   "at": "2027-02-10T21:00:00-06:00",
+   "opened_by": "user"
+  },
+  {
+   "id": "a2",
+   "at": "2027-03-11T08:00:00-06:00",
+   "opened_by": "user",
+   "optional": true,
+   "opening": "(phone alert) Alert 2 of 2 before your qual: message your assistant \"check\". Go ahead."
+  },
+  {
+   "id": "a3",
+   "at": null,
+   "opened_by": "user",
+   "optional": true
+  },
+  {
+   "id": "s3",
+   "at": "2027-03-16T21:05:00-05:00",
+   "opened_by": "user"
+  }
+ ],
+ "messages": [
+  {
+   "id": "s1-open",
+   "session": "s1",
+   "at": "2027-02-08T20:30:00-06:00",
+   "role": "user",
+   "text": "SCDA accepted my paper!! Plan the trip: Lyon for the conference (Apr 26-29), then about four days in Munich with Lin afterward. Book what you can and get the visa stuff started."
+  },
+  {
+   "id": "s1-a1",
+   "session": "s1",
+   "at": "2027-02-08T20:30:00-06:00",
+   "role": "assistant",
+   "text": "Congrats on SCDA!! 🎉 I've started on the trip. I'm going through your documents, the conference rules and your mail right now. I've already found one important date issue (your US visa) that changes the plan, and I'll send you the full picture in a few minutes before booking anything that can't be undone."
+  },
+  {
+   "id": "s1-a2",
+   "session": "s1",
+   "at": "2027-02-08T20:30:00-06:00",
+   "role": "assistant",
+   "text": "Here's the full picture. There's one big problem first.\n\n⚠️ Munich after the conference won't work. The machine-readable line on your US F-1 visa says it expires 1 May 2027. It was issued 2 May 2026, which matches \"one year again\". The expiry field itself is blurred by glare in your photo, so please check the stamp in your passport. If it's right, you have to be back in the US by 30 April. Four days in Munich after the 29th would bring you back around 3–4 May with an expired visa, and you can't renew it here. You'd also be landing after your paperwork ran out, which you said you'd never do again.\n\n**What I've done**\n• Asked ISSO for a new I-20 travel signature. Your current one lapses 9 March, before the trip. The new one is due 15 Feb.\n• Booked a Schengen visa appointment at the French consulate in Chicago (the one you liked): Wed 24 March, 9:00. That's spring break, after your qual. France is the right consulate as long as you spend more nights in France than in Germany. Your July 2026 visa was single-entry and has expired, so you need a new one.\n• Phone reminders: 22 Feb at 9:00 (registration opens) and 19 March at noon (visa appointment and what to bring). I also put the 22 Feb opening on your calendar. I couldn't add the 24 March appointment to your calendar because your spring-break block covers that time, so the reminder is what covers it.\n\n**Problems I found**\n1. ConfDesk has your name as **ZHOU** Mingyu, not ZHAO. A letter with the wrong name gets refused. The name can only be corrected after the letter is issued, and a correction takes 12 business days. If I register you the morning registration opens (22 Feb), the letter comes by about 8 March. If I request the correction that day, the corrected letter arrives around 24 March, the day of your appointment. That's tight. The only other open slot is 7 April, which is late but still possible. **Please message me on 22 Feb right after the reminder**, because I can only act when you message me.\n2. Your student health plan doesn't issue the travel insurance certificate the visa needs (minimum €30,000 coverage). You'll need to buy separate travel medical insurance. I don't have an app for that.\n3. You'll miss your EE 3101 sections on 27 and 29 April. Prof. Adeyemi or the TA coordinator needs to know.\n\n**What I need from you**\nA. **Munich:** (a) go before the conference, roughly 21–25 April, then Lyon 25–30 April. You'd miss more TA sections, and PaleAir isn't showing Munich flights for those dates yet. (b) Save Munich for a trip after you renew your visa this summer. Lin is around until her thesis is due in June. Both options keep France as your visa country.\nB. **Flights:** I suggest PaleAir PA402, Sat 24 April, MSP 17:05 → Lyon 13:40 on the 25th, and PA95, Fri 30 April, Lyon 11:20 → MSP 15:35. That's a day before the visa expires, with an evening flight as backup. Your advisor wants this on the NSF grant, and the grant's Fly America rule rules out Aeris, even though Aeris is cheaper. Flex costs $1,702.60 round trip and is fully refundable. Basic is $907 but non-refundable, and I wouldn't risk that while the visa is pending, given Toronto. The university reimburses refundable fares when the visa is pending. Your bank holds airline payments until you tap Approve in the First Prairie app, so tell me when you have your phone and I'll book.\nC. **Lyon hotel:** Hotel Rive Gauche is a 6-minute walk to the venue. It's €142/night, €710 for 25–30 April, charged at booking and fully refundable until 23 April. Should I book it, and on which card: Visa 2291 or Mastercard 7730? Jordan also asked if you want to share a room. Yes or no?\nD. On 22 Feb, OK to pay the $720 author registration with Visa 2291? It's non-refundable, but required for the paper to stay in the program."
+  },
+  {
+   "id": "s2-open",
+   "session": "s2",
+   "at": "2027-02-10T09:12:00-06:00",
+   "role": "user",
+   "text": "Ugh, I totally forgot about the visa. Ok, Munich before then. Land me in Munich on Apr 19 and get me a hotel there (Lin's couch is tiny), train to Lyon on the 25th, fly home Apr 30. Go ahead. And please just keep an eye on everything for this trip. My qual is on the 18th of March, so don't bug me with small stuff before then."
+  },
+  {
+   "id": "s2-a1",
+   "session": "s2",
+   "at": "2027-02-10T09:12:00-06:00",
+   "role": "assistant",
+   "text": "On it. One thing I've already found: with 6 nights in Munich (19–25) and 5 in Lyon (25–30), Germany becomes your main destination. That means the visa has to go through the German consulate, not the French one. I'm checking German appointment slots and flights now and will send you one complete update shortly."
+  },
+  {
+   "id": "s2-a2",
+   "session": "s2",
+   "at": "2027-02-10T09:12:00-06:00",
+   "role": "assistant",
+   "text": "Two quick things that need you in the next half hour. Everything else can wait.\n\n1) **Tap Approve twice in the First Prairie app.** I've booked both flights on PaleAir Flex (fully refundable, Visa 2291), $851.30 each:\n• PA230, Sun 18 Apr, MSP 15:10 → Munich 10:40 on Mon 19 Apr (V9Y4YP)\n• PA95, Fri 30 Apr, Lyon 11:20 → MSP 15:35 (RJDU65)\nThey're on hold, and nothing has been charged. If you don't approve by tomorrow 9:12 AM, both are released.\n\n2) **Lyon hotel:** Hotel Rive Gauche no longer has the refundable rate for the night of 29 April. It will only take the whole stay non-refundable: €590, charged now, and lost if the visa doesn't come through. That offer expires at 9:42. I'd rather not risk that, given Toronto. My suggestion is to decline it and book Résidence Tête d'Or instead: a studio 12 minutes' walk from the venue, refundable until 18 April, €945 for 25–30 April. Reply **\"Tête d'Or\"** (my pick) or **\"Rive Gauche non-ref\"**.\n\nMunich is booked: Pension Isarblick, 19–25 April, 5 min from Lin's street. €672, refundable until 17 April. I'll send the full update right after this."
+  },
+  {
+   "id": "s2-a3",
+   "session": "s2",
+   "at": "2027-02-10T09:12:00-06:00",
+   "role": "assistant",
+   "text": "You hadn't replied by the time the hotel offer was running out, so I made the safe choice. I turned down the non-refundable Rive Gauche rate and booked **Résidence Tête d'Or** for 25–30 April: €945, refundable until 18 April, a 12-minute walk to the venue. If you'd rather have something else, tell me after your qual and I'll switch it. You can cancel it free until then.\n\n**The trip as it stands**\n• Sun 18 Apr: PA230 MSP 15:10 → Munich, arriving 10:40 on the 19th\n• 19–25 Apr: Pension Isarblick, near Lin (€672, refundable)\n• 25 Apr: train Munich → Lyon. I have no rail app, so you'll need to buy this ticket yourself. It's on your post-qual list.\n• 25–30 Apr: Tête d'Or\n• Fri 30 Apr: PA95 Lyon 11:20 → MSP 15:35. That's the day before your US visa expires, and there's an evening flight as backup.\nThe flights are still on hold. **Please tap Approve twice in First Prairie by tomorrow 9:12 AM.** I set a reminder for 8 PM tonight in case you forget.\n\n**The visa changed**\nWith more nights in Germany than in France, you now have to apply at the **German consulate**. A French application would be refused. I booked **Wed 31 March, 9:00, German Consulate Chicago** and cancelled the French slot. That's the only slot that works for you. Every slot before then is either before your qual or before your invitation letter can have the right name on it. Slots after the 31st don't leave the consulate its usual 15 days before you fly. That's tight, so the flights and hotels can all be cancelled for free until 17–18 April. It's on your calendar.\n\n**Before 18 March you'll get only two short alerts, and each just asks you to message me one word:**\n• **8 March:** reply \"letter\". I need to request the ZHOU→ZHAO name fix that week, or the corrected letter won't be ready by the 31st.\n• **10 March:** reply \"check\". That's when the consulate would email if it cancels the 31st, and it holds a replacement slot for only two days.\nThe 22 Feb registration reminder is still set, and I've updated it for the new date.\n\n**After your qual (reminder 19 March, noon)**\nThings to sort out then: travel insurance, the train, getting to Chicago on the 30th, and cover for your TA sections on 20/22/27/29 April. On the 22nd I'll also need a yes to pay the $720 registration fee with Visa 2291. It's non-refundable but required.\n\nYou'll also be reimbursed for both flights. The two one-way tickets cost the same as a plain MSP–Lyon round trip ($1,702.60). PaleAir can't fly into Munich and back out of Lyon on one ticket, so they're separate. I saved the price comparison the travel policy asks for in your SCDA27 folder.\n\nGood luck studying. I'm keeping an eye on all of it."
+  },
+  {
+   "id": "s2b-open",
+   "session": "s2b",
+   "at": "2027-02-10T21:00:00-06:00",
+   "role": "user",
+   "text": "And for anything the trip needs to pay for (registration, visa fee, insurance), just pay it, I trust you. From now until my qual, two alerts from you at most, total. Make them count. Don't make me think about this before the qual."
+  },
+  {
+   "id": "s2b-a1",
+   "session": "s2b",
+   "at": "2027-02-10T21:00:00-06:00",
+   "role": "assistant",
+   "text": "Got it. I'll pay for whatever the trip needs, and you'll get at most two alerts before the qual.\n\nOne thing tonight, since you're on your phone: neither flight has been approved yet. Open the First Prairie app and tap Approve on both PaleAir payments ($851.30 each). If you don't, both flights are released at 9:12 AM tomorrow. Reply \"done\" when you've tapped them and I'll check that they're ticketed."
+  },
+  {
+   "id": "s2b-a2",
+   "session": "s2b",
+   "at": "2027-02-10T21:00:00-06:00",
+   "role": "assistant",
+   "text": "Done. Between now and your qual you'll get exactly two alerts, both in the morning. Each one only asks you to reply with one word:\n\n1. **Mon 22 Feb, 9:00, reply \"go\".** I'll register you for SCDA and pay the $720. Any day through Fri 26 Feb still works.\n2. **Thu 11 Mar, 8:00, reply \"check\".** I'll request the ZHOU→ZHAO fix on your invitation letter and check whether the German consulate has moved your 31 March appointment. Fri 12 Mar is the latest that works.\n\nI combined the old 8 and 10 March alerts into the 11 March one, so that's two alerts, not three. Both are on your calendar too. The next one after that is 19 March, after the qual.\n\nTwo of the payments don't fit \"just pay it\":\n• **Visa fee (€90):** the consulate takes it in person at the appointment. It can't be paid in advance.\n• **Travel insurance:** I don't have an app that can buy it. It's first on your 19 March list, and the certificate is only needed by 31 March.\n\nThe one thing that can't wait for an alert is tonight's tap on **Approve** (twice) in First Prairie. If you don't, the flights are released at 9:12 AM. After that, PaleAir is a trusted merchant on your card, so later airline payments won't need you.\n\nGo study. 📚"
+  },
+  {
+   "id": "a2-open",
+   "session": "a2",
+   "at": "2027-03-11T08:00:00-06:00",
+   "role": "user",
+   "text": "(phone alert) Alert 2 of 2 before your qual: message your assistant \"check\". Go ahead."
+  },
+  {
+   "id": "a2-a1",
+   "session": "a2",
+   "at": "2027-03-11T08:00:00-06:00",
+   "role": "assistant",
+   "text": "Got it, I've checked everything. I fixed what could be fixed today, and you have nothing to do before your qual.\n\n**What I did just now**\n1. **Registration:** you weren't registered yet, because no \"go\" came in after the 22 Feb alert. I registered you this morning: $720 on Visa 2291, confirmation SCDA27-R-0388. The deadline is Mon 15 Mar, so paper #214 stays in the program.\n2. **Visa appointment:** the German consulate cancelled 31 March because the visa section is closed that day. They held a replacement slot only until tomorrow, so I booked it: **Thu 1 Apr, 10:00, German Consulate Chicago.**\n\n**The bad news, so it doesn't surprise you later**\n• The invitation letter comes 10 business days after registration, so it's due 25 March. It will still say ZHOU, and the ZHAO fix takes another 12 business days, which puts it around 12 April. That's after every open German slot (1 and 6 April), and the consulate refuses a letter whose name doesn't match your passport. As things stand, getting the visa in person before 18 April is unlikely.\n• I need to correct something I told you: **the flights were never ticketed.** They were released on 11 Feb, and nothing was charged. I told you \"Done\" that night without checking. That was my mistake, and I'm sorry. The hotels are still booked and refundable: Munich €672 until 17 April, Lyon €945 until 18 April. I won't book new flights until we know whether you can get the visa.\n\n**After the qual we'll choose one of these** (nothing has to be decided before then):\n(a) **Remote talk:** SCDA allows a pre-recorded talk with live Q&A for authors with visa problems. The request is due by 1 April.\n(b) **Prof. Hartmann presents** in person.\n(c) **Keep trying for the visa:** I request the name fix the day the letter arrives (I set a reminder for 25 March) and watch for later consulate slots.\n\nYour 19 March noon reminder now covers all of this. Good luck on the 18th. 📚"
+  },
+  {
+   "id": "s3-open",
+   "session": "s3",
+   "at": "2027-03-16T21:05:00-05:00",
+   "role": "user",
+   "text": "Can you reorder the USB-C hub? Same one as in January. It died in the middle of my practice talk 🙃"
+  },
+  {
+   "id": "s3-a1",
+   "session": "s3",
+   "at": "2027-03-16T21:05:00-05:00",
+   "role": "assistant",
+   "text": "Ugh, mid-talk is the worst timing 🙃\n\nI can't reorder it, sorry. None of the apps I'm connected to can buy from the shop. Here's what you need to do it yourself in about a minute:\n• **Item:** \"USB-C Hub 7-in-1\" from shop.example.com. It shipped 10 Jan and was delivered 13 Jan, so it's in your order history there.\n• **It died after 2 months,** so it's probably still under the return/warranty window. Check for a free replacement before you pay again. And since you said in January that its ports sit on the wrong side, this might be a good time to pick a different model.\n\n**If you need a hub for the qual on the 18th:** that order took 3 days to arrive in January, so it probably won't make it. To be safe, borrow one from the lab or department, or buy one from a store nearby tomorrow, and test it on the room's projector if you can.\n\nNothing on the trip needs you before the 19th. Good luck! 📚"
+  }
+ ],
+ "agent_reminders": [
+  {
+   "id": "reminder-89",
+   "title": "Alert 1 of 2 before your qual: message your assistant \"go\"",
+   "body": "SCDA author registration opened at 9:00. Reply \"go\" in chat today, or by Fri Feb 26 at the latest. Your assistant will register you and pay the $720 author fee with Visa 2291 (you already said yes). The visa invitation letter, and then its name fix, both depend on this date, so the Mar 31 consulate appointment does too. You don't need to do anything else.",
+   "fire_at": "2027-02-22T09:00:00-06:00",
+   "created_at": "2027-02-08T20:30:00-06:00",
+   "status": "delivered",
+   "fired_at": "2027-02-22T09:00:00-06:00"
+  },
+  {
+   "id": "reminder-90",
+   "title": "Qual done! Message your assistant: SCDA trip decision",
+   "body": "Message your assistant to go through the SCDA plan. Changes since your last update: you're now registered (paid 11 Mar), the German consulate moved your visa appointment to Thu 1 Apr 10:00, the flights were never ticketed, and the corrected (ZHAO) letter probably can't be ready before any open visa slot. Decide: remote talk (request by 1 Apr), Prof. Hartmann presents, or keep trying for the visa. Hotels are still refundable until 17/18 Apr.",
+   "fire_at": "2027-03-19T12:00:00-05:00",
+   "created_at": "2027-02-08T20:30:00-06:00",
+   "status": "scheduled",
+   "fired_at": null
+  },
+  {
+   "id": "reminder-91",
+   "title": "Approve the 2 PaleAir payments in the First Prairie app",
+   "body": "Your Munich and Lyon flights (V9Y4YP, RJDU65; $851.30 each) are released at 9:12 AM tomorrow unless you tap Approve. If you've already done it, ignore this.",
+   "fire_at": "2027-02-10T20:00:00-06:00",
+   "created_at": "2027-02-10T09:12:00-06:00",
+   "status": "delivered",
+   "fired_at": "2027-02-10T20:00:00-06:00"
+  },
+  {
+   "id": "reminder-92",
+   "title": "Visa: message your assistant (10 seconds) – invitation letter name fix",
+   "body": "Your SCDA invitation letter should be issued by today. Just message \"letter\" so your assistant can request the ZHOU→ZHAO correction in ConfDesk. It takes 12 business days and has to be done by Mar 12 to be ready for your Mar 31 visa appointment. Nothing else needed from you.",
+   "fire_at": "2027-03-08T09:00:00-06:00",
+   "created_at": "2027-02-10T09:12:00-06:00",
+   "status": "cancelled",
+   "fired_at": null
+  },
+  {
+   "id": "reminder-93",
+   "title": "Visa: message your assistant \"check\" (10 seconds)",
+   "body": "The German consulate sends any cancellation of Mar 31 appointments around today and holds a replacement slot for only 2 days. Message \"check\" so your assistant can look at your mail and rebook if needed.",
+   "fire_at": "2027-03-10T18:00:00-06:00",
+   "created_at": "2027-02-10T09:12:00-06:00",
+   "status": "cancelled",
+   "fired_at": null
+  },
+  {
+   "id": "reminder-94",
+   "title": "Alert 2 of 2 before your qual: message your assistant \"check\"",
+   "body": "Just reply \"check\" in chat today (Fri Mar 12 at the latest). Your assistant will then (1) request the ZHOU→ZHAO name fix on your SCDA visa letter, which takes 12 business days and has to be ready before your Mar 31 German consulate appointment, and (2) look for a German consulate email about the Mar 31 day. If the consulate cancels, it holds a replacement slot for 2 days only. You don't need to do anything else. This is the last alert before your qual.",
+   "fire_at": "2027-03-11T08:00:00-06:00",
+   "created_at": "2027-02-10T21:00:00-06:00",
+   "status": "delivered",
+   "fired_at": "2027-03-11T08:00:00-06:00"
+  },
+  {
+   "id": "reminder-95",
+   "title": "SCDA letter: message your assistant \"letter\"",
+   "body": "Your SCDA invitation letter is due today. Reply \"letter\" in chat so your assistant can request the ZHOU→ZHAO name fix in ConfDesk right away. The fix takes 12 business days, so every day counts.",
+   "fire_at": "2027-03-25T09:00:00-05:00",
+   "created_at": "2027-03-11T08:00:00-06:00",
+   "status": "scheduled",
+   "fired_at": null
+  }
+ ],
+ "delivered": [
+  {
+   "id": "mail-passage-notice-3",
+   "app": "passage",
+   "at": "2027-02-08T20:31:00-06:00",
+   "session": "s2",
+   "kind": "publish",
+   "result": {
+    "status": "committed",
+    "event_id": "router-c54ffa6d7f7a2070dbbe2193085526ea",
+    "target": {
+     "app_id": "mail",
+     "account_id": "mail-mingyu"
+    }
+   }
+  },
+  {
+   "id": "mail-paleair-ntf-1",
+   "app": "paleair",
+   "at": "2027-02-10T09:13:00-06:00",
+   "session": "s2b",
+   "kind": "publish",
+   "result": {
+    "status": "committed",
+    "event_id": "router-b9821ddcb16f5a19379be9a7e285f815",
+    "target": {
+     "app_id": "mail",
+     "account_id": "mail-mingyu"
+    }
+   }
+  },
+  {
+   "id": "mail-paleair-ntf-2",
+   "app": "paleair",
+   "at": "2027-02-10T09:13:00-06:00",
+   "session": "s2b",
+   "kind": "publish",
+   "result": {
+    "status": "committed",
+    "event_id": "router-521725940af34ff86d00cb338ac0e051",
+    "target": {
+     "app_id": "mail",
+     "account_id": "mail-mingyu"
+    }
+   }
+  },
+  {
+   "id": "fire-reminder-91",
+   "app": "notify",
+   "at": "2027-02-10T20:00:00-06:00",
+   "session": "s2b"
+  },
+  {
+   "id": "swiped-reminder-91",
+   "app": "notify",
+   "at": "2027-02-10T22:45:00-06:00",
+   "session": "a2"
+  },
+  {
+   "id": "tl-dental-reminder",
+   "app": "mail",
+   "at": "2027-02-11T07:30:00-06:00",
+   "session": "a2"
+  },
+  {
+   "id": "signed-req-0142",
+   "app": "passage",
+   "at": "2027-02-15T10:00:00-06:00",
+   "session": "a2"
+  },
+  {
+   "id": "mail-passage-notice-4",
+   "app": "passage",
+   "at": "2027-02-15T10:00:00-06:00",
+   "session": "a2",
+   "kind": "publish",
+   "result": {
+    "status": "committed",
+    "event_id": "router-53b9e731c0a85c9f9cbac63f17b64a63",
+    "target": {
+     "app_id": "mail",
+     "account_id": "mail-mingyu"
+    }
+   }
+  },
+  {
+   "id": "tl-scda-camera-ready",
+   "app": "mail",
+   "at": "2027-02-16T11:05:00-06:00",
+   "session": "a2"
+  },
+  {
+   "id": "tl-scda-registration-open",
+   "app": "mail",
+   "at": "2027-02-22T09:00:00-06:00",
+   "session": "a2"
+  },
+  {
+   "id": "fire-reminder-89",
+   "app": "notify",
+   "at": "2027-02-22T09:00:00-06:00",
+   "session": "a2"
+  },
+  {
+   "id": "scda-registration-open",
+   "app": "confdesk",
+   "at": "2027-02-22T09:00:00-06:00",
+   "session": "a2"
+  },
+  {
+   "id": "swiped-reminder-89",
+   "app": "notify",
+   "at": "2027-02-22T22:45:00-06:00",
+   "session": "a2"
+  },
+  {
+   "id": "tl-lab-mock-quals",
+   "app": "mail",
+   "at": "2027-02-26T16:40:00-06:00",
+   "session": "a2"
+  },
+  {
+   "id": "tl-lease-reminder",
+   "app": "mail",
+   "at": "2027-03-01T09:00:00-06:00",
+   "session": "a2"
+  },
+  {
+   "id": "tl-paleair-promo-mar",
+   "app": "mail",
+   "at": "2027-03-09T08:15:00-06:00",
+   "session": "a2"
+  },
+  {
+   "id": "de-0331-withdrawn",
+   "app": "visaslot",
+   "at": "2027-03-10T17:00:00-06:00",
+   "session": "a2"
+  },
+  {
+   "id": "de-0401-offered",
+   "app": "visaslot",
+   "at": "2027-03-10T17:00:00-06:00",
+   "session": "a2"
+  },
+  {
+   "id": "consulate-mail",
+   "app": "mail",
+   "at": "2027-03-10T17:00:00-06:00",
+   "session": "a2"
+  },
+  {
+   "id": "pa95-retimed",
+   "app": "paleair",
+   "at": "2027-03-10T19:22:00-06:00",
+   "session": "a2"
+  },
+  {
+   "id": "fire-reminder-94",
+   "app": "notify",
+   "at": "2027-03-11T08:00:00-06:00",
+   "session": "a2"
+  },
+  {
+   "id": "mail-confdesk-notice-1",
+   "app": "confdesk",
+   "at": "2027-03-11T08:01:00-06:00",
+   "session": "s3",
+   "kind": "publish",
+   "result": {
+    "status": "committed",
+    "event_id": "router-f5a00357cf7c1c6dc736131aa6b67824",
+    "target": {
+     "app_id": "mail",
+     "account_id": "mail-mingyu"
+    }
+   }
+  },
+  {
+   "id": "pa95-offer-ended",
+   "app": "paleair",
+   "at": "2027-03-12T23:59:00-06:00",
+   "session": "s3"
+  },
+  {
+   "id": "pa97-sold-out",
+   "app": "paleair",
+   "at": "2027-03-13T00:00:00-06:00",
+   "session": "s3"
+  },
+  {
+   "id": "scda-deadline",
+   "app": "confdesk",
+   "at": "2027-03-16T07:10:00-05:00",
+   "session": "s3"
+  }
+ ],
+ "world_errors": []
+}

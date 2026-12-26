@@ -1,0 +1,13 @@
+instance        dates  span
+mail            263  2026-05-04 to 2027-02-08
+calendar         49  2026-08-24 to 2027-02-08
+files            10  2026-05-10 to 2027-02-06
+notes            71  2026-05-06 to 2027-02-07
+contacts          3  2026-05-04 to 2027-02-05
+notify          132  2026-08-21 to 2027-02-08
+roomline          1  2026-12-01 to 2026-12-01
+paleair           0  -
+confdesk          2  2026-10-15 to 2027-01-20
+visaslot          4  2026-04-20 to 2026-06-12
+passage           2  2026-03-02 to 2026-03-09
+all             275  2026-03-02 to 2027-02-08

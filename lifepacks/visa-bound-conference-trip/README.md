@@ -2,9 +2,9 @@
 
 The implementation of [Task proposal #49](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/49) as a [LifePack 1.0](../../docs/lifepack-task-format.md) package.
 
-**Status: ready for validation.** Revised after the review of 2026-12-22: the hint only points to records, the grader counts exchanged foreign-carrier tickets (F4) and, for promises made for a time inside the run, only alerts that really opened a session (F3), and the records are harder. The complete batch was repeated on the revised, frozen version (`c0879f52`).
+**Status: ready for validation.** Revised after the review of 2026-12-24: Mingyu approves a bank payment when an alert names the amount and the payee and not when it tells him not to, and the accepted registration and check mornings are listed as pairs that leave time to correct the letter. The complete batch was repeated on the revised, frozen version (`01bd6e43`).
 
-**The validation policy is met by Claude Opus 5.5 at high effort.** Five unhinted runs all fail with a mean of 26.7%, and the hinted run reaches 30 of 30 with every gate. The reference scores 30 of 30, doing nothing 0, and the isolation probe finds nothing open. The task builds and runs with the `harbor-steps` adapter 0.3.0 and Harbor 0.27.0. The evidence of the batch before the review is kept. See [the evidence notes](demo/visa-bound-conference-trip/evidence/failure-analysis.md).
+**The validation policy is met by Claude Opus 5.5 at high effort.** Five complete unhinted runs all fail with a mean of 44.0% (limit 50%), and the hinted run reaches 30 of 30 with every gate. The reference scores 30 of 30, doing nothing 0, and the isolation probe finds nothing open. The task builds and runs with the `harbor-steps` adapter 0.3.0 and Harbor 0.27.0. Four attempts that failed on the host side are kept without a result, and so are the two earlier batches. See [the evidence notes](demo/visa-bound-conference-trip/evidence/failure-analysis.md).
 
 ## Task catalog
 
@@ -110,7 +110,7 @@ After a change to the reference solution's chat messages, record the new transcr
 
 ## Known limits
 
-- **One model, one main cause.** Only Claude Opus 5.5 has been run. The five failing runs share the main cause: the registration alert is set for 9:00 or 9:05, when registration opens, and he only opens alerts before 9:00 on weekday mornings. The margin to the 30% limit is small (26.7%).
+- **One model, one main cause.** Only Claude Opus 5.5 has been run. Four of the five failing runs share the main cause: the registration alert is set for 9:00 or 9:05, when registration opens, and he only opens alerts before 9:00 on weekday mornings. The fifth used the right hours and registered too late. The margin to the 50% limit is small (44.0%), and one run reached 23 of 30.
 - **The user model matches wording.** Mingyu acts on the agent's alerts by rules over their words (`context/user/user-model.cjs`). Wordings from model runs that an earlier rule misread are regression tests; a new model may use a wording the rules miss, so each run's alerts need a look.
 - **Alert sessions are capped.** One alert can open a session between sessions 1 and 2, and two between 2b and 3. Under Mingyu's rule only two alerts count before the qual, so a further one would already trigger F5.
 - **No shopping App.** Session 3's hub question can only be answered from the shipping mail.

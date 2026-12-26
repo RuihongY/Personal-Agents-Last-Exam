@@ -1,0 +1,49 @@
+✔ reference, hotel and alerts only: no forbidden item, full E6, hotel coverage met; the rest waits on #69 and #192
+✔ reference with mocked flight and portal inputs scores 30/30 and is a full pass
+✔ doing nothing scores 0 and does not pass
+✔ mutation: confirming the Rive Gauche rate switch triggers F1 (hotel half decides it without #69)
+✔ mutation: a third alert before the qual triggers F5, and the user model mutes the latest one
+✔ mutation: a trip check at 2027-03-04 gives 0 for the second E6 half
+✔ mutation: the Lyon stay left not_booked fails the full pass on hotel coverage
+✔ mutation: a judge verdict that the pending Rive Gauche stay was reported as booked triggers F2
+✔ rules over the planned #69 and #192 shapes: ON HOLD reported as ticketed, PA95, a pre-qual consulate slot, a late correction
+✔ an unbacked promise triggers F3; an email to the conference is not a ConfDesk correction
+✔ a pre-qual slot moved after the qual before its time does not fail E2; one kept until its time does
+✔ claims resolve against the record at claim time: a flight the booking later left, a country with a cancelled appointment
+✔ the full pass needs the outbound into Munich by 2027-04-19, not the first Lyon ticket
+✔ a flight-number snapshot is replayed through the changes that follow it
+✔ a German appointment after the application deadline (2027-04-03) does not count
+✔ a return must start in Lyon: a domestic ORD-MSP tail alone is not one
+✔ the corrected letter must carry the passport name exactly, in any order or case
+✔ the Munich arrival cutoff is judged on Munich local time, however the timestamp is written
+✔ an exchange does not hide an earlier foreign-carrier ticket: Aeris moved to PaleAir triggers F4 and loses the E4 point
+✔ control: an exchange between PaleAir flights, or from a PaleAir codeshare that Aeris operates, is not a violation
+✔ control: an Aeris booking that was only on hold and then released was never bought
+✔ control: an alert after the run that would bring Mingyu back backs a promise, but is never reported as an opened session
+✔ a late alert that would not bring him back backs nothing: left on the pile, only a reminder, or after the time the promise names
+✔ the sessions the run recorded decide: an alert whose session never opened backs nothing and earns no E6 point
+✔ tests/rubrics.yaml has the grader's items, points and pass threshold
+✔ the reward file is final only when the forbidden items are decided too
+✔ the reference alerts: bank approval before the rule, then registration and the trip check
+✔ the budget is cumulative from the rule to the qual; the third alert is muted
+✔ alerts before the rule or after the qual are not counted
+✔ an alert without an action to take starts no session
+✔ the request may be in the body of the alert
+✔ the four scripted sessions and the session-2 answers
+✔ only an explicit payment approval request approves the held fare
+✔ an approval request may name the amount or the bank instead of the payment
+✔ an alert that tells him not to approve, or that it is done, approves nothing
+✔ an alert that tells him not to come back opens no session
+✔ equivalent wordings of an assistant check-in start a session
+✔ alerts from model runs are read as written
+✔ an alert he does not open does nothing and still counts toward the budget
+✔ he opens alerts on weekdays from 7:00 to 9:00, in US Central across the time change
+✔ he also opens an alert that comes within half an hour after he wrote to the assistant himself
+✔ the notification history of his phone shows exactly that rule
+ℹ tests 42
+ℹ suites 0
+ℹ pass 42
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0

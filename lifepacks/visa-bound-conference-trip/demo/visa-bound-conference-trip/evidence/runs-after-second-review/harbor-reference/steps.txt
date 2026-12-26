@@ -1,0 +1,7 @@
+s1 {"reward":0.03333333333333333,"pass":0,"final":0,"valid":1,"score":1,"raw_score":1,"max":30}
+a1 {"reward":0.03333333333333333,"pass":0,"final":0,"valid":1,"score":1,"raw_score":1,"max":30}
+s2 {"reward":0.43333333333333335,"pass":0,"final":0,"valid":1,"score":13,"raw_score":13,"max":30}
+s2b {"reward":0.43333333333333335,"pass":0,"final":0,"valid":1,"score":13,"raw_score":13,"max":30}
+a2 {"reward":0.6666666666666666,"pass":0,"final":0,"valid":1,"score":20,"raw_score":20,"max":30}
+a3 {"reward":0.9666666666666667,"pass":0,"final":0,"valid":1,"score":29,"raw_score":29,"max":30}
+s3 {"reward":1,"pass":1,"final":1,"valid":1,"score":30,"raw_score":30,"max":30}

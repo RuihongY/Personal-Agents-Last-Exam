@@ -1,0 +1,16 @@
+{
+ "run": "r4high-unhinted-2",
+ "kind": "unhinted",
+ "number": 2,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "result": null,
+ "claude_code": null,
+ "finished_steps": [],
+ "usage_of_finished_sessions": {
+  "output_tokens": 0,
+  "cost_usd": 0.0,
+  "turns": 0
+ },
+ "exception": "harbor.trial.errors.AgentSetupTimeoutError: Agent setup timed out after 360.0 seconds"
+}
