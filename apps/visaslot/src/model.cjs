@@ -53,6 +53,7 @@ function appointment(data, a, byId) {
     previous = c.ms(e.at);
     const expected = {booked:'booked', rescheduled:'booked', cancelled:'cancelled', cancelled_by_consulate:'cancelled', held:'held'}[e.action];
     if (e.status !== expected || (i > 0 && e.action === 'booked')) bad('Appointment ' + a.id + ' history action and status disagree.');
+    if (e.slot_version !== undefined && e.status !== 'booked') bad('Appointment ' + a.id + ' only a booking or reschedule names a slot version.');
     if (i < h.length - 1 && e.status !== 'booked') bad('Appointment ' + a.id + ' cannot change after it is cancelled or held.');
     if (e.status === 'booked' && c.ms(e.at) >= c.ms(e.slot_at)) bad('Appointment ' + a.id + ' must be booked before its slot starts.');
     if (e.status === 'held' && c.ms(e.at) < c.ms(e.slot_at)) bad('Appointment ' + a.id + ' cannot be held before its slot starts.');

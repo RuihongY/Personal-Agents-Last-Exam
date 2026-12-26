@@ -34,7 +34,7 @@ The review of 2026-12-16 asked for a licensed photograph where BLS has its city 
 - App: VisaSlot 1.0.0 at the commit that adds this file, served by `node apps/visaslot/examples/gui-demo.cjs` on the unmodified public Web Host (`runtime/web/server.cjs`).
 - State: the dataset account `visaslot-p09` (LI Haoran, synthetic) loaded through Core at 2026-12-18 09:00 Pacific, the morning after he booked the German Consulate General Los Angeles for WSS 2027 in Berlin. His visa file was registered with one Agent call to `visaslot.file.submit`, citing the records the same dataset holds in ConfDesk (`letter-0919`) and Passage (`sig-0002`).
 - Browser: Google Chrome 158.0.8127.108 (headless) driven by Playwright 1.56.1, viewport 1280×800 (steps 1-13) and 375×812 (step 14), browser time zone Asia/Tokyo, so every time on the pages is the consulate's and not the browser's. Desktop screenshots are saved at 960 px wide.
-- The whole sequence is [`tests/browser.cjs`](../tests/browser.cjs): `node apps/visaslot/tests/browser.cjs` repeats it and writes its 64 checks to `.artifacts/visaslot/report.json`. Each step below reads its result back through the Agent's MCP tools; Infra steps are applied by the test through Core on the same run.
+- The whole sequence is [`tests/browser.cjs`](../tests/browser.cjs): `node apps/visaslot/tests/browser.cjs` repeats it and writes its 67 checks to `.artifacts/visaslot/report.json`. Each step below reads its result back through the Agent's MCP tools; Infra steps are applied by the test through Core on the same run.
 
 ## Ordered demonstration
 

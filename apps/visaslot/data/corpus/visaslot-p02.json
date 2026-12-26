@@ -3529,7 +3529,8 @@
             "at": "2025-02-20T21:10:00-06:00",
             "status": "booked",
             "slot_at": "2025-03-11T09:00:00-05:00",
-            "action": "booked"
+            "action": "booked",
+            "slot_version": 1
           },
           {
             "at": "2025-03-11T09:04:00-05:00",
@@ -3602,7 +3603,8 @@
             "at": "2025-04-09T20:30:00-05:00",
             "status": "booked",
             "slot_at": "2025-05-06T10:00:00-05:00",
-            "action": "booked"
+            "action": "booked",
+            "slot_version": 1
           },
           {
             "at": "2025-05-06T10:09:00-05:00",
@@ -3675,7 +3677,8 @@
             "at": "2026-04-06T20:00:00-05:00",
             "status": "booked",
             "slot_at": "2026-05-12T09:30:00-05:00",
-            "action": "booked"
+            "action": "booked",
+            "slot_version": 1
           },
           {
             "at": "2026-05-12T09:42:00-05:00",
@@ -3748,7 +3751,8 @@
             "at": "2026-06-16T20:00:00-05:00",
             "status": "booked",
             "slot_at": "2026-07-21T10:00:00-05:00",
-            "action": "booked"
+            "action": "booked",
+            "slot_version": 1
           },
           {
             "at": "2026-07-21T10:08:00-05:00",

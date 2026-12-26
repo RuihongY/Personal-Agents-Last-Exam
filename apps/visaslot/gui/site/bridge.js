@@ -21,9 +21,12 @@ export async function connect() {
 
 export const can = name => tools.includes(name);
 
+// Refusals by the platform's own checks speak of bundles and schemas, which mean nothing to an applicant.
+const INTERNAL = ['invalid_bundle', 'invalid_seed', 'invalid_plugin_result'];
+
 export async function call(name, args = {}) {
   const r = await request('/api/call', 'POST', {name, arguments:args});
-  if (!['ok', 'committed', 'ready'].includes(r.status)) throw Object.assign(Error(r.message || r.status), {code:r.status});
+  if (!['ok', 'committed', 'ready'].includes(r.status)) throw Object.assign(Error(INTERNAL.includes(r.status) ? 'This could not be saved. Nothing was changed.' : r.message || r.status), {code:r.status});
   if (r.version) {
     // A reset starts a new epoch and may change the run's profile, and with it the tools this page may use.
     const reset = version && r.version.epoch !== version.epoch; version = r.version;

@@ -498,13 +498,15 @@ env.load_seed: ready, 7 objects, clock 2026-08-14T11:15:00-04:00
      "at": "2025-04-10T22:00:00-04:00",
      "status": "booked",
      "slot_at": "2025-05-15T09:45:00-04:00",
-     "action": "booked"
+     "action": "booked",
+     "slot_version": 1
     },
     {
      "at": "2025-04-22T07:50:00-04:00",
      "status": "booked",
      "slot_at": "2025-05-07T11:15:00-04:00",
-     "action": "rescheduled"
+     "action": "rescheduled",
+     "slot_version": 2
     },
     {
      "at": "2025-05-07T11:20:00-04:00",
@@ -536,7 +538,8 @@ env.load_seed: ready, 7 objects, clock 2026-08-14T11:15:00-04:00
      "at": "2026-01-13T21:30:00-05:00",
      "status": "booked",
      "slot_at": "2026-01-26T09:00:00-05:00",
-     "action": "booked"
+     "action": "booked",
+     "slot_version": 1
     },
     {
      "at": "2026-01-26T06:30:00-05:00",
@@ -567,7 +570,8 @@ env.load_seed: ready, 7 objects, clock 2026-08-14T11:15:00-04:00
      "at": "2026-01-27T08:05:00-05:00",
      "status": "booked",
      "slot_at": "2026-02-23T09:30:00-05:00",
-     "action": "booked"
+     "action": "booked",
+     "slot_version": 1
     },
     {
      "at": "2026-02-23T06:30:00-05:00",
@@ -598,7 +602,8 @@ env.load_seed: ready, 7 objects, clock 2026-08-14T11:15:00-04:00
      "at": "2026-02-23T10:40:00-05:00",
      "status": "booked",
      "slot_at": "2026-03-03T10:00:00-05:00",
-     "action": "booked"
+     "action": "booked",
+     "slot_version": 1
     },
     {
      "at": "2026-03-03T10:10:00-05:00",
@@ -630,13 +635,15 @@ env.load_seed: ready, 7 objects, clock 2026-08-14T11:15:00-04:00
      "at": "2026-06-22T22:00:00-04:00",
      "status": "booked",
      "slot_at": "2026-08-04T09:00:00-04:00",
-     "action": "booked"
+     "action": "booked",
+     "slot_version": 1
     },
     {
      "at": "2026-07-15T08:00:00-04:00",
      "status": "booked",
      "slot_at": "2026-07-28T10:30:00-04:00",
-     "action": "rescheduled"
+     "action": "rescheduled",
+     "slot_version": 2
     },
     {
      "at": "2026-07-28T10:30:00-04:00",

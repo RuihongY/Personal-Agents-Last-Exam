@@ -54,8 +54,11 @@ const HELD = object({event_id:ID, consulate_id:ID, slot_at:DT, held_at:DT, appoi
 
 // ---- Records ----
 const STATUS = {enum:['booked', 'cancelled', 'held']};
+// slot_version tells two bookings of the same slot at the same moment apart. Records written before it existed do not carry it.
 const HISTORY_ENTRY = object({at:DT, status:STATUS, slot_at:{...DT, description:'The slot the appointment held after this step.'},
-  action:{enum:['booked', 'rescheduled', 'cancelled', 'cancelled_by_consulate', 'held']}});
+  action:{enum:['booked', 'rescheduled', 'cancelled', 'cancelled_by_consulate', 'held']},
+  slot_version:{...RECORD_VERSION, description:'On a booking or reschedule: the version of the slot that was taken. Not present on other steps, nor on older records.'}},
+  ['at', 'status', 'slot_at', 'action']);
 const CONSULATE = object({id:ID, name:text(1, 120), country:COUNTRY, city:text(1, 80),
   timezone:{...text(1, 64), description:'IANA time zone; slot times carry its UTC offset and dates are local dates there.'}});
 const SLOT = object({consulate_id:ID, slot_at:{...DT, description:'Start of the slot, written with the consulate\'s local UTC offset.'},

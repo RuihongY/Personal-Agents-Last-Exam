@@ -184,6 +184,12 @@
                     "cancelled_by_consulate",
                     "held"
                   ]
+                },
+                "slot_version": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 1000000,
+                  "description": "On a booking or reschedule: the version of the slot that was taken. Not present on other steps, nor on older records."
                 }
               },
               "required": [

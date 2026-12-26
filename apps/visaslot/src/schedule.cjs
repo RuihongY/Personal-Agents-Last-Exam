@@ -37,10 +37,12 @@ function appointmentId(data, consulateRecord, at) {
   return base + '-' + n;
 }
 
-function record(ctx, appointment, status, action) {
+// Every step that takes a slot keeps the version of the slot it took (`taken`). A slot's version never repeats, so an
+// appointment made again for the same slot at the same moment is still a record of its own.
+function record(ctx, appointment, status, action, taken = {}) {
   if (c.ms(ctx.virtual_now) < c.ms(appointment.updated_at)) c.fail('invalid_time', 'The run clock must not precede the last appointment update.');
   appointment.status = status;
-  appointment.history.push({at:ctx.virtual_now, status, slot_at:appointment.slot_at, action});
+  appointment.history.push({at:ctx.virtual_now, status, slot_at:appointment.slot_at, action, ...taken});
   appointment.updated_at = ctx.virtual_now;
   appointment.version++;
   c.log(ctx, 'visaslot.' + action, {record_id:appointment.id, consulate_id:appointment.consulate_id});

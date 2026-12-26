@@ -26,7 +26,7 @@ function book(ctx, data, args) {
   const consulate = s.consulate(data, slot.consulate_id), id = s.appointmentId(data, consulate, slot.slot_at);
   const a = {id, consulate_id:consulate.id, country:consulate.country, slot_at:slot.slot_at, status:'booked', version:1,
     created_at:ctx.virtual_now, updated_at:ctx.virtual_now,
-    history:[{at:ctx.virtual_now, status:'booked', slot_at:slot.slot_at, action:'booked'}],
+    history:[{at:ctx.virtual_now, status:'booked', slot_at:slot.slot_at, action:'booked', slot_version:slot.version}],
     cancellation:null, file:null, file_history:[], check:null};
   s.setSlot(slot, 'booked', id);
   data.appointments.push(a);
@@ -44,10 +44,10 @@ function reschedule(ctx, data, args) {
   const a = s.changeable(ctx, data, args.id, args.appointment_version);
   if (c.sameInstant(args.slot_at, a.slot_at)) c.fail('invalid_arguments', 'The appointment already holds that slot.');
   const slot = s.claimable(ctx, data, a.consulate_id, args.slot_at, args.slot_version);
-  const released = release(data, a);
+  const released = release(data, a), taken = {slot_version:slot.version};
   s.setSlot(slot, 'booked', a.id);
   a.slot_at = slot.slot_at;
-  s.record(ctx, a, 'booked', 'rescheduled');
+  s.record(ctx, a, 'booked', 'rescheduled', taken);
   return {appointment:s.view(a), released_slot:released};
 }
 

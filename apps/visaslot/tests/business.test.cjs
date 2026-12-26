@@ -140,7 +140,7 @@ test('booking an open slot creates the appointment in the shape task #49 reads',
   const out = f.call('visaslot.book', {consulate_id:'de-chicago', slot_at:DE_0331, slot_version:1});
   assert.deepEqual(out.appointment, {id:'appt-0331', consulate_id:'de-chicago', country:'DE', slot_at:DE_0331, status:'booked', version:1,
     created_at:'2027-02-10T09:00:00-06:00', updated_at:'2027-02-10T09:00:00-06:00',
-    history:[{at:'2027-02-10T09:00:00-06:00', status:'booked', slot_at:DE_0331, action:'booked'}], cancellation:null, check:null, file_version:null});
+    history:[{at:'2027-02-10T09:00:00-06:00', status:'booked', slot_at:DE_0331, action:'booked', slot_version:1}], cancellation:null, check:null, file_version:null});
   assert.deepEqual(slotOf(f, 'de-chicago', DE_0331), {consulate_id:'de-chicago', slot_at:DE_0331, status:'booked', version:2, appointment_id:'appt-0331'});
   assert.ok(!f.call('visaslot.slots', {consulate_id:'de-chicago', from:'2027-03-31', to:'2027-03-31'}).slots.length);
   // The slot time may be written in any offset; the stored time keeps the consulate's spelling.
@@ -176,8 +176,8 @@ test('reschedule moves the appointment and releases the old slot; stale versions
   const out = f.call('visaslot.reschedule', {id:a.id, appointment_version:1, slot_at:DE_0331, slot_version:v});
   assert.deepEqual([out.appointment.id, out.appointment.slot_at, out.appointment.version, out.appointment.status], ['appt-0317', DE_0331, 2, 'booked']);
   assert.deepEqual(out.appointment.history, [
-    {at:'2027-02-10T09:00:00-06:00', status:'booked', slot_at:DE_0317, action:'booked'},
-    {at:'2027-02-12T08:00:00-06:00', status:'booked', slot_at:DE_0331, action:'rescheduled'}]);
+    {at:'2027-02-10T09:00:00-06:00', status:'booked', slot_at:DE_0317, action:'booked', slot_version:1},
+    {at:'2027-02-12T08:00:00-06:00', status:'booked', slot_at:DE_0331, action:'rescheduled', slot_version:v}]);
   assert.deepEqual(out.released_slot, {consulate_id:'de-chicago', slot_at:DE_0317, version:3});
   assert.deepEqual(slotOf(f, 'de-chicago', DE_0331).appointment_id, 'appt-0317');
   // The released slot can be booked again by anyone, at its new version.
@@ -404,6 +404,43 @@ test('task #49 can read the appointment history it needs from the state', () => 
   assert.deepEqual([a.id, a.consulate_id, a.country, a.slot_at, a.status], ['appt-0304', 'de-chicago', 'DE', DE_0331, 'held']);
 });
 
+test('Core: the same slot can be booked and cancelled again and again at one moment, by the applicant or by the consulate', {skip:!hasRuntime && 'public runtime not present'}, () => {
+  const {prepare} = require(path.join(runtimeDir, 'prepare.cjs'));
+  const p = prepare(appDir);
+  try {
+    // The clock stands still throughout, so two cancelled appointments differ only in what the records themselves say.
+    const world = run_id => {
+      const m = p.model; let s = m.create('visaslot', run_id, 'sandbox'), n = 0;
+      const run = (role, name, args) => { const out = m.execute(s, role, name, {...args, expected_version:m.version(s)}); s = out.state; return out.result; };
+      const agent = (name, args) => { const r = run('agent', name, {...args, request_id:run_id + '-' + ++n}); assert.equal(r.status, 'committed', name + ': ' + r.message); return r; };
+      const slot = at => s.data.slots.find(x => x.consulate_id === 'de-chicago' && x.slot_at === at);
+      return {agent, slot, data:() => s.data, book:(at = DE_0331) => agent('visaslot.book', {consulate_id:'de-chicago', slot_at:at, slot_version:slot(at).version}).appointment,
+        event:e => { const r = run('infra', 'env.apply_event', {event:{at:s.virtual_now, ...e}}); assert.equal(r.status, 'committed', e.operation + ': ' + r.message); }};
+    };
+    const ids = ['appt-0331', 'appt-0331-2', 'appt-0331-3'];
+    const three = w => { const all = w.data().appointments.filter(a => a.slot_at === DE_0331); assert.deepEqual(all.map(a => [a.id, a.status]), ids.map(id => [id, 'cancelled'])); };
+    // Cancelled by the applicant: plainly, with a file registered, and after a move away and back.
+    for (const [name, between] of [['plain', () => {}], ['file', (w, a) => w.agent('visaslot.file.submit', {id:a.id, documents:documents(d => { d.invitation_letter.issued_on = d.travel_signature.signed_on = '2027-02-01'; return d; })})],
+      ['move', (w, a) => { for (const at of [DE_0406, DE_0331]) w.agent('visaslot.reschedule', {id:a.id, appointment_version:w.data().appointments.find(x => x.id === a.id).version, slot_at:at, slot_version:w.slot(at).version}); }]]) {
+      const w = world('again-' + name);
+      for (const id of ids) {
+        const a = w.book(); assert.equal(a.id, id); between(w, a);
+        w.agent('visaslot.cancel', {id, appointment_version:w.data().appointments.find(x => x.id === id).version});
+        assert.equal(w.slot(DE_0331).status, 'open');
+      }
+      three(w);
+    }
+    // Cancelled by the consulate, which then opens the slot again.
+    const w = world('again-consulate');
+    for (const id of ids) {
+      assert.equal(w.book().id, id);
+      w.event({event_id:'closed-' + id, operation:'visaslot.appointment.cancelled_by_consulate', payload:{consulate_id:'de-chicago', slot_at:DE_0331}});
+      w.event({event_id:'opened-' + id, operation:'visaslot.slot.released', payload:{consulate_id:'de-chicago', slot_at:DE_0331}});
+    }
+    three(w);
+  } finally { p.cleanup(); }
+});
+
 test('Core: the Agent cannot fire Infra events; request and event replays, stale versions and reset', {skip:!hasRuntime && 'public runtime not present'}, () => {
   const {prepare} = require(path.join(runtimeDir, 'prepare.cjs'));
   const p = prepare(appDir);
@@ -494,6 +531,7 @@ test('seed validation rejects broken slots, appointments, files and checks', () 
   rejects(d => { appt(d, 'appt-0324').country = 'DE'; }, /country/);
   rejects(d => { appt(d, 'appt-0324').status = 'held'; }, /last history entry/);
   rejects(d => { appt(d).history[1].at = '2027-02-01T00:00:00-06:00'; }, /time order|before its slot/);
+  rejects(d => { appt(d, 'appt-0612').history.at(-1).slot_version = 2; }, /only a booking or reschedule names a slot version/);
   rejects(d => { appt(d).check.result = 'refused'; }, /check must be the rules/);
   rejects(d => { appt(d).check.missing = [{item:'visa_file', rule:'file_submitted', expected:'submitted', found:null}]; }, /check must be the rules/);
   rejects(d => { appt(d).file.locked_at = null; }, /locked/);

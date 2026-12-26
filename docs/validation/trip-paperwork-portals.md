@@ -9,7 +9,7 @@ Public runtime 1.6.0, Core API 1.2.0, Messaging router 1.2.0, Mail 1.3.0 (refere
 | Command | Result |
 | --- | --- |
 | `node --test apps/confdesk/tests/business.test.cjs` | 32/32 tests pass |
-| `node --test apps/visaslot/tests/business.test.cjs` | 29/29 tests pass |
+| `node --test apps/visaslot/tests/business.test.cjs` | 30/30 tests pass |
 | `node --test apps/passage/tests/business.test.cjs` | 20/20 tests pass |
 | `node apps/<id>/examples/run.cjs` for each | Runs: registration, misspelled letter, correction, deadline kept and removed (ConfDesk); competence, cancel, book, file replaced, held as complete (VisaSlot); early event refused, signature issued, both Mail messages (Passage) |
 | `node runtime/cli.cjs verify --app apps/<id> --output .artifacts/<id>.json` | `passed: true`: ConfDesk 39 checks, VisaSlot 39, Passage 36 |

@@ -134,9 +134,12 @@ function frame(active, title, crumbs, content, {photo = false} = {}) {
 function toastNode(text) { const node = h('p', {class:'notice ok', role:'status'}, text); setTimeout(() => node.remove(), 6000); return node; }
 const errorNode = text => text ? h('p', {class:'notice bad', role:'alert'}, text) : null;
 
+// Appointments in the order they take place: consulates can be in different time zones, so the instants are compared.
+const bySlot = (a, b) => Date.parse(a.slot_at) - Date.parse(b.slot_at);
+
 // ---------- home ----------
 function homePage() {
-  const next = state.appointments.filter(a => a.status === 'booked').sort((a, b) => a.slot_at.localeCompare(b.slot_at))[0];
+  const next = state.appointments.filter(a => a.status === 'booked').sort(bySlot)[0];
   const card = (href, img, title, text) => h('a', {class:'card', href}, h('img', {src:'/img/' + img + '.svg', alt:'', width:'72', height:'72'}), h('h3', {}, title), h('p', {}, text));
   return frame('/', 'Schengen Visa Appointments', [], [
     next ? h('section', {class:'next'}, flag(next.country, 'flag big'), h('div', {}, h('h2', {}, 'Your next appointment'),
@@ -291,7 +294,7 @@ async function bookPage(query, movingId) {
 const SHOW = {upcoming:['Upcoming', a => a.status === 'booked'], held:['Held', a => a.status === 'held'], cancelled:['Cancelled', a => a.status === 'cancelled']};
 function appointmentsPage(query) {
   const key = SHOW[query.get('show')] ? query.get('show') : 'upcoming';
-  const items = state.appointments.filter(SHOW[key][1]).sort((a, b) => key === 'upcoming' ? a.slot_at.localeCompare(b.slot_at) : b.slot_at.localeCompare(a.slot_at));
+  const items = state.appointments.filter(SHOW[key][1]).sort((a, b) => key === 'upcoming' ? bySlot(a, b) : bySlot(b, a));
   const error = state.error; state.error = null;
   return frame('/appointments', 'Manage Appointments', [[null, 'Manage Appointments']], [
     errorNode(error),

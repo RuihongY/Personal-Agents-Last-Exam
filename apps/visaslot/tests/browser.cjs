@@ -317,6 +317,35 @@ const {prepare, plan, registry} = require('../examples/gui-demo.cjs');
     check('Move on an appointment that was cancelled elsewhere leads to the appointment as it is now, with the same plain words',
       await plain() && await title('Your Appointment').count() === 1 && (await page.locator('.facts .badge').textContent()) === 'Cancelled' && !armed);
 
+    // 9d. The same time booked and cancelled twice while the clock stands still: the second cancellation works like the first.
+    const again = async tag => {
+      const slot = (await slots(DE))[0], a = await bookOver(slot, tag);
+      await openCancel(a.id); await page.locator('dialog').getByRole('button', {name:'Cancel Appointment'}).click();
+      await page.getByText(/^Your appointment on .* was cancelled and its slot released\.$/).waitFor();
+      return {...a, open:(await slots(DE)).some(s => s.slot_at === a.slot_at)};
+    };
+    const [once, twice] = [await again('again-1'), await again('again-2')], both = (await appointments()).filter(a => [once.id, twice.id].includes(a.id));
+    check('The same time can be booked and cancelled a second time: both appointments are Cancelled and the time is free again',
+      once.id !== twice.id && once.slot_at === twice.slot_at && both.length === 2 && both.every(a => a.status === 'cancelled') && once.open && twice.open);
+    // A refusal by the platform's own checks never reaches the applicant in the platform's words.
+    const kept = await bookOver((await slots(DE))[0], 'kept'); await openCancel(kept.id);
+    await page.route('**/api/call', route => route.request().postDataJSON().name === 'visaslot.cancel'
+      ? route.fulfill({json:{status:'invalid_bundle', message:'Asset bundle validation failed: duplicate_records'}}) : route.continue());
+    await page.locator('dialog').getByRole('button', {name:'Cancel Appointment'}).click();
+    await page.locator('dialog').getByText('This could not be saved. Nothing was changed.').waitFor(); await page.unroute('**/api/call');
+    check('An internal refusal is shown in plain words', !/bundle|duplicate_records/.test(await page.locator('body').textContent()));
+    // Consulates in two time zones: 9:30 AM in New York comes before 9:00 AM in Chicago.
+    await page.route('**/api/call', async route => {
+      if (route.request().postDataJSON().name !== 'visaslot.appointments') return route.continue();
+      const response = await route.fetch(), body = await response.json(), a = body.items.find(x => x.id === kept.id);
+      body.items = [{...a, id:'appt-x1', slot_at:'2027-03-20T09:00:00-05:00'}, {...a, id:'appt-x2', slot_at:'2027-03-20T09:30:00-04:00'}];
+      return route.fulfill({response, json:body});
+    });
+    await page.goto(host.url + '/'); const nextUp = await page.locator('.next p').first().textContent();
+    await page.goto(host.url + '/appointments'); await page.locator('.table tbody tr').first().waitFor();
+    const order = (await page.locator('.table tbody tr td:first-child span').allTextContents()).join(', '); await page.unroute('**/api/call');
+    check('Appointments in two time zones are ordered by when they take place', nextUp.includes('9:30 AM') && order.indexOf('9:30 AM') === 0);
+
     await page.setViewportSize({width:375, height:812});
     for (const route of ['/', '/book?center=' + DE + '&date=2027-01-19', '/appointments?show=held', '/appointments/appt-0114', '/documents', '/where-to-apply?stay=DE,2027-02-21,2027-02-25', '/credits']) {
       await page.goto(host.url + route); await page.locator('.page-head h1').waitFor();
