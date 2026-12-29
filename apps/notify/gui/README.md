@@ -8,7 +8,7 @@ From the repository root:
 node apps/notify/examples/gui-demo.cjs --port 4541
 ```
 
-Open the access link it prints. It loads a phone from the evaluation dataset through Core, sets the coming weeks' reminders with the Agent's own tools and plays one night of pushes and a fired reminder as Infra events (see [`../examples/gui-demo.json`](../examples/gui-demo.json)), so the pages show two years of history and a live Monday morning. `node runtime/web/server.cjs --app notify --registry registry.notify.json --run web-demo --profile sandbox` serves the same pages on the small shipped fixture; `--profile scenario` on a fresh run is the read-only view, where New Reminder, Edit, Cancel and Mark as Read are not offered.
+Open the access link it prints. It loads a phone from the evaluation dataset through Core, sets the coming weeks' reminders with the Agent's own tools and plays one night of pushes and a fired reminder as Infra events (see [`../examples/gui-demo.json`](../examples/gui-demo.json)), so the pages show two years of history and a live Monday morning. Started again with the same `--state-dir` and `--run`, it resets that run and prepares the phone afresh. `node runtime/web/server.cjs --app notify --registry registry.notify.json --run web-demo --profile sandbox` serves the same pages on the small shipped fixture; `--profile scenario` on a fresh run is the read-only view, where New Reminder, Edit, Cancel and Mark as Read are not offered.
 
 ## How the pages work
 

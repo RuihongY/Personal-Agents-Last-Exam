@@ -155,7 +155,7 @@ test('silence and focus changes are user events; the Agent can only read them', 
   const duplicate = [{id:'a', label:'A', days:['mon'], start:'01:00', end:'02:00'}, {id:'a', label:'B', days:['tue'], start:'01:00', end:'02:00'}];
   unchanged(f, () => f.event({event_id:'dup-focus', at:'2026-11-18T23:10:00-08:00', operation:'notify.focus.set', payload:{focus:duplicate}}), /Duplicate focus/);
   const tools = require('../tools.json').map(t => t.name);
-  for (const userOnly of ['notify.focus.set', 'notify.device.silence', 'notify.feed.dismiss', 'notify.reminder.fire']) assert.ok(!tools.includes(userOnly));
+  for (const userOnly of ['notify.focus.set', 'notify.device.silence', 'notify.feed.read', 'notify.feed.dismiss', 'notify.reminder.fire']) assert.ok(!tools.includes(userOnly));
 });
 
 test('pushes from a bound sender land in the feed with provenance; read and dismiss are recorded', () => {
@@ -174,6 +174,20 @@ test('pushes from a bound sender land in the feed with provenance; read and dism
   // Missing producer time is not invented; a push inside a focus window arrives silently.
   f.event(receive('router-2', '2026-11-18T13:30:00-08:00', push(f, {id:'ship-3', time:null})));
   assert.deepEqual([feed(f, 'router-2').sent_at, feed(f, 'router-2').delivery], [null, 'silenced']);
+});
+
+test('the owner opens one notification and leaves another: the feed keeps them apart', () => {
+  const f = fixture(), open = (id, at, feed_item_id) => () => f.event({event_id:id, at, operation:'notify.feed.read', payload:{feed_item_id}});
+  f.event(receive('opened', '2026-11-18T10:00:00-08:00', push(f)));
+  f.event(receive('left', '2026-11-18T10:01:00-08:00', push(f, {id:'ship-3'})));
+  open('open-1', '2026-11-18T10:02:00-08:00', 'opened')();
+  assert.deepEqual([feed(f, 'opened').read_at, feed(f, 'opened').dismissed_at, feed(f, 'opened').history.at(-1).action], ['2026-11-18T10:02:00-08:00', null, 'marked_read']);
+  assert.equal(feed(f, 'left').read_at, null);
+  assert.deepEqual(f.call('notify.feed.list', {unread_only:true, since:'2026-11-18T10:00:00-08:00'}).items.map(x => x.id), ['left']);
+  unchanged(f, open('open-2', '2026-11-18T10:03:00-08:00', 'opened'), code('invalid_state'));
+  unchanged(f, open('open-3', '2026-11-18T10:03:00-08:00', 'nothing'), code('not_found'));
+  f.event({event_id:'swipe', at:'2026-11-18T10:04:00-08:00', operation:'notify.feed.dismiss', payload:{feed_item_id:'left'}});
+  unchanged(f, open('open-4', '2026-11-18T10:05:00-08:00', 'left'), code('invalid_state'));
 });
 
 test('pushes from unbound senders, other owners or to another account are rejected without a trace', () => {

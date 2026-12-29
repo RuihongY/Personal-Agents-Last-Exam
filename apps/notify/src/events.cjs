@@ -64,6 +64,14 @@ function applyEvent(ctx, data, event) {
     c.stamp(ctx, data.device, until === null ? 'silence_cleared' : 'silenced');
     return data;
   }
+  if (op === 'notify.feed.read') { // the owner opens it on the phone; notify.feed.mark_read is the Agent's own way
+    const f = c.find(data.feed, event.payload.feed_item_id, 'Notification');
+    if (f.dismissed_at !== null) c.fail('invalid_state', 'Notification is already dismissed.');
+    if (f.read_at !== null) c.fail('invalid_state', 'Notification is already read.');
+    f.read_at = ctx.virtual_now;
+    c.stamp(ctx, f, 'marked_read');
+    return data;
+  }
   if (op === 'notify.feed.dismiss') {
     const f = c.find(data.feed, event.payload.feed_item_id, 'Notification');
     if (f.dismissed_at !== null) c.fail('invalid_state', 'Notification is already dismissed.');

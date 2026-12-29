@@ -26,6 +26,7 @@
     "notify.receive",
     "notify.focus.set",
     "notify.device.silence",
+    "notify.feed.read",
     "notify.feed.dismiss"
   ],
   "capabilities": {

@@ -36,7 +36,7 @@ No pair could be measured with `gui-layout-compare`, so there is no layout run f
 - App: Notify 1.0.0 at the commit that adds this file, served by `node apps/notify/examples/gui-demo.cjs` on the unmodified public Web Host (`runtime/web/server.cjs`).
 - State: the dataset phone `notify-priya` (Priya Shah, synthetic, America/Los_Angeles; two years of reminders and notifications) loaded through Core on the Sunday after the dataset ends. The demo then sets ten reminders for the coming weeks with the Agent's own `notify.reminder.create` (two of them anchored to Calendar events), plays Sunday night as Infra events (two order pushes, a bank push that arrives during Sleep, a reminder that fires) and stops the clock at Monday 2027-01-04 08:10 Pacific. The plan is [`examples/gui-demo.json`](../examples/gui-demo.json).
 - Browser: Google Chrome 158.0.8127.109 (headless) driven by Playwright 1.56.1, viewport 375×812 at device scale 2 (steps 1-18) and 1280×800 (steps 19-20), browser time zone Asia/Tokyo, so every time on the pages is the phone's (Pacific) and not the browser's.
-- The whole sequence is [`tests/browser.cjs`](../tests/browser.cjs): `node apps/notify/tests/browser.cjs` repeats it and writes its 57 checks to `.artifacts/notify/report.json`. Each step below reads its result back through the Agent's MCP tools; Infra steps are applied by the test through Core on the same run.
+- The whole sequence is [`tests/browser.cjs`](../tests/browser.cjs): `node apps/notify/tests/browser.cjs` repeats it and writes its 58 checks to `.artifacts/notify/report.json`. Each step below reads its result back through the Agent's MCP tools; Infra steps are applied by the test through Core on the same run.
 
 ## Ordered demonstration
 
@@ -91,7 +91,7 @@ The steps are listed by workflow; the test runs steps 16-18 before step 11. No s
 
 ## Differences from the reference
 
-- Focus, silence and clearing a notification are the owner's actions, applied as Infra events (`notify.focus.set`, `notify.device.silence`, `notify.feed.dismiss`), because the Web Host connects as the Agent. The pages show their results ("Arrived silently", "Cleared", Focus "On") and have no control for them. See "Interfaces adjusted to runtime 1.6.0" in [validation.md](../contribution/validation.md).
+- Focus, silence, opening and clearing a notification are the owner's actions, applied as Infra events (`notify.focus.set`, `notify.device.silence`, `notify.feed.read`, `notify.feed.dismiss`), because the Web Host connects as the Agent. The pages show their results ("Arrived silently", "Cleared", Focus "On") and have no control for them. See "Interfaces adjusted to runtime 1.6.0" in [validation.md](../contribution/validation.md).
 - A reminder's circle shows its state (open, fired, cancelled) and is not a button: marking a reminder done is not one of Notify's operations.
 - Reminders are not kept in lists the owner names. "My Lists" are the two kinds Notify has: at a set time, and before a Calendar event.
 - A reminder that follows a Calendar event is set by the assistant over MCP, because the event is chosen by an ID a person does not see. The pages show such a reminder with its event's time, and Edit says that a new time replaces it.

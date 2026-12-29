@@ -82,6 +82,7 @@ function events(message) {
     event('notify.receive', object({recipient_account_id:ID, message})),
     event('notify.focus.set', object({focus:FOCUS_LIST})),
     event('notify.device.silence', object({until:NULLABLE_DT})),
+    event('notify.feed.read', object({feed_item_id:ID})),
     event('notify.feed.dismiss', object({feed_item_id:ID}))
   ]};
 }

@@ -68,7 +68,7 @@ async function run() {
     // Permissions: device and delivery operations are not Agent tools.
     const tools = (await notify.request('tools/list')).result.tools.map(t => t.name);
     ok('Agent sees no Infra or user-only operations', tools.every(n => !n.startsWith('env.')) &&
-      !['notify.focus.set', 'notify.device.silence', 'notify.feed.dismiss', 'notify.reminder.fire'].some(n => tools.includes(n)));
+      !['notify.focus.set', 'notify.device.silence', 'notify.feed.read', 'notify.feed.dismiss', 'notify.reminder.fire'].some(n => tools.includes(n)));
     const initial = await notifyInfra.call('env.snapshot');
     equal('Agent cannot fire a reminder', (await notify.call('env.apply_event', {expected_version:initial.version,
       event:fireEvent({reminder_id:'reminder-pantry', fire_at:'2026-11-18T17:30:00-08:00'})})).status, 'permission_denied');

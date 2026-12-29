@@ -410,6 +410,18 @@ const {prepare, plan} = require('../examples/gui-demo.cjs');
     // that change anything.
     const roDir = fs.mkdtempSync(path.join(os.tmpdir(), 'notify-browser-ro-'));
     await prepare({run:'browser-test-ro', stateDir:roDir, registry, profile:'scenario'});
+    // The same command on the same run again: the phone is prepared afresh, in either profile, and a change made in
+    // between is gone.
+    await prepare({run:'browser-test-ro', stateDir:roDir, registry});
+    const agentRo = new Client('notify', 'agent', 'browser-test-ro', roDir, 'notify-browser-test-again', {registry}); await agentRo.initialize();
+    try {
+      const fresh = (await agentRo.call('notify.reminder.list')).items, version = (await agentRo.call('notify.focus.get')).version;
+      const extra = await agentRo.call('notify.reminder.create', {title:'Set between two starts', fire_at:'2027-02-01T10:00:00-08:00', expected_version:version, request_id:'between-starts'});
+      await prepare({run:'browser-test-ro', stateDir:roDir, registry, profile:'scenario'});
+      const last = (await agentRo.call('notify.reminder.list')).items;
+      check('gui-demo.cjs can be started again on the same run and prepares the phone afresh', fresh.length === all.length && extra.status === 'committed'
+        && last.length === all.length && !last.some(r => r.id === extra.id));
+    } finally { await agentRo.close().catch(() => {}); }
     readOnly = await start({app:'notify', registry, run:'browser-test-ro', stateDir:roDir, profile:'scenario'});
     const roList = (await readOnly.client.call('notify.reminder.list')).items, roFocus = await readOnly.client.call('notify.focus.get');
     let refused; try { refused = (await readOnly.client.call('notify.reminder.create', {title:'x', fire_at:'2027-02-01T10:00:00-08:00', expected_version:roFocus.version, request_id:'ro-create'})).status; } catch (e) { refused = e.code || e.message; }

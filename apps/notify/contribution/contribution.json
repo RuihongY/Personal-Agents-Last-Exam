@@ -138,6 +138,11 @@
         "status": "implemented"
       },
       {
+        "type": "notify.feed.read",
+        "schema_ref": "schemas/events.schema.json",
+        "status": "implemented"
+      },
+      {
         "type": "notify.feed.dismiss",
         "schema_ref": "schemas/events.schema.json",
         "status": "implemented"

@@ -15,7 +15,7 @@ Notify 1.0.0, public runtime 1.6.0, Core API 1.2.0, Calendar 1.3.0 (reference Ap
 | `node apps/notify/build/schemas.cjs --check`, `node runtime/sdk/sync.cjs --check`, `node runtime/build-contracts.cjs --check` | No drift |
 | `npm test` | 22/22 stages pass (Notify does not change any existing App or the runtime) |
 | `npm run test:web` | 5/5 pass |
-| `node apps/notify/tests/browser.cjs` (Chrome 158 through the pinned Playwright 1.56.1) | 57/57 checks pass (rerun 2026-12-14): every page and control, read back over MCP; add, saved and reload with one reminder by its ID; a save whose answer or following read is lost, including the Host's HTTP 400 when it loses the phone's reply; a cancel shown after the page had read the phone again; no script error or failed request |
+| `node apps/notify/tests/browser.cjs` (Chrome 158 through the pinned Playwright 1.56.1) | 58/58 checks pass (rerun 2026-12-15): every page and control, read back over MCP; add, saved and reload with one reminder by its ID; a save whose answer or following read is lost, including the Host's HTTP 400 when it loses the phone's reply; a cancel shown after the page had read the phone again; no script error or failed request |
 
 The pages are exercised by `apps/notify/tests/browser.cjs` on a dataset phone (see the [GUI evidence](../evidence/README.md)); the table's results were rerun on 2026-12-02 after merging `main`.
 
@@ -35,7 +35,7 @@ The pages are exercised by `apps/notify/tests/browser.cjs` on a dataset phone (s
 
 Scope and workflows are as approved. Two interface details in the plan could not run on the pinned runtime; both were raised in the automated review on #191 before approval, and v1 uses the supported paths:
 
-1. **User-side operations are Infra events, not tools.** Core 1.2 gives package tools only to the Agent role, and the Web Host connects as the Agent. So `focus.set`, `silence_until` and `feed.dismiss` are the events `notify.focus.set`, `notify.device.silence` and `notify.feed.dismiss`, applied by a user harness through `env.apply_event`. The Agent can read them with `notify.focus.get` but cannot change them.
+1. **User-side operations are Infra events, not tools.** Core 1.2 gives package tools only to the Agent role, and the Web Host connects as the Agent. So `focus.set`, `silence_until` and `feed.dismiss` are the events `notify.focus.set`, `notify.device.silence` and `notify.feed.dismiss`, and `notify.feed.read` records that the owner opened a notification (the Agent's own `notify.feed.mark_read` stays a tool), applied by a user harness through `env.apply_event`. The Agent can read them with `notify.focus.get` but cannot change them.
 2. **No `notify.reminder.due` management query.** The Infra connection exposes only Core's fixed lifecycle operations. A runner reads `data.reminders` from `env.snapshot` and uses the package helper `src/due.cjs` to select due reminders and build stable `notify.reminder.fire` events.
 ## Implementation notes
 
